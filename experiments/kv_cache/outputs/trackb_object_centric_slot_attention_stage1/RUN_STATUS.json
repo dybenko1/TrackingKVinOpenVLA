@@ -13,9 +13,14 @@
     "persistent_disk_free_bytes": 634296029184,
     "source_commit": "3678394e7c7edaf46f1e8e64a957e460411cf1a4"
   },
-  "publication": "Awaiting host-side Git publication supervisor",
+  "publication": {
+    "branch": "thesis/trackb-dense-grounding-v2",
+    "payload_commit_sha": "75345662e5318c2d0e24643e927d8c7ddc8bae2e",
+    "payload_remote_sha_verified": "75345662e5318c2d0e24643e927d8c7ddc8bae2e",
+    "report_url": "https://github.com/dybenko1/TrackingKVinOpenVLA/blob/75345662e5318c2d0e24643e927d8c7ddc8bae2e/experiments/kv_cache/outputs/trackb_object_centric_slot_attention_stage1/EXPERIMENT_REPORT.md"
+  },
   "resume_command": null,
-  "stage": "completed_waiting_for_host_publish",
-  "state": "complete_pending_publication",
+  "stage": "published",
+  "state": "complete",
   "updated_unix": 1796115854.908043
 }
