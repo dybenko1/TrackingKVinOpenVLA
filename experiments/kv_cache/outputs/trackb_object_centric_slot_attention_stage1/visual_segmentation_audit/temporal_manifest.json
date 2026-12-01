@@ -1,0 +1,71 @@
+[
+  {
+    "suite": "libero_goal",
+    "task_id": "libero_goal/open_the_middle_drawer_of_the_cabinet",
+    "demo": "demo_14",
+    "uids": [
+      "libero_goal/open_the_middle_drawer_of_the_cabinet:demo_14:0",
+      "libero_goal/open_the_middle_drawer_of_the_cabinet:demo_14:36",
+      "libero_goal/open_the_middle_drawer_of_the_cabinet:demo_14:73",
+      "libero_goal/open_the_middle_drawer_of_the_cabinet:demo_14:127"
+    ],
+    "frame_indices": [
+      0,
+      36,
+      73,
+      127
+    ],
+    "frame_gaps": [
+      36,
+      37,
+      54
+    ],
+    "path": "figures/temporal_comparison/libero_goal_open_the_middle_drawer_of_the_ca_demo_14.png"
+  },
+  {
+    "suite": "libero_object",
+    "task_id": "libero_object/pick_up_the_alphabet_soup_and_place_it_in_the_basket",
+    "demo": "demo_12",
+    "uids": [
+      "libero_object/pick_up_the_alphabet_soup_and_place_it_in_the_basket:demo_12:0",
+      "libero_object/pick_up_the_alphabet_soup_and_place_it_in_the_basket:demo_12:49",
+      "libero_object/pick_up_the_alphabet_soup_and_place_it_in_the_basket:demo_12:98",
+      "libero_object/pick_up_the_alphabet_soup_and_place_it_in_the_basket:demo_12:171"
+    ],
+    "frame_indices": [
+      0,
+      49,
+      98,
+      171
+    ],
+    "frame_gaps": [
+      49,
+      49,
+      73
+    ],
+    "path": "figures/temporal_comparison/libero_object_pick_up_the_alphabet_soup_and_pl_demo_12.png"
+  },
+  {
+    "suite": "libero_spatial",
+    "task_id": "libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+    "demo": "demo_14",
+    "uids": [
+      "libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate:demo_14:0",
+      "libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate:demo_14:32",
+      "libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate:demo_14:63",
+      "libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate:demo_14:111"
+    ],
+    "frame_indices": [
+      0,
+      32,
+      63,
+      111
+    ],
+    "frame_gaps": [
+      32,
+      31,
+      48
+    ],
+    "path": "figures/temporal_comparison/libero_spatial_pick_up_the_black_bowl_between_t_demo_14.png"
+  }
+]

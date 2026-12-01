@@ -42,6 +42,8 @@ def publish(status_only=False):
             if path.is_file():git("add","-f",str(path.relative_to(WORKTREE)))
         figs=OUT/"figures"
         if figs.exists():git("add","-f",str(figs.relative_to(WORKTREE)))
+        audit=OUT/"visual_segmentation_audit"
+        if audit.exists():git("add","-f",str(audit.relative_to(WORKTREE)))
     diff=git("diff","--cached","--stat").stdout
     if not git("diff","--cached","--quiet",check=False).returncode:
         return {"status":"no_changes_to_publish","diff":diff}

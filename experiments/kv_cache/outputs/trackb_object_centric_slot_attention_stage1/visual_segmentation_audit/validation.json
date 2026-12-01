@@ -1,0 +1,36 @@
+{
+  "status": "passed",
+  "checkpoint_epoch": 11,
+  "checkpoint_sha256": "c3f7f20e611785c15930afe9d12af6f50a9c6e575d483137f63fcf0f4b5969d9",
+  "prediction_reinference": false,
+  "training": false,
+  "selected_examples": 48,
+  "counts": {
+    "libero_development": 12,
+    "libero_heldout": 24,
+    "bridge_heldout": 12
+  },
+  "split_prediction_uid_alignment": true,
+  "libero_oracle_panels": 36,
+  "object_role_rows": 139,
+  "bridge_oracle_panels": 0,
+  "bridge_ground_truth_available": false,
+  "figure_counts": {
+    "libero_development": 12,
+    "libero_heldout": 24,
+    "bridge_heldout": 12,
+    "oracle_fg_bg": 36,
+    "object_correspondence": 36,
+    "spatial_specialization": 2,
+    "temporal_comparison": 3
+  },
+  "readme_links_checked": 113,
+  "broken_readme_links": [],
+  "temporal_groups": 3,
+  "mask_shape_per_image": [
+    8,
+    16,
+    16
+  ],
+  "visual_upscale": "nearest-neighbor only; display not an accuracy computation"
+}
