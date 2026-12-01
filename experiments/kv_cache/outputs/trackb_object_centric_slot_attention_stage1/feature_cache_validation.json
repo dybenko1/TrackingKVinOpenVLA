@@ -1,0 +1,144 @@
+{
+  "bridge_count": 16000,
+  "development_count": 288,
+  "feature_sha256": {
+    "bridge_heldout": {
+      "block23": "2f78a6b7425b5dfd6b5e0a66e9b0484dfc376b3562097582aac17b6e85a2fc58",
+      "teacher": "62d5935e993a7a880448baf2335af4d3138cfd4fbdf8aa11f0750d8d623fda49"
+    },
+    "development": {
+      "block23": "9a6e162429903c1f4aa37033ecc0a797c44799a48d15c1b55b955e6afd8c95fc",
+      "teacher": "2f7d78ff1c204ade35ab2e1f861db1c4d7ff23fa69e93d411344a359adb320af"
+    },
+    "heldout": {
+      "block23": "0d7343da3dcbf6ba1e80611fee162c4100d7d74a15976dac2175585b39485df8",
+      "teacher": "81d7950ec7b55eaa03deadfb170d595ac992a831850ff9c1e183cb3243a25b95"
+    },
+    "train": {
+      "block23": "57421cfd3dc68bca4ecd30324f01d019954a86e4d50d4009164a81476b80c8d9",
+      "teacher": "2fc8240ea026eea29f2fb33adde77871d37417ce1ab737714aed1d5516622e6c"
+    }
+  },
+  "heldout_count": 336,
+  "libero_count": 8000,
+  "splits": {
+    "bridge_heldout": {
+      "all_rows_completed": true,
+      "backbone": "OpenVLA native DINOv2 ViT-L/14-reg4 TIMM; exact OpenVLA processor DINO channels",
+      "block23_path": "/opt/openvla/cache/datasets/object_centric_slot_attention_stage1/features/bridge_heldout/block23_tokens_fp16.npy",
+      "block23_shape": [
+        256,
+        261,
+        1024
+      ],
+      "cached_input": "actual unnormalized 261-token output after block index 22; CLS, 4 registers, 256 patches",
+      "completed_rows": 256,
+      "continuation_parity_max_abs": 2.9802322387695312e-08,
+      "continuation_verification_batch_size": 4,
+      "count": 256,
+      "dtype": "float16",
+      "native_checkpoint_revision": "962318cec55ac10993ff0f5f43eda9a270b4c873",
+      "resolved_snapshot": "/data/models/huggingface/models--openvla--openvla-7b-finetuned-libero-spatial/snapshots/962318cec55ac10993ff0f5f43eda9a270b4c873",
+      "split": "bridge_heldout",
+      "status": "complete",
+      "teacher": "original OpenVLA block index 23 and original frozen final LayerNorm, spatial patch positions 5:261",
+      "teacher_path": "/opt/openvla/cache/datasets/object_centric_slot_attention_stage1/features/bridge_heldout/teacher_targets_fp16.npy",
+      "teacher_shape": [
+        256,
+        256,
+        1024
+      ],
+      "tolerance": 0.02,
+      "uid_order_sha256": "a5e25e52bd737c5859eb8add5be7134285ac6814df34382ff9a920b391d33432"
+    },
+    "development": {
+      "all_rows_completed": true,
+      "backbone": "OpenVLA native DINOv2 ViT-L/14-reg4 TIMM; exact OpenVLA processor DINO channels",
+      "block23_path": "/opt/openvla/cache/datasets/object_centric_slot_attention_stage1/features/development/block23_tokens_fp16.npy",
+      "block23_shape": [
+        288,
+        261,
+        1024
+      ],
+      "cached_input": "actual unnormalized 261-token output after block index 22; CLS, 4 registers, 256 patches",
+      "completed_rows": 288,
+      "continuation_parity_max_abs": 2.9802322387695312e-08,
+      "continuation_verification_batch_size": 4,
+      "count": 288,
+      "dtype": "float16",
+      "native_checkpoint_revision": "962318cec55ac10993ff0f5f43eda9a270b4c873",
+      "resolved_snapshot": "/data/models/huggingface/models--openvla--openvla-7b-finetuned-libero-spatial/snapshots/962318cec55ac10993ff0f5f43eda9a270b4c873",
+      "split": "development",
+      "status": "complete",
+      "teacher": "original OpenVLA block index 23 and original frozen final LayerNorm, spatial patch positions 5:261",
+      "teacher_path": "/opt/openvla/cache/datasets/object_centric_slot_attention_stage1/features/development/teacher_targets_fp16.npy",
+      "teacher_shape": [
+        288,
+        256,
+        1024
+      ],
+      "tolerance": 0.02,
+      "uid_order_sha256": "566d5731e76bba1b4af0922f0d1244993cc45e5870a8cc511f57f53ccd44c08f"
+    },
+    "heldout": {
+      "all_rows_completed": true,
+      "backbone": "OpenVLA native DINOv2 ViT-L/14-reg4 TIMM; exact OpenVLA processor DINO channels",
+      "block23_path": "/opt/openvla/cache/datasets/object_centric_slot_attention_stage1/features/heldout/block23_tokens_fp16.npy",
+      "block23_shape": [
+        336,
+        261,
+        1024
+      ],
+      "cached_input": "actual unnormalized 261-token output after block index 22; CLS, 4 registers, 256 patches",
+      "completed_rows": 336,
+      "continuation_parity_max_abs": 2.9802322387695312e-08,
+      "continuation_verification_batch_size": 4,
+      "count": 336,
+      "dtype": "float16",
+      "native_checkpoint_revision": "962318cec55ac10993ff0f5f43eda9a270b4c873",
+      "resolved_snapshot": "/data/models/huggingface/models--openvla--openvla-7b-finetuned-libero-spatial/snapshots/962318cec55ac10993ff0f5f43eda9a270b4c873",
+      "split": "heldout",
+      "status": "complete",
+      "teacher": "original OpenVLA block index 23 and original frozen final LayerNorm, spatial patch positions 5:261",
+      "teacher_path": "/opt/openvla/cache/datasets/object_centric_slot_attention_stage1/features/heldout/teacher_targets_fp16.npy",
+      "teacher_shape": [
+        336,
+        256,
+        1024
+      ],
+      "tolerance": 0.02,
+      "uid_order_sha256": "e4091282338269362d04b7ac2b2d7ce21ad438af5f1569d57e61aba6616d7cb2"
+    },
+    "train": {
+      "all_rows_completed": true,
+      "backbone": "OpenVLA native DINOv2 ViT-L/14-reg4 TIMM; exact OpenVLA processor DINO channels",
+      "block23_path": "/opt/openvla/cache/datasets/object_centric_slot_attention_stage1/features/train/block23_tokens_fp16.npy",
+      "block23_shape": [
+        24000,
+        261,
+        1024
+      ],
+      "cached_input": "actual unnormalized 261-token output after block index 22; CLS, 4 registers, 256 patches",
+      "completed_rows": 24000,
+      "continuation_parity_max_abs": 2.9802322387695312e-08,
+      "continuation_verification_batch_size": 4,
+      "count": 24000,
+      "dtype": "float16",
+      "native_checkpoint_revision": "962318cec55ac10993ff0f5f43eda9a270b4c873",
+      "resolved_snapshot": "/data/models/huggingface/models--openvla--openvla-7b-finetuned-libero-spatial/snapshots/962318cec55ac10993ff0f5f43eda9a270b4c873",
+      "split": "train",
+      "status": "complete",
+      "teacher": "original OpenVLA block index 23 and original frozen final LayerNorm, spatial patch positions 5:261",
+      "teacher_path": "/opt/openvla/cache/datasets/object_centric_slot_attention_stage1/features/train/teacher_targets_fp16.npy",
+      "teacher_shape": [
+        24000,
+        256,
+        1024
+      ],
+      "tolerance": 0.02,
+      "uid_order_sha256": "af4b1489e7a4ebc95b3e93d35bb1b43fae9f9a8bf2796828de9ff878bd28f40e"
+    }
+  },
+  "status": "complete",
+  "training_count": 24000
+}

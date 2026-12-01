@@ -1,0 +1,37 @@
+{
+  "experiment": "trackb_object_centric_slot_attention_stage1",
+  "seed": 123,
+  "image_size": [224, 224],
+  "dino": {
+    "identifier": "vit_large_patch14_reg4_dinov2.lvd142m",
+    "openvla_model": "openvla/openvla-7b-finetuned-libero-spatial",
+    "blocks": 24,
+    "trainable_block_index": 23,
+    "frozen_prefix_blocks": 23,
+    "tokens_in_block23_sequence": 261,
+    "spatial_tokens": 256,
+    "width": 1024,
+    "dtype_on_disk": "float16"
+  },
+  "slots": {"count": 8, "dimension": 256, "iterations": 3, "initialization": "learned deterministic vectors"},
+  "decoder": {"type": "spatial_broadcast_mlp", "grid": [16, 16], "feature_prediction_dimension": 1024, "mask_logits": 8},
+  "objective": "MSE of decoder reconstruction against frozen OpenVLA block24 + final LayerNorm spatial features; no labels or language in training loss",
+  "data_target": {"bridge_train_images": 16000, "libero_train_images": 8000, "total_train_images": 24000},
+  "training": {
+    "max_epochs": 100,
+    "minimum_epochs": 20,
+    "early_stopping_patience": 10,
+    "effective_batch_size": 64,
+    "physical_batch_size": "bounded CUDA smoke test; reduce with gradient accumulation",
+    "optimizer": "AdamW",
+    "weight_decay": 0.01,
+    "learning_rates": {"block24": 0.00001, "slot_attention": 0.0004, "decoder": 0.0004},
+    "warmup_fraction": 0.05,
+    "schedule": "cosine",
+    "gradient_clip_norm": 1.0
+  },
+  "training_masks_used": false,
+  "language_used": false,
+  "kv_cache_changes": false,
+  "policy_path_changes": false
+}

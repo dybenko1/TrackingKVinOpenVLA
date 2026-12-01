@@ -1,0 +1,156 @@
+{
+  "actions_exact": true,
+  "adapted_block24_executes_once_per_saved_observation": true,
+  "checkpoint_revision": "962318cec55ac10993ff0f5f43eda9a270b4c873",
+  "comparison": "same saved RGB and task instruction, deterministic predict_action before/after replacing only DINO block24 values; original block restored after every pair",
+  "frozen_policy_checkpoint": "openvla/openvla-7b-finetuned-libero-spatial",
+  "fused_visual_features_exact": true,
+  "interpretation": "The action path uses the unchanged block-23 DINO feature tensor. Replacing block24 does not alter block23 features, fused policy features, or deterministic action outputs on the sampled saved observations.",
+  "no_environment_steps_or_policy_rollouts": true,
+  "policy_weights_saved_or_modified": false,
+  "samples": [
+    {
+      "action_max_abs_delta": 0.0,
+      "actions_bitwise_equal": true,
+      "adapted_block_action": [
+        0.030014444829202236,
+        -0.0013865477898541423,
+        -0.032006304170571154,
+        4.831982009551039e-05,
+        0.15347058217899473,
+        0.00012604848426930881,
+        0.996078431372549
+      ],
+      "adapted_block_inference_ms": 1548.1695640046382,
+      "adapted_dino_block_call_counts": {
+        "block23": 1,
+        "block24": 1
+      },
+      "baseline_action": [
+        0.030014444829202236,
+        -0.0013865477898541423,
+        -0.032006304170571154,
+        4.831982009551039e-05,
+        0.15347058217899473,
+        0.00012604848426930881,
+        0.996078431372549
+      ],
+      "baseline_dino_block_call_counts": {
+        "block23": 1,
+        "block24": 1
+      },
+      "baseline_inference_ms": 1729.9442689982243,
+      "block23_patch_feature_shape": [
+        1,
+        256,
+        1024
+      ],
+      "block23_patch_matches_fused_dino_slice": true,
+      "fused_feature_max_abs_delta": 0.0,
+      "fused_features_bitwise_equal": true,
+      "fused_visual_features_shape": [
+        1,
+        256,
+        2176
+      ],
+      "task_id": "libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+      "uid": "libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate:demo_4:0"
+    },
+    {
+      "action_max_abs_delta": 0.0,
+      "actions_bitwise_equal": true,
+      "adapted_block_action": [
+        0.05641402461598899,
+        0.14331933680702658,
+        0.31259453553779437,
+        4.831982009551039e-05,
+        -0.0526050413940467,
+        -0.00246218679582369,
+        0.0
+      ],
+      "adapted_block_inference_ms": 1542.4330370005919,
+      "adapted_dino_block_call_counts": {
+        "block23": 1,
+        "block24": 1
+      },
+      "baseline_action": [
+        0.05641402461598899,
+        0.14331933680702658,
+        0.31259453553779437,
+        4.831982009551039e-05,
+        -0.0526050413940467,
+        -0.00246218679582369,
+        0.0
+      ],
+      "baseline_dino_block_call_counts": {
+        "block23": 1,
+        "block24": 1
+      },
+      "baseline_inference_ms": 1553.5731890122406,
+      "block23_patch_feature_shape": [
+        1,
+        256,
+        1024
+      ],
+      "block23_patch_matches_fused_dino_slice": true,
+      "fused_feature_max_abs_delta": 0.0,
+      "fused_features_bitwise_equal": true,
+      "fused_visual_features_shape": [
+        1,
+        256,
+        2176
+      ],
+      "task_id": "libero_object/pick_up_the_alphabet_soup_and_place_it_in_the_basket",
+      "uid": "libero_object/pick_up_the_alphabet_soup_and_place_it_in_the_basket:demo_42:159"
+    },
+    {
+      "action_max_abs_delta": 0.0,
+      "actions_bitwise_equal": true,
+      "adapted_block_action": [
+        -0.05578418947785513,
+        0.30611345697851744,
+        -0.1346533628071055,
+        4.831982009551039e-05,
+        -0.06012604955364678,
+        -0.027050421956707454,
+        0.0
+      ],
+      "adapted_block_inference_ms": 1533.047782999347,
+      "adapted_dino_block_call_counts": {
+        "block23": 1,
+        "block24": 1
+      },
+      "baseline_action": [
+        -0.05578418947785513,
+        0.30611345697851744,
+        -0.1346533628071055,
+        4.831982009551039e-05,
+        -0.06012604955364678,
+        -0.027050421956707454,
+        0.0
+      ],
+      "baseline_dino_block_call_counts": {
+        "block23": 1,
+        "block24": 1
+      },
+      "baseline_inference_ms": 1518.0349470028887,
+      "block23_patch_feature_shape": [
+        1,
+        256,
+        1024
+      ],
+      "block23_patch_matches_fused_dino_slice": true,
+      "fused_feature_max_abs_delta": 0.0,
+      "fused_features_bitwise_equal": true,
+      "fused_visual_features_shape": [
+        1,
+        256,
+        2176
+      ],
+      "task_id": "libero_goal/put_the_bowl_on_the_plate",
+      "uid": "libero_goal/put_the_bowl_on_the_plate:demo_29:102"
+    }
+  ],
+  "samples_tested": 3,
+  "status": "passed"
+}

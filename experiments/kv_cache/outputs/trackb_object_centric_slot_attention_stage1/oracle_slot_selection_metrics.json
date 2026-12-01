@@ -1,0 +1,132 @@
+{
+  "development": {
+    "fg_recall_at_least_0.95": {
+      "image_macro": {
+        "bg_coverage": 0.6486002604166666,
+        "bg_iou": 0.7767191955612766,
+        "bg_precision": 0.9940677459041277,
+        "fg_recall": 0.9787535801943805
+      },
+      "images_with_feasible_subset": 288,
+      "pooled_confusion_counts": {
+        "fn": 275.2156219482422,
+        "fp": 13377.336208343506,
+        "tn": 47544.785552978516,
+        "tp": 12530.663841247559
+      },
+      "pooled_fractional_patch_confusion": {
+        "bg_coverage": 0.6448674148671723,
+        "bg_iou": 0.7769093817793453,
+        "bg_precision": 0.9942447591972762,
+        "fg_recall": 0.9785086512223379
+      }
+    },
+    "fg_recall_at_least_0.98": {
+      "image_macro": {
+        "bg_coverage": 0.6089002821180556,
+        "bg_iou": 0.7313987802093228,
+        "bg_precision": 0.9965311706893973,
+        "fg_recall": 0.9888324476778507
+      },
+      "images_with_feasible_subset": 288,
+      "pooled_confusion_counts": {
+        "fn": 147.63957977294922,
+        "fp": 16176.760173797607,
+        "tn": 44745.36144256592,
+        "tp": 12658.23987197876
+      },
+      "pooled_fractional_patch_confusion": {
+        "bg_coverage": 0.6068977972321118,
+        "bg_iou": 0.7326925890353194,
+        "bg_precision": 0.9967113007281584,
+        "fg_recall": 0.988470953492167
+      }
+    },
+    "fg_recall_at_least_0.99": {
+      "image_macro": {
+        "bg_coverage": 0.5487874348958334,
+        "bg_iou": 0.6600999261976944,
+        "bg_precision": 0.9983156151655648,
+        "fg_recall": 0.9950425008104907
+      },
+      "images_with_feasible_subset": 288,
+      "pooled_confusion_counts": {
+        "fn": 62.41289138793945,
+        "fp": 20523.533531188965,
+        "tn": 40398.58808898926,
+        "tp": 12743.466567993164
+      },
+      "pooled_fractional_patch_confusion": {
+        "bg_coverage": 0.547940911152541,
+        "bg_iou": 0.6624398859899041,
+        "bg_precision": 0.9984574555775768,
+        "fg_recall": 0.995126231541855
+      }
+    }
+  },
+  "heldout": {
+    "fg_recall_at_least_0.95": {
+      "image_macro": {
+        "bg_coverage": 0.6452404203869048,
+        "bg_iou": 0.773812013190417,
+        "bg_precision": 0.994424936494657,
+        "fg_recall": 0.9811932598905904
+      },
+      "images_with_feasible_subset": 336,
+      "pooled_confusion_counts": {
+        "fn": 290.7656478881836,
+        "fp": 15833.959575653076,
+        "tn": 55210.23542022705,
+        "tp": 14681.040431976318
+      },
+      "pooled_fractional_patch_confusion": {
+        "bg_coverage": 0.6418600577770361,
+        "bg_iou": 0.7739576067888405,
+        "bg_precision": 0.9947610738132212,
+        "fg_recall": 0.9805791200916479
+      }
+    },
+    "fg_recall_at_least_0.98": {
+      "image_macro": {
+        "bg_coverage": 0.6185012090773809,
+        "bg_iou": 0.7427907087618396,
+        "bg_precision": 0.996466218183438,
+        "fg_recall": 0.988405169653041
+      },
+      "images_with_feasible_subset": 336,
+      "pooled_confusion_counts": {
+        "fn": 175.4598274230957,
+        "fp": 18018.65379333496,
+        "tn": 53025.54118347168,
+        "tp": 14796.346240997314
+      },
+      "pooled_fractional_patch_confusion": {
+        "bg_coverage": 0.6164613622945683,
+        "bg_iou": 0.744535217549559,
+        "bg_precision": 0.9967019449993588,
+        "fg_recall": 0.9882806505359972
+      }
+    },
+    "fg_recall_at_least_0.99": {
+      "image_macro": {
+        "bg_coverage": 0.5539667038690477,
+        "bg_iou": 0.6672520543936462,
+        "bg_precision": 0.9982818450246539,
+        "fg_recall": 0.9952169937037286
+      },
+      "images_with_feasible_subset": 336,
+      "pooled_confusion_counts": {
+        "fn": 71.83598327636719,
+        "fp": 23466.030017852783,
+        "tn": 47578.16493988037,
+        "tp": 14899.970081329346
+      },
+      "pooled_fractional_patch_confusion": {
+        "bg_coverage": 0.553131561272234,
+        "bg_iou": 0.6690216581314314,
+        "bg_precision": 0.9984924243046246,
+        "fg_recall": 0.9952019159902029
+      }
+    }
+  }
+}

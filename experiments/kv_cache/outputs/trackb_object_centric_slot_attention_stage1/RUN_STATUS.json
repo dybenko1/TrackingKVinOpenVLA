@@ -1,0 +1,21 @@
+{
+  "berkeley_tfds": "paused; not used",
+  "best_checkpoint": "/opt/openvla/cache/datasets/object_centric_slot_attention_stage1/checkpoints/best_development.pt",
+  "best_epoch": 11,
+  "checkpoint_sha256": "c3f7f20e611785c15930afe9d12af6f50a9c6e575d483137f63fcf0f4b5969d9",
+  "preflight": {
+    "branch": "thesis/trackb-dense-grounding-v2",
+    "cuda_device": "Orin",
+    "cuda_memory_free_bytes": 50898268160,
+    "cuda_memory_total_bytes": 65893371904,
+    "host_container": "trackb-v1-coco-object-20261126",
+    "model_revision_source": "existing cached OpenVLA snapshot resolved by the validated E2 loader",
+    "persistent_disk_free_bytes": 634296029184,
+    "source_commit": "3678394e7c7edaf46f1e8e64a957e460411cf1a4"
+  },
+  "publication": "Awaiting host-side Git publication supervisor",
+  "resume_command": null,
+  "stage": "completed_waiting_for_host_publish",
+  "state": "complete_pending_publication",
+  "updated_unix": 1796115854.908043
+}

@@ -1,0 +1,87 @@
+{
+  "checkpoint_recovery_mask_delta": 0.0,
+  "cuda_peak_allocated_bytes": 2259204608,
+  "effective_batch_size": 64,
+  "frozen": [
+    "final LayerNorm",
+    "DINO blocks1-23",
+    "policy projector/LLM/SigLIP"
+  ],
+  "gradient_accumulation_steps": 4,
+  "gradient_norm_preclip": 0.08045274764299393,
+  "init_checkpoint_path": "/opt/openvla/cache/datasets/object_centric_slot_attention_stage1/openvla_block24_initial.pt",
+  "init_checkpoint_sha256": "3147167b1d8a2b4c476c2f148e5f1c57215ba92d2c54d9a70e4fa1f90fdabef1",
+  "input_shape": [
+    16,
+    261,
+    1024
+  ],
+  "mixed_precision": "BF16 autocast; FP32 trainable parameters/optimizer/loss",
+  "native_dino": {
+    "block23_sequence_shape": [
+      1,
+      261,
+      1024
+    ],
+    "block23_to_teacher_max_abs": 0.0,
+    "block24_state_sha256": "7efdc318a34c4b7fd6bf04be7c1f5353bcbb5dce82a9b568d0c1c32a945dd9ac",
+    "calls_per_transformer_block": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "checkpoint_revision": "962318cec55ac10993ff0f5f43eda9a270b4c873",
+    "continuation_tolerance": 0.002,
+    "input_shape": [
+      1,
+      3,
+      224,
+      224
+    ],
+    "normal_dino_module_calls": 1,
+    "policy_output_untouched": true,
+    "resolved_snapshot": "/data/models/huggingface/models--openvla--openvla-7b-finetuned-libero-spatial/snapshots/962318cec55ac10993ff0f5f43eda9a270b4c873",
+    "sequence_dtype": "torch.bfloat16",
+    "status": "native_dino_passed",
+    "target_dtype": "torch.bfloat16",
+    "teacher_target_shape": [
+      1,
+      256,
+      1024
+    ]
+  },
+  "physical_batch_size": 16,
+  "pre_extraction_gate": "passed",
+  "smoke_loss": 0.6201034784317017,
+  "source_sample": "/opt/openvla/cache/datasets/talk2dino_openvla_adaptation_v1/development/libero_spatial_pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate/demo_4.npz",
+  "status": "passed",
+  "student_output": "8 decoder masks on 16x16",
+  "train_smoke_physical_batch_size": 16,
+  "trainable": [
+    "DINO block24",
+    "Slot Attention",
+    "spatial broadcast decoder"
+  ],
+  "training_masks_or_language_used": false
+}

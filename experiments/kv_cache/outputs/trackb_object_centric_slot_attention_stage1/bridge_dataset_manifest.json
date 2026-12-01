@@ -1,0 +1,1037 @@
+{
+  "bridge_camera_key": "observation.images.image_0",
+  "bridge_sample_manifest": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_object_centric_slot_attention_stage1/bridge_nvidia_image0_train_sample_manifest.json",
+  "bridge_selected_images": 16000,
+  "bridge_source_files": [
+    {
+      "bytes": 203018173,
+      "file_index": 87,
+      "path": "/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/datasets/object_centric_slot_attention_stage1/nvidia_image_0_selected/videos/observation.images.image_0/chunk-000/file-087.mp4",
+      "sha256": "4d44a618a5e3482b558b951815558d4813dcaaf83154fcc68f550aaa82d50730"
+    },
+    {
+      "bytes": 205639087,
+      "file_index": 77,
+      "path": "/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/datasets/object_centric_slot_attention_stage1/nvidia_image_0_selected/videos/observation.images.image_0/chunk-000/file-077.mp4",
+      "sha256": "cb606f208bf5093d12576ca5af9d6adf785a0ce68a0c69ae017f73ad24eac31f"
+    },
+    {
+      "bytes": 201678538,
+      "file_index": 67,
+      "path": "/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/datasets/object_centric_slot_attention_stage1/nvidia_image_0_selected/videos/observation.images.image_0/chunk-000/file-067.mp4",
+      "sha256": "5571c3bf29548130aa047f597a0bba348c3ea2d8a98c209ae6c6ed1708521a61"
+    },
+    {
+      "bytes": 204731192,
+      "file_index": 86,
+      "path": "/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/datasets/object_centric_slot_attention_stage1/nvidia_image_0_selected/videos/observation.images.image_0/chunk-000/file-086.mp4",
+      "sha256": "be438107b49e76ba1955fa76d9a66a1e8cbf312eb641d08cd1c6457e44f9df45"
+    },
+    {
+      "bytes": 202613929,
+      "file_index": 68,
+      "path": "/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/datasets/object_centric_slot_attention_stage1/nvidia_image_0_selected/videos/observation.images.image_0/chunk-000/file-068.mp4",
+      "sha256": "63e110636cfa33f3026a19656faf7d0e7e655ce5f44af2127c855ad0e965ad65"
+    },
+    {
+      "bytes": 197214435,
+      "file_index": 63,
+      "path": "/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/datasets/object_centric_slot_attention_stage1/nvidia_image_0_selected/videos/observation.images.image_0/chunk-000/file-063.mp4",
+      "sha256": "e17a1823634b05ff65565f53a8f8ae0cd9ff7a59303ef8c96a55afe9aef80587"
+    },
+    {
+      "bytes": 206284721,
+      "file_index": 76,
+      "path": "/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/datasets/object_centric_slot_attention_stage1/nvidia_image_0_selected/videos/observation.images.image_0/chunk-000/file-076.mp4",
+      "sha256": "32737bc7f8282341c4590440fb33502f2449541feb5d296cf4e11a888a203b73"
+    },
+    {
+      "bytes": 205978542,
+      "file_index": 85,
+      "path": "/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/datasets/object_centric_slot_attention_stage1/nvidia_image_0_selected/videos/observation.images.image_0/chunk-000/file-085.mp4",
+      "sha256": "54f1a18af7fdac1e57917275cf838310b847ec0a0ced567e65284dd674238d5a"
+    },
+    {
+      "bytes": 205665959,
+      "file_index": 31,
+      "path": "/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/datasets/object_centric_slot_attention_stage1/nvidia_image_0_selected/videos/observation.images.image_0/chunk-000/file-031.mp4",
+      "sha256": "1b82b1534dcf5bef808cfa3b1dcf5caff1a6e5c2d1cb382f95abeffbaddfd484"
+    },
+    {
+      "bytes": 201552704,
+      "file_index": 89,
+      "path": "/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/datasets/object_centric_slot_attention_stage1/nvidia_image_0_selected/videos/observation.images.image_0/chunk-000/file-089.mp4",
+      "sha256": "198986a8d55727f1d70678f604a979406f16b8fa5e90eeaf59258bdffe7b13ca"
+    },
+    {
+      "bytes": 201696494,
+      "file_index": 29,
+      "path": "/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/datasets/object_centric_slot_attention_stage1/nvidia_image_0_selected/videos/observation.images.image_0/chunk-000/file-029.mp4",
+      "sha256": "39feaed470c6a521cc7190f07972e56bf1540172a2e6c67d94dce6f2dd4bf544"
+    },
+    {
+      "bytes": 192662886,
+      "file_index": 69,
+      "path": "/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/datasets/object_centric_slot_attention_stage1/nvidia_image_0_selected/videos/observation.images.image_0/chunk-000/file-069.mp4",
+      "sha256": "a080ada0e803a8452e7ed0f3d9a09513daa084cf11b438c7d3de88850e085a02"
+    },
+    {
+      "bytes": 201231574,
+      "file_index": 47,
+      "path": "/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/datasets/object_centric_slot_attention_stage1/nvidia_image_0_selected/videos/observation.images.image_0/chunk-000/file-047.mp4",
+      "sha256": "d3bed4ed57bc0240815f154f9ccdb049719ca9fcdcb1af2b64fbcf154b05d57d"
+    },
+    {
+      "bytes": 199768101,
+      "file_index": 46,
+      "path": "/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/datasets/object_centric_slot_attention_stage1/nvidia_image_0_selected/videos/observation.images.image_0/chunk-000/file-046.mp4",
+      "sha256": "efee799d9950ccc956e9db35eff0d31dc256f4c9c737219552e1edb5de89b0a1"
+    },
+    {
+      "bytes": 206457181,
+      "file_index": 35,
+      "path": "/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/datasets/object_centric_slot_attention_stage1/nvidia_image_0_selected/videos/observation.images.image_0/chunk-000/file-035.mp4",
+      "sha256": "1104c1cf8521e9478829c694693116263d12cda6daff45ff9b0da25ca5832169"
+    },
+    {
+      "bytes": 203445735,
+      "file_index": 48,
+      "path": "/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/datasets/object_centric_slot_attention_stage1/nvidia_image_0_selected/videos/observation.images.image_0/chunk-000/file-048.mp4",
+      "sha256": "efbe1ee1c8f39f80336e5677dcbfd60a60d311a42dd80941d0013ed52c0b7172"
+    },
+    {
+      "bytes": 209389554,
+      "file_index": 78,
+      "path": "/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/datasets/object_centric_slot_attention_stage1/nvidia_image_0_selected/videos/observation.images.image_0/chunk-000/file-078.mp4",
+      "sha256": "2aef2e0bee1a83bbab9c81c4e8f8f84730e22570b48bbd0cecbcc31f406340b3"
+    },
+    {
+      "bytes": 202186892,
+      "file_index": 32,
+      "path": "/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/datasets/object_centric_slot_attention_stage1/nvidia_image_0_selected/videos/observation.images.image_0/chunk-000/file-032.mp4",
+      "sha256": "cec4e59f2152e8e44c537765c8057aa54699b18b7210c865a9dc919fda3dcf20"
+    },
+    {
+      "bytes": 202568567,
+      "file_index": 92,
+      "path": "/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/datasets/object_centric_slot_attention_stage1/nvidia_image_0_selected/videos/observation.images.image_0/chunk-000/file-092.mp4",
+      "sha256": "c53a1c055e88ce2b80d539ef73cf2a6d5617acd3cfbcd966192c02dc37ef6410"
+    },
+    {
+      "bytes": 203541567,
+      "file_index": 88,
+      "path": "/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/datasets/object_centric_slot_attention_stage1/nvidia_image_0_selected/videos/observation.images.image_0/chunk-000/file-088.mp4",
+      "sha256": "846c946f558db70ee370851d372eb3f73c890236edc35977aaac3845d522c9db"
+    },
+    {
+      "bytes": 206292187,
+      "file_index": 99,
+      "path": "/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/datasets/object_centric_slot_attention_stage1/nvidia_image_0_selected/videos/observation.images.image_0/chunk-000/file-099.mp4",
+      "sha256": "cf36020b4659a7bfc7cb45e3a7c1f5ee889d4771c8eb6130fea138dac2f95e36"
+    },
+    {
+      "bytes": 208944422,
+      "file_index": 75,
+      "path": "/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/datasets/object_centric_slot_attention_stage1/nvidia_image_0_selected/videos/observation.images.image_0/chunk-000/file-075.mp4",
+      "sha256": "44499ab3155c0ac52051023c7b75cca5cf61979411472c41470da7c1e51713d9"
+    },
+    {
+      "bytes": 198814378,
+      "file_index": 49,
+      "path": "/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/datasets/object_centric_slot_attention_stage1/nvidia_image_0_selected/videos/observation.images.image_0/chunk-000/file-049.mp4",
+      "sha256": "c523963f9089264bafb3d7fe7f509a6524882ec4ab4429c407ee4170f556f668"
+    },
+    {
+      "bytes": 192583097,
+      "file_index": 91,
+      "path": "/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/datasets/object_centric_slot_attention_stage1/nvidia_image_0_selected/videos/observation.images.image_0/chunk-000/file-091.mp4",
+      "sha256": "9ac6a35764dbcab4a84e747203c14f7253b2ad3e7ac0118299b33718af820bda"
+    },
+    {
+      "bytes": 199118981,
+      "file_index": 30,
+      "path": "/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/datasets/object_centric_slot_attention_stage1/nvidia_image_0_selected/videos/observation.images.image_0/chunk-000/file-030.mp4",
+      "sha256": "bcf954f6f0d93fcb3d502acc4e6778f42718e4dc9393ed500504cc250c407142"
+    },
+    {
+      "bytes": 196057999,
+      "file_index": 90,
+      "path": "/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/datasets/object_centric_slot_attention_stage1/nvidia_image_0_selected/videos/observation.images.image_0/chunk-000/file-090.mp4",
+      "sha256": "ce8915e23faa8a3e46c469e903a71b782fb1c6fa6fdfeb604214a1ec1d23a63a"
+    },
+    {
+      "bytes": 177575133,
+      "file_index": 70,
+      "path": "/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/datasets/object_centric_slot_attention_stage1/nvidia_image_0_selected/videos/observation.images.image_0/chunk-000/file-070.mp4",
+      "sha256": "ce31e5f687ef678839218062ec318879e957b070b3000add2e6c8eed9201a51e"
+    }
+  ],
+  "bridge_task_metadata_used_in_loss": false,
+  "bridge_trajectory_holdout": {
+    "images": 256,
+    "sample_manifest": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_object_centric_slot_attention_stage1/bridge_nvidia_image0_heldout_sample_manifest.json",
+    "source_files": [
+      {
+        "bytes": 207572778,
+        "file_index": 44,
+        "path": "/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/datasets/object_centric_slot_attention_stage1/nvidia_image_0_selected/videos/observation.images.image_0/chunk-000/file-044.mp4",
+        "sha256": "4403a389ce24812b11fe37c665047b79791320b50df8be32df899059e3a39ed4"
+      }
+    ],
+    "use": "unlabeled reconstruction/generalization diagnostic only; no optimizer updates or checkpoint-selection labels"
+  },
+  "bridge_unique_episodes": 9171,
+  "bridge_unique_task_strings": 7326,
+  "bridge_validation_images": 256,
+  "camera_and_data_limitations": [
+    "NVIDIA conversion uses lossy AV1; selected frames are decoded converted RGB, not original TFDS JPEG bytes.",
+    "The conversion metadata has no environment identity; task-string coverage is a diversity proxy, not environment coverage.",
+    "LIBERO HDF5 availability is limited to the 12 audited task identities locally; no new simulator rollouts were run.",
+    "Bridge reconstruction holdout is file-disjoint but comes from the repository train split; no segmentation ground truth is available for those images."
+  ],
+  "created_unix": 1796115663.6055315,
+  "development_images": 288,
+  "excluded_benchmark_manifest": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_talk2dino_openvla_multicategory/frame_manifest.json",
+  "heldout_images": 336,
+  "indexed_splits": {
+    "bridge_heldout": {
+      "count": 256,
+      "path": "/opt/openvla/cache/datasets/object_centric_slot_attention_stage1/indexed/bridge_heldout.json"
+    },
+    "development": {
+      "count": 288,
+      "path": "/opt/openvla/cache/datasets/object_centric_slot_attention_stage1/indexed/development.json"
+    },
+    "heldout": {
+      "count": 336,
+      "path": "/opt/openvla/cache/datasets/object_centric_slot_attention_stage1/indexed/heldout.json"
+    },
+    "train_bridge": {
+      "count": 16000,
+      "path": "/opt/openvla/cache/datasets/object_centric_slot_attention_stage1/indexed/train_bridge.json"
+    },
+    "train_libero": {
+      "count": 8000,
+      "path": "/opt/openvla/cache/datasets/object_centric_slot_attention_stage1/indexed/train_libero.json"
+    }
+  },
+  "libero_mask_ground_truth": "Existing simulator-derived task-relevant role union; used only for development/evaluation, not training loss",
+  "libero_suites": [
+    "libero_goal",
+    "libero_object",
+    "libero_spatial"
+  ],
+  "libero_summary": {
+    "candidate_frames_after_hash_dedup": 10152,
+    "images": 8000,
+    "reserved_dev_eval_pixel_hashes": 16880,
+    "suites": [
+      "libero_goal",
+      "libero_object",
+      "libero_spatial"
+    ],
+    "unique_task_identities": 12,
+    "unique_train_demos": 423
+  },
+  "libero_task_assignments": [
+    {
+      "development_demos": [
+        "demo_22",
+        "demo_23",
+        "demo_13",
+        "demo_12",
+        "demo_29",
+        "demo_8"
+      ],
+      "excluded_90frame_benchmark_demos": [
+        "demo_0"
+      ],
+      "hdf5_path": "/opt/openvla/cache/datasets/libero_ground_truth_v2_official/libero_goal/open_the_middle_drawer_of_the_cabinet_demo.hdf5",
+      "hdf5_sha256": "20252c7cf98cd7437061f7f200ae7b6cb6219fabbd53b4536dfaa8abda6ab737",
+      "heldout_demos": [
+        "demo_6",
+        "demo_40",
+        "demo_3",
+        "demo_14",
+        "demo_39",
+        "demo_4",
+        "demo_21"
+      ],
+      "suite": "libero_goal",
+      "task_id": "libero_goal/open_the_middle_drawer_of_the_cabinet",
+      "train_demos": [
+        "demo_18",
+        "demo_10",
+        "demo_46",
+        "demo_25",
+        "demo_24",
+        "demo_47",
+        "demo_49",
+        "demo_19",
+        "demo_17",
+        "demo_31",
+        "demo_2",
+        "demo_36",
+        "demo_44",
+        "demo_48",
+        "demo_27",
+        "demo_30",
+        "demo_33",
+        "demo_37",
+        "demo_45",
+        "demo_38",
+        "demo_16",
+        "demo_7",
+        "demo_41",
+        "demo_26",
+        "demo_34",
+        "demo_11",
+        "demo_42",
+        "demo_20",
+        "demo_43",
+        "demo_1",
+        "demo_32",
+        "demo_5",
+        "demo_15",
+        "demo_35",
+        "demo_9",
+        "demo_28"
+      ]
+    },
+    {
+      "development_demos": [
+        "demo_14",
+        "demo_16",
+        "demo_39",
+        "demo_30",
+        "demo_47",
+        "demo_23",
+        "demo_17"
+      ],
+      "excluded_90frame_benchmark_demos": [],
+      "hdf5_path": "/opt/openvla/cache/datasets/libero_ground_truth_v2_official/libero_goal/open_the_top_drawer_and_put_the_bowl_inside_demo.hdf5",
+      "hdf5_sha256": "1b50d99a053a7e4547c9ae9ccd2e3cd762543d27be78f240f13440d7ae487ae8",
+      "heldout_demos": [
+        "demo_2",
+        "demo_5",
+        "demo_13",
+        "demo_29",
+        "demo_33",
+        "demo_40",
+        "demo_31",
+        "demo_20"
+      ],
+      "suite": "libero_goal",
+      "task_id": "libero_goal/open_the_top_drawer_and_put_the_bowl_inside",
+      "train_demos": [
+        "demo_22",
+        "demo_43",
+        "demo_46",
+        "demo_15",
+        "demo_45",
+        "demo_10",
+        "demo_3",
+        "demo_34",
+        "demo_28",
+        "demo_24",
+        "demo_7",
+        "demo_48",
+        "demo_0",
+        "demo_11",
+        "demo_9",
+        "demo_8",
+        "demo_21",
+        "demo_36",
+        "demo_27",
+        "demo_26",
+        "demo_25",
+        "demo_32",
+        "demo_18",
+        "demo_44",
+        "demo_37",
+        "demo_1",
+        "demo_41",
+        "demo_4",
+        "demo_38",
+        "demo_12",
+        "demo_35",
+        "demo_49",
+        "demo_6",
+        "demo_42",
+        "demo_19"
+      ]
+    },
+    {
+      "development_demos": [
+        "demo_33",
+        "demo_18",
+        "demo_13",
+        "demo_35",
+        "demo_39",
+        "demo_29"
+      ],
+      "excluded_90frame_benchmark_demos": [
+        "demo_1"
+      ],
+      "hdf5_path": "/opt/openvla/cache/datasets/libero_ground_truth_v2_official/libero_goal/put_the_bowl_on_the_plate_demo.hdf5",
+      "hdf5_sha256": "e69528b0cf10dfc59b20698e12ec2affc03f3887309034d3eb74cac3ec929406",
+      "heldout_demos": [
+        "demo_47",
+        "demo_31",
+        "demo_6",
+        "demo_32",
+        "demo_42",
+        "demo_49",
+        "demo_0"
+      ],
+      "suite": "libero_goal",
+      "task_id": "libero_goal/put_the_bowl_on_the_plate",
+      "train_demos": [
+        "demo_22",
+        "demo_25",
+        "demo_12",
+        "demo_46",
+        "demo_16",
+        "demo_15",
+        "demo_14",
+        "demo_37",
+        "demo_48",
+        "demo_7",
+        "demo_43",
+        "demo_5",
+        "demo_4",
+        "demo_44",
+        "demo_24",
+        "demo_28",
+        "demo_27",
+        "demo_34",
+        "demo_17",
+        "demo_10",
+        "demo_11",
+        "demo_45",
+        "demo_26",
+        "demo_30",
+        "demo_9",
+        "demo_36",
+        "demo_23",
+        "demo_3",
+        "demo_8",
+        "demo_40",
+        "demo_21",
+        "demo_2",
+        "demo_20",
+        "demo_41",
+        "demo_19",
+        "demo_38"
+      ]
+    },
+    {
+      "development_demos": [
+        "demo_3",
+        "demo_36",
+        "demo_48",
+        "demo_19",
+        "demo_9",
+        "demo_8",
+        "demo_35"
+      ],
+      "excluded_90frame_benchmark_demos": [
+        "demo_10"
+      ],
+      "hdf5_path": "/opt/openvla/cache/datasets/libero_ground_truth_v2_official/libero_goal/put_the_wine_bottle_on_the_rack_demo.hdf5",
+      "hdf5_sha256": "f9092aa70734fc4083e97fc58c3ba25f87c614d18326182ddc7a455f0ab4da2e",
+      "heldout_demos": [
+        "demo_26",
+        "demo_37",
+        "demo_21",
+        "demo_16",
+        "demo_18",
+        "demo_31",
+        "demo_32",
+        "demo_40"
+      ],
+      "suite": "libero_goal",
+      "task_id": "libero_goal/put_the_wine_bottle_on_the_rack",
+      "train_demos": [
+        "demo_34",
+        "demo_24",
+        "demo_20",
+        "demo_27",
+        "demo_23",
+        "demo_14",
+        "demo_1",
+        "demo_49",
+        "demo_22",
+        "demo_30",
+        "demo_41",
+        "demo_33",
+        "demo_45",
+        "demo_29",
+        "demo_47",
+        "demo_42",
+        "demo_7",
+        "demo_0",
+        "demo_25",
+        "demo_28",
+        "demo_13",
+        "demo_12",
+        "demo_6",
+        "demo_44",
+        "demo_46",
+        "demo_4",
+        "demo_43",
+        "demo_15",
+        "demo_17",
+        "demo_11",
+        "demo_38",
+        "demo_5",
+        "demo_39",
+        "demo_2"
+      ]
+    },
+    {
+      "development_demos": [
+        "demo_43",
+        "demo_18",
+        "demo_46",
+        "demo_4",
+        "demo_20",
+        "demo_42"
+      ],
+      "excluded_90frame_benchmark_demos": [
+        "demo_0"
+      ],
+      "hdf5_path": "/opt/openvla/cache/datasets/libero_ground_truth_v2_official/libero_object/pick_up_the_alphabet_soup_and_place_it_in_the_basket_demo.hdf5",
+      "hdf5_sha256": "42189d4415d4c51aaaf0708300653fccc39239cd3f2709079a713cd8d1678a8d",
+      "heldout_demos": [
+        "demo_27",
+        "demo_34",
+        "demo_15",
+        "demo_25",
+        "demo_2",
+        "demo_12",
+        "demo_39"
+      ],
+      "suite": "libero_object",
+      "task_id": "libero_object/pick_up_the_alphabet_soup_and_place_it_in_the_basket",
+      "train_demos": [
+        "demo_5",
+        "demo_38",
+        "demo_40",
+        "demo_16",
+        "demo_19",
+        "demo_45",
+        "demo_37",
+        "demo_21",
+        "demo_10",
+        "demo_24",
+        "demo_11",
+        "demo_26",
+        "demo_32",
+        "demo_29",
+        "demo_33",
+        "demo_36",
+        "demo_6",
+        "demo_30",
+        "demo_47",
+        "demo_49",
+        "demo_1",
+        "demo_8",
+        "demo_23",
+        "demo_7",
+        "demo_31",
+        "demo_13",
+        "demo_17",
+        "demo_3",
+        "demo_41",
+        "demo_9",
+        "demo_14",
+        "demo_48",
+        "demo_22",
+        "demo_44",
+        "demo_28",
+        "demo_35"
+      ]
+    },
+    {
+      "development_demos": [
+        "demo_9",
+        "demo_2",
+        "demo_35",
+        "demo_23",
+        "demo_39",
+        "demo_32"
+      ],
+      "excluded_90frame_benchmark_demos": [
+        "demo_1"
+      ],
+      "hdf5_path": "/opt/openvla/cache/datasets/libero_ground_truth_v2_official/libero_object/pick_up_the_butter_and_place_it_in_the_basket_demo.hdf5",
+      "hdf5_sha256": "07f48f1c0c06b5e10bc219e63701f0240d8205f85ccd0daab3ff9bd27bc35fb9",
+      "heldout_demos": [
+        "demo_7",
+        "demo_44",
+        "demo_40",
+        "demo_4",
+        "demo_43",
+        "demo_28",
+        "demo_3"
+      ],
+      "suite": "libero_object",
+      "task_id": "libero_object/pick_up_the_butter_and_place_it_in_the_basket",
+      "train_demos": [
+        "demo_29",
+        "demo_14",
+        "demo_33",
+        "demo_24",
+        "demo_31",
+        "demo_46",
+        "demo_0",
+        "demo_20",
+        "demo_6",
+        "demo_19",
+        "demo_45",
+        "demo_37",
+        "demo_30",
+        "demo_42",
+        "demo_26",
+        "demo_38",
+        "demo_11",
+        "demo_18",
+        "demo_8",
+        "demo_27",
+        "demo_10",
+        "demo_34",
+        "demo_12",
+        "demo_21",
+        "demo_15",
+        "demo_36",
+        "demo_47",
+        "demo_5",
+        "demo_22",
+        "demo_17",
+        "demo_16",
+        "demo_41",
+        "demo_13",
+        "demo_49",
+        "demo_48",
+        "demo_25"
+      ]
+    },
+    {
+      "development_demos": [
+        "demo_27",
+        "demo_34",
+        "demo_43",
+        "demo_17",
+        "demo_46",
+        "demo_39",
+        "demo_2"
+      ],
+      "excluded_90frame_benchmark_demos": [],
+      "hdf5_path": "/opt/openvla/cache/datasets/libero_ground_truth_v2_official/libero_object/pick_up_the_salad_dressing_and_place_it_in_the_basket_demo.hdf5",
+      "hdf5_sha256": "45960606a85b9c68980eb8130e0fe16bf3621539cf5d4147f35aa8139573c5ac",
+      "heldout_demos": [
+        "demo_41",
+        "demo_26",
+        "demo_33",
+        "demo_14",
+        "demo_24",
+        "demo_19",
+        "demo_11",
+        "demo_38"
+      ],
+      "suite": "libero_object",
+      "task_id": "libero_object/pick_up_the_salad_dressing_and_place_it_in_the_basket",
+      "train_demos": [
+        "demo_49",
+        "demo_28",
+        "demo_5",
+        "demo_18",
+        "demo_15",
+        "demo_4",
+        "demo_20",
+        "demo_40",
+        "demo_37",
+        "demo_23",
+        "demo_1",
+        "demo_6",
+        "demo_36",
+        "demo_10",
+        "demo_9",
+        "demo_32",
+        "demo_35",
+        "demo_25",
+        "demo_31",
+        "demo_42",
+        "demo_3",
+        "demo_0",
+        "demo_8",
+        "demo_22",
+        "demo_7",
+        "demo_30",
+        "demo_12",
+        "demo_16",
+        "demo_29",
+        "demo_47",
+        "demo_45",
+        "demo_13",
+        "demo_48",
+        "demo_21",
+        "demo_44"
+      ]
+    },
+    {
+      "development_demos": [
+        "demo_13",
+        "demo_46",
+        "demo_45",
+        "demo_25",
+        "demo_3",
+        "demo_2",
+        "demo_35"
+      ],
+      "excluded_90frame_benchmark_demos": [
+        "demo_10"
+      ],
+      "hdf5_path": "/opt/openvla/cache/datasets/libero_ground_truth_v2_official/libero_object/pick_up_the_tomato_sauce_and_place_it_in_the_basket_demo.hdf5",
+      "hdf5_sha256": "43c52bdaa78b4c6aff3afb54d932d6a0e065f5c30c8e30a6c17f78749d487ea9",
+      "heldout_demos": [
+        "demo_23",
+        "demo_39",
+        "demo_32",
+        "demo_9",
+        "demo_44",
+        "demo_40",
+        "demo_4",
+        "demo_43"
+      ],
+      "suite": "libero_object",
+      "task_id": "libero_object/pick_up_the_tomato_sauce_and_place_it_in_the_basket",
+      "train_demos": [
+        "demo_33",
+        "demo_30",
+        "demo_41",
+        "demo_19",
+        "demo_26",
+        "demo_34",
+        "demo_14",
+        "demo_7",
+        "demo_0",
+        "demo_47",
+        "demo_28",
+        "demo_20",
+        "demo_29",
+        "demo_16",
+        "demo_48",
+        "demo_24",
+        "demo_31",
+        "demo_8",
+        "demo_11",
+        "demo_18",
+        "demo_6",
+        "demo_27",
+        "demo_1",
+        "demo_36",
+        "demo_12",
+        "demo_21",
+        "demo_15",
+        "demo_38",
+        "demo_49",
+        "demo_42",
+        "demo_22",
+        "demo_17",
+        "demo_37",
+        "demo_5"
+      ]
+    },
+    {
+      "development_demos": [
+        "demo_4",
+        "demo_31",
+        "demo_47",
+        "demo_24",
+        "demo_18",
+        "demo_20"
+      ],
+      "excluded_90frame_benchmark_demos": [
+        "demo_0"
+      ],
+      "hdf5_path": "/opt/openvla/cache/datasets/libero_ground_truth_v2_official/libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_demo.hdf5",
+      "hdf5_sha256": "ff6f26121653c77280eb40a38773a74141c11a8509f3466058cb56dd2cc60ead",
+      "heldout_demos": [
+        "demo_5",
+        "demo_14",
+        "demo_3",
+        "demo_34",
+        "demo_41",
+        "demo_32",
+        "demo_21"
+      ],
+      "suite": "libero_spatial",
+      "task_id": "libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+      "train_demos": [
+        "demo_23",
+        "demo_43",
+        "demo_46",
+        "demo_16",
+        "demo_45",
+        "demo_11",
+        "demo_30",
+        "demo_35",
+        "demo_29",
+        "demo_25",
+        "demo_40",
+        "demo_48",
+        "demo_1",
+        "demo_12",
+        "demo_9",
+        "demo_8",
+        "demo_22",
+        "demo_37",
+        "demo_28",
+        "demo_27",
+        "demo_26",
+        "demo_33",
+        "demo_19",
+        "demo_44",
+        "demo_38",
+        "demo_10",
+        "demo_7",
+        "demo_42",
+        "demo_39",
+        "demo_13",
+        "demo_36",
+        "demo_49",
+        "demo_6",
+        "demo_2",
+        "demo_15",
+        "demo_17"
+      ]
+    },
+    {
+      "development_demos": [
+        "demo_48",
+        "demo_19",
+        "demo_9",
+        "demo_8",
+        "demo_35",
+        "demo_26"
+      ],
+      "excluded_90frame_benchmark_demos": [
+        "demo_1"
+      ],
+      "hdf5_path": "/opt/openvla/cache/datasets/libero_ground_truth_v2_official/libero_spatial/pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_demo.hdf5",
+      "hdf5_sha256": "75ede0cf5fbfc925093671b55032ad80f1b1f1cf35442ec6c663460d37d3e0b3",
+      "heldout_demos": [
+        "demo_37",
+        "demo_21",
+        "demo_16",
+        "demo_18",
+        "demo_31",
+        "demo_32",
+        "demo_40"
+      ],
+      "suite": "libero_spatial",
+      "task_id": "libero_spatial/pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate",
+      "train_demos": [
+        "demo_34",
+        "demo_24",
+        "demo_20",
+        "demo_27",
+        "demo_23",
+        "demo_14",
+        "demo_10",
+        "demo_49",
+        "demo_22",
+        "demo_30",
+        "demo_41",
+        "demo_33",
+        "demo_45",
+        "demo_29",
+        "demo_47",
+        "demo_42",
+        "demo_7",
+        "demo_0",
+        "demo_25",
+        "demo_28",
+        "demo_13",
+        "demo_12",
+        "demo_6",
+        "demo_44",
+        "demo_46",
+        "demo_4",
+        "demo_43",
+        "demo_15",
+        "demo_17",
+        "demo_11",
+        "demo_38",
+        "demo_5",
+        "demo_39",
+        "demo_2",
+        "demo_3",
+        "demo_36"
+      ]
+    },
+    {
+      "development_demos": [
+        "demo_34",
+        "demo_20",
+        "demo_27",
+        "demo_21",
+        "demo_22",
+        "demo_12",
+        "demo_11"
+      ],
+      "excluded_90frame_benchmark_demos": [],
+      "hdf5_path": "/opt/openvla/cache/datasets/libero_ground_truth_v2_official/libero_spatial/pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_demo.hdf5",
+      "hdf5_sha256": "7ff1ee60447875c152d8c7819f499d23dbc0eb4d4bf045225d5d87a2cdad99bd",
+      "heldout_demos": [
+        "demo_28",
+        "demo_9",
+        "demo_7",
+        "demo_4",
+        "demo_29",
+        "demo_13",
+        "demo_38",
+        "demo_39"
+      ],
+      "suite": "libero_spatial",
+      "task_id": "libero_spatial/pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate",
+      "train_demos": [
+        "demo_17",
+        "demo_1",
+        "demo_8",
+        "demo_30",
+        "demo_35",
+        "demo_23",
+        "demo_24",
+        "demo_19",
+        "demo_16",
+        "demo_41",
+        "demo_18",
+        "demo_37",
+        "demo_36",
+        "demo_45",
+        "demo_49",
+        "demo_3",
+        "demo_26",
+        "demo_33",
+        "demo_32",
+        "demo_46",
+        "demo_47",
+        "demo_15",
+        "demo_48",
+        "demo_42",
+        "demo_25",
+        "demo_40",
+        "demo_10",
+        "demo_43",
+        "demo_2",
+        "demo_44",
+        "demo_0",
+        "demo_31",
+        "demo_6",
+        "demo_14",
+        "demo_5"
+      ]
+    },
+    {
+      "development_demos": [
+        "demo_19",
+        "demo_38",
+        "demo_33",
+        "demo_18",
+        "demo_13",
+        "demo_35",
+        "demo_39"
+      ],
+      "excluded_90frame_benchmark_demos": [
+        "demo_10"
+      ],
+      "hdf5_path": "/opt/openvla/cache/datasets/libero_ground_truth_v2_official/libero_spatial/pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_demo.hdf5",
+      "hdf5_sha256": "1fcb3990cf9fd6185f56531cc9f6dec0a77a59bfa0c7f39dff95b7e43cf6aeaa",
+      "heldout_demos": [
+        "demo_29",
+        "demo_47",
+        "demo_31",
+        "demo_6",
+        "demo_32",
+        "demo_42",
+        "demo_49",
+        "demo_0"
+      ],
+      "suite": "libero_spatial",
+      "task_id": "libero_spatial/pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate",
+      "train_demos": [
+        "demo_22",
+        "demo_25",
+        "demo_12",
+        "demo_46",
+        "demo_16",
+        "demo_15",
+        "demo_14",
+        "demo_37",
+        "demo_48",
+        "demo_7",
+        "demo_43",
+        "demo_5",
+        "demo_4",
+        "demo_44",
+        "demo_24",
+        "demo_28",
+        "demo_27",
+        "demo_34",
+        "demo_17",
+        "demo_1",
+        "demo_11",
+        "demo_45",
+        "demo_26",
+        "demo_30",
+        "demo_9",
+        "demo_36",
+        "demo_23",
+        "demo_3",
+        "demo_8",
+        "demo_40",
+        "demo_21",
+        "demo_2",
+        "demo_20",
+        "demo_41"
+      ]
+    }
+  ],
+  "libero_task_identities": [
+    "libero_goal/open_the_middle_drawer_of_the_cabinet",
+    "libero_goal/open_the_top_drawer_and_put_the_bowl_inside",
+    "libero_goal/put_the_bowl_on_the_plate",
+    "libero_goal/put_the_wine_bottle_on_the_rack",
+    "libero_object/pick_up_the_alphabet_soup_and_place_it_in_the_basket",
+    "libero_object/pick_up_the_butter_and_place_it_in_the_basket",
+    "libero_object/pick_up_the_salad_dressing_and_place_it_in_the_basket",
+    "libero_object/pick_up_the_tomato_sauce_and_place_it_in_the_basket",
+    "libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+    "libero_spatial/pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate",
+    "libero_spatial/pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate",
+    "libero_spatial/pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate"
+  ],
+  "libero_training_images": 8000,
+  "prior_336_frame_holdout_excluded_from_training_and_checkpoint_selection": true,
+  "prior_90_frame_demos_excluded_from_training": true,
+  "prior_split_manifest": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_talk2dino_openvla_adaptation/dataset_manifest.json",
+  "seed": 123,
+  "source_commit": "3678394e7c7edaf46f1e8e64a957e460411cf1a4",
+  "sources": {
+    "bridge": "nvidia/BridgeData2_LeRobot_v3 pinned revision; AV1 RGB from a single image_0 camera view; only selected video shards downloaded",
+    "bridge_revision": "b96f7216e3cff58007884656a81584c857c185ae",
+    "libero": "Existing official LIBERO HDF5 agentview_rgb observations; no policy action generation"
+  },
+  "split_unit": "whole BridgeData video shard/file (and its complete episodes) / whole LIBERO demonstration",
+  "status": "complete",
+  "targets": {
+    "bridge_train": 16000,
+    "combined_train": 24000,
+    "libero_train": 8000
+  },
+  "training_language_used": false,
+  "training_masks_used": false
+}

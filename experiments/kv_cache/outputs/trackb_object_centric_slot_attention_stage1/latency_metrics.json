@@ -1,0 +1,16 @@
+{
+  "cuda_peak_allocated_bytes": 1602223104,
+  "mask_only_equivalent": true,
+  "mask_only_vs_full_decoder_max_abs": 0.0,
+  "mean_ms": {
+    "block24_only": 1.6859697663070012,
+    "complete_mask_only_sidecar": 8.048887933546212,
+    "final_norm_plus_slot_attention_given_block24_output": 5.689935033539466,
+    "mask_head_decoder_given_slots": 0.8985072000844715
+  },
+  "precision": "FP32 model/parameters with BF16 autocast; synchronized before and after timing",
+  "repetitions": 30,
+  "scope": "synchronized CUDA per-image incremental sidecar; excludes OpenVLA policy forward and image preprocessing",
+  "status": "complete",
+  "warmup": 5
+}
