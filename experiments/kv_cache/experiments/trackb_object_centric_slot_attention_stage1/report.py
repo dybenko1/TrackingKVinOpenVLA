@@ -67,8 +67,12 @@ def make_report():
     feature=json.loads((OUT/"feature_cache_validation.json").read_text()) if (OUT/"feature_cache_validation.json").exists() else {}
     latency=json.loads((OUT/"latency_metrics.json").read_text()) if (OUT/"latency_metrics.json").exists() else {}
     parity=json.loads((OUT/"policy_parity_validation.json").read_text()) if (OUT/"policy_parity_validation.json").exists() else {}
-    displayed_state=("evaluation complete; GitHub publication pending"
-                     if parity.get("status")=="passed" and summary else status.get("state","unknown"))
+    if status.get("state")=="complete" and parity.get("status")=="passed" and summary:
+        displayed_state="experiment complete; publication recorded in RUN_STATUS.json"
+    elif parity.get("status")=="passed" and summary:
+        displayed_state="evaluation complete; GitHub publication pending"
+    else:
+        displayed_state=status.get("state","unknown")
     displayed_stage=("report and validation artifacts complete"
                      if parity.get("status")=="passed" and summary else status.get("stage","unknown"))
     def fmt(v):return "not available" if v is None else f"{float(v):.4f}"

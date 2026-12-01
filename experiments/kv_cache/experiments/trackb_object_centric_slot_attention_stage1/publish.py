@@ -24,7 +24,12 @@ def publish(status_only=False):
         git("add","-f","experiments/kv_cache/outputs/trackb_object_centric_slot_attention_stage1/RUN_STATUS.json")
     else:
         source="experiments/kv_cache/experiments/trackb_object_centric_slot_attention_stage1"
-        git("add","-f",source)
+        # Stage source/configuration files explicitly; `git add -f <dir>` also
+        # picks up ignored runtime `__pycache__` bytecode created by the worker.
+        source_files=[str(p.relative_to(WORKTREE)) for p in (WORKTREE/source).rglob("*")
+                      if p.is_file() and "__pycache__" not in p.parts
+                      and p.suffix in {".py",".sh",".json",".md"}]
+        if source_files:git("add","-f",*source_files)
         names=["README.md","EXPERIMENT_REPORT.md","RUN_STATUS.json","configuration.json","architecture.md",
                "bridge_dataset_manifest.json","libero_dataset_manifest.json","feature_cache_validation.json",
                "training_history.csv","development_metrics.csv","object_discovery_metrics.json",

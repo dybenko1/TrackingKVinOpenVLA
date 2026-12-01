@@ -2,7 +2,7 @@
 
 ## Status
 
-- Pipeline state: **evaluation complete; GitHub publication pending**; stage: `report and validation artifacts complete`.
+- Pipeline state: **experiment complete; publication recorded in RUN_STATUS.json**; stage: `report and validation artifacts complete`.
 - Completed training epochs: **21**; selected development epoch: **11**.
 - Checkpoint SHA-256: `c3f7f20e611785c15930afe9d12af6f50a9c6e575d483137f63fcf0f4b5969d9`.
 - This is object discovery only. No language projection, foreground classifier, end-effector detector, policy change, KV selection, or KV-cache code was trained or modified.
