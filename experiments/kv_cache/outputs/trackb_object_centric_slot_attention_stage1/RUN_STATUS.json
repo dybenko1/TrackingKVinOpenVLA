@@ -15,9 +15,9 @@
   },
   "publication": {
     "branch": "thesis/trackb-dense-grounding-v2",
-    "payload_commit_sha": "75345662e5318c2d0e24643e927d8c7ddc8bae2e",
-    "payload_remote_sha_verified": "75345662e5318c2d0e24643e927d8c7ddc8bae2e",
-    "report_url": "https://github.com/dybenko1/TrackingKVinOpenVLA/blob/75345662e5318c2d0e24643e927d8c7ddc8bae2e/experiments/kv_cache/outputs/trackb_object_centric_slot_attention_stage1/EXPERIMENT_REPORT.md"
+    "payload_commit_sha": "96fb0db5bb4e068837575232e7bdf614fdef54c3",
+    "payload_remote_sha_verified": "96fb0db5bb4e068837575232e7bdf614fdef54c3",
+    "report_url": "https://github.com/dybenko1/TrackingKVinOpenVLA/blob/96fb0db5bb4e068837575232e7bdf614fdef54c3/experiments/kv_cache/outputs/trackb_object_centric_slot_attention_stage1/EXPERIMENT_REPORT.md"
   },
   "resume_command": null,
   "stage": "published",
