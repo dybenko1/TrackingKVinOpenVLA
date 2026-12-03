@@ -1,7 +1,11 @@
 {
-  "state": "complete_pending_publication",
-  "stage": "completed_pending_publication",
-  "updated_unix": 1796277008.4469807,
-  "pid": 2764,
-  "log": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_talk2dino_openvla_e3_libero_expanded/logs/pipeline_20261203T054720Z.log"
+  "state": "complete",
+  "stage": "published",
+  "publication": {
+    "branch": "thesis/trackb-dense-grounding-v2",
+    "verified_content_commit": "de5abde083c7735a5327fe8da835f22c1ae42859",
+    "report_url": "https://github.com/dybenko1/TrackingKVinOpenVLA/blob/de5abde083c7735a5327fe8da835f22c1ae42859/experiments/kv_cache/outputs/trackb_talk2dino_openvla_e3_libero_expanded/EXPERIMENT_REPORT.md"
+  },
+  "checkpoint_epoch": 26,
+  "scope": "Frozen post-training E3 completion audit. See the report for protocol limitations."
 }
