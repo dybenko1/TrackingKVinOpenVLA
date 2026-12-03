@@ -1,0 +1,13 @@
+{
+  "checkpoint_sha256": "7ee1fe84b9cec2220d5a7bd3d9c5e3eb2c3a05e9b54679d0e065e671ed8564b4",
+  "status": "passed",
+  "tests": [
+    "fractional background vs predicted background",
+    "pooled vs per-frame role aggregation",
+    "no FP16 sum overflow",
+    "cache split counts and non-overlap",
+    "frozen calibration source",
+    "exact 336-frame identity match with Stage 1",
+    "48 distinct paired RGB observations"
+  ]
+}

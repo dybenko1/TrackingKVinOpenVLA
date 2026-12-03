@@ -1,0 +1,23 @@
+{
+  "development_rows": 30,
+  "historically_calibrated_thresholds": {
+    "adapted_e2_clean": 0.397,
+    "adapted_e2_raw": 0.41300000000000003,
+    "e2_clean": 0.42000000000000004,
+    "e2_raw": 0.43900000000000006,
+    "epoch26_clean": 0.41800000000000004,
+    "epoch26_raw": 0.42900000000000005,
+    "epoch30_clean": 0.41800000000000004,
+    "epoch30_raw": 0.42800000000000005,
+    "meta_clean": 0.5420000000000001,
+    "meta_raw": 0.5510000000000002,
+    "openvla_original_clean": 0.5240000000000001,
+    "openvla_original_raw": 0.5290000000000001,
+    "original_expanded_clean": 0.43600000000000005,
+    "original_expanded_raw": 0.44800000000000006,
+    "previous_e3_clean": 0.394,
+    "previous_e3_raw": 0.40700000000000003
+  },
+  "manifest_sha256": "b6f4ad4523768ed46037879c0be65c3f6e5f4182929ed45997df6b1992b03275",
+  "prior_protocol": "mean per-frame fractional occupancy metrics; pooled metrics additionally reported in report table"
+}

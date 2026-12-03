@@ -1,0 +1,3004 @@
+{
+  "aggregate": {
+    "e2_clean": {
+      "block_ms": {
+        "mean_ms": 1.007394673095809,
+        "median_ms": 1.0077279806137085,
+        "n": 36,
+        "p95_ms": 1.0256160497665405,
+        "std_ms": 0.012999433872508218
+      },
+      "capture_ms": {
+        "mean_ms": 0.25632088962528443,
+        "median_ms": 0.246799997985363,
+        "n": 36,
+        "p95_ms": 0.3333200141787529,
+        "std_ms": 0.03734247059262709
+      },
+      "clean_ms": {
+        "mean_ms": 2.578488012154897,
+        "median_ms": 2.548672080039978,
+        "n": 36,
+        "p95_ms": 2.815895974636078,
+        "std_ms": 0.13573523471458407
+      },
+      "mask_ms": {
+        "mean_ms": 0.39008889264530605,
+        "median_ms": 0.3858080059289932,
+        "n": 36,
+        "p95_ms": 0.41465601325035095,
+        "std_ms": 0.011515536519833202
+      },
+      "paired_increment_from_fresh": {
+        "mean_ms": 3.237775611826995,
+        "median_ms": 3.469558505457826,
+        "n": 36,
+        "p95_ms": 5.928686008701334,
+        "std_ms": 2.2109137048244145
+      },
+      "peak_allocated_bytes": 15337132032,
+      "peak_reserved_bytes": 15380512768,
+      "raw_ms": {
+        "mean_ms": 0.48914400074217057,
+        "median_ms": 0.4728800058364868,
+        "n": 36,
+        "p95_ms": 0.6057360172271729,
+        "std_ms": 0.0509604295484945
+      },
+      "wall_ms": {
+        "mean_ms": 838.5669430556138,
+        "median_ms": 838.4240360028343,
+        "n": 36,
+        "p95_ms": 842.334483499144,
+        "std_ms": 1.7031823217422262
+      }
+    },
+    "e2_raw": {
+      "block_ms": {
+        "mean_ms": 0.9997288932402929,
+        "median_ms": 0.996207982301712,
+        "n": 36,
+        "p95_ms": 1.0225520431995392,
+        "std_ms": 0.017768206953714016
+      },
+      "capture_ms": {
+        "mean_ms": 0.25812266767024994,
+        "median_ms": 0.2457600012421608,
+        "n": 36,
+        "p95_ms": 0.3309760093688965,
+        "std_ms": 0.03108430049074752
+      },
+      "mask_ms": {
+        "mean_ms": 0.41172532985607785,
+        "median_ms": 0.3941119909286499,
+        "n": 36,
+        "p95_ms": 0.5288640111684799,
+        "std_ms": 0.04387127388524544
+      },
+      "paired_increment_from_fresh": {
+        "mean_ms": 0.5950986115850456,
+        "median_ms": 0.5613000030280091,
+        "n": 36,
+        "p95_ms": 3.8818827488285024,
+        "std_ms": 2.597854150154249
+      },
+      "peak_allocated_bytes": 15336302592,
+      "peak_reserved_bytes": 15380512768,
+      "raw_ms": {
+        "mean_ms": 0.4969377774331305,
+        "median_ms": 0.4828159958124161,
+        "n": 36,
+        "p95_ms": 0.6129760146141052,
+        "std_ms": 0.0492143242808763
+      },
+      "wall_ms": {
+        "mean_ms": 835.9242660553718,
+        "median_ms": 835.5170915019698,
+        "n": 36,
+        "p95_ms": 839.6425637474749,
+        "std_ms": 2.1758285831012776
+      }
+    },
+    "e3_clean": {
+      "block_ms": {
+        "mean_ms": 1.104076431857215,
+        "median_ms": 1.0810239911079407,
+        "n": 36,
+        "p95_ms": 1.3283679783344269,
+        "std_ms": 0.08911096723932879
+      },
+      "capture_ms": {
+        "mean_ms": 0.27144977781507706,
+        "median_ms": 0.25649599730968475,
+        "n": 36,
+        "p95_ms": 0.33848799765110016,
+        "std_ms": 0.03653595721870744
+      },
+      "clean_ms": {
+        "mean_ms": 2.668212446901533,
+        "median_ms": 2.5620959997177124,
+        "n": 36,
+        "p95_ms": 3.2297279238700867,
+        "std_ms": 0.25057657210000106
+      },
+      "mask_ms": {
+        "mean_ms": 0.3911457798547215,
+        "median_ms": 0.38942399621009827,
+        "n": 36,
+        "p95_ms": 0.4116000086069107,
+        "std_ms": 0.010598078159737529
+      },
+      "paired_increment_from_fresh": {
+        "mean_ms": 7.954393860725556,
+        "median_ms": 8.554784995794762,
+        "n": 36,
+        "p95_ms": 11.66198176360922,
+        "std_ms": 3.3619267997432556
+      },
+      "peak_allocated_bytes": 15336302592,
+      "peak_reserved_bytes": 15380512768,
+      "raw_ms": {
+        "mean_ms": 0.5151279990871748,
+        "median_ms": 0.4870719909667969,
+        "n": 36,
+        "p95_ms": 0.6366240084171295,
+        "std_ms": 0.06092447746957115
+      },
+      "wall_ms": {
+        "mean_ms": 843.2835613045123,
+        "median_ms": 843.148371001007,
+        "n": 36,
+        "p95_ms": 846.3841292505094,
+        "std_ms": 2.3081027221710095
+      }
+    },
+    "e3_global": {
+      "block_ms": {
+        "mean_ms": 1.0658942196104262,
+        "median_ms": 1.0540319681167603,
+        "n": 36,
+        "p95_ms": 1.1110079884529114,
+        "std_ms": 0.04697576860306388
+      },
+      "capture_ms": {
+        "mean_ms": 0.2699555547700988,
+        "median_ms": 0.2524319887161255,
+        "n": 36,
+        "p95_ms": 0.37801599502563477,
+        "std_ms": 0.04731053524012664
+      },
+      "mask_ms": {
+        "mean_ms": 0.4182320013642311,
+        "median_ms": 0.3962399959564209,
+        "n": 36,
+        "p95_ms": 0.5428959876298904,
+        "std_ms": 0.05278353237534937
+      },
+      "paired_increment_from_fresh": {
+        "mean_ms": 5.155571389170493,
+        "median_ms": 5.1832320023095235,
+        "n": 36,
+        "p95_ms": 10.330783745303052,
+        "std_ms": 2.945894705471899
+      },
+      "peak_allocated_bytes": 15336302592,
+      "peak_reserved_bytes": 15380512768,
+      "raw_ms": {
+        "mean_ms": 0.5108275570803218,
+        "median_ms": 0.49009600281715393,
+        "n": 36,
+        "p95_ms": 0.6691760122776031,
+        "std_ms": 0.06425795673639594
+      },
+      "wall_ms": {
+        "mean_ms": 840.4847388329573,
+        "median_ms": 840.2939100051299,
+        "n": 36,
+        "p95_ms": 844.0374250021705,
+        "std_ms": 2.5174109755200873
+      }
+    },
+    "e3_raw": {
+      "block_ms": {
+        "mean_ms": 1.0580968889925215,
+        "median_ms": 1.049344003200531,
+        "n": 36,
+        "p95_ms": 1.1019040048122406,
+        "std_ms": 0.026619626389463774
+      },
+      "capture_ms": {
+        "mean_ms": 0.2587653348843257,
+        "median_ms": 0.244159996509552,
+        "n": 36,
+        "p95_ms": 0.32544800639152527,
+        "std_ms": 0.03364725287249176
+      },
+      "mask_ms": {
+        "mean_ms": 0.41336355523930657,
+        "median_ms": 0.39423999190330505,
+        "n": 36,
+        "p95_ms": 0.5363119840621948,
+        "std_ms": 0.04607680802097009
+      },
+      "paired_increment_from_fresh": {
+        "mean_ms": 5.798908584741487,
+        "median_ms": 5.644478995236568,
+        "n": 36,
+        "p95_ms": 8.54495301246061,
+        "std_ms": 2.026328918287228
+      },
+      "peak_allocated_bytes": 15336302592,
+      "peak_reserved_bytes": 15380512768,
+      "raw_ms": {
+        "mean_ms": 0.49948977679014206,
+        "median_ms": 0.4774559885263443,
+        "n": 36,
+        "p95_ms": 0.6202000230550766,
+        "std_ms": 0.05063329988848068
+      },
+      "wall_ms": {
+        "mean_ms": 841.1280760285283,
+        "median_ms": 840.8653135047643,
+        "n": 36,
+        "p95_ms": 845.7938665051188,
+        "std_ms": 2.225379340832479
+      }
+    },
+    "e3_roles": {
+      "block_ms": {
+        "mean_ms": 1.0832586636145909,
+        "median_ms": 1.0696479678153992,
+        "n": 36,
+        "p95_ms": 1.1977039873600006,
+        "std_ms": 0.06203958308619284
+      },
+      "capture_ms": {
+        "mean_ms": 0.2583973320821921,
+        "median_ms": 0.24846399575471878,
+        "n": 36,
+        "p95_ms": 0.32336799800395966,
+        "std_ms": 0.03165354463330731
+      },
+      "mask_ms": {
+        "mean_ms": 0.40754133380121654,
+        "median_ms": 0.3956319987773895,
+        "n": 36,
+        "p95_ms": 0.5162720233201981,
+        "std_ms": 0.03768987167258486
+      },
+      "paired_increment_from_fresh": {
+        "mean_ms": 4.7006522791990495,
+        "median_ms": 5.1627249995362945,
+        "n": 36,
+        "p95_ms": 7.770891264954116,
+        "std_ms": 2.6516310439245014
+      },
+      "peak_allocated_bytes": 15336302592,
+      "peak_reserved_bytes": 15380512768,
+      "raw_ms": {
+        "mean_ms": 0.4934791103005409,
+        "median_ms": 0.47812800109386444,
+        "n": 36,
+        "p95_ms": 0.5998719781637192,
+        "std_ms": 0.047089497840451404
+      },
+      "wall_ms": {
+        "mean_ms": 840.0298197229858,
+        "median_ms": 839.9311575049069,
+        "n": 36,
+        "p95_ms": 842.8123140038224,
+        "std_ms": 1.8337305609639751
+      }
+    },
+    "fresh": {
+      "block_ms": {
+        "mean_ms": 0.997997330294715,
+        "median_ms": 0.9949280023574829,
+        "n": 36,
+        "p95_ms": 1.0246159732341766,
+        "std_ms": 0.01353190063679473
+      },
+      "paired_increment_from_fresh": {
+        "mean_ms": 0.0,
+        "median_ms": 0.0,
+        "n": 36,
+        "p95_ms": 0.0,
+        "std_ms": 0.0
+      },
+      "peak_allocated_bytes": 15333670912,
+      "peak_reserved_bytes": 15380512768,
+      "wall_ms": {
+        "mean_ms": 835.3291674437868,
+        "median_ms": 835.1279710041126,
+        "n": 36,
+        "p95_ms": 838.8467797522026,
+        "std_ms": 2.230008726046313
+      }
+    }
+  },
+  "cached_text_cost": [
+    {
+      "both_model_query_projections_ms": 112.10478899010923,
+      "cached_text_transfer_ms": 25.373693002620712,
+      "prompt_template_and_tokenization_ms": 1334.1596810059855,
+      "uid": "development:libero_10/KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it:demo_13:0"
+    },
+    {
+      "both_model_query_projections_ms": 1.0622389963828027,
+      "cached_text_transfer_ms": 1.1587149929255247,
+      "prompt_template_and_tokenization_ms": 107.3087340046186,
+      "uid": "development:libero_90/LIVING_ROOM_SCENE4_stack_the_left_bowl_on_the_right_bowl_and_place_them_in_the_tray:demo_31:0"
+    },
+    {
+      "both_model_query_projections_ms": 1.0627830051817,
+      "cached_text_transfer_ms": 1.1644120095297694,
+      "prompt_template_and_tokenization_ms": 104.76780000317376,
+      "uid": "train_old:libero_goal/open_the_middle_drawer_of_the_cabinet:demo_18:0"
+    },
+    {
+      "both_model_query_projections_ms": 1.028672995744273,
+      "cached_text_transfer_ms": 1.1253740085521713,
+      "prompt_template_and_tokenization_ms": 106.71584100055043,
+      "uid": "train_old:libero_object/pick_up_the_alphabet_soup_and_place_it_in_the_basket:demo_5:0"
+    },
+    {
+      "both_model_query_projections_ms": 1.0740800062194467,
+      "cached_text_transfer_ms": 1.1410860024625435,
+      "prompt_template_and_tokenization_ms": 106.64493599324487,
+      "uid": "train_old:libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate:demo_23:3"
+    },
+    {
+      "both_model_query_projections_ms": 1.039138005580753,
+      "cached_text_transfer_ms": 1.1508459865581244,
+      "prompt_template_and_tokenization_ms": 103.28000799927395,
+      "uid": "development:libero_10/LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket:demo_30:0"
+    },
+    {
+      "both_model_query_projections_ms": 1.1245119967497885,
+      "cached_text_transfer_ms": 1.1120959970867261,
+      "prompt_template_and_tokenization_ms": 105.18871800741181,
+      "uid": "development:libero_90/KITCHEN_SCENE4_put_the_wine_bottle_on_the_wine_rack:demo_26:0"
+    },
+    {
+      "both_model_query_projections_ms": 1.0300840076524764,
+      "cached_text_transfer_ms": 1.3176590000512078,
+      "prompt_template_and_tokenization_ms": 106.61827199510299,
+      "uid": "train_old:libero_goal/open_the_top_drawer_and_put_the_bowl_inside:demo_22:0"
+    },
+    {
+      "both_model_query_projections_ms": 1.0460830089868978,
+      "cached_text_transfer_ms": 1.1718719906639308,
+      "prompt_template_and_tokenization_ms": 101.0654860001523,
+      "uid": "train_old:libero_object/pick_up_the_butter_and_place_it_in_the_basket:demo_29:0"
+    },
+    {
+      "both_model_query_projections_ms": 1.0630750039126724,
+      "cached_text_transfer_ms": 1.1429769947426394,
+      "prompt_template_and_tokenization_ms": 100.72381899226457,
+      "uid": "train_old:libero_spatial/pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate:demo_34:5"
+    },
+    {
+      "both_model_query_projections_ms": 1.132482007960789,
+      "cached_text_transfer_ms": 1.0976990015478805,
+      "prompt_template_and_tokenization_ms": 98.07055900455453,
+      "uid": "development:libero_10/STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy:demo_41:0"
+    },
+    {
+      "both_model_query_projections_ms": 1.0559719958109781,
+      "cached_text_transfer_ms": 1.1721620103344321,
+      "prompt_template_and_tokenization_ms": 103.18455200467724,
+      "uid": "development:libero_90/KITCHEN_SCENE9_turn_on_the_stove_and_put_the_frying_pan_on_it:demo_5:0"
+    }
+  ],
+  "checkpoint_sha256": "7ee1fe84b9cec2220d5a7bd3d9c5e3eb2c3a05e9b54679d0e065e671ed8564b4",
+  "cold_first_observation": [
+    {
+      "block_ms": 1.0025919675827026,
+      "capture_ms": 0.29155200719833374,
+      "mask_ms": 9.824511528015137,
+      "mode": "e3_global",
+      "peak_allocated_bytes": 15330223616,
+      "peak_reserved_bytes": 15378415616,
+      "raw_ms": 3.6678719520568848,
+      "uid": "development:libero_10/KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it:demo_13:0",
+      "wall_ms": 856.1908009869512
+    },
+    {
+      "block_ms": 1.1211199760437012,
+      "capture_ms": 0.27324798703193665,
+      "clean_ms": 43.4153938293457,
+      "mask_ms": 0.4598720073699951,
+      "mode": "e3_clean",
+      "peak_allocated_bytes": 15336494592,
+      "peak_reserved_bytes": 15380512768,
+      "raw_ms": 0.49292799830436707,
+      "uid": "development:libero_10/KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it:demo_13:0",
+      "wall_ms": 889.8090739967301
+    },
+    {
+      "block_ms": 1.0194239616394043,
+      "capture_ms": 0.244159996509552,
+      "mask_ms": 0.3888320028781891,
+      "mode": "e2_raw",
+      "peak_allocated_bytes": 15336494592,
+      "peak_reserved_bytes": 15380512768,
+      "raw_ms": 0.47491198778152466,
+      "uid": "development:libero_10/KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it:demo_13:0",
+      "wall_ms": 838.0152710014954
+    },
+    {
+      "block_ms": 1.068160057067871,
+      "capture_ms": 0.25484800338745117,
+      "mask_ms": 0.3994239866733551,
+      "mode": "e3_raw",
+      "peak_allocated_bytes": 15334528512,
+      "peak_reserved_bytes": 15380512768,
+      "raw_ms": 0.4992319941520691,
+      "uid": "development:libero_10/KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it:demo_13:0",
+      "wall_ms": 839.4983210018836
+    },
+    {
+      "block_ms": 1.0412160158157349,
+      "capture_ms": 0.26156800985336304,
+      "mask_ms": 0.42636799812316895,
+      "mode": "e3_roles",
+      "peak_allocated_bytes": 15334528512,
+      "peak_reserved_bytes": 15380512768,
+      "raw_ms": 0.4975999891757965,
+      "uid": "development:libero_10/KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it:demo_13:0",
+      "wall_ms": 840.3706279932521
+    },
+    {
+      "block_ms": 1.0336639881134033,
+      "capture_ms": 0.252703994512558,
+      "clean_ms": 3.1809279918670654,
+      "mask_ms": 0.37830400466918945,
+      "mode": "e2_clean",
+      "peak_allocated_bytes": 15336494592,
+      "peak_reserved_bytes": 15380512768,
+      "raw_ms": 0.5041919946670532,
+      "uid": "development:libero_10/KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it:demo_13:0",
+      "wall_ms": 839.3582599965157
+    },
+    {
+      "block_ms": 0.9966400265693665,
+      "mode": "fresh",
+      "peak_allocated_bytes": 15335960064,
+      "peak_reserved_bytes": 15380512768,
+      "uid": "development:libero_10/KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it:demo_13:0",
+      "wall_ms": 836.1696369975107
+    }
+  ],
+  "device": "Orin",
+  "measured_repeats": 3,
+  "notes": "End-to-end includes one policy call and score/mask generation. Warmup and parity use one separate call per configuration per observation. Weight switching and cached query setup are outside steady-state timing. CLEAN timing includes its reference score recomputation. Runtime uses every real prompt rather than simulator-derived query visibility. CLIP encoding is cached, and tokenization is timed separately.",
+  "samples": {
+    "e2_clean": [
+      {
+        "block_ms": 1.0098559856414795,
+        "capture_ms": 0.23772799968719482,
+        "clean_ms": 2.51200008392334,
+        "mask_ms": 0.3814080059528351,
+        "peak_allocated_bytes": 15332724224,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4628799855709076,
+        "uid": "development:libero_10/KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it:demo_13:0",
+        "wall_ms": 839.6278569998685
+      },
+      {
+        "block_ms": 1.0197759866714478,
+        "capture_ms": 0.23497599363327026,
+        "clean_ms": 2.511967897415161,
+        "mask_ms": 0.38521599769592285,
+        "peak_allocated_bytes": 15332189696,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4522880017757416,
+        "uid": "development:libero_10/KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it:demo_13:0",
+        "wall_ms": 837.8496660006931
+      },
+      {
+        "block_ms": 1.0131839513778687,
+        "capture_ms": 0.2504960000514984,
+        "clean_ms": 2.506527900695801,
+        "mask_ms": 0.3829759955406189,
+        "peak_allocated_bytes": 15334690304,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.49164798855781555,
+        "uid": "development:libero_10/KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it:demo_13:0",
+        "wall_ms": 839.1377920052037
+      },
+      {
+        "block_ms": 1.0185600519180298,
+        "capture_ms": 0.2526400089263916,
+        "clean_ms": 2.5542399883270264,
+        "mask_ms": 0.3800959885120392,
+        "peak_allocated_bytes": 15332568576,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4812160134315491,
+        "uid": "development:libero_90/LIVING_ROOM_SCENE4_stack_the_left_bowl_on_the_right_bowl_and_place_them_in_the_tray:demo_31:0",
+        "wall_ms": 839.1961590095889
+      },
+      {
+        "block_ms": 1.009984016418457,
+        "capture_ms": 0.24940800666809082,
+        "clean_ms": 2.562880039215088,
+        "mask_ms": 0.3925440013408661,
+        "peak_allocated_bytes": 15335200256,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4705919921398163,
+        "uid": "development:libero_90/LIVING_ROOM_SCENE4_stack_the_left_bowl_on_the_right_bowl_and_place_them_in_the_tray:demo_31:0",
+        "wall_ms": 840.0859600078547
+      },
+      {
+        "block_ms": 1.0005760192871094,
+        "capture_ms": 0.2362239956855774,
+        "clean_ms": 2.5208001136779785,
+        "mask_ms": 0.38572800159454346,
+        "peak_allocated_bytes": 15333103104,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.45577600598335266,
+        "uid": "development:libero_90/LIVING_ROOM_SCENE4_stack_the_left_bowl_on_the_right_bowl_and_place_them_in_the_tray:demo_31:0",
+        "wall_ms": 839.7947469929932
+      },
+      {
+        "block_ms": 1.0335040092468262,
+        "capture_ms": 0.24515199661254883,
+        "clean_ms": 2.5290560722351074,
+        "mask_ms": 0.42022401094436646,
+        "peak_allocated_bytes": 15322703872,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4896000027656555,
+        "uid": "train_old:libero_goal/open_the_middle_drawer_of_the_cabinet:demo_18:0",
+        "wall_ms": 836.9499490072485
+      },
+      {
+        "block_ms": 0.996832013130188,
+        "capture_ms": 0.2580159902572632,
+        "clean_ms": 2.5628159046173096,
+        "mask_ms": 0.38860800862312317,
+        "peak_allocated_bytes": 15322703872,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.49270400404930115,
+        "uid": "train_old:libero_goal/open_the_middle_drawer_of_the_cabinet:demo_18:0",
+        "wall_ms": 836.731889998191
+      },
+      {
+        "block_ms": 1.002560019493103,
+        "capture_ms": 0.2512960135936737,
+        "clean_ms": 2.5746240615844727,
+        "mask_ms": 0.3916800022125244,
+        "peak_allocated_bytes": 15325335552,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4745280146598816,
+        "uid": "train_old:libero_goal/open_the_middle_drawer_of_the_cabinet:demo_18:0",
+        "wall_ms": 836.890995997237
+      },
+      {
+        "block_ms": 0.9911360144615173,
+        "capture_ms": 0.22620800137519836,
+        "clean_ms": 2.488352060317993,
+        "mask_ms": 0.4052160084247589,
+        "peak_allocated_bytes": 15325134336,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.45577600598335266,
+        "uid": "train_old:libero_object/pick_up_the_alphabet_soup_and_place_it_in_the_basket:demo_5:0",
+        "wall_ms": 838.794669994968
+      },
+      {
+        "block_ms": 0.9912959933280945,
+        "capture_ms": 0.22739200294017792,
+        "clean_ms": 2.5099520683288574,
+        "mask_ms": 0.38099199533462524,
+        "peak_allocated_bytes": 15325668864,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4538879990577698,
+        "uid": "train_old:libero_object/pick_up_the_alphabet_soup_and_place_it_in_the_basket:demo_5:0",
+        "wall_ms": 836.5789840026991
+      },
+      {
+        "block_ms": 1.0180799961090088,
+        "capture_ms": 0.23110400140285492,
+        "clean_ms": 2.5413761138916016,
+        "mask_ms": 0.38441601395606995,
+        "peak_allocated_bytes": 15325668864,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.45494401454925537,
+        "uid": "train_old:libero_object/pick_up_the_alphabet_soup_and_place_it_in_the_basket:demo_5:0",
+        "wall_ms": 835.2513589925366
+      },
+      {
+        "block_ms": 1.0137920379638672,
+        "capture_ms": 0.2332800030708313,
+        "clean_ms": 2.506527900695801,
+        "mask_ms": 0.38172799348831177,
+        "peak_allocated_bytes": 15336302592,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4493120014667511,
+        "uid": "train_old:libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate:demo_23:3",
+        "wall_ms": 839.6730940003181
+      },
+      {
+        "block_ms": 0.9968960285186768,
+        "capture_ms": 0.23360000550746918,
+        "clean_ms": 2.4518399238586426,
+        "mask_ms": 0.3815680146217346,
+        "peak_allocated_bytes": 15335768064,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4787839949131012,
+        "uid": "train_old:libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate:demo_23:3",
+        "wall_ms": 839.085947998683
+      },
+      {
+        "block_ms": 1.0224000215530396,
+        "capture_ms": 0.2385600060224533,
+        "clean_ms": 2.5049920082092285,
+        "mask_ms": 0.38784000277519226,
+        "peak_allocated_bytes": 15335768064,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.44886401295661926,
+        "uid": "train_old:libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate:demo_23:3",
+        "wall_ms": 842.3671399941668
+      },
+      {
+        "block_ms": 1.0219199657440186,
+        "capture_ms": 0.23641599714756012,
+        "clean_ms": 2.5345919132232666,
+        "mask_ms": 0.38179200887680054,
+        "peak_allocated_bytes": 15334821376,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.45903998613357544,
+        "uid": "development:libero_10/LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket:demo_30:0",
+        "wall_ms": 839.2855700076325
+      },
+      {
+        "block_ms": 1.0230400562286377,
+        "capture_ms": 0.27497598528862,
+        "clean_ms": 2.5771520137786865,
+        "mask_ms": 0.3840000033378601,
+        "peak_allocated_bytes": 15332724224,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.49718400835990906,
+        "uid": "development:libero_10/LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket:demo_30:0",
+        "wall_ms": 838.1476979993749
+      },
+      {
+        "block_ms": 1.0055999755859375,
+        "capture_ms": 0.2378239929676056,
+        "clean_ms": 2.5367679595947266,
+        "mask_ms": 0.3760640025138855,
+        "peak_allocated_bytes": 15332724224,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4654400050640106,
+        "uid": "development:libero_10/LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket:demo_30:0",
+        "wall_ms": 839.1963110043434
+      },
+      {
+        "block_ms": 1.0008000135421753,
+        "capture_ms": 0.4159359931945801,
+        "clean_ms": 2.7876479625701904,
+        "mask_ms": 0.4120959937572479,
+        "peak_allocated_bytes": 15325036544,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.676639974117279,
+        "uid": "development:libero_90/KITCHEN_SCENE4_put_the_wine_bottle_on_the_wine_rack:demo_26:0",
+        "wall_ms": 842.3980149964336
+      },
+      {
+        "block_ms": 1.0127999782562256,
+        "capture_ms": 0.33161601424217224,
+        "clean_ms": 2.7423040866851807,
+        "mask_ms": 0.42422398924827576,
+        "peak_allocated_bytes": 15325036544,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.5933120250701904,
+        "uid": "development:libero_90/KITCHEN_SCENE4_put_the_wine_bottle_on_the_wine_rack:demo_26:0",
+        "wall_ms": 842.323598000803
+      },
+      {
+        "block_ms": 1.0107519626617432,
+        "capture_ms": 0.24105599522590637,
+        "clean_ms": 2.5511679649353027,
+        "mask_ms": 0.38144001364707947,
+        "peak_allocated_bytes": 15325036544,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4596160054206848,
+        "uid": "development:libero_90/KITCHEN_SCENE4_put_the_wine_bottle_on_the_wine_rack:demo_26:0",
+        "wall_ms": 837.267366994638
+      },
+      {
+        "block_ms": 0.9991679787635803,
+        "capture_ms": 0.2572160065174103,
+        "clean_ms": 2.581792116165161,
+        "mask_ms": 0.38524800539016724,
+        "peak_allocated_bytes": 15327766016,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.48182401061058044,
+        "uid": "train_old:libero_goal/open_the_top_drawer_and_put_the_bowl_inside:demo_22:0",
+        "wall_ms": 838.2778889936162
+      },
+      {
+        "block_ms": 1.0143359899520874,
+        "capture_ms": 0.3384320139884949,
+        "clean_ms": 3.2128639221191406,
+        "mask_ms": 0.38598400354385376,
+        "peak_allocated_bytes": 15325668864,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.6162239909172058,
+        "uid": "train_old:libero_goal/open_the_top_drawer_and_put_the_bowl_inside:demo_22:0",
+        "wall_ms": 838.5319240042008
+      },
+      {
+        "block_ms": 1.0194560289382935,
+        "capture_ms": 0.25756800174713135,
+        "clean_ms": 2.5403521060943604,
+        "mask_ms": 0.3894079923629761,
+        "peak_allocated_bytes": 15327766016,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.5125439763069153,
+        "uid": "train_old:libero_goal/open_the_top_drawer_and_put_the_bowl_inside:demo_22:0",
+        "wall_ms": 836.9353979942389
+      },
+      {
+        "block_ms": 0.9902080297470093,
+        "capture_ms": 0.31276801228523254,
+        "clean_ms": 2.9006400108337402,
+        "mask_ms": 0.385888010263443,
+        "peak_allocated_bytes": 15324599808,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.6022400259971619,
+        "uid": "train_old:libero_object/pick_up_the_butter_and_place_it_in_the_basket:demo_29:0",
+        "wall_ms": 837.9210980056087
+      },
+      {
+        "block_ms": 0.9872320294380188,
+        "capture_ms": 0.23875199258327484,
+        "clean_ms": 2.5511040687561035,
+        "mask_ms": 0.38700801134109497,
+        "peak_allocated_bytes": 15327100416,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.47123199701309204,
+        "uid": "train_old:libero_object/pick_up_the_butter_and_place_it_in_the_basket:demo_29:0",
+        "wall_ms": 837.098613003036
+      },
+      {
+        "block_ms": 1.003999948501587,
+        "capture_ms": 0.23548799753189087,
+        "clean_ms": 2.4760639667510986,
+        "mask_ms": 0.41280001401901245,
+        "peak_allocated_bytes": 15325134336,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4623680114746094,
+        "uid": "train_old:libero_object/pick_up_the_butter_and_place_it_in_the_basket:demo_29:0",
+        "wall_ms": 835.3621830028715
+      },
+      {
+        "block_ms": 0.9858559966087341,
+        "capture_ms": 0.23580799996852875,
+        "clean_ms": 2.5787200927734375,
+        "mask_ms": 0.40534400939941406,
+        "peak_allocated_bytes": 15333258752,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.45529600977897644,
+        "uid": "train_old:libero_spatial/pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate:demo_34:5",
+        "wall_ms": 837.3516669962555
+      },
+      {
+        "block_ms": 0.9900799989700317,
+        "capture_ms": 0.25945600867271423,
+        "clean_ms": 2.5727360248565674,
+        "mask_ms": 0.3996480107307434,
+        "peak_allocated_bytes": 15332724224,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4774720072746277,
+        "uid": "train_old:libero_spatial/pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate:demo_34:5",
+        "wall_ms": 838.2682819938054
+      },
+      {
+        "block_ms": 0.9863680005073547,
+        "capture_ms": 0.2560639977455139,
+        "clean_ms": 2.5738561153411865,
+        "mask_ms": 0.3888320028781891,
+        "peak_allocated_bytes": 15333258752,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4870719909667969,
+        "uid": "train_old:libero_spatial/pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate:demo_34:5",
+        "wall_ms": 839.4531990052201
+      },
+      {
+        "block_ms": 1.0224640369415283,
+        "capture_ms": 0.25097599625587463,
+        "clean_ms": 2.525279998779297,
+        "mask_ms": 0.3826560080051422,
+        "peak_allocated_bytes": 15335010304,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.49686399102211,
+        "uid": "development:libero_10/STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy:demo_41:0",
+        "wall_ms": 840.7931289984845
+      },
+      {
+        "block_ms": 1.001471996307373,
+        "capture_ms": 0.23017600178718567,
+        "clean_ms": 2.5566399097442627,
+        "mask_ms": 0.3887360095977783,
+        "peak_allocated_bytes": 15335544832,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.45983999967575073,
+        "uid": "development:libero_10/STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy:demo_41:0",
+        "wall_ms": 838.3161480014678
+      },
+      {
+        "block_ms": 1.033344030380249,
+        "capture_ms": 0.27379199862480164,
+        "clean_ms": 2.5462400913238525,
+        "mask_ms": 0.3883199989795685,
+        "peak_allocated_bytes": 15335544832,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.50518399477005,
+        "uid": "development:libero_10/STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy:demo_41:0",
+        "wall_ms": 839.6013879973907
+      },
+      {
+        "block_ms": 1.0179200172424316,
+        "capture_ms": 0.24844799935817719,
+        "clean_ms": 2.5532801151275635,
+        "mask_ms": 0.38550400733947754,
+        "peak_allocated_bytes": 15335034880,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.48947200179100037,
+        "uid": "development:libero_90/KITCHEN_SCENE9_turn_on_the_stove_and_put_the_frying_pan_on_it:demo_5:0",
+        "wall_ms": 836.9657169969287
+      },
+      {
+        "block_ms": 0.9976000189781189,
+        "capture_ms": 0.23846399784088135,
+        "clean_ms": 2.532991886138916,
+        "mask_ms": 0.382752001285553,
+        "peak_allocated_bytes": 15335034880,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4564479887485504,
+        "uid": "development:libero_90/KITCHEN_SCENE9_turn_on_the_stove_and_put_the_frying_pan_on_it:demo_5:0",
+        "wall_ms": 838.0358809954487
+      },
+      {
+        "block_ms": 1.0033600330352783,
+        "capture_ms": 0.2502399981021881,
+        "clean_ms": 2.5554239749908447,
+        "mask_ms": 0.38521599769592285,
+        "peak_allocated_bytes": 15337132032,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4710719883441925,
+        "uid": "development:libero_90/KITCHEN_SCENE9_turn_on_the_stove_and_put_the_frying_pan_on_it:demo_5:0",
+        "wall_ms": 838.8626640080474
+      }
+    ],
+    "e2_raw": [
+      {
+        "block_ms": 0.9999679923057556,
+        "capture_ms": 0.32812801003456116,
+        "mask_ms": 0.5266240239143372,
+        "peak_allocated_bytes": 15332724224,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.629535973072052,
+        "uid": "development:libero_10/KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it:demo_13:0",
+        "wall_ms": 838.2001680001849
+      },
+      {
+        "block_ms": 0.9813759922981262,
+        "capture_ms": 0.33952000737190247,
+        "mask_ms": 0.4228479862213135,
+        "peak_allocated_bytes": 15330758144,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.5992000102996826,
+        "uid": "development:libero_10/KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it:demo_13:0",
+        "wall_ms": 837.3428449995117
+      },
+      {
+        "block_ms": 0.9809600114822388,
+        "capture_ms": 0.23350399732589722,
+        "mask_ms": 0.3831999897956848,
+        "peak_allocated_bytes": 15332724224,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4906559884548187,
+        "uid": "development:libero_10/KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it:demo_13:0",
+        "wall_ms": 835.670754997409
+      },
+      {
+        "block_ms": 1.0130879878997803,
+        "capture_ms": 0.24646399915218353,
+        "mask_ms": 0.3984319865703583,
+        "peak_allocated_bytes": 15331137024,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4760960042476654,
+        "uid": "development:libero_90/LIVING_ROOM_SCENE4_stack_the_left_bowl_on_the_right_bowl_and_place_them_in_the_tray:demo_31:0",
+        "wall_ms": 835.2269010065356
+      },
+      {
+        "block_ms": 1.0197440385818481,
+        "capture_ms": 0.29872000217437744,
+        "mask_ms": 0.4970239996910095,
+        "peak_allocated_bytes": 15330602496,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.5669440031051636,
+        "uid": "development:libero_90/LIVING_ROOM_SCENE4_stack_the_left_bowl_on_the_right_bowl_and_place_them_in_the_tray:demo_31:0",
+        "wall_ms": 836.085117989569
+      },
+      {
+        "block_ms": 1.0184320211410522,
+        "capture_ms": 0.24620799720287323,
+        "mask_ms": 0.3965120017528534,
+        "peak_allocated_bytes": 15330602496,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.47388800978660583,
+        "uid": "development:libero_90/LIVING_ROOM_SCENE4_stack_the_left_bowl_on_the_right_bowl_and_place_them_in_the_tray:demo_31:0",
+        "wall_ms": 837.4330380029278
+      },
+      {
+        "block_ms": 0.9977279901504517,
+        "capture_ms": 0.23507200181484222,
+        "mask_ms": 0.38473600149154663,
+        "peak_allocated_bytes": 15320737792,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.47206398844718933,
+        "uid": "train_old:libero_goal/open_the_middle_drawer_of_the_cabinet:demo_18:0",
+        "wall_ms": 833.1759619904915
+      },
+      {
+        "block_ms": 0.9964479804039001,
+        "capture_ms": 0.24825599789619446,
+        "mask_ms": 0.3929919898509979,
+        "peak_allocated_bytes": 15321272320,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.49321600794792175,
+        "uid": "train_old:libero_goal/open_the_middle_drawer_of_the_cabinet:demo_18:0",
+        "wall_ms": 834.4775489968015
+      },
+      {
+        "block_ms": 0.9940800070762634,
+        "capture_ms": 0.25862398743629456,
+        "mask_ms": 0.3957119882106781,
+        "peak_allocated_bytes": 15323369472,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4829759895801544,
+        "uid": "train_old:libero_goal/open_the_middle_drawer_of_the_cabinet:demo_18:0",
+        "wall_ms": 832.7370610059006
+      },
+      {
+        "block_ms": 1.008128046989441,
+        "capture_ms": 0.2602880001068115,
+        "mask_ms": 0.39529600739479065,
+        "peak_allocated_bytes": 15323702784,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4849280118942261,
+        "uid": "train_old:libero_object/pick_up_the_alphabet_soup_and_place_it_in_the_basket:demo_5:0",
+        "wall_ms": 835.456011001952
+      },
+      {
+        "block_ms": 0.9959679841995239,
+        "capture_ms": 0.2349119931459427,
+        "mask_ms": 0.38896000385284424,
+        "peak_allocated_bytes": 15323702784,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.45820799469947815,
+        "uid": "train_old:libero_object/pick_up_the_alphabet_soup_and_place_it_in_the_basket:demo_5:0",
+        "wall_ms": 833.8803959923098
+      },
+      {
+        "block_ms": 0.9721599817276001,
+        "capture_ms": 0.23289600014686584,
+        "mask_ms": 0.37862399220466614,
+        "peak_allocated_bytes": 15323702784,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.446399986743927,
+        "uid": "train_old:libero_object/pick_up_the_alphabet_soup_and_place_it_in_the_basket:demo_5:0",
+        "wall_ms": 833.3717480127234
+      },
+      {
+        "block_ms": 1.019327998161316,
+        "capture_ms": 0.23862400650978088,
+        "mask_ms": 0.38543999195098877,
+        "peak_allocated_bytes": 15334205440,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4604479968547821,
+        "uid": "train_old:libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate:demo_23:3",
+        "wall_ms": 836.905891992501
+      },
+      {
+        "block_ms": 1.0192960500717163,
+        "capture_ms": 0.2547520101070404,
+        "mask_ms": 0.4063679873943329,
+        "peak_allocated_bytes": 15336302592,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.48739200830459595,
+        "uid": "train_old:libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate:demo_23:3",
+        "wall_ms": 839.6401579957455
+      },
+      {
+        "block_ms": 1.0167360305786133,
+        "capture_ms": 0.23942400515079498,
+        "mask_ms": 0.39078399538993835,
+        "peak_allocated_bytes": 15333670912,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.48403200507164,
+        "uid": "train_old:libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate:demo_23:3",
+        "wall_ms": 838.4507809969364
+      },
+      {
+        "block_ms": 1.0033279657363892,
+        "capture_ms": 0.27353599667549133,
+        "mask_ms": 0.4246079921722412,
+        "peak_allocated_bytes": 15330758144,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.5071679949760437,
+        "uid": "development:libero_10/LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket:demo_30:0",
+        "wall_ms": 835.5518330063205
+      },
+      {
+        "block_ms": 1.0144959688186646,
+        "capture_ms": 0.25702399015426636,
+        "mask_ms": 0.3935680091381073,
+        "peak_allocated_bytes": 15332724224,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4795840084552765,
+        "uid": "development:libero_10/LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket:demo_30:0",
+        "wall_ms": 835.4823499976192
+      },
+      {
+        "block_ms": 0.9941759705543518,
+        "capture_ms": 0.2608959972858429,
+        "mask_ms": 0.39449599385261536,
+        "peak_allocated_bytes": 15332724224,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4970879852771759,
+        "uid": "development:libero_10/LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket:demo_30:0",
+        "wall_ms": 835.7268879917683
+      },
+      {
+        "block_ms": 1.0309760570526123,
+        "capture_ms": 0.24531200528144836,
+        "mask_ms": 0.41782400012016296,
+        "peak_allocated_bytes": 15322535936,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4869759976863861,
+        "uid": "development:libero_90/KITCHEN_SCENE4_put_the_wine_bottle_on_the_wine_rack:demo_26:0",
+        "wall_ms": 837.0487240026705
+      },
+      {
+        "block_ms": 1.007680058479309,
+        "capture_ms": 0.2337920069694519,
+        "mask_ms": 0.39049598574638367,
+        "peak_allocated_bytes": 15323070464,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.48313599824905396,
+        "uid": "development:libero_90/KITCHEN_SCENE4_put_the_wine_bottle_on_the_wine_rack:demo_26:0",
+        "wall_ms": 833.4641039982671
+      },
+      {
+        "block_ms": 0.998528003692627,
+        "capture_ms": 0.23824000358581543,
+        "mask_ms": 0.38495999574661255,
+        "peak_allocated_bytes": 15323070464,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.46054399013519287,
+        "uid": "development:libero_90/KITCHEN_SCENE4_put_the_wine_bottle_on_the_wine_rack:demo_26:0",
+        "wall_ms": 836.0042840067763
+      },
+      {
+        "block_ms": 0.9862080216407776,
+        "capture_ms": 0.2449599951505661,
+        "mask_ms": 0.4155519902706146,
+        "peak_allocated_bytes": 15325799936,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4780159890651703,
+        "uid": "train_old:libero_goal/open_the_top_drawer_and_put_the_bowl_inside:demo_22:0",
+        "wall_ms": 832.6918529928662
+      },
+      {
+        "block_ms": 0.9891200065612793,
+        "capture_ms": 0.34534400701522827,
+        "mask_ms": 0.5515519976615906,
+        "peak_allocated_bytes": 15325799936,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.6440960168838501,
+        "uid": "train_old:libero_goal/open_the_top_drawer_and_put_the_bowl_inside:demo_22:0",
+        "wall_ms": 835.0395400048001
+      },
+      {
+        "block_ms": 0.9927359819412231,
+        "capture_ms": 0.2406720072031021,
+        "mask_ms": 0.3878079950809479,
+        "peak_allocated_bytes": 15323702784,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4546560049057007,
+        "uid": "train_old:libero_goal/open_the_top_drawer_and_put_the_bowl_inside:demo_22:0",
+        "wall_ms": 834.768004991929
+      },
+      {
+        "block_ms": 0.9806720018386841,
+        "capture_ms": 0.2343679964542389,
+        "mask_ms": 0.3875199854373932,
+        "peak_allocated_bytes": 15323168256,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.48265600204467773,
+        "uid": "train_old:libero_object/pick_up_the_butter_and_place_it_in_the_basket:demo_29:0",
+        "wall_ms": 834.8704410018399
+      },
+      {
+        "block_ms": 0.9784960150718689,
+        "capture_ms": 0.23759999871253967,
+        "mask_ms": 0.38787201046943665,
+        "peak_allocated_bytes": 15323168256,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.46399998664855957,
+        "uid": "train_old:libero_object/pick_up_the_butter_and_place_it_in_the_basket:demo_29:0",
+        "wall_ms": 835.2223450056044
+      },
+      {
+        "block_ms": 0.9798719882965088,
+        "capture_ms": 0.3195840120315552,
+        "mask_ms": 0.5355839729309082,
+        "peak_allocated_bytes": 15325134336,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.6074560284614563,
+        "uid": "train_old:libero_object/pick_up_the_butter_and_place_it_in_the_basket:demo_29:0",
+        "wall_ms": 834.1393849987071
+      },
+      {
+        "block_ms": 0.9918720126152039,
+        "capture_ms": 0.23366400599479675,
+        "mask_ms": 0.3824320137500763,
+        "peak_allocated_bytes": 15333258752,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.45241600275039673,
+        "uid": "train_old:libero_spatial/pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate:demo_34:5",
+        "wall_ms": 835.1901760033797
+      },
+      {
+        "block_ms": 1.0024960041046143,
+        "capture_ms": 0.25046399235725403,
+        "mask_ms": 0.4074240028858185,
+        "peak_allocated_bytes": 15331292672,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4846400022506714,
+        "uid": "train_old:libero_spatial/pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate:demo_34:5",
+        "wall_ms": 836.920915011433
+      },
+      {
+        "block_ms": 0.9865599870681763,
+        "capture_ms": 0.3007360100746155,
+        "mask_ms": 0.44995200634002686,
+        "peak_allocated_bytes": 15333258752,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.54339200258255,
+        "uid": "train_old:libero_spatial/pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate:demo_34:5",
+        "wall_ms": 838.1656259880401
+      },
+      {
+        "block_ms": 0.9892479777336121,
+        "capture_ms": 0.2393600046634674,
+        "mask_ms": 0.40729600191116333,
+        "peak_allocated_bytes": 15335544832,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4630720019340515,
+        "uid": "development:libero_10/STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy:demo_41:0",
+        "wall_ms": 839.6497810026631
+      },
+      {
+        "block_ms": 0.9912639856338501,
+        "capture_ms": 0.25567999482154846,
+        "mask_ms": 0.39241600036621094,
+        "peak_allocated_bytes": 15332913152,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4764159917831421,
+        "uid": "development:libero_10/STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy:demo_41:0",
+        "wall_ms": 836.7277580109658
+      },
+      {
+        "block_ms": 1.064352035522461,
+        "capture_ms": 0.23721599578857422,
+        "mask_ms": 0.39372798800468445,
+        "peak_allocated_bytes": 15333447680,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.47519999742507935,
+        "uid": "development:libero_10/STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy:demo_41:0",
+        "wall_ms": 843.5451440018369
+      },
+      {
+        "block_ms": 0.9837440252304077,
+        "capture_ms": 0.23942400515079498,
+        "mask_ms": 0.38732799887657166,
+        "peak_allocated_bytes": 15332534272,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4798080027103424,
+        "uid": "development:libero_90/KITCHEN_SCENE9_turn_on_the_stove_and_put_the_frying_pan_on_it:demo_5:0",
+        "wall_ms": 834.6137319895206
+      },
+      {
+        "block_ms": 1.000607967376709,
+        "capture_ms": 0.2425920069217682,
+        "mask_ms": 0.3856000006198883,
+        "peak_allocated_bytes": 15333068800,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.47123199701309204,
+        "uid": "development:libero_90/KITCHEN_SCENE9_turn_on_the_stove_and_put_the_frying_pan_on_it:demo_5:0",
+        "wall_ms": 836.07339100854
+      },
+      {
+        "block_ms": 0.9903680086135864,
+        "capture_ms": 0.26655998826026917,
+        "mask_ms": 0.4005439877510071,
+        "peak_allocated_bytes": 15335165952,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4922240078449249,
+        "uid": "development:libero_90/KITCHEN_SCENE9_turn_on_the_stove_and_put_the_frying_pan_on_it:demo_5:0",
+        "wall_ms": 834.3229199963389
+      }
+    ],
+    "e3_clean": [
+      {
+        "block_ms": 1.390496015548706,
+        "capture_ms": 0.293503999710083,
+        "clean_ms": 2.6098880767822266,
+        "mask_ms": 0.41328001022338867,
+        "peak_allocated_bytes": 15334690304,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.5268480181694031,
+        "uid": "development:libero_10/KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it:demo_13:0",
+        "wall_ms": 852.0643410010962
+      },
+      {
+        "block_ms": 1.0335999727249146,
+        "capture_ms": 0.2388480007648468,
+        "clean_ms": 2.5656321048736572,
+        "mask_ms": 0.400736004114151,
+        "peak_allocated_bytes": 15332724224,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4954240024089813,
+        "uid": "development:libero_10/KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it:demo_13:0",
+        "wall_ms": 843.3146359893726
+      },
+      {
+        "block_ms": 1.054144024848938,
+        "capture_ms": 0.235167995095253,
+        "clean_ms": 2.5135040283203125,
+        "mask_ms": 0.37327998876571655,
+        "peak_allocated_bytes": 15332189696,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4575360119342804,
+        "uid": "development:libero_10/KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it:demo_13:0",
+        "wall_ms": 842.0916949980892
+      },
+      {
+        "block_ms": 1.0453439950942993,
+        "capture_ms": 0.35872000455856323,
+        "clean_ms": 3.232703924179077,
+        "mask_ms": 0.3912639915943146,
+        "peak_allocated_bytes": 15335200256,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.6372479796409607,
+        "uid": "development:libero_90/LIVING_ROOM_SCENE4_stack_the_left_bowl_on_the_right_bowl_and_place_them_in_the_tray:demo_31:0",
+        "wall_ms": 844.295090995729
+      },
+      {
+        "block_ms": 1.0679999589920044,
+        "capture_ms": 0.2619839906692505,
+        "clean_ms": 2.560512065887451,
+        "mask_ms": 0.3903680145740509,
+        "peak_allocated_bytes": 15333103104,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.5176960229873657,
+        "uid": "development:libero_90/LIVING_ROOM_SCENE4_stack_the_left_bowl_on_the_right_bowl_and_place_them_in_the_tray:demo_31:0",
+        "wall_ms": 844.443213994964
+      },
+      {
+        "block_ms": 1.087231993675232,
+        "capture_ms": 0.26345598697662354,
+        "clean_ms": 2.5150399208068848,
+        "mask_ms": 0.4148479998111725,
+        "peak_allocated_bytes": 15332568576,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.49430400133132935,
+        "uid": "development:libero_90/LIVING_ROOM_SCENE4_stack_the_left_bowl_on_the_right_bowl_and_place_them_in_the_tray:demo_31:0",
+        "wall_ms": 844.0508649946423
+      },
+      {
+        "block_ms": 1.1283199787139893,
+        "capture_ms": 0.23862400650978088,
+        "clean_ms": 2.4747838973999023,
+        "mask_ms": 0.38201600313186646,
+        "peak_allocated_bytes": 15323238400,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.45843198895454407,
+        "uid": "train_old:libero_goal/open_the_middle_drawer_of_the_cabinet:demo_18:0",
+        "wall_ms": 840.8419530023821
+      },
+      {
+        "block_ms": 1.1203839778900146,
+        "capture_ms": 0.34777599573135376,
+        "clean_ms": 3.1750400066375732,
+        "mask_ms": 0.3948479890823364,
+        "peak_allocated_bytes": 15323238400,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.6364160180091858,
+        "uid": "train_old:libero_goal/open_the_middle_drawer_of_the_cabinet:demo_18:0",
+        "wall_ms": 843.1115840066923
+      },
+      {
+        "block_ms": 1.0150400400161743,
+        "capture_ms": 0.262688010931015,
+        "clean_ms": 2.565119981765747,
+        "mask_ms": 0.3915199935436249,
+        "peak_allocated_bytes": 15323238400,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4850560128688812,
+        "uid": "train_old:libero_goal/open_the_middle_drawer_of_the_cabinet:demo_18:0",
+        "wall_ms": 838.4486910072155
+      },
+      {
+        "block_ms": 1.091007947921753,
+        "capture_ms": 0.25488001108169556,
+        "clean_ms": 2.5048000812530518,
+        "mask_ms": 0.3917120099067688,
+        "peak_allocated_bytes": 15325668864,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.46639999747276306,
+        "uid": "train_old:libero_object/pick_up_the_alphabet_soup_and_place_it_in_the_basket:demo_5:0",
+        "wall_ms": 843.1851579953218
+      },
+      {
+        "block_ms": 1.3152639865875244,
+        "capture_ms": 0.3158720135688782,
+        "clean_ms": 3.3332479000091553,
+        "mask_ms": 0.38921600580215454,
+        "peak_allocated_bytes": 15327766016,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.6112319827079773,
+        "uid": "train_old:libero_object/pick_up_the_alphabet_soup_and_place_it_in_the_basket:demo_5:0",
+        "wall_ms": 843.8152970047668
+      },
+      {
+        "block_ms": 1.3676799535751343,
+        "capture_ms": 0.33395200967788696,
+        "clean_ms": 3.22873592376709,
+        "mask_ms": 0.3851200044155121,
+        "peak_allocated_bytes": 15325134336,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.617247998714447,
+        "uid": "train_old:libero_object/pick_up_the_alphabet_soup_and_place_it_in_the_basket:demo_5:0",
+        "wall_ms": 841.8383200041717
+      },
+      {
+        "block_ms": 1.0900800228118896,
+        "capture_ms": 0.2451840043067932,
+        "clean_ms": 2.4988479614257812,
+        "mask_ms": 0.379040002822876,
+        "peak_allocated_bytes": 15336302592,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.46751999855041504,
+        "uid": "train_old:libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate:demo_23:3",
+        "wall_ms": 846.1049030011054
+      },
+      {
+        "block_ms": 1.0623359680175781,
+        "capture_ms": 0.26185598969459534,
+        "clean_ms": 2.581183910369873,
+        "mask_ms": 0.40294399857521057,
+        "peak_allocated_bytes": 15336302592,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.5151360034942627,
+        "uid": "train_old:libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate:demo_23:3",
+        "wall_ms": 847.2218079987215
+      },
+      {
+        "block_ms": 1.0851199626922607,
+        "capture_ms": 0.25654399394989014,
+        "clean_ms": 2.557919979095459,
+        "mask_ms": 0.38230401277542114,
+        "peak_allocated_bytes": 15336302592,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4775039851665497,
+        "uid": "train_old:libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate:demo_23:3",
+        "wall_ms": 845.3579990018625
+      },
+      {
+        "block_ms": 1.118399977684021,
+        "capture_ms": 0.23942400515079498,
+        "clean_ms": 2.5275518894195557,
+        "mask_ms": 0.38447999954223633,
+        "peak_allocated_bytes": 15332724224,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.47276800870895386,
+        "uid": "development:libero_10/LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket:demo_30:0",
+        "wall_ms": 845.825172989862
+      },
+      {
+        "block_ms": 1.0459519624710083,
+        "capture_ms": 0.2528960108757019,
+        "clean_ms": 2.564448118209839,
+        "mask_ms": 0.3837119936943054,
+        "peak_allocated_bytes": 15332189696,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4737919867038727,
+        "uid": "development:libero_10/LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket:demo_30:0",
+        "wall_ms": 843.4900719876168
+      },
+      {
+        "block_ms": 1.0890560150146484,
+        "capture_ms": 0.2536320090293884,
+        "clean_ms": 2.499936103820801,
+        "mask_ms": 0.3794560134410858,
+        "peak_allocated_bytes": 15332724224,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.47600001096725464,
+        "uid": "development:libero_10/LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket:demo_30:0",
+        "wall_ms": 843.3825259999139
+      },
+      {
+        "block_ms": 1.0830719470977783,
+        "capture_ms": 0.3353919982910156,
+        "clean_ms": 2.8672640323638916,
+        "mask_ms": 0.39180800318717957,
+        "peak_allocated_bytes": 15325036544,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.6399679780006409,
+        "uid": "development:libero_90/KITCHEN_SCENE4_put_the_wine_bottle_on_the_wine_rack:demo_26:0",
+        "wall_ms": 841.3882659951923
+      },
+      {
+        "block_ms": 1.101151943206787,
+        "capture_ms": 0.24534399807453156,
+        "clean_ms": 2.5233919620513916,
+        "mask_ms": 0.3871360123157501,
+        "peak_allocated_bytes": 15324502016,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4677119851112366,
+        "uid": "development:libero_90/KITCHEN_SCENE4_put_the_wine_bottle_on_the_wine_rack:demo_26:0",
+        "wall_ms": 840.9110310021788
+      },
+      {
+        "block_ms": 1.056928038597107,
+        "capture_ms": 0.25705599784851074,
+        "clean_ms": 2.540224075317383,
+        "mask_ms": 0.40940800309181213,
+        "peak_allocated_bytes": 15324502016,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.49958398938179016,
+        "uid": "development:libero_90/KITCHEN_SCENE4_put_the_wine_bottle_on_the_wine_rack:demo_26:0",
+        "wall_ms": 839.908480993472
+      },
+      {
+        "block_ms": 1.0533119440078735,
+        "capture_ms": 0.3335359990596771,
+        "clean_ms": 3.178976058959961,
+        "mask_ms": 0.38524800539016724,
+        "peak_allocated_bytes": 15325668864,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.621504008769989,
+        "uid": "train_old:libero_goal/open_the_top_drawer_and_put_the_bowl_inside:demo_22:0",
+        "wall_ms": 841.8476309889229
+      },
+      {
+        "block_ms": 1.0410239696502686,
+        "capture_ms": 0.2877439856529236,
+        "clean_ms": 2.598304033279419,
+        "mask_ms": 0.38732799887657166,
+        "peak_allocated_bytes": 15327766016,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.5213119983673096,
+        "uid": "train_old:libero_goal/open_the_top_drawer_and_put_the_bowl_inside:demo_22:0",
+        "wall_ms": 840.7750139886048
+      },
+      {
+        "block_ms": 1.0743680000305176,
+        "capture_ms": 0.23296000063419342,
+        "clean_ms": 2.5511040687561035,
+        "mask_ms": 0.38524800539016724,
+        "peak_allocated_bytes": 15325668864,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4583039879798889,
+        "uid": "train_old:libero_goal/open_the_top_drawer_and_put_the_bowl_inside:demo_22:0",
+        "wall_ms": 842.4341450008797
+      },
+      {
+        "block_ms": 1.2986559867858887,
+        "capture_ms": 0.2311359941959381,
+        "clean_ms": 2.472320079803467,
+        "mask_ms": 0.37830400466918945,
+        "peak_allocated_bytes": 15327100416,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.48607999086380005,
+        "uid": "train_old:libero_object/pick_up_the_butter_and_place_it_in_the_basket:demo_29:0",
+        "wall_ms": 844.5333510026103
+      },
+      {
+        "block_ms": 1.0814080238342285,
+        "capture_ms": 0.25644800066947937,
+        "clean_ms": 2.5569920539855957,
+        "mask_ms": 0.3829120099544525,
+        "peak_allocated_bytes": 15325134336,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.5156159996986389,
+        "uid": "train_old:libero_object/pick_up_the_butter_and_place_it_in_the_basket:demo_29:0",
+        "wall_ms": 841.783302006661
+      },
+      {
+        "block_ms": 1.1119999885559082,
+        "capture_ms": 0.2964800000190735,
+        "clean_ms": 2.559904098510742,
+        "mask_ms": 0.41043201088905334,
+        "peak_allocated_bytes": 15325134336,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.476608008146286,
+        "uid": "train_old:libero_object/pick_up_the_butter_and_place_it_in_the_basket:demo_29:0",
+        "wall_ms": 842.5244980026037
+      },
+      {
+        "block_ms": 1.0499199628829956,
+        "capture_ms": 0.31990399956703186,
+        "clean_ms": 2.738624095916748,
+        "mask_ms": 0.3896639943122864,
+        "peak_allocated_bytes": 15332724224,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.6164479851722717,
+        "uid": "train_old:libero_spatial/pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate:demo_34:5",
+        "wall_ms": 842.5115010031732
+      },
+      {
+        "block_ms": 1.047104001045227,
+        "capture_ms": 0.3187519907951355,
+        "clean_ms": 3.0666239261627197,
+        "mask_ms": 0.4076479971408844,
+        "peak_allocated_bytes": 15335355904,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.6110399961471558,
+        "uid": "train_old:libero_spatial/pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate:demo_34:5",
+        "wall_ms": 845.1240169961238
+      },
+      {
+        "block_ms": 1.0625280141830444,
+        "capture_ms": 0.253248006105423,
+        "clean_ms": 2.538048028945923,
+        "mask_ms": 0.4110400080680847,
+        "peak_allocated_bytes": 15332724224,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4848960041999817,
+        "uid": "train_old:libero_spatial/pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate:demo_34:5",
+        "wall_ms": 842.8884320019279
+      },
+      {
+        "block_ms": 1.0806399583816528,
+        "capture_ms": 0.24595199525356293,
+        "clean_ms": 2.5636799335479736,
+        "mask_ms": 0.3912639915943146,
+        "peak_allocated_bytes": 15335544832,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4742400050163269,
+        "uid": "development:libero_10/STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy:demo_41:0",
+        "wall_ms": 843.6981819977518
+      },
+      {
+        "block_ms": 1.086303949356079,
+        "capture_ms": 0.23801599442958832,
+        "clean_ms": 2.5173439979553223,
+        "mask_ms": 0.3827199935913086,
+        "peak_allocated_bytes": 15335544832,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.46294400095939636,
+        "uid": "development:libero_10/STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy:demo_41:0",
+        "wall_ms": 842.8499750007177
+      },
+      {
+        "block_ms": 1.0510400533676147,
+        "capture_ms": 0.26342400908470154,
+        "clean_ms": 2.5687038898468018,
+        "mask_ms": 0.389631986618042,
+        "peak_allocated_bytes": 15335544832,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.46992000937461853,
+        "uid": "development:libero_10/STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy:demo_41:0",
+        "wall_ms": 841.5973609953653
+      },
+      {
+        "block_ms": 1.0774400234222412,
+        "capture_ms": 0.24400000274181366,
+        "clean_ms": 2.5548160076141357,
+        "mask_ms": 0.38515201210975647,
+        "peak_allocated_bytes": 15335034880,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4748159945011139,
+        "uid": "development:libero_90/KITCHEN_SCENE9_turn_on_the_stove_and_put_the_frying_pan_on_it:demo_5:0",
+        "wall_ms": 842.1886790019926
+      },
+      {
+        "block_ms": 1.1137919425964355,
+        "capture_ms": 0.25196799635887146,
+        "clean_ms": 2.566879987716675,
+        "mask_ms": 0.38649600744247437,
+        "peak_allocated_bytes": 15335034880,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.48899200558662415,
+        "uid": "development:libero_90/KITCHEN_SCENE9_turn_on_the_stove_and_put_the_frying_pan_on_it:demo_5:0",
+        "wall_ms": 844.0345660055755
+      },
+      {
+        "block_ms": 1.068608045578003,
+        "capture_ms": 0.24582399427890778,
+        "clean_ms": 2.5835518836975098,
+        "mask_ms": 0.3896639943122864,
+        "peak_allocated_bytes": 15334500352,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4880639910697937,
+        "uid": "development:libero_90/KITCHEN_SCENE9_turn_on_the_stove_and_put_the_frying_pan_on_it:demo_5:0",
+        "wall_ms": 844.3264490051661
+      }
+    ],
+    "e3_global": [
+      {
+        "block_ms": 1.0261119604110718,
+        "capture_ms": 0.2841919958591461,
+        "mask_ms": 0.3997440040111542,
+        "peak_allocated_bytes": 15330758144,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4954560101032257,
+        "uid": "development:libero_10/KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it:demo_13:0",
+        "wall_ms": 838.0569430009928
+      },
+      {
+        "block_ms": 1.0790400505065918,
+        "capture_ms": 0.2568640112876892,
+        "mask_ms": 0.3895680010318756,
+        "peak_allocated_bytes": 15330223616,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.47785601019859314,
+        "uid": "development:libero_10/KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it:demo_13:0",
+        "wall_ms": 838.7746950029396
+      },
+      {
+        "block_ms": 1.0338239669799805,
+        "capture_ms": 0.22921599447727203,
+        "mask_ms": 0.38700801134109497,
+        "peak_allocated_bytes": 15330758144,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4503679871559143,
+        "uid": "development:libero_10/KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it:demo_13:0",
+        "wall_ms": 841.275216997019
+      },
+      {
+        "block_ms": 1.1015679836273193,
+        "capture_ms": 0.24780799448490143,
+        "mask_ms": 0.39664000272750854,
+        "peak_allocated_bytes": 15330602496,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.49267199635505676,
+        "uid": "development:libero_90/LIVING_ROOM_SCENE4_stack_the_left_bowl_on_the_right_bowl_and_place_them_in_the_tray:demo_31:0",
+        "wall_ms": 841.3882509921677
+      },
+      {
+        "block_ms": 1.0491199493408203,
+        "capture_ms": 0.25411200523376465,
+        "mask_ms": 0.39583998918533325,
+        "peak_allocated_bytes": 15331137024,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4885120093822479,
+        "uid": "development:libero_90/LIVING_ROOM_SCENE4_stack_the_left_bowl_on_the_right_bowl_and_place_them_in_the_tray:demo_31:0",
+        "wall_ms": 840.9915299998829
+      },
+      {
+        "block_ms": 1.046496033668518,
+        "capture_ms": 0.3553920090198517,
+        "mask_ms": 0.5492799878120422,
+        "peak_allocated_bytes": 15331137024,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.6466879844665527,
+        "uid": "development:libero_90/LIVING_ROOM_SCENE4_stack_the_left_bowl_on_the_right_bowl_and_place_them_in_the_tray:demo_31:0",
+        "wall_ms": 842.489224000019
+      },
+      {
+        "block_ms": 1.039199948310852,
+        "capture_ms": 0.23740799725055695,
+        "mask_ms": 0.39340800046920776,
+        "peak_allocated_bytes": 15323238400,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4885120093822479,
+        "uid": "train_old:libero_goal/open_the_middle_drawer_of_the_cabinet:demo_18:0",
+        "wall_ms": 836.8637310049962
+      },
+      {
+        "block_ms": 1.079807996749878,
+        "capture_ms": 0.4182400107383728,
+        "mask_ms": 0.5200960040092468,
+        "peak_allocated_bytes": 15320737792,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.6796159744262695,
+        "uid": "train_old:libero_goal/open_the_middle_drawer_of_the_cabinet:demo_18:0",
+        "wall_ms": 839.0961740078637
+      },
+      {
+        "block_ms": 1.0115519762039185,
+        "capture_ms": 0.24988800287246704,
+        "mask_ms": 0.3973439931869507,
+        "peak_allocated_bytes": 15321272320,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4994879961013794,
+        "uid": "train_old:libero_goal/open_the_middle_drawer_of_the_cabinet:demo_18:0",
+        "wall_ms": 841.4729629876092
+      },
+      {
+        "block_ms": 1.0440000295639038,
+        "capture_ms": 0.2325119972229004,
+        "mask_ms": 0.3906880021095276,
+        "peak_allocated_bytes": 15323168256,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4675520062446594,
+        "uid": "train_old:libero_object/pick_up_the_alphabet_soup_and_place_it_in_the_basket:demo_5:0",
+        "wall_ms": 839.4983330072137
+      },
+      {
+        "block_ms": 1.0550719499588013,
+        "capture_ms": 0.23427200317382812,
+        "mask_ms": 0.3864319920539856,
+        "peak_allocated_bytes": 15323168256,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4646719992160797,
+        "uid": "train_old:libero_object/pick_up_the_alphabet_soup_and_place_it_in_the_basket:demo_5:0",
+        "wall_ms": 839.7360230010236
+      },
+      {
+        "block_ms": 1.0369600057601929,
+        "capture_ms": 0.2845439910888672,
+        "mask_ms": 0.39977601170539856,
+        "peak_allocated_bytes": 15325668864,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.5024960041046143,
+        "uid": "train_old:libero_object/pick_up_the_alphabet_soup_and_place_it_in_the_basket:demo_5:0",
+        "wall_ms": 837.1610699978191
+      },
+      {
+        "block_ms": 1.100864052772522,
+        "capture_ms": 0.2343679964542389,
+        "mask_ms": 0.3866879940032959,
+        "peak_allocated_bytes": 15333670912,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.47811201214790344,
+        "uid": "train_old:libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate:demo_23:3",
+        "wall_ms": 843.197402995429
+      },
+      {
+        "block_ms": 1.0421760082244873,
+        "capture_ms": 0.28307199478149414,
+        "mask_ms": 0.40870401263237,
+        "peak_allocated_bytes": 15334205440,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.5124160051345825,
+        "uid": "train_old:libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate:demo_23:3",
+        "wall_ms": 847.6059899985557
+      },
+      {
+        "block_ms": 1.032863974571228,
+        "capture_ms": 0.32368001341819763,
+        "mask_ms": 0.5380480289459229,
+        "peak_allocated_bytes": 15336302592,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.6154879927635193,
+        "uid": "train_old:libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate:demo_23:3",
+        "wall_ms": 843.4382940031355
+      },
+      {
+        "block_ms": 1.0612159967422485,
+        "capture_ms": 0.4089280068874359,
+        "mask_ms": 0.5430399775505066,
+        "peak_allocated_bytes": 15330223616,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.6852160096168518,
+        "uid": "development:libero_10/LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket:demo_30:0",
+        "wall_ms": 842.4265780049609
+      },
+      {
+        "block_ms": 1.046720027923584,
+        "capture_ms": 0.25091201066970825,
+        "mask_ms": 0.38736000657081604,
+        "peak_allocated_bytes": 15330223616,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4681279957294464,
+        "uid": "development:libero_10/LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket:demo_30:0",
+        "wall_ms": 839.2547730036313
+      },
+      {
+        "block_ms": 1.0706239938735962,
+        "capture_ms": 0.2608959972858429,
+        "mask_ms": 0.3945600092411041,
+        "peak_allocated_bytes": 15330758144,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.5008640289306641,
+        "uid": "development:libero_10/LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket:demo_30:0",
+        "wall_ms": 842.487641988555
+      },
+      {
+        "block_ms": 1.0477440357208252,
+        "capture_ms": 0.2431039959192276,
+        "mask_ms": 0.38863998651504517,
+        "peak_allocated_bytes": 15325036544,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.48636800050735474,
+        "uid": "development:libero_90/KITCHEN_SCENE4_put_the_wine_bottle_on_the_wine_rack:demo_26:0",
+        "wall_ms": 838.423312001396
+      },
+      {
+        "block_ms": 1.0878080129623413,
+        "capture_ms": 0.2518079876899719,
+        "mask_ms": 0.41145598888397217,
+        "peak_allocated_bytes": 15323070464,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.5175359845161438,
+        "uid": "development:libero_90/KITCHEN_SCENE4_put_the_wine_bottle_on_the_wine_rack:demo_26:0",
+        "wall_ms": 843.160997988889
+      },
+      {
+        "block_ms": 1.011199951171875,
+        "capture_ms": 0.25862398743629456,
+        "mask_ms": 0.3901120126247406,
+        "peak_allocated_bytes": 15325036544,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4816960096359253,
+        "uid": "development:libero_90/KITCHEN_SCENE4_put_the_wine_bottle_on_the_wine_rack:demo_26:0",
+        "wall_ms": 835.7319089991506
+      },
+      {
+        "block_ms": 1.071903944015503,
+        "capture_ms": 0.2532159984111786,
+        "mask_ms": 0.3931199908256531,
+        "peak_allocated_bytes": 15323168256,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4755200147628784,
+        "uid": "train_old:libero_goal/open_the_top_drawer_and_put_the_bowl_inside:demo_22:0",
+        "wall_ms": 837.5258199957898
+      },
+      {
+        "block_ms": 1.0794880390167236,
+        "capture_ms": 0.24323199689388275,
+        "mask_ms": 0.38972800970077515,
+        "peak_allocated_bytes": 15323702784,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4675520062446594,
+        "uid": "train_old:libero_goal/open_the_top_drawer_and_put_the_bowl_inside:demo_22:0",
+        "wall_ms": 841.6377429966815
+      },
+      {
+        "block_ms": 1.0835200548171997,
+        "capture_ms": 0.24447999894618988,
+        "mask_ms": 0.4009599983692169,
+        "peak_allocated_bytes": 15323702784,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.47257599234580994,
+        "uid": "train_old:libero_goal/open_the_top_drawer_and_put_the_bowl_inside:demo_22:0",
+        "wall_ms": 840.2888639975572
+      },
+      {
+        "block_ms": 1.0529919862747192,
+        "capture_ms": 0.2746239900588989,
+        "mask_ms": 0.41440001130104065,
+        "peak_allocated_bytes": 15325134336,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4975680112838745,
+        "uid": "train_old:libero_object/pick_up_the_butter_and_place_it_in_the_basket:demo_29:0",
+        "wall_ms": 836.7849999922328
+      },
+      {
+        "block_ms": 1.1393280029296875,
+        "capture_ms": 0.24585600197315216,
+        "mask_ms": 0.3863680064678192,
+        "peak_allocated_bytes": 15322633728,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4925119876861572,
+        "uid": "train_old:libero_object/pick_up_the_butter_and_place_it_in_the_basket:demo_29:0",
+        "wall_ms": 838.1041410029866
+      },
+      {
+        "block_ms": 1.0716160535812378,
+        "capture_ms": 0.23388800024986267,
+        "mask_ms": 0.3869119882583618,
+        "peak_allocated_bytes": 15322633728,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.46246400475502014,
+        "uid": "train_old:libero_object/pick_up_the_butter_and_place_it_in_the_basket:demo_29:0",
+        "wall_ms": 838.124642992625
+      },
+      {
+        "block_ms": 1.2933119535446167,
+        "capture_ms": 0.24755200743675232,
+        "mask_ms": 0.3978880047798157,
+        "peak_allocated_bytes": 15331292672,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.49167999625205994,
+        "uid": "train_old:libero_spatial/pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate:demo_34:5",
+        "wall_ms": 842.1587329939939
+      },
+      {
+        "block_ms": 1.0974719524383545,
+        "capture_ms": 0.268095999956131,
+        "mask_ms": 0.40060800313949585,
+        "peak_allocated_bytes": 15331292672,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4781759977340698,
+        "uid": "train_old:libero_spatial/pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate:demo_34:5",
+        "wall_ms": 842.5026410113787
+      },
+      {
+        "block_ms": 1.0463999509811401,
+        "capture_ms": 0.25231999158859253,
+        "mask_ms": 0.392192006111145,
+        "peak_allocated_bytes": 15331292672,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4936639964580536,
+        "uid": "train_old:libero_spatial/pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate:demo_34:5",
+        "wall_ms": 840.1968750113156
+      },
+      {
+        "block_ms": 1.0490880012512207,
+        "capture_ms": 0.25254398584365845,
+        "mask_ms": 0.40268799662590027,
+        "peak_allocated_bytes": 15333447680,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4819520115852356,
+        "uid": "development:libero_10/STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy:demo_41:0",
+        "wall_ms": 841.7249089980032
+      },
+      {
+        "block_ms": 1.0470720529556274,
+        "capture_ms": 0.23263999819755554,
+        "mask_ms": 0.3824959993362427,
+        "peak_allocated_bytes": 15332913152,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.454912006855011,
+        "uid": "development:libero_10/STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy:demo_41:0",
+        "wall_ms": 840.2989560127025
+      },
+      {
+        "block_ms": 1.0603840351104736,
+        "capture_ms": 0.36771199107170105,
+        "mask_ms": 0.5428479909896851,
+        "peak_allocated_bytes": 15332913152,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.6656960248947144,
+        "uid": "development:libero_10/STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy:demo_41:0",
+        "wall_ms": 845.8348179992754
+      },
+      {
+        "block_ms": 1.0788160562515259,
+        "capture_ms": 0.2354239970445633,
+        "mask_ms": 0.3908480107784271,
+        "peak_allocated_bytes": 15335034880,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.46675199270248413,
+        "uid": "development:libero_90/KITCHEN_SCENE9_turn_on_the_stove_and_put_the_frying_pan_on_it:demo_5:0",
+        "wall_ms": 838.983661000384
+      },
+      {
+        "block_ms": 1.077407956123352,
+        "capture_ms": 0.3128960132598877,
+        "mask_ms": 0.5139200091362,
+        "peak_allocated_bytes": 15332534272,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.5893759727478027,
+        "uid": "development:libero_90/KITCHEN_SCENE9_turn_on_the_stove_and_put_the_frying_pan_on_it:demo_5:0",
+        "wall_ms": 840.8480910002254
+      },
+      {
+        "block_ms": 1.0194239616394043,
+        "capture_ms": 0.25407999753952026,
+        "mask_ms": 0.40694400668144226,
+        "peak_allocated_bytes": 15333068800,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4996800124645233,
+        "uid": "development:libero_90/KITCHEN_SCENE9_turn_on_the_stove_and_put_the_frying_pan_on_it:demo_5:0",
+        "wall_ms": 839.9046499980614
+      }
+    ],
+    "e3_raw": [
+      {
+        "block_ms": 1.0401920080184937,
+        "capture_ms": 0.2613759934902191,
+        "mask_ms": 0.4063679873943329,
+        "peak_allocated_bytes": 15330758144,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.5111039876937866,
+        "uid": "development:libero_10/KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it:demo_13:0",
+        "wall_ms": 840.90057600406
+      },
+      {
+        "block_ms": 1.0414719581604004,
+        "capture_ms": 0.2961919903755188,
+        "mask_ms": 0.4389120042324066,
+        "peak_allocated_bytes": 15330758144,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.5239999890327454,
+        "uid": "development:libero_10/KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it:demo_13:0",
+        "wall_ms": 840.8300510054687
+      },
+      {
+        "block_ms": 1.0760960578918457,
+        "capture_ms": 0.22972799837589264,
+        "mask_ms": 0.3911679983139038,
+        "peak_allocated_bytes": 15330223616,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4775039851665497,
+        "uid": "development:libero_10/KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it:demo_13:0",
+        "wall_ms": 840.0706590036862
+      },
+      {
+        "block_ms": 1.10099196434021,
+        "capture_ms": 0.23824000358581543,
+        "mask_ms": 0.3916800022125244,
+        "peak_allocated_bytes": 15331137024,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4774079918861389,
+        "uid": "development:libero_90/LIVING_ROOM_SCENE4_stack_the_left_bowl_on_the_right_bowl_and_place_them_in_the_tray:demo_31:0",
+        "wall_ms": 841.5458350064
+      },
+      {
+        "block_ms": 1.1058239936828613,
+        "capture_ms": 0.2349119931459427,
+        "mask_ms": 0.38179200887680054,
+        "peak_allocated_bytes": 15331137024,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.46560001373291016,
+        "uid": "development:libero_90/LIVING_ROOM_SCENE4_stack_the_left_bowl_on_the_right_bowl_and_place_them_in_the_tray:demo_31:0",
+        "wall_ms": 841.0582689975854
+      },
+      {
+        "block_ms": 1.0394560098648071,
+        "capture_ms": 0.24553599953651428,
+        "mask_ms": 0.3832319974899292,
+        "peak_allocated_bytes": 15333103104,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4668479859828949,
+        "uid": "development:libero_90/LIVING_ROOM_SCENE4_stack_the_left_bowl_on_the_right_bowl_and_place_them_in_the_tray:demo_31:0",
+        "wall_ms": 843.0936980003025
+      },
+      {
+        "block_ms": 1.0355199575424194,
+        "capture_ms": 0.23683199286460876,
+        "mask_ms": 0.3855679929256439,
+        "peak_allocated_bytes": 15321272320,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.46326398849487305,
+        "uid": "train_old:libero_goal/open_the_middle_drawer_of_the_cabinet:demo_18:0",
+        "wall_ms": 838.6138410132844
+      },
+      {
+        "block_ms": 1.0297600030899048,
+        "capture_ms": 0.25705599784851074,
+        "mask_ms": 0.3853760063648224,
+        "peak_allocated_bytes": 15321272320,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4803839921951294,
+        "uid": "train_old:libero_goal/open_the_middle_drawer_of_the_cabinet:demo_18:0",
+        "wall_ms": 839.174117994844
+      },
+      {
+        "block_ms": 1.0365439653396606,
+        "capture_ms": 0.23692800104618073,
+        "mask_ms": 0.38092800974845886,
+        "peak_allocated_bytes": 15321272320,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4927999973297119,
+        "uid": "train_old:libero_goal/open_the_middle_drawer_of_the_cabinet:demo_18:0",
+        "wall_ms": 839.1619100002572
+      },
+      {
+        "block_ms": 1.0896639823913574,
+        "capture_ms": 0.23360000550746918,
+        "mask_ms": 0.38944000005722046,
+        "peak_allocated_bytes": 15325668864,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.46694400906562805,
+        "uid": "train_old:libero_object/pick_up_the_alphabet_soup_and_place_it_in_the_basket:demo_5:0",
+        "wall_ms": 839.5079740002984
+      },
+      {
+        "block_ms": 1.1042560338974,
+        "capture_ms": 0.23712000250816345,
+        "mask_ms": 0.3903999924659729,
+        "peak_allocated_bytes": 15323168256,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.47839999198913574,
+        "uid": "train_old:libero_object/pick_up_the_alphabet_soup_and_place_it_in_the_basket:demo_5:0",
+        "wall_ms": 838.195423988509
+      },
+      {
+        "block_ms": 1.0697280168533325,
+        "capture_ms": 0.36073601245880127,
+        "mask_ms": 0.5421440005302429,
+        "peak_allocated_bytes": 15323702784,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.649728000164032,
+        "uid": "train_old:libero_object/pick_up_the_alphabet_soup_and_place_it_in_the_basket:demo_5:0",
+        "wall_ms": 839.8109639965696
+      },
+      {
+        "block_ms": 1.0366400480270386,
+        "capture_ms": 0.23731200397014618,
+        "mask_ms": 0.38339200615882874,
+        "peak_allocated_bytes": 15333670912,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.45680001378059387,
+        "uid": "train_old:libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate:demo_23:3",
+        "wall_ms": 841.6905639896868
+      },
+      {
+        "block_ms": 1.092576026916504,
+        "capture_ms": 0.258976012468338,
+        "mask_ms": 0.4023680090904236,
+        "peak_allocated_bytes": 15336302592,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.519711971282959,
+        "uid": "train_old:libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate:demo_23:3",
+        "wall_ms": 845.600878004916
+      },
+      {
+        "block_ms": 1.0472960472106934,
+        "capture_ms": 0.238304004073143,
+        "mask_ms": 0.38207998871803284,
+        "peak_allocated_bytes": 15336302592,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.472351998090744,
+        "uid": "train_old:libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate:demo_23:3",
+        "wall_ms": 842.7979929983849
+      },
+      {
+        "block_ms": 1.0156480073928833,
+        "capture_ms": 0.3186880052089691,
+        "mask_ms": 0.50518399477005,
+        "peak_allocated_bytes": 15330758144,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.5974720120429993,
+        "uid": "development:libero_10/LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket:demo_30:0",
+        "wall_ms": 847.2525379911531
+      },
+      {
+        "block_ms": 1.0336320400238037,
+        "capture_ms": 0.23824000358581543,
+        "mask_ms": 0.3948799967765808,
+        "peak_allocated_bytes": 15332724224,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4721600115299225,
+        "uid": "development:libero_10/LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket:demo_30:0",
+        "wall_ms": 839.1554609988816
+      },
+      {
+        "block_ms": 1.0319360494613647,
+        "capture_ms": 0.2650560140609741,
+        "mask_ms": 0.39350399374961853,
+        "peak_allocated_bytes": 15332724224,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.49292799830436707,
+        "uid": "development:libero_10/LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket:demo_30:0",
+        "wall_ms": 840.2529699960724
+      },
+      {
+        "block_ms": 1.0720959901809692,
+        "capture_ms": 0.32342401146888733,
+        "mask_ms": 0.4341759979724884,
+        "peak_allocated_bytes": 15323070464,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.5807999968528748,
+        "uid": "development:libero_90/KITCHEN_SCENE4_put_the_wine_bottle_on_the_wine_rack:demo_26:0",
+        "wall_ms": 846.3728320057271
+      },
+      {
+        "block_ms": 1.0421760082244873,
+        "capture_ms": 0.26070401072502136,
+        "mask_ms": 0.39606401324272156,
+        "peak_allocated_bytes": 15325036544,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4866560101509094,
+        "uid": "development:libero_90/KITCHEN_SCENE4_put_the_wine_bottle_on_the_wine_rack:demo_26:0",
+        "wall_ms": 838.4411970037036
+      },
+      {
+        "block_ms": 1.0216319561004639,
+        "capture_ms": 0.2925119996070862,
+        "mask_ms": 0.44495999813079834,
+        "peak_allocated_bytes": 15322535936,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.5383359789848328,
+        "uid": "development:libero_90/KITCHEN_SCENE4_put_the_wine_bottle_on_the_wine_rack:demo_26:0",
+        "wall_ms": 843.3809589914745
+      },
+      {
+        "block_ms": 1.0449919700622559,
+        "capture_ms": 0.3315199911594391,
+        "mask_ms": 0.5343679785728455,
+        "peak_allocated_bytes": 15323702784,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.6227200031280518,
+        "uid": "train_old:libero_goal/open_the_top_drawer_and_put_the_bowl_inside:demo_22:0",
+        "wall_ms": 838.9485779916868
+      },
+      {
+        "block_ms": 1.0514559745788574,
+        "capture_ms": 0.23731200397014618,
+        "mask_ms": 0.396479994058609,
+        "peak_allocated_bytes": 15323168256,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.47625601291656494,
+        "uid": "train_old:libero_goal/open_the_top_drawer_and_put_the_bowl_inside:demo_22:0",
+        "wall_ms": 842.0809189992724
+      },
+      {
+        "block_ms": 1.1011199951171875,
+        "capture_ms": 0.2457599937915802,
+        "mask_ms": 0.38809600472450256,
+        "peak_allocated_bytes": 15323168256,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4652479887008667,
+        "uid": "train_old:libero_goal/open_the_top_drawer_and_put_the_bowl_inside:demo_22:0",
+        "wall_ms": 839.2560450010933
+      },
+      {
+        "block_ms": 1.0277760028839111,
+        "capture_ms": 0.24371199309825897,
+        "mask_ms": 0.3845439851284027,
+        "peak_allocated_bytes": 15322633728,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.44921600818634033,
+        "uid": "train_old:libero_object/pick_up_the_butter_and_place_it_in_the_basket:demo_29:0",
+        "wall_ms": 840.2535830100533
+      },
+      {
+        "block_ms": 1.074463963508606,
+        "capture_ms": 0.2242559939622879,
+        "mask_ms": 0.44944000244140625,
+        "peak_allocated_bytes": 15322633728,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4583680033683777,
+        "uid": "train_old:libero_object/pick_up_the_butter_and_place_it_in_the_basket:demo_29:0",
+        "wall_ms": 839.9284510087455
+      },
+      {
+        "block_ms": 1.0493119955062866,
+        "capture_ms": 0.24460799992084503,
+        "mask_ms": 0.3943679928779602,
+        "peak_allocated_bytes": 15322633728,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.47488000988960266,
+        "uid": "train_old:libero_object/pick_up_the_butter_and_place_it_in_the_basket:demo_29:0",
+        "wall_ms": 837.4435220030136
+      },
+      {
+        "block_ms": 1.0576319694519043,
+        "capture_ms": 0.3224320113658905,
+        "mask_ms": 0.5501760244369507,
+        "peak_allocated_bytes": 15333258752,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.6193600296974182,
+        "uid": "train_old:libero_spatial/pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate:demo_34:5",
+        "wall_ms": 843.1928040081402
+      },
+      {
+        "block_ms": 1.0267200469970703,
+        "capture_ms": 0.24899199604988098,
+        "mask_ms": 0.3988479971885681,
+        "peak_allocated_bytes": 15330758144,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4870719909667969,
+        "uid": "train_old:libero_spatial/pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate:demo_34:5",
+        "wall_ms": 841.190449995338
+      },
+      {
+        "block_ms": 1.0365760326385498,
+        "capture_ms": 0.2393919974565506,
+        "mask_ms": 0.3962239921092987,
+        "peak_allocated_bytes": 15331292672,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4704959988594055,
+        "uid": "train_old:libero_spatial/pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate:demo_34:5",
+        "wall_ms": 841.5156620030757
+      },
+      {
+        "block_ms": 1.0493760108947754,
+        "capture_ms": 0.2364799976348877,
+        "mask_ms": 0.41811200976371765,
+        "peak_allocated_bytes": 15333447680,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.459199994802475,
+        "uid": "development:libero_10/STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy:demo_41:0",
+        "wall_ms": 840.2486710110679
+      },
+      {
+        "block_ms": 1.097599983215332,
+        "capture_ms": 0.23552000522613525,
+        "mask_ms": 0.39292800426483154,
+        "peak_allocated_bytes": 15333447680,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4758720099925995,
+        "uid": "development:libero_10/STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy:demo_41:0",
+        "wall_ms": 842.605243989965
+      },
+      {
+        "block_ms": 1.0681920051574707,
+        "capture_ms": 0.2409919947385788,
+        "mask_ms": 0.3895680010318756,
+        "peak_allocated_bytes": 15335544832,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.47548800706863403,
+        "uid": "development:libero_10/STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy:demo_41:0",
+        "wall_ms": 842.7642629976617
+      },
+      {
+        "block_ms": 1.0739200115203857,
+        "capture_ms": 0.24755200743675232,
+        "mask_ms": 0.3941119909286499,
+        "peak_allocated_bytes": 15333068800,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.47385600209236145,
+        "uid": "development:libero_90/KITCHEN_SCENE9_turn_on_the_stove_and_put_the_frying_pan_on_it:demo_5:0",
+        "wall_ms": 839.4982440077001
+      },
+      {
+        "block_ms": 1.072767972946167,
+        "capture_ms": 0.2810240089893341,
+        "mask_ms": 0.40832000970840454,
+        "peak_allocated_bytes": 15333068800,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.5158079862594604,
+        "uid": "development:libero_90/KITCHEN_SCENE9_turn_on_the_stove_and_put_the_frying_pan_on_it:demo_5:0",
+        "wall_ms": 842.1481350087561
+      },
+      {
+        "block_ms": 1.0964479446411133,
+        "capture_ms": 0.23452800512313843,
+        "mask_ms": 0.3818880021572113,
+        "peak_allocated_bytes": 15333068800,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.48659199476242065,
+        "uid": "development:libero_90/KITCHEN_SCENE9_turn_on_the_stove_and_put_the_frying_pan_on_it:demo_5:0",
+        "wall_ms": 842.6274550001835
+      }
+    ],
+    "e3_roles": [
+      {
+        "block_ms": 1.1660159826278687,
+        "capture_ms": 0.23347200453281403,
+        "mask_ms": 0.3909119963645935,
+        "peak_allocated_bytes": 15330223616,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4577920138835907,
+        "uid": "development:libero_10/KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it:demo_13:0",
+        "wall_ms": 843.2164740079315
+      },
+      {
+        "block_ms": 1.10806405544281,
+        "capture_ms": 0.26256000995635986,
+        "mask_ms": 0.39932799339294434,
+        "peak_allocated_bytes": 15330758144,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.5031999945640564,
+        "uid": "development:libero_10/KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it:demo_13:0",
+        "wall_ms": 841.2342850060668
+      },
+      {
+        "block_ms": 1.2991039752960205,
+        "capture_ms": 0.23824000358581543,
+        "mask_ms": 0.4101119935512543,
+        "peak_allocated_bytes": 15330758144,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.462336003780365,
+        "uid": "development:libero_10/KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it:demo_13:0",
+        "wall_ms": 841.6116099979263
+      },
+      {
+        "block_ms": 1.2927680015563965,
+        "capture_ms": 0.2752319872379303,
+        "mask_ms": 0.39107200503349304,
+        "peak_allocated_bytes": 15333234176,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.48956799507141113,
+        "uid": "development:libero_90/LIVING_ROOM_SCENE4_stack_the_left_bowl_on_the_right_bowl_and_place_them_in_the_tray:demo_31:0",
+        "wall_ms": 842.2671410080511
+      },
+      {
+        "block_ms": 1.041856050491333,
+        "capture_ms": 0.2401919960975647,
+        "mask_ms": 0.3882240056991577,
+        "peak_allocated_bytes": 15330602496,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4684480130672455,
+        "uid": "development:libero_90/LIVING_ROOM_SCENE4_stack_the_left_bowl_on_the_right_bowl_and_place_them_in_the_tray:demo_31:0",
+        "wall_ms": 839.4727400009288
+      },
+      {
+        "block_ms": 1.0372799634933472,
+        "capture_ms": 0.24377599358558655,
+        "mask_ms": 0.38960000872612,
+        "peak_allocated_bytes": 15331137024,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4891200065612793,
+        "uid": "development:libero_90/LIVING_ROOM_SCENE4_stack_the_left_bowl_on_the_right_bowl_and_place_them_in_the_tray:demo_31:0",
+        "wall_ms": 841.5259129978949
+      },
+      {
+        "block_ms": 1.1093120574951172,
+        "capture_ms": 0.26076799631118774,
+        "mask_ms": 0.3964160084724426,
+        "peak_allocated_bytes": 15321272320,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4845759868621826,
+        "uid": "train_old:libero_goal/open_the_middle_drawer_of_the_cabinet:demo_18:0",
+        "wall_ms": 838.5182159981923
+      },
+      {
+        "block_ms": 1.1106879711151123,
+        "capture_ms": 0.23795199394226074,
+        "mask_ms": 0.4081279933452606,
+        "peak_allocated_bytes": 15321272320,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4601599872112274,
+        "uid": "train_old:libero_goal/open_the_middle_drawer_of_the_cabinet:demo_18:0",
+        "wall_ms": 837.0125310029835
+      },
+      {
+        "block_ms": 1.0783040523529053,
+        "capture_ms": 0.23612800240516663,
+        "mask_ms": 0.3914879858493805,
+        "peak_allocated_bytes": 15320737792,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.46563199162483215,
+        "uid": "train_old:libero_goal/open_the_middle_drawer_of_the_cabinet:demo_18:0",
+        "wall_ms": 836.2006130046211
+      },
+      {
+        "block_ms": 1.1102399826049805,
+        "capture_ms": 0.2340800017118454,
+        "mask_ms": 0.3866879940032959,
+        "peak_allocated_bytes": 15323702784,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.47884801030158997,
+        "uid": "train_old:libero_object/pick_up_the_alphabet_soup_and_place_it_in_the_basket:demo_5:0",
+        "wall_ms": 838.1199809955433
+      },
+      {
+        "block_ms": 1.0283839702606201,
+        "capture_ms": 0.2505280077457428,
+        "mask_ms": 0.4073919951915741,
+        "peak_allocated_bytes": 15325799936,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.47302401065826416,
+        "uid": "train_old:libero_object/pick_up_the_alphabet_soup_and_place_it_in_the_basket:demo_5:0",
+        "wall_ms": 837.6138679886935
+      },
+      {
+        "block_ms": 1.0679359436035156,
+        "capture_ms": 0.24089600145816803,
+        "mask_ms": 0.3877440094947815,
+        "peak_allocated_bytes": 15323168256,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4591360092163086,
+        "uid": "train_old:libero_object/pick_up_the_alphabet_soup_and_place_it_in_the_basket:demo_5:0",
+        "wall_ms": 840.3895259980345
+      },
+      {
+        "block_ms": 1.0384000539779663,
+        "capture_ms": 0.2539199888706207,
+        "mask_ms": 0.39129599928855896,
+        "peak_allocated_bytes": 15336302592,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.48150399327278137,
+        "uid": "train_old:libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate:demo_23:3",
+        "wall_ms": 842.5706879934296
+      },
+      {
+        "block_ms": 0.9952639937400818,
+        "capture_ms": 0.25283199548721313,
+        "mask_ms": 0.39747199416160583,
+        "peak_allocated_bytes": 15334205440,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.48342400789260864,
+        "uid": "train_old:libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate:demo_23:3",
+        "wall_ms": 839.3877850030549
+      },
+      {
+        "block_ms": 1.1036800146102905,
+        "capture_ms": 0.2610880136489868,
+        "mask_ms": 0.3892480134963989,
+        "peak_allocated_bytes": 15334205440,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4707840085029602,
+        "uid": "train_old:libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate:demo_23:3",
+        "wall_ms": 841.9166279927595
+      },
+      {
+        "block_ms": 1.0769920349121094,
+        "capture_ms": 0.32236799597740173,
+        "mask_ms": 0.5115200281143188,
+        "peak_allocated_bytes": 15330223616,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.5945919752120972,
+        "uid": "development:libero_10/LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket:demo_30:0",
+        "wall_ms": 841.5480919939
+      },
+      {
+        "block_ms": 1.0890560150146484,
+        "capture_ms": 0.24620799720287323,
+        "mask_ms": 0.3947199881076813,
+        "peak_allocated_bytes": 15330758144,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4676159918308258,
+        "uid": "development:libero_10/LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket:demo_30:0",
+        "wall_ms": 841.2611790117808
+      },
+      {
+        "block_ms": 1.0508160591125488,
+        "capture_ms": 0.23446400463581085,
+        "mask_ms": 0.4176639914512634,
+        "peak_allocated_bytes": 15330223616,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4716480076313019,
+        "uid": "development:libero_10/LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket:demo_30:0",
+        "wall_ms": 839.5946189993992
+      },
+      {
+        "block_ms": 1.1185599565505981,
+        "capture_ms": 0.2770879864692688,
+        "mask_ms": 0.3951680064201355,
+        "peak_allocated_bytes": 15322535936,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.5179839730262756,
+        "uid": "development:libero_90/KITCHEN_SCENE4_put_the_wine_bottle_on_the_wine_rack:demo_26:0",
+        "wall_ms": 837.73881799425
+      },
+      {
+        "block_ms": 1.0713599920272827,
+        "capture_ms": 0.2630400061607361,
+        "mask_ms": 0.3993600010871887,
+        "peak_allocated_bytes": 15322535936,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.49619200825691223,
+        "uid": "development:libero_90/KITCHEN_SCENE4_put_the_wine_bottle_on_the_wine_rack:demo_26:0",
+        "wall_ms": 840.3498150000814
+      },
+      {
+        "block_ms": 1.066431999206543,
+        "capture_ms": 0.23615999519824982,
+        "mask_ms": 0.3773120045661926,
+        "peak_allocated_bytes": 15323070464,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4641279876232147,
+        "uid": "development:libero_90/KITCHEN_SCENE4_put_the_wine_bottle_on_the_wine_rack:demo_26:0",
+        "wall_ms": 838.9311630016891
+      },
+      {
+        "block_ms": 1.0625920295715332,
+        "capture_ms": 0.23574399948120117,
+        "mask_ms": 0.3963199853897095,
+        "peak_allocated_bytes": 15323702784,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4607039988040924,
+        "uid": "train_old:libero_goal/open_the_top_drawer_and_put_the_bowl_inside:demo_22:0",
+        "wall_ms": 839.6469739964232
+      },
+      {
+        "block_ms": 1.1013439893722534,
+        "capture_ms": 0.3263680040836334,
+        "mask_ms": 0.5415999889373779,
+        "peak_allocated_bytes": 15323168256,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.6157119870185852,
+        "uid": "train_old:libero_goal/open_the_top_drawer_and_put_the_bowl_inside:demo_22:0",
+        "wall_ms": 840.4559699993115
+      },
+      {
+        "block_ms": 1.1047040224075317,
+        "capture_ms": 0.37491199374198914,
+        "mask_ms": 0.42127999663352966,
+        "peak_allocated_bytes": 15323168256,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.6584960222244263,
+        "uid": "train_old:libero_goal/open_the_top_drawer_and_put_the_bowl_inside:demo_22:0",
+        "wall_ms": 839.5742069988046
+      },
+      {
+        "block_ms": 1.0307519435882568,
+        "capture_ms": 0.23296000063419342,
+        "mask_ms": 0.3874239921569824,
+        "peak_allocated_bytes": 15323168256,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.468095988035202,
+        "uid": "train_old:libero_object/pick_up_the_butter_and_place_it_in_the_basket:demo_29:0",
+        "wall_ms": 837.6654840103583
+      },
+      {
+        "block_ms": 1.0402239561080933,
+        "capture_ms": 0.24806399643421173,
+        "mask_ms": 0.3925440013408661,
+        "peak_allocated_bytes": 15323168256,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4756479859352112,
+        "uid": "train_old:libero_object/pick_up_the_butter_and_place_it_in_the_basket:demo_29:0",
+        "wall_ms": 838.0119409994222
+      },
+      {
+        "block_ms": 1.0738879442214966,
+        "capture_ms": 0.24886399507522583,
+        "mask_ms": 0.38892799615859985,
+        "peak_allocated_bytes": 15323168256,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.470335990190506,
+        "uid": "train_old:libero_object/pick_up_the_butter_and_place_it_in_the_basket:demo_29:0",
+        "wall_ms": 837.7188540034695
+      },
+      {
+        "block_ms": 1.104159951210022,
+        "capture_ms": 0.2521600127220154,
+        "mask_ms": 0.39481601119041443,
+        "peak_allocated_bytes": 15330758144,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4843840003013611,
+        "uid": "train_old:libero_spatial/pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate:demo_34:5",
+        "wall_ms": 842.6775940024527
+      },
+      {
+        "block_ms": 1.0559040307998657,
+        "capture_ms": 0.26659199595451355,
+        "mask_ms": 0.40511998534202576,
+        "peak_allocated_bytes": 15333389824,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4890559911727905,
+        "uid": "train_old:libero_spatial/pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate:demo_34:5",
+        "wall_ms": 843.9615319948643
+      },
+      {
+        "block_ms": 1.1007039546966553,
+        "capture_ms": 0.25382399559020996,
+        "mask_ms": 0.3970560133457184,
+        "peak_allocated_bytes": 15331292672,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4941120147705078,
+        "uid": "train_old:libero_spatial/pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate:demo_34:5",
+        "wall_ms": 841.827092008316
+      },
+      {
+        "block_ms": 1.0625280141830444,
+        "capture_ms": 0.23164799809455872,
+        "mask_ms": 0.399616003036499,
+        "peak_allocated_bytes": 15332913152,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.45820799469947815,
+        "uid": "development:libero_10/STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy:demo_41:0",
+        "wall_ms": 840.4391490039416
+      },
+      {
+        "block_ms": 1.0344959497451782,
+        "capture_ms": 0.24316799640655518,
+        "mask_ms": 0.38972800970077515,
+        "peak_allocated_bytes": 15335544832,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.4774079918861389,
+        "uid": "development:libero_10/STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy:demo_41:0",
+        "wall_ms": 839.0959480020683
+      },
+      {
+        "block_ms": 1.0143359899520874,
+        "capture_ms": 0.298335999250412,
+        "mask_ms": 0.42073601484298706,
+        "peak_allocated_bytes": 15333447680,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.5369920134544373,
+        "uid": "development:libero_10/STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy:demo_41:0",
+        "wall_ms": 839.8274030041648
+      },
+      {
+        "block_ms": 1.0394560098648071,
+        "capture_ms": 0.3161279857158661,
+        "mask_ms": 0.5305280089378357,
+        "peak_allocated_bytes": 15335034880,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.5932160019874573,
+        "uid": "development:libero_90/KITCHEN_SCENE9_turn_on_the_stove_and_put_the_frying_pan_on_it:demo_5:0",
+        "wall_ms": 839.4225219963118
+      },
+      {
+        "block_ms": 1.0538560152053833,
+        "capture_ms": 0.23151999711990356,
+        "mask_ms": 0.3888320028781891,
+        "peak_allocated_bytes": 15335034880,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.45923200249671936,
+        "uid": "development:libero_90/KITCHEN_SCENE9_turn_on_the_stove_and_put_the_frying_pan_on_it:demo_5:0",
+        "wall_ms": 840.034912005649
+      },
+      {
+        "block_ms": 1.0578559637069702,
+        "capture_ms": 0.24102400243282318,
+        "mask_ms": 0.39609599113464355,
+        "peak_allocated_bytes": 15332534272,
+        "peak_reserved_bytes": 15380512768,
+        "raw_ms": 0.48393601179122925,
+        "uid": "development:libero_90/KITCHEN_SCENE9_turn_on_the_stove_and_put_the_frying_pan_on_it:demo_5:0",
+        "wall_ms": 840.2322430047207
+      }
+    ],
+    "fresh": [
+      {
+        "block_ms": 1.0014079809188843,
+        "peak_allocated_bytes": 15330223616,
+        "peak_reserved_bytes": 15380512768,
+        "uid": "development:libero_10/KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it:demo_13:0",
+        "wall_ms": 834.8176489962498
+      },
+      {
+        "block_ms": 0.9844800233840942,
+        "peak_allocated_bytes": 15332189696,
+        "peak_reserved_bytes": 15380512768,
+        "uid": "development:libero_10/KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it:demo_13:0",
+        "wall_ms": 836.3356140034739
+      },
+      {
+        "block_ms": 0.9910719990730286,
+        "peak_allocated_bytes": 15330223616,
+        "peak_reserved_bytes": 15380512768,
+        "uid": "development:libero_10/KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it:demo_13:0",
+        "wall_ms": 834.1200440045213
+      },
+      {
+        "block_ms": 0.992576003074646,
+        "peak_allocated_bytes": 15330602496,
+        "peak_reserved_bytes": 15380512768,
+        "uid": "development:libero_90/LIVING_ROOM_SCENE4_stack_the_left_bowl_on_the_right_bowl_and_place_them_in_the_tray:demo_31:0",
+        "wall_ms": 834.7055609920062
+      },
+      {
+        "block_ms": 1.0036799907684326,
+        "peak_allocated_bytes": 15330602496,
+        "peak_reserved_bytes": 15380512768,
+        "uid": "development:libero_90/LIVING_ROOM_SCENE4_stack_the_left_bowl_on_the_right_bowl_and_place_them_in_the_tray:demo_31:0",
+        "wall_ms": 835.6572079937905
+      },
+      {
+        "block_ms": 0.9997119903564453,
+        "peak_allocated_bytes": 15330602496,
+        "peak_reserved_bytes": 15380512768,
+        "uid": "development:libero_90/LIVING_ROOM_SCENE4_stack_the_left_bowl_on_the_right_bowl_and_place_them_in_the_tray:demo_31:0",
+        "wall_ms": 837.4297069967724
+      },
+      {
+        "block_ms": 1.0145920515060425,
+        "peak_allocated_bytes": 15320737792,
+        "peak_reserved_bytes": 15380512768,
+        "uid": "train_old:libero_goal/open_the_middle_drawer_of_the_cabinet:demo_18:0",
+        "wall_ms": 834.6125310054049
+      },
+      {
+        "block_ms": 0.9803839921951294,
+        "peak_allocated_bytes": 15322703872,
+        "peak_reserved_bytes": 15380512768,
+        "uid": "train_old:libero_goal/open_the_middle_drawer_of_the_cabinet:demo_18:0",
+        "wall_ms": 831.7304919910384
+      },
+      {
+        "block_ms": 1.0047999620437622,
+        "peak_allocated_bytes": 15320737792,
+        "peak_reserved_bytes": 15380512768,
+        "uid": "train_old:libero_goal/open_the_middle_drawer_of_the_cabinet:demo_18:0",
+        "wall_ms": 836.4484619960422
+      },
+      {
+        "block_ms": 0.9969919919967651,
+        "peak_allocated_bytes": 15325134336,
+        "peak_reserved_bytes": 15380512768,
+        "uid": "train_old:libero_object/pick_up_the_alphabet_soup_and_place_it_in_the_basket:demo_5:0",
+        "wall_ms": 834.6447640069528
+      },
+      {
+        "block_ms": 1.024351954460144,
+        "peak_allocated_bytes": 15323168256,
+        "peak_reserved_bytes": 15380512768,
+        "uid": "train_old:libero_object/pick_up_the_alphabet_soup_and_place_it_in_the_basket:demo_5:0",
+        "wall_ms": 832.570457001566
+      },
+      {
+        "block_ms": 0.9751999974250793,
+        "peak_allocated_bytes": 15323168256,
+        "peak_reserved_bytes": 15380512768,
+        "uid": "train_old:libero_object/pick_up_the_alphabet_soup_and_place_it_in_the_basket:demo_5:0",
+        "wall_ms": 833.2691440009512
+      },
+      {
+        "block_ms": 0.9986879825592041,
+        "peak_allocated_bytes": 15333670912,
+        "peak_reserved_bytes": 15380512768,
+        "uid": "train_old:libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate:demo_23:3",
+        "wall_ms": 836.2781970063224
+      },
+      {
+        "block_ms": 1.012511968612671,
+        "peak_allocated_bytes": 15333136384,
+        "peak_reserved_bytes": 15380512768,
+        "uid": "train_old:libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate:demo_23:3",
+        "wall_ms": 836.0957149998285
+      },
+      {
+        "block_ms": 1.013152003288269,
+        "peak_allocated_bytes": 15333670912,
+        "peak_reserved_bytes": 15380512768,
+        "uid": "train_old:libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate:demo_23:3",
+        "wall_ms": 838.1313470017631
+      },
+      {
+        "block_ms": 0.9922239780426025,
+        "peak_allocated_bytes": 15330223616,
+        "peak_reserved_bytes": 15380512768,
+        "uid": "development:libero_10/LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket:demo_30:0",
+        "wall_ms": 835.8633600000758
+      },
+      {
+        "block_ms": 0.9861440062522888,
+        "peak_allocated_bytes": 15330223616,
+        "peak_reserved_bytes": 15380512768,
+        "uid": "development:libero_10/LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket:demo_30:0",
+        "wall_ms": 834.8810900060926
+      },
+      {
+        "block_ms": 1.0143680572509766,
+        "peak_allocated_bytes": 15330223616,
+        "peak_reserved_bytes": 15380512768,
+        "uid": "development:libero_10/LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket:demo_30:0",
+        "wall_ms": 835.6794040009845
+      },
+      {
+        "block_ms": 1.005952000617981,
+        "peak_allocated_bytes": 15324502016,
+        "peak_reserved_bytes": 15380512768,
+        "uid": "development:libero_90/KITCHEN_SCENE4_put_the_wine_bottle_on_the_wine_rack:demo_26:0",
+        "wall_ms": 840.9930780035211
+      },
+      {
+        "block_ms": 0.989471971988678,
+        "peak_allocated_bytes": 15322535936,
+        "peak_reserved_bytes": 15380512768,
+        "uid": "development:libero_90/KITCHEN_SCENE4_put_the_wine_bottle_on_the_wine_rack:demo_26:0",
+        "wall_ms": 832.8496589965653
+      },
+      {
+        "block_ms": 1.0283520221710205,
+        "peak_allocated_bytes": 15322535936,
+        "peak_reserved_bytes": 15380512768,
+        "uid": "development:libero_90/KITCHEN_SCENE4_put_the_wine_bottle_on_the_wine_rack:demo_26:0",
+        "wall_ms": 836.8732879898744
+      },
+      {
+        "block_ms": 0.9896000027656555,
+        "peak_allocated_bytes": 15322633728,
+        "peak_reserved_bytes": 15380512768,
+        "uid": "train_old:libero_goal/open_the_top_drawer_and_put_the_bowl_inside:demo_22:0",
+        "wall_ms": 833.1501179927727
+      },
+      {
+        "block_ms": 0.9875199794769287,
+        "peak_allocated_bytes": 15323168256,
+        "peak_reserved_bytes": 15380512768,
+        "uid": "train_old:libero_goal/open_the_top_drawer_and_put_the_bowl_inside:demo_22:0",
+        "wall_ms": 842.8468969941605
+      },
+      {
+        "block_ms": 0.9962239861488342,
+        "peak_allocated_bytes": 15323168256,
+        "peak_reserved_bytes": 15380512768,
+        "uid": "train_old:libero_goal/open_the_top_drawer_and_put_the_bowl_inside:demo_22:0",
+        "wall_ms": 833.1470080011059
+      },
+      {
+        "block_ms": 1.0254080295562744,
+        "peak_allocated_bytes": 15322633728,
+        "peak_reserved_bytes": 15380512768,
+        "uid": "train_old:libero_object/pick_up_the_butter_and_place_it_in_the_basket:demo_29:0",
+        "wall_ms": 832.028699995135
+      },
+      {
+        "block_ms": 0.9919999837875366,
+        "peak_allocated_bytes": 15324599808,
+        "peak_reserved_bytes": 15380512768,
+        "uid": "train_old:libero_object/pick_up_the_butter_and_place_it_in_the_basket:demo_29:0",
+        "wall_ms": 832.7298160002101
+      },
+      {
+        "block_ms": 0.9769279956817627,
+        "peak_allocated_bytes": 15324599808,
+        "peak_reserved_bytes": 15380512768,
+        "uid": "train_old:libero_object/pick_up_the_butter_and_place_it_in_the_basket:demo_29:0",
+        "wall_ms": 834.5682450017193
+      },
+      {
+        "block_ms": 1.0189119577407837,
+        "peak_allocated_bytes": 15330758144,
+        "peak_reserved_bytes": 15380512768,
+        "uid": "train_old:libero_spatial/pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate:demo_34:5",
+        "wall_ms": 835.711078994791
+      },
+      {
+        "block_ms": 0.9936320185661316,
+        "peak_allocated_bytes": 15330758144,
+        "peak_reserved_bytes": 15380512768,
+        "uid": "train_old:libero_spatial/pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate:demo_34:5",
+        "wall_ms": 834.7489709994989
+      },
+      {
+        "block_ms": 0.9878720045089722,
+        "peak_allocated_bytes": 15330223616,
+        "peak_reserved_bytes": 15380512768,
+        "uid": "train_old:libero_spatial/pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate:demo_34:5",
+        "wall_ms": 836.1634780012537
+      },
+      {
+        "block_ms": 0.9933440089225769,
+        "peak_allocated_bytes": 15332913152,
+        "peak_reserved_bytes": 15380512768,
+        "uid": "development:libero_10/STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy:demo_41:0",
+        "wall_ms": 834.7555789951002
+      },
+      {
+        "block_ms": 0.9995840191841125,
+        "peak_allocated_bytes": 15332913152,
+        "peak_reserved_bytes": 15380512768,
+        "uid": "development:libero_10/STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy:demo_41:0",
+        "wall_ms": 837.7858309977455
+      },
+      {
+        "block_ms": 0.9915519952774048,
+        "peak_allocated_bytes": 15332378624,
+        "peak_reserved_bytes": 15380512768,
+        "uid": "development:libero_10/STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy:demo_41:0",
+        "wall_ms": 835.4456999950344
+      },
+      {
+        "block_ms": 0.9907839894294739,
+        "peak_allocated_bytes": 15331999744,
+        "peak_reserved_bytes": 15380512768,
+        "uid": "development:libero_90/KITCHEN_SCENE9_turn_on_the_stove_and_put_the_frying_pan_on_it:demo_5:0",
+        "wall_ms": 835.3748520021327
+      },
+      {
+        "block_ms": 0.9965440034866333,
+        "peak_allocated_bytes": 15331999744,
+        "peak_reserved_bytes": 15380512768,
+        "uid": "development:libero_90/KITCHEN_SCENE9_turn_on_the_stove_and_put_the_frying_pan_on_it:demo_5:0",
+        "wall_ms": 833.9343360130442
+      },
+      {
+        "block_ms": 0.9778879880905151,
+        "peak_allocated_bytes": 15332534272,
+        "peak_reserved_bytes": 15380512768,
+        "uid": "development:libero_90/KITCHEN_SCENE9_turn_on_the_stove_and_put_the_frying_pan_on_it:demo_5:0",
+        "wall_ms": 835.4726469988236
+      }
+    ]
+  },
+  "selection_seed": 123,
+  "status": "passed",
+  "thresholds": {
+    "e2_clean": [
+      0.40399999999999997,
+      0.40399999999999997
+    ],
+    "e2_raw": [
+      0.417,
+      0.417
+    ],
+    "e3_clean": [
+      0.416,
+      0.416
+    ],
+    "e3_global": [
+      0.409,
+      0.409
+    ],
+    "e3_raw": [
+      0.429,
+      0.429
+    ],
+    "e3_roles": [
+      0.394,
+      0.434
+    ]
+  },
+  "unique_observations": 12
+}

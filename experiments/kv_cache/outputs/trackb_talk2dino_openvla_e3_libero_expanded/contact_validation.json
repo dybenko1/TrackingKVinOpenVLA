@@ -1,0 +1,7 @@
+{
+  "demonstrations": 24,
+  "instances": 948,
+  "method": "Recorded XML and exact observation t to state t+1. MuJoCo forward computes contacts; geometry distance must be nonpositive. No rendering, environment step, action, or policy call.",
+  "missing_contact_mapping": 0,
+  "status": "passed"
+}

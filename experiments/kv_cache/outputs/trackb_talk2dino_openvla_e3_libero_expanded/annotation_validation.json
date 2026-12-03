@@ -1,20 +1,24 @@
 {
   "actions_applied": false,
+  "development_role_floor_counter_correction": "prepare.py looked up plural reporting keys in a singular role dictionary. Counts are recomputed from aligned cached role occupancy times valid mass. Training used the singular channels directly.",
   "development_role_floor_measurability": {
     "destination_objects": {
-      "development_visible_rows": 0,
-      "measurable": false,
-      "metric_role": "destination_object"
+      "development_visible_rows": 384,
+      "measurable": true,
+      "metric_role": "destination_object",
+      "valid_fractional_patch_mass": 5505.333984375
     },
     "manipulated_objects": {
-      "development_visible_rows": 0,
-      "measurable": false,
-      "metric_role": "manipulated_object"
+      "development_visible_rows": 1142,
+      "measurable": true,
+      "metric_role": "manipulated_object",
+      "valid_fractional_patch_mass": 5866.83203125
     },
     "task_relevant_fixtures": {
-      "development_visible_rows": 0,
-      "measurable": false,
-      "metric_role": "task_fixture"
+      "development_visible_rows": 672,
+      "measurable": true,
+      "metric_role": "task_fixture",
+      "valid_fractional_patch_mass": 16974.02734375
     }
   },
   "empty_task_mask_rows": 0,

@@ -1,5 +1,6 @@
 {
   "actions_applied": false,
+  "frozen_manifest_sha256": "46ca6dfab0280bfb916b361443ad46ca6459895398c3b992c0e22b7c46830f17",
   "manifest_sha256": "43e07d27307b60456efa1a93fece1fcd90afbfd30d54706ee57c007ba940aa21",
   "new_final_tasks": [
     {
@@ -496,8 +497,8 @@
   "old_training_rows": 8000,
   "schema_version": 3,
   "seed": 123,
-  "source_hf_dataset": null,
-  "source_revision": null,
+  "source_hf_dataset": "yifengzhu-hf/LIBERO-datasets",
+  "source_revision": "f13aa24a3da8c43c7225569f28c562979fa0e35a",
   "split_counts": {
     "demo_holdout": 768,
     "development": 1152,

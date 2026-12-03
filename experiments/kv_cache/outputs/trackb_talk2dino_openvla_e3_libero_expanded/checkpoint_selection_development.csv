@@ -1,0 +1,6 @@
+checkpoint,eligible,original_threshold,union_tiebreak_threshold,coverage,original_own_misses,union_misses
+epoch00,68,0.417,0.417,0.3389316134982639,1,0
+epoch10,76,0.429,0.429,0.6197848849826388,1,0
+epoch20,81,0.43,0.43,0.6472235785590278,1,0
+epoch26,80,0.429,0.429,0.6480780707465278,1,0
+epoch30,80,0.429,0.429,0.6480712890625,1,0
