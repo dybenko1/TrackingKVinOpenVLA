@@ -1,0 +1,228 @@
+{
+  "configuration_sha256": "4ed8c2052163eea5b51b12ebe9c5707767aaa541b4377f210e0593d9cfeb129a",
+  "fingerprint": "fc18cd20705e9125ff86c305f836e7ff3d4ee348a64561b8cb359cd3529c5aed",
+  "model_shas": {
+    "clip": "5806e77cd80f8b59890b7e101eabd078d9fb84e6937f9e85e4ecb61988df416f",
+    "e2": "236f6ab9a3456e544fee8a37e20f0593be914f4d7527033f907656cf38819bb9",
+    "e3": "7ee1fe84b9cec2220d5a7bd3d9c5e3eb2c3a05e9b54679d0e065e671ed8564b4"
+  },
+  "order": [
+    {
+      "arm": "fresh",
+      "ordinal": 0,
+      "state_id": 0,
+      "task_id": 4
+    },
+    {
+      "arm": "oracle_r5",
+      "ordinal": 1,
+      "state_id": 0,
+      "task_id": 4
+    },
+    {
+      "arm": "e2_r5",
+      "ordinal": 2,
+      "state_id": 0,
+      "task_id": 4
+    },
+    {
+      "arm": "e3_global_r5",
+      "ordinal": 3,
+      "state_id": 0,
+      "task_id": 4
+    },
+    {
+      "arm": "oracle_r5",
+      "ordinal": 4,
+      "state_id": 1,
+      "task_id": 4
+    },
+    {
+      "arm": "e2_r5",
+      "ordinal": 5,
+      "state_id": 1,
+      "task_id": 4
+    },
+    {
+      "arm": "e3_global_r5",
+      "ordinal": 6,
+      "state_id": 1,
+      "task_id": 4
+    },
+    {
+      "arm": "fresh",
+      "ordinal": 7,
+      "state_id": 1,
+      "task_id": 4
+    },
+    {
+      "arm": "e2_r5",
+      "ordinal": 8,
+      "state_id": 2,
+      "task_id": 4
+    },
+    {
+      "arm": "e3_global_r5",
+      "ordinal": 9,
+      "state_id": 2,
+      "task_id": 4
+    },
+    {
+      "arm": "fresh",
+      "ordinal": 10,
+      "state_id": 2,
+      "task_id": 4
+    },
+    {
+      "arm": "oracle_r5",
+      "ordinal": 11,
+      "state_id": 2,
+      "task_id": 4
+    },
+    {
+      "arm": "e3_global_r5",
+      "ordinal": 12,
+      "state_id": 0,
+      "task_id": 5
+    },
+    {
+      "arm": "fresh",
+      "ordinal": 13,
+      "state_id": 0,
+      "task_id": 5
+    },
+    {
+      "arm": "oracle_r5",
+      "ordinal": 14,
+      "state_id": 0,
+      "task_id": 5
+    },
+    {
+      "arm": "e2_r5",
+      "ordinal": 15,
+      "state_id": 0,
+      "task_id": 5
+    },
+    {
+      "arm": "fresh",
+      "ordinal": 16,
+      "state_id": 1,
+      "task_id": 5
+    },
+    {
+      "arm": "oracle_r5",
+      "ordinal": 17,
+      "state_id": 1,
+      "task_id": 5
+    },
+    {
+      "arm": "e2_r5",
+      "ordinal": 18,
+      "state_id": 1,
+      "task_id": 5
+    },
+    {
+      "arm": "e3_global_r5",
+      "ordinal": 19,
+      "state_id": 1,
+      "task_id": 5
+    },
+    {
+      "arm": "oracle_r5",
+      "ordinal": 20,
+      "state_id": 2,
+      "task_id": 5
+    },
+    {
+      "arm": "e2_r5",
+      "ordinal": 21,
+      "state_id": 2,
+      "task_id": 5
+    },
+    {
+      "arm": "e3_global_r5",
+      "ordinal": 22,
+      "state_id": 2,
+      "task_id": 5
+    },
+    {
+      "arm": "fresh",
+      "ordinal": 23,
+      "state_id": 2,
+      "task_id": 5
+    },
+    {
+      "arm": "e2_r5",
+      "ordinal": 24,
+      "state_id": 0,
+      "task_id": 7
+    },
+    {
+      "arm": "e3_global_r5",
+      "ordinal": 25,
+      "state_id": 0,
+      "task_id": 7
+    },
+    {
+      "arm": "fresh",
+      "ordinal": 26,
+      "state_id": 0,
+      "task_id": 7
+    },
+    {
+      "arm": "oracle_r5",
+      "ordinal": 27,
+      "state_id": 0,
+      "task_id": 7
+    },
+    {
+      "arm": "e3_global_r5",
+      "ordinal": 28,
+      "state_id": 1,
+      "task_id": 7
+    },
+    {
+      "arm": "fresh",
+      "ordinal": 29,
+      "state_id": 1,
+      "task_id": 7
+    },
+    {
+      "arm": "oracle_r5",
+      "ordinal": 30,
+      "state_id": 1,
+      "task_id": 7
+    },
+    {
+      "arm": "e2_r5",
+      "ordinal": 31,
+      "state_id": 1,
+      "task_id": 7
+    },
+    {
+      "arm": "fresh",
+      "ordinal": 32,
+      "state_id": 2,
+      "task_id": 7
+    },
+    {
+      "arm": "oracle_r5",
+      "ordinal": 33,
+      "state_id": 2,
+      "task_id": 7
+    },
+    {
+      "arm": "e2_r5",
+      "ordinal": 34,
+      "state_id": 2,
+      "task_id": 7
+    },
+    {
+      "arm": "e3_global_r5",
+      "ordinal": 35,
+      "state_id": 2,
+      "task_id": 7
+    }
+  ],
+  "script_sha256": "32a86f60a6097583c1f7a262ba7f0526542051fb8a45170753cfb583effa5dd0"
+}

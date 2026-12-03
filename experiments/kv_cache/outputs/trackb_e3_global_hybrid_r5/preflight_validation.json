@@ -1,0 +1,334 @@
+{
+  "attention_backend": "sdpa",
+  "checkpoint_hashes_match": true,
+  "deployment_query_quality_baseline": [
+    {
+      "filtered_bg_candidate_coverage": 0.18359375,
+      "filtered_to_unfiltered_lost_fg": 0,
+      "filtered_to_unfiltered_new_fg": 0,
+      "frame_visible_query_count": 4,
+      "model": "e2_r5",
+      "query_count": 4,
+      "raw_score_max_abs_delta_vs_offline": 0.0,
+      "role_recalls": {
+        "destination_objects": 0.409708708524704,
+        "manipulated_objects": 1.0,
+        "other_objects": 0.7863835096359253,
+        "robot_arm": 1.0,
+        "robot_gripper": 1.0,
+        "robot_mount": 1.0,
+        "static_scene_background": 0.7018068432807922
+      },
+      "task_id": 4,
+      "task_union_miss": false,
+      "threshold": 0.417,
+      "unfiltered_bg_candidate_coverage": 0.18359375
+    },
+    {
+      "filtered_bg_candidate_coverage": 0.0,
+      "filtered_to_unfiltered_lost_fg": 0,
+      "filtered_to_unfiltered_new_fg": 0,
+      "frame_visible_query_count": 4,
+      "model": "e3_global_r5",
+      "query_count": 4,
+      "raw_score_max_abs_delta_vs_offline": 0.0,
+      "role_recalls": {
+        "destination_objects": 1.0,
+        "manipulated_objects": 1.0,
+        "other_objects": 1.0,
+        "robot_arm": 1.0,
+        "robot_gripper": 1.0,
+        "robot_mount": 1.0,
+        "static_scene_background": 1.0
+      },
+      "task_id": 4,
+      "task_union_miss": false,
+      "threshold": 0.409,
+      "unfiltered_bg_candidate_coverage": 0.0
+    },
+    {
+      "filtered_bg_candidate_coverage": 0.19921875,
+      "filtered_to_unfiltered_lost_fg": 0,
+      "filtered_to_unfiltered_new_fg": 0,
+      "frame_visible_query_count": 4,
+      "model": "e2_r5",
+      "query_count": 4,
+      "raw_score_max_abs_delta_vs_offline": 0.0,
+      "role_recalls": {
+        "destination_objects": 0.3789868652820587,
+        "manipulated_objects": 1.0,
+        "other_objects": 1.0,
+        "robot_arm": 1.0,
+        "robot_gripper": 1.0,
+        "robot_mount": 1.0,
+        "static_scene_background": 0.5787522196769714
+      },
+      "task_id": 5,
+      "task_union_miss": false,
+      "threshold": 0.417,
+      "unfiltered_bg_candidate_coverage": 0.19921875
+    },
+    {
+      "filtered_bg_candidate_coverage": 0.0,
+      "filtered_to_unfiltered_lost_fg": 0,
+      "filtered_to_unfiltered_new_fg": 0,
+      "frame_visible_query_count": 4,
+      "model": "e3_global_r5",
+      "query_count": 4,
+      "raw_score_max_abs_delta_vs_offline": 0.0,
+      "role_recalls": {
+        "destination_objects": 1.0,
+        "manipulated_objects": 1.0,
+        "other_objects": 1.0,
+        "robot_arm": 1.0,
+        "robot_gripper": 1.0,
+        "robot_mount": 1.0,
+        "static_scene_background": 1.0
+      },
+      "task_id": 5,
+      "task_union_miss": false,
+      "threshold": 0.409,
+      "unfiltered_bg_candidate_coverage": 0.0
+    },
+    {
+      "filtered_bg_candidate_coverage": 0.19140625,
+      "filtered_to_unfiltered_lost_fg": 33,
+      "filtered_to_unfiltered_new_fg": 0,
+      "frame_visible_query_count": 4,
+      "model": "e2_r5",
+      "query_count": 5,
+      "raw_score_max_abs_delta_vs_offline": 0.0,
+      "role_recalls": {
+        "destination_objects": 0.7917068600654602,
+        "manipulated_objects": 1.0,
+        "other_objects": 1.0,
+        "robot_arm": 1.0,
+        "robot_gripper": 1.0,
+        "robot_mount": 1.0,
+        "static_scene_background": 0.9045909643173218
+      },
+      "task_id": 7,
+      "task_union_miss": false,
+      "threshold": 0.417,
+      "unfiltered_bg_candidate_coverage": 0.0625
+    },
+    {
+      "filtered_bg_candidate_coverage": 0.0,
+      "filtered_to_unfiltered_lost_fg": 0,
+      "filtered_to_unfiltered_new_fg": 0,
+      "frame_visible_query_count": 4,
+      "model": "e3_global_r5",
+      "query_count": 5,
+      "raw_score_max_abs_delta_vs_offline": 0.0,
+      "role_recalls": {
+        "destination_objects": 1.0,
+        "manipulated_objects": 1.0,
+        "other_objects": 1.0,
+        "robot_arm": 1.0,
+        "robot_gripper": 1.0,
+        "robot_mount": 1.0,
+        "static_scene_background": 1.0
+      },
+      "task_id": 7,
+      "task_union_miss": false,
+      "threshold": 0.409,
+      "unfiltered_bg_candidate_coverage": 0.0
+    }
+  ],
+  "diagnostic_record_reload": "passed",
+  "dino_blocks": 24,
+  "dino_heads": 16,
+  "dino_registers": 4,
+  "dino_width": 1024,
+  "fresh_policy_parity": [
+    {
+      "action_tokens_equal": true,
+      "block23_equal": true,
+      "block24_calls_adapted": 1,
+      "block24_calls_baseline": 1,
+      "fused_equal": true,
+      "projector_equal": true,
+      "task_id": 4
+    },
+    {
+      "action_tokens_equal": true,
+      "block23_equal": true,
+      "block24_calls_adapted": 1,
+      "block24_calls_baseline": 1,
+      "fused_equal": true,
+      "projector_equal": true,
+      "task_id": 5
+    },
+    {
+      "action_tokens_equal": true,
+      "block23_equal": true,
+      "block24_calls_adapted": 1,
+      "block24_calls_baseline": 1,
+      "fused_equal": true,
+      "projector_equal": true,
+      "task_id": 7
+    }
+  ],
+  "mask_16x16_alignment": 256,
+  "offline_raw_score_parity": [
+    {
+      "max_abs_delta_vs_offline": 0.0,
+      "model": "e2_r5",
+      "offline_raw_parity": "passed",
+      "query_count": 4,
+      "score_shape": [
+        4,
+        256
+      ],
+      "task_id": 4,
+      "threshold": 0.417
+    },
+    {
+      "max_abs_delta_vs_offline": 0.0,
+      "model": "e3_global_r5",
+      "offline_raw_parity": "passed",
+      "query_count": 4,
+      "score_shape": [
+        4,
+        256
+      ],
+      "task_id": 4,
+      "threshold": 0.409
+    },
+    {
+      "max_abs_delta_vs_offline": 0.0,
+      "model": "e2_r5",
+      "offline_raw_parity": "passed",
+      "query_count": 4,
+      "score_shape": [
+        4,
+        256
+      ],
+      "task_id": 5,
+      "threshold": 0.417
+    },
+    {
+      "max_abs_delta_vs_offline": 0.0,
+      "model": "e3_global_r5",
+      "offline_raw_parity": "passed",
+      "query_count": 4,
+      "score_shape": [
+        4,
+        256
+      ],
+      "task_id": 5,
+      "threshold": 0.409
+    },
+    {
+      "max_abs_delta_vs_offline": 0.0,
+      "model": "e2_r5",
+      "offline_raw_parity": "passed",
+      "query_count": 5,
+      "score_shape": [
+        5,
+        256
+      ],
+      "task_id": 7,
+      "threshold": 0.417
+    },
+    {
+      "max_abs_delta_vs_offline": 0.0,
+      "model": "e3_global_r5",
+      "offline_raw_parity": "passed",
+      "query_count": 5,
+      "score_shape": [
+        5,
+        256
+      ],
+      "task_id": 7,
+      "threshold": 0.409
+    }
+  ],
+  "openvla_revision": "962318cec55ac10993ff0f5f43eda9a270b4c873",
+  "oracle_isolation": "learned callback accepts only CLIP/DINO features and frozen threshold; simulator labels are read only in separate oracle/diagnostic paths",
+  "run_fingerprint": "fc18cd20705e9125ff86c305f836e7ff3d4ee348a64561b8cb359cd3529c5aed",
+  "semantic_thresholds": {
+    "e2_r5": 0.417,
+    "e3_global_r5": 0.409
+  },
+  "six_step_live_cache_cycles": [
+    {
+      "all_reuse_layers": true,
+      "arm": "oracle_r5",
+      "episode_status": "complete",
+      "source_ages": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        0
+      ],
+      "step1_dense_reference": {
+        "action_tokens_equal": true,
+        "interpretation": "BF16 GEMM row-shape numerical differences are tolerated up to the fixed bound; deterministic action tokens must match exactly.",
+        "k_v_rows_full_then_cache_inserted": true,
+        "logit_atol": 0.5,
+        "logit_rtol": 0.005,
+        "max_logit_abs_diff": 0.484375,
+        "reuse_kv_positions_match_refresh_source_exactly": true,
+        "status": "passed"
+      },
+      "steps": 6
+    },
+    {
+      "all_reuse_layers": true,
+      "arm": "e2_r5",
+      "episode_status": "complete",
+      "source_ages": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        0
+      ],
+      "step1_dense_reference": {
+        "action_tokens_equal": true,
+        "interpretation": "BF16 GEMM row-shape numerical differences are tolerated up to the fixed bound; deterministic action tokens must match exactly.",
+        "k_v_rows_full_then_cache_inserted": true,
+        "logit_atol": 0.5,
+        "logit_rtol": 0.005,
+        "max_logit_abs_diff": 0.0,
+        "reuse_kv_positions_match_refresh_source_exactly": true,
+        "status": "passed"
+      },
+      "steps": 6
+    },
+    {
+      "all_reuse_layers": true,
+      "arm": "e3_global_r5",
+      "episode_status": "complete",
+      "source_ages": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        0
+      ],
+      "step1_dense_reference": {
+        "action_tokens_equal": true,
+        "interpretation": "BF16 GEMM row-shape numerical differences are tolerated up to the fixed bound; deterministic action tokens must match exactly.",
+        "k_v_rows_full_then_cache_inserted": true,
+        "logit_atol": 0.5,
+        "logit_rtol": 0.005,
+        "max_logit_abs_diff": 0.0,
+        "reuse_kv_positions_match_refresh_source_exactly": true,
+        "status": "passed"
+      },
+      "steps": 6
+    }
+  ],
+  "status": "passed",
+  "task_training_overlap_audit": "task_training_overlap_audit.json",
+  "test_protected_bg_count": 14,
+  "thresholds_frozen": true,
+  "top10_rounding_ties": "Stage3C nearest integer half-up; stable descending score then ascending index",
+  "worktree_head": "fce37b0e93398cd84c8d429e7fff0ca3f6f31bd8"
+}

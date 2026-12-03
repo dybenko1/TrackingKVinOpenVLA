@@ -1,0 +1,8 @@
+{
+  "pre_action_rgb_geometry": "224x224 policy tensor and separate original raw sensor RGB preserved",
+  "primary_decision_records": 4610,
+  "query_scores": "per-query score maps retained for E2/E3; instance occupancy names retained",
+  "role_fractional_occupancy": "7 x 256, matched to pre-action simulator segmentation",
+  "source_hashes_checked": 4610,
+  "status": "passed"
+}

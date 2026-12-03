@@ -1,0 +1,78 @@
+{
+  "cycles": [
+    {
+      "all_reuse_layers": true,
+      "arm": "oracle_r5",
+      "episode_status": "complete",
+      "source_ages": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        0
+      ],
+      "step1_dense_reference": {
+        "action_tokens_equal": true,
+        "interpretation": "BF16 GEMM row-shape numerical differences are tolerated up to the fixed bound; deterministic action tokens must match exactly.",
+        "k_v_rows_full_then_cache_inserted": true,
+        "logit_atol": 0.5,
+        "logit_rtol": 0.005,
+        "max_logit_abs_diff": 0.484375,
+        "reuse_kv_positions_match_refresh_source_exactly": true,
+        "status": "passed"
+      },
+      "steps": 6
+    },
+    {
+      "all_reuse_layers": true,
+      "arm": "e2_r5",
+      "episode_status": "complete",
+      "source_ages": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        0
+      ],
+      "step1_dense_reference": {
+        "action_tokens_equal": true,
+        "interpretation": "BF16 GEMM row-shape numerical differences are tolerated up to the fixed bound; deterministic action tokens must match exactly.",
+        "k_v_rows_full_then_cache_inserted": true,
+        "logit_atol": 0.5,
+        "logit_rtol": 0.005,
+        "max_logit_abs_diff": 0.0,
+        "reuse_kv_positions_match_refresh_source_exactly": true,
+        "status": "passed"
+      },
+      "steps": 6
+    },
+    {
+      "all_reuse_layers": true,
+      "arm": "e3_global_r5",
+      "episode_status": "complete",
+      "source_ages": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        0
+      ],
+      "step1_dense_reference": {
+        "action_tokens_equal": true,
+        "interpretation": "BF16 GEMM row-shape numerical differences are tolerated up to the fixed bound; deterministic action tokens must match exactly.",
+        "k_v_rows_full_then_cache_inserted": true,
+        "logit_atol": 0.5,
+        "logit_rtol": 0.005,
+        "max_logit_abs_diff": 0.0,
+        "reuse_kv_positions_match_refresh_source_exactly": true,
+        "status": "passed"
+      },
+      "steps": 6
+    }
+  ],
+  "method": "full K/V projections then replace eligible visual rows with the same immutable refresh generation at DynamicCache.update; compared logits and deterministic action tokens",
+  "status": "passed"
+}

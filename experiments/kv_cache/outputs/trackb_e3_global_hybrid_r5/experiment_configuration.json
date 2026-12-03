@@ -1,0 +1,61 @@
+{
+  "arms": [
+    "fresh",
+    "oracle_r5",
+    "e2_r5",
+    "e3_global_r5"
+  ],
+  "attention_backend": "sdpa",
+  "attention_fraction": 0.1,
+  "clip_checkpoint": "/opt/openvla/cache/models/openai/clip/ViT-B-16.pt",
+  "clip_sha256": "5806e77cd80f8b59890b7e101eabd078d9fb84e6937f9e85e4ecb61988df416f",
+  "configuration_sha256": "4ed8c2052163eea5b51b12ebe9c5707767aaa541b4377f210e0593d9cfeb129a",
+  "dense_reference_tolerance": {
+    "atol": 0.5,
+    "dtype": "runtime BF16",
+    "rtol": 0.005
+  },
+  "dino_feature": "native OpenVLA DINOv2 block24 output, final LayerNorm, 5 global tokens excluded; 256x1024",
+  "e2_checkpoint": "/opt/openvla/cache/datasets/talk2dino_openvla_adaptation_v1/checkpoints/e2/best_projection.pt",
+  "e2_sha256": "236f6ab9a3456e544fee8a37e20f0593be914f4d7527033f907656cf38819bb9",
+  "e3_checkpoint": "/opt/openvla/cache/datasets/trackb_talk2dino_openvla_e3_libero_expanded/checkpoints/best_development.pt",
+  "e3_sha256": "7ee1fe84b9cec2220d5a7bd3d9c5e3eb2c3a05e9b54679d0e065e671ed8564b4",
+  "experiment": "Track B E3 Global Conservative vs E2 Hybrid R5",
+  "gpu": "Orin",
+  "horizon": 220,
+  "openvla_revision": "962318cec55ac10993ff0f5f43eda9a270b4c873",
+  "oracle": "Stage3A/3B simulator segmentation foreground; privileged only in oracle_r5",
+  "policy_attention": "Stage3C frozen-refresh Llama layer15 relevance sidecar; top10% current predicted BG; historical half-up rounding and stable index tie-break",
+  "refresh_interval": 5,
+  "scoring": "RAW=sigmoid(cosine(normalized CLIP-projected query, normalized DINO block24 patch)); per-patch max over independent instruction-derived queries; FG score >= arm threshold; no clean/PAMR",
+  "seed": 7,
+  "settling_steps": 10,
+  "source": "immutable independent full-refresh K/V snapshots; R5 ages 1-4; full Q; physical K and V projection skips across 32 layers",
+  "source_sha256": {
+    "e3_expanded_training_definition": "b24b4147402df4dab357c6e05c5a4d57a1cb566101c449211535a7ee459076ec",
+    "hybrid_r5_projection_skip": "8272574678af129ad8dcabb31ede47e251d77b233039c4aaab81a1dc503f4710",
+    "oracle_mask": "15bb057e696b830b84727bb2bedfae66a46c663849dc5a25e5dd0b11ceae242f",
+    "runner": "32a86f60a6097583c1f7a262ba7f0526542051fb8a45170753cfb583effa5dd0",
+    "stage3b_oracle_full_kv_matrix": "33f518b0294e9c9d5d55c00f199c8e99af08bec407ae0c17b8b189ccdd2a6625",
+    "stage3c_attention": "445bca8f25dd679e94b0e0f20c1e86138ccdeb380ea0e751ef0c11cb80f54fc9",
+    "stage3e_ranking": "d3a49c8bed8aa5842fc76cfc45ffab828852ea80f29f2672f7db610d92146c30",
+    "stage4a_policy_call": "52889dfab5ce2d1aad25999acb98cdfbab6a80c5f4d8210a8df4710bc3226b3f",
+    "talk2dino_model": "606454fca96a26b03f2855e98fa4c363a4a29720ef9656595a0886e04eb601b8"
+  },
+  "states": [
+    0,
+    1,
+    2
+  ],
+  "tasks": [
+    4,
+    5,
+    7
+  ],
+  "thresholds": {
+    "e2_r5": 0.417,
+    "e3_global_r5": 0.409
+  },
+  "torch": "2.6.0",
+  "transformers": "4.49.0"
+}

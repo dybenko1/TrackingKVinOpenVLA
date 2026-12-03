@@ -1,0 +1,189 @@
+{
+  "e2_counts": {
+    "development": 288,
+    "new_heldout": 336,
+    "train": 1728
+  },
+  "e2_manifest_sha256": "4b428bf9e98e2a60b3ac0423b61acd9b5d45fb49dac836d4dffd647bbc4f7387",
+  "e2_manifest_status": "complete",
+  "e2_training_manifest": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_talk2dino_openvla_adaptation/dataset_manifest.json",
+  "e2_warm_start_for_e3": true,
+  "e3_manifest_sha256": "29c639269401581283dbfbf90a11dad2ce38d7f242a01fc6335f65bcf2305852",
+  "e3_new_training_task_identity_count": 24,
+  "e3_split_counts": {
+    "demo_holdout": 768,
+    "development": 1152,
+    "task_disjoint_final": 576,
+    "train_new": 8000,
+    "train_old": 8000
+  },
+  "e3_training_manifest": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_talk2dino_openvla_e3_libero_expanded/dataset_manifest_public.json",
+  "interpretation": "This is not a task-disjoint generalization experiment. Exact identity and lexical/category overlap are reported separately; demonstration-level relation to benchmark initial states is not traceable from these manifests.",
+  "status": "complete",
+  "target_task_count": 3,
+  "tasks": [
+    {
+      "demonstration_overlap": "unknown; benchmark initial-state ids are not linked to HDF5 demo ids in the training manifests",
+      "e2_lexically_related_training_tasks": [
+        {
+          "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+          "shared_content_terms": [
+            "black",
+            "bowl",
+            "plate"
+          ]
+        },
+        {
+          "instruction": "pick up the black bowl from table center and place it on the plate",
+          "shared_content_terms": [
+            "black",
+            "bowl",
+            "plate"
+          ]
+        },
+        {
+          "instruction": "open the middle drawer of the cabinet",
+          "shared_content_terms": [
+            "cabinet",
+            "drawer"
+          ]
+        },
+        {
+          "instruction": "put the bowl on the plate",
+          "shared_content_terms": [
+            "bowl",
+            "plate"
+          ]
+        }
+      ],
+      "e2_task_identity_exact_overlap": [],
+      "e3_lexically_related_training_tasks": [
+        {
+          "shared_content_terms": [
+            "black",
+            "bowl",
+            "cabinet",
+            "drawer"
+          ],
+          "task_id": "libero_10/KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it"
+        },
+        {
+          "shared_content_terms": [
+            "bowl",
+            "plate"
+          ],
+          "task_id": "libero_90/KITCHEN_SCENE7_put_the_white_bowl_on_the_plate"
+        }
+      ],
+      "e3_task_identity_exact_overlap": [],
+      "e3_warm_start_includes_e2": true,
+      "instruction": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+      "object_category_overlap": "present/expected; the manifests and target instructions share household-object and fixture categories; this is distinct from task identity overlap",
+      "task_id": 4,
+      "task_name": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate"
+    },
+    {
+      "demonstration_overlap": "unknown; benchmark initial-state ids are not linked to HDF5 demo ids in the training manifests",
+      "e2_lexically_related_training_tasks": [
+        {
+          "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+          "shared_content_terms": [
+            "black",
+            "bowl",
+            "plate",
+            "ramekin"
+          ]
+        },
+        {
+          "instruction": "pick up the black bowl from table center and place it on the plate",
+          "shared_content_terms": [
+            "black",
+            "bowl",
+            "plate"
+          ]
+        },
+        {
+          "instruction": "put the bowl on the plate",
+          "shared_content_terms": [
+            "bowl",
+            "plate"
+          ]
+        }
+      ],
+      "e2_task_identity_exact_overlap": [],
+      "e3_lexically_related_training_tasks": [
+        {
+          "shared_content_terms": [
+            "black",
+            "bowl"
+          ],
+          "task_id": "libero_10/KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it"
+        },
+        {
+          "shared_content_terms": [
+            "bowl",
+            "plate"
+          ],
+          "task_id": "libero_90/KITCHEN_SCENE7_put_the_white_bowl_on_the_plate"
+        }
+      ],
+      "e3_task_identity_exact_overlap": [],
+      "e3_warm_start_includes_e2": true,
+      "instruction": "pick up the black bowl on the ramekin and place it on the plate",
+      "object_category_overlap": "present/expected; the manifests and target instructions share household-object and fixture categories; this is distinct from task identity overlap",
+      "task_id": 5,
+      "task_name": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate"
+    },
+    {
+      "demonstration_overlap": "unknown; benchmark initial-state ids are not linked to HDF5 demo ids in the training manifests",
+      "e2_lexically_related_training_tasks": [
+        {
+          "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+          "shared_content_terms": [
+            "black",
+            "bowl",
+            "plate"
+          ]
+        },
+        {
+          "instruction": "pick up the black bowl from table center and place it on the plate",
+          "shared_content_terms": [
+            "black",
+            "bowl",
+            "plate"
+          ]
+        },
+        {
+          "instruction": "put the bowl on the plate",
+          "shared_content_terms": [
+            "bowl",
+            "plate"
+          ]
+        }
+      ],
+      "e2_task_identity_exact_overlap": [],
+      "e3_lexically_related_training_tasks": [
+        {
+          "shared_content_terms": [
+            "black",
+            "bowl"
+          ],
+          "task_id": "libero_10/KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it"
+        },
+        {
+          "shared_content_terms": [
+            "bowl",
+            "plate"
+          ],
+          "task_id": "libero_90/KITCHEN_SCENE7_put_the_white_bowl_on_the_plate"
+        }
+      ],
+      "e3_task_identity_exact_overlap": [],
+      "e3_warm_start_includes_e2": true,
+      "instruction": "pick up the black bowl on the stove and place it on the plate",
+      "object_category_overlap": "present/expected; the manifests and target instructions share household-object and fixture categories; this is distinct from task identity overlap",
+      "task_id": 7,
+      "task_name": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate"
+    }
+  ]
+}

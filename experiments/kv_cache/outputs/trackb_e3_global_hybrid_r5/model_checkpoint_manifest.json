@@ -1,0 +1,19 @@
+{
+  "clip": {
+    "path": "/opt/openvla/cache/models/openai/clip/ViT-B-16.pt",
+    "sha256": "5806e77cd80f8b59890b7e101eabd078d9fb84e6937f9e85e4ecb61988df416f"
+  },
+  "e2": {
+    "path": "/opt/openvla/cache/datasets/talk2dino_openvla_adaptation_v1/checkpoints/e2/best_projection.pt",
+    "sha256": "236f6ab9a3456e544fee8a37e20f0593be914f4d7527033f907656cf38819bb9",
+    "threshold": 0.417
+  },
+  "e3": {
+    "path": "/opt/openvla/cache/datasets/trackb_talk2dino_openvla_e3_libero_expanded/checkpoints/best_development.pt",
+    "sha256": "7ee1fe84b9cec2220d5a7bd3d9c5e3eb2c3a05e9b54679d0e065e671ed8564b4",
+    "threshold": 0.409
+  },
+  "openvla_revision": "962318cec55ac10993ff0f5f43eda9a270b4c873",
+  "run_fingerprint": "fc18cd20705e9125ff86c305f836e7ff3d4ee348a64561b8cb359cd3529c5aed",
+  "status": "verified"
+}

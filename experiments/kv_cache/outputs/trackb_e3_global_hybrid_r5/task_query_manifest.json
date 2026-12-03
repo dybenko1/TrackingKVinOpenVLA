@@ -1,0 +1,141 @@
+{
+  "frozen_before_target_predictions": true,
+  "query_source": "instruction-only fixed phrase extraction plus robot arm/gripper prompts",
+  "tasks": [
+    {
+      "initial_state_hashes": {
+        "0": "2e3f91b350eaef1b23c2d4ee14c513b2158a106bff7ed6c249b58e2cf89367f4",
+        "1": "d1f552d41794709fdcdccf886e4be6384f15a50c1d0e6227a99e08d86e19e23e",
+        "2": "d5a2a728be37ce588fd1326df08b48cb9e1913b333c6719bb7059308783d4731"
+      },
+      "initial_state_ids": [
+        0,
+        1,
+        2
+      ],
+      "instruction": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+      "queries": [
+        {
+          "phrase": "bowl",
+          "role": "manipulated_object",
+          "rule": "pick-object",
+          "source": "task_instruction"
+        },
+        {
+          "phrase": "plate",
+          "role": "destination_or_fixture",
+          "rule": "pronoun-target",
+          "source": "task_instruction"
+        },
+        {
+          "phrase": "robot arm",
+          "role": "robot_arm",
+          "rule": "always-include-robot-roles",
+          "source": "fixed_robot_role_prompt"
+        },
+        {
+          "phrase": "robot gripper",
+          "role": "robot_gripper",
+          "rule": "always-include-robot-roles",
+          "source": "fixed_robot_role_prompt"
+        }
+      ],
+      "query_manifest_id": "9af1989ca8eeba32affaa54fe31fd55f5134437cfcc1b57160ad272c230ce707",
+      "suite": "libero_spatial",
+      "task_id": 4,
+      "task_name": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate"
+    },
+    {
+      "initial_state_hashes": {
+        "0": "63f019944e240d60a5770936f1eaa3853e38bbfeb1c26c987826fb004ed4346c",
+        "1": "7e74f7975ea3899ecb94c8bee1f302127d74c600d13393826d7537db89bf9cc1",
+        "2": "56ae454858e60cf316c3e75237109ba85d8808ab2ef57108c3f9b96c1e839ff3"
+      },
+      "initial_state_ids": [
+        0,
+        1,
+        2
+      ],
+      "instruction": "pick up the black bowl on the ramekin and place it on the plate",
+      "queries": [
+        {
+          "phrase": "bowl",
+          "role": "manipulated_object",
+          "rule": "pick-object",
+          "source": "task_instruction"
+        },
+        {
+          "phrase": "plate",
+          "role": "destination_or_fixture",
+          "rule": "pronoun-target",
+          "source": "task_instruction"
+        },
+        {
+          "phrase": "robot arm",
+          "role": "robot_arm",
+          "rule": "always-include-robot-roles",
+          "source": "fixed_robot_role_prompt"
+        },
+        {
+          "phrase": "robot gripper",
+          "role": "robot_gripper",
+          "rule": "always-include-robot-roles",
+          "source": "fixed_robot_role_prompt"
+        }
+      ],
+      "query_manifest_id": "9af1989ca8eeba32affaa54fe31fd55f5134437cfcc1b57160ad272c230ce707",
+      "suite": "libero_spatial",
+      "task_id": 5,
+      "task_name": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate"
+    },
+    {
+      "initial_state_hashes": {
+        "0": "501105aff4e1897d96cac0d0ee69fc702ad209e317511807e27df8b421ae1f2a",
+        "1": "9fb3287b9233e63f3c25de74a5c1697d6c3e3ce33d71da6cb975e98884df7b65",
+        "2": "055ebb922514bbc2796db6201c2eb1f36c0f2dc6d3e906bdfed720d9d67f25e1"
+      },
+      "initial_state_ids": [
+        0,
+        1,
+        2
+      ],
+      "instruction": "pick up the black bowl on the stove and place it on the plate",
+      "queries": [
+        {
+          "phrase": "bowl",
+          "role": "manipulated_object",
+          "rule": "pick-object",
+          "source": "task_instruction"
+        },
+        {
+          "phrase": "plate",
+          "role": "destination_or_fixture",
+          "rule": "pronoun-target",
+          "source": "task_instruction"
+        },
+        {
+          "phrase": "stove",
+          "role": "task_fixture",
+          "rule": "spatial-fixture",
+          "source": "task_instruction"
+        },
+        {
+          "phrase": "robot arm",
+          "role": "robot_arm",
+          "rule": "always-include-robot-roles",
+          "source": "fixed_robot_role_prompt"
+        },
+        {
+          "phrase": "robot gripper",
+          "role": "robot_gripper",
+          "rule": "always-include-robot-roles",
+          "source": "fixed_robot_role_prompt"
+        }
+      ],
+      "query_manifest_id": "e58502a551050f95a2c34893329dcaa5dc10427c20fad7e7be7135bc34a4179d",
+      "suite": "libero_spatial",
+      "task_id": 7,
+      "task_name": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate"
+    }
+  ]
+}

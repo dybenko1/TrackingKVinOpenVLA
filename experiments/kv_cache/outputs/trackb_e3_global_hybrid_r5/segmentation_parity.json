@@ -1,0 +1,82 @@
+{
+  "checks": [
+    {
+      "max_abs_delta_vs_offline": 0.0,
+      "model": "e2_r5",
+      "offline_raw_parity": "passed",
+      "query_count": 4,
+      "score_shape": [
+        4,
+        256
+      ],
+      "task_id": 4,
+      "threshold": 0.417
+    },
+    {
+      "max_abs_delta_vs_offline": 0.0,
+      "model": "e3_global_r5",
+      "offline_raw_parity": "passed",
+      "query_count": 4,
+      "score_shape": [
+        4,
+        256
+      ],
+      "task_id": 4,
+      "threshold": 0.409
+    },
+    {
+      "max_abs_delta_vs_offline": 0.0,
+      "model": "e2_r5",
+      "offline_raw_parity": "passed",
+      "query_count": 4,
+      "score_shape": [
+        4,
+        256
+      ],
+      "task_id": 5,
+      "threshold": 0.417
+    },
+    {
+      "max_abs_delta_vs_offline": 0.0,
+      "model": "e3_global_r5",
+      "offline_raw_parity": "passed",
+      "query_count": 4,
+      "score_shape": [
+        4,
+        256
+      ],
+      "task_id": 5,
+      "threshold": 0.409
+    },
+    {
+      "max_abs_delta_vs_offline": 0.0,
+      "model": "e2_r5",
+      "offline_raw_parity": "passed",
+      "query_count": 5,
+      "score_shape": [
+        5,
+        256
+      ],
+      "task_id": 7,
+      "threshold": 0.417
+    },
+    {
+      "max_abs_delta_vs_offline": 0.0,
+      "model": "e3_global_r5",
+      "offline_raw_parity": "passed",
+      "query_count": 5,
+      "score_shape": [
+        5,
+        256
+      ],
+      "task_id": 7,
+      "threshold": 0.409
+    }
+  ],
+  "preprocessing": "same existing OpenVLA processor; same live RGB converted through policy_image_from_observation",
+  "status": "passed",
+  "token_grid": [
+    16,
+    16
+  ]
+}

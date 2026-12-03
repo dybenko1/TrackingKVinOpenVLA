@@ -1,0 +1,10 @@
+task_id,state_id,fresh_success,fresh_steps,fresh_termination,oracle_r5_success,oracle_r5_steps,oracle_r5_termination,e2_r5_success,e2_r5_steps,e2_r5_termination,e3_global_r5_success,e3_global_r5_steps,e3_global_r5_termination
+4,0,1,140,success,1,129,success,1,127,success,1,119,success
+4,1,1,145,success,1,143,success,0,220,horizon,1,141,success
+4,2,1,130,success,1,131,success,1,139,success,1,132,success
+5,0,1,105,success,1,111,success,1,102,success,1,96,success
+5,1,1,89,success,1,100,success,1,95,success,1,96,success
+5,2,1,90,success,1,88,success,1,91,success,0,220,horizon
+7,0,1,111,success,1,152,success,1,110,success,1,99,success
+7,1,1,120,success,1,124,success,1,106,success,1,124,success
+7,2,0,220,horizon,1,126,success,1,119,success,0,220,horizon

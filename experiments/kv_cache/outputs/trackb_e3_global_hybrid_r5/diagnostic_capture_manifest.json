@@ -1,0 +1,17 @@
+{
+  "episodes": 36,
+  "includes": [
+    "policy RGB 224x224",
+    "raw sensor RGB",
+    "simulator instance segmentation",
+    "pre-action simulator state",
+    "seven 16x16 fractional role masks",
+    "per-query scores",
+    "semantic/final refresh/reuse masks",
+    "source attention and semantic foreground"
+  ],
+  "per_decision_records": 4610,
+  "pre_action_aligned_npz_count": 4610,
+  "primary_capture_paths": "local ignored output diagnostic_records/*; compact manifest and selected figure summaries are publishable",
+  "run_fingerprint": "fc18cd20705e9125ff86c305f836e7ff3d4ee348a64561b8cb359cd3529c5aed"
+}

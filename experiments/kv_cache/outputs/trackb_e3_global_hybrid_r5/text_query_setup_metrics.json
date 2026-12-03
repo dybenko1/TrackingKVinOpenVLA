@@ -1,0 +1,17 @@
+{
+  "cache_policy": "CLIP seven-template vectors once per instruction; projected normalized vectors once per instruction and E2/E3 model; no text encoding in control loop",
+  "entries": {
+    "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate": {
+      "query_count": 4,
+      "setup_ms": 615.5868260102579
+    },
+    "pick up the black bowl on the ramekin and place it on the plate": {
+      "query_count": 4,
+      "setup_ms": 228.55048200290184
+    },
+    "pick up the black bowl on the stove and place it on the plate": {
+      "query_count": 5,
+      "setup_ms": 266.52837899746373
+    }
+  }
+}

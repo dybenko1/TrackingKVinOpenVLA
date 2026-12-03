@@ -1,0 +1,9 @@
+{
+  "mean_attention_capture_ms": 3.71316509997047,
+  "mean_e2_replay_scoring_ms": 1407.3602186555913,
+  "mean_e3_dino_replay_scoring_ms": 31.606142992247403,
+  "mean_full_policy_attention_ms": 1405.894457226108,
+  "observations": 1150,
+  "status": "complete",
+  "timing_scope": "instrumented common-Fresh observations; one full policy forward with layer-15 sidecar and original DINO block24, plus a DINO-only E3 block24 replay and RAW scoring. This is not closed-loop end-to-end latency."
+}

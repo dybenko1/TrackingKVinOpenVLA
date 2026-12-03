@@ -1,0 +1,72 @@
+{
+  "arms": {
+    "e2_r5": {
+      "components": {
+        "action_decode_mean": 0.04302039045972348,
+        "attention_ranking_mean": 0.11153646718386924,
+        "model_policy_call_mean": 1490.5177052904469,
+        "refresh_attention_capture_mean": 3.784804435369248,
+        "selection_mean": 1.4544143929594255,
+        "semantic_selection_mean": 1.3428779257755563
+      },
+      "max": 1817.779196993797,
+      "mean": 1514.85000103515,
+      "median": 1525.6697029981297,
+      "min": 1411.3275510026142,
+      "p95": 1568.419015602558
+    },
+    "e3_global_r5": {
+      "components": {
+        "action_decode_mean": 0.043253894172643956,
+        "attention_ranking_mean": 0.11368089022433031,
+        "model_policy_call_mean": 1495.1978693353653,
+        "refresh_attention_capture_mean": 3.816483367815165,
+        "selection_mean": 1.453724329706368,
+        "semantic_selection_mean": 1.3400434394820377
+      },
+      "max": 1912.3191319959005,
+      "mean": 1519.940041607783,
+      "median": 1525.600900000427,
+      "min": 1411.6330980032217,
+      "p95": 1590.8358512984705
+    },
+    "fresh": {
+      "components": {
+        "action_decode_mean": 0.06510847898544339,
+        "attention_ranking_mean": 0.0,
+        "model_policy_call_mean": 1396.8707892798525,
+        "refresh_attention_capture_mean": null,
+        "selection_mean": 0.0,
+        "semantic_selection_mean": 0.0
+      },
+      "max": 1815.0378380087204,
+      "mean": 1408.419102301034,
+      "median": 1406.9499034958426,
+      "min": 1399.2067910003243,
+      "p95": 1417.4413781955082
+    },
+    "oracle_r5": {
+      "components": {
+        "action_decode_mean": 0.0594848579698853,
+        "attention_ranking_mean": 0.11069874618323924,
+        "model_policy_call_mean": 1470.7046664974293,
+        "refresh_attention_capture_mean": 3.905057178473928,
+        "selection_mean": 0.11243965102461305,
+        "semantic_selection_mean": 0.0017409048413738028
+      },
+      "max": 1904.4071559910662,
+      "mean": 1495.7472631911883,
+      "median": 1499.44221250189,
+      "min": 1409.4612040062202,
+      "p95": 1560.8983947429804
+    }
+  },
+  "limitations": "GPU synchronized timing validity is checked from policy helper and runtime logs; report all components and note if this host measurement excludes any user-visible preprocessing or communication.",
+  "paired_equal_scenario_mean_differences_ms": {
+    "e2_minus_fresh": 105.37879138855601,
+    "e3_minus_e2": 5.827320024823671,
+    "e3_minus_fresh": 111.20611141337969,
+    "oracle_minus_fresh": 86.32085863140875
+  },
+  "primary_timing": "wall clock starts with observation available, includes policy image transform, policy call/semantic selection/refresh-attention capture, and action decode; excludes oracle role mask generation, simulator step, diagnostic serialization, and setup text encoding cached once per task/model"
+}

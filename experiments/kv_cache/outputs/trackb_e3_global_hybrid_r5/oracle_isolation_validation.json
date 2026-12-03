@@ -1,0 +1,11 @@
+{
+  "learned_arms": [
+    "e2_r5",
+    "e3_global_r5"
+  ],
+  "oracle_arm_privileged": true,
+  "oracle_current_mask_set_before_reuse_prefill": true,
+  "query_manifest_frozen_before_deployment_quality_check": true,
+  "simulator_labels_used_in_learned_selection": false,
+  "status": "passed"
+}

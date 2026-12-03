@@ -1,0 +1,60 @@
+# E3 Global Conservative vs E2 in Hybrid R5
+
+## Executive summary
+
+Contemporaneous evaluation across nine LIBERO Spatial task/state cells and four arms (36 valid closed-loop episodes). Run fingerprint: `fc18cd20705e9125ff86c305f836e7ff3d4ee348a64561b8cb359cd3529c5aed`. This is a regression benchmark, not an independent holdout. The intervention compares complete E2 and E3 systems and does not isolate block-24 training causally.
+
+| Arm | Success | Mean steps | Reuse coverage (all decisions) | KV rows omitted | Mean latency (ms) |
+|---|---:|---:|---:|---:|---:|
+| fresh | 8/9 | 127.8 | 0.0% | K 0; V 0 | 1408.42 |
+| oracle_r5 | 9/9 | 122.7 | 35.8% | K 3,238,272; V 3,238,272 | 1495.75 |
+| e2_r5 | 8/9 | 123.2 | 8.9% | K 810,176; V 810,176 | 1514.85 |
+| e3_global_r5 | 7/9 | 138.6 | 12.3% | K 1,260,896; V 1,260,896 | 1519.94 |
+
+
+Full refresh decisions contribute zero actual reuse. “KV rows omitted” counts actual projection rows skipped across all 32 decoder layers. It does not imply end-to-end acceleration.
+
+## Configuration and provenance
+
+- OpenVLA revision: `962318cec55ac10993ff0f5f43eda9a270b4c873`; native OpenVLA DINOv2 ViT-L/14-reg4; policy uses block 23; E3 semantic branch swaps only block 24 and executes it once.
+- E2: epoch 9, RAW probability threshold 0.417, SHA-256 `236f6ab9a3456e544fee8a37e20f0593be914f4d7527033f907656cf38819bb9`.
+- E3: expanded development-selected epoch 26, RAW probability threshold 0.409, SHA-256 `7ee1fe84b9cec2220d5a7bd3d9c5e3eb2c3a05e9b54679d0e065e671ed8564b4`.
+- CLIP ViT-B/16 text encoder SHA-256 `5806e77cd80f8b59890b7e101eabd078d9fb84e6937f9e85e4ecb61988df416f`; seven-template ensemble; instruction-derived independent queries, including absent/occluded query slots at runtime.
+- Fixed R5 refresh every five decisions, immutable independent full-refresh cache source, top 10% layer-15 task-relevance among current semantic background, full Q and true K/V projection skipping in 32 layers. No V2, CLEAN, PAMR, threshold tuning, or alternate cache policy.
+- Exact task instructions, initial-state hashes, frozen query manifest, training-overlap audit and execution order are separate artifacts. E2/E3 training contains task/category overlap; see `task_training_overlap_audit.json`. Benchmark initial-state IDs do not trace to HDF5 demonstration IDs.
+
+## Preflight and correctness
+
+See `preflight_validation.json`, `policy_parity.json`, `segmentation_parity.json`, `cache_cycle_validation.json`, `dense_reference_validation.json`, and `diagnostic_record_validation.json`. The preflight must be fingerprint matched to the episodes. Full-refresh policy parity, RAW score parity and live R5 dense-reference outcomes are reported there.
+
+## Preflight and numerical parity
+
+The bounded dense-reference check required deterministic action-token equality for Oracle, E2 and E3, and exact equality of reused K/V rows with their immutable refresh-source tensors. BF16 logits used the predeclared tolerance `rtol=0.005, atol=0.5`; maximum absolute difference was 0.484375 for Oracle and 0 for E2/E3. The Oracle delta reflects BF16 GEMM row-shape differences between full-row and selected-row projection. This is a bounded integration check, not bitwise logit parity over the full rollout. See `dense_reference_validation.json`.
+
+## Behavior and paired cells
+
+See `scenario_results.csv` and `paired_scenario_comparison.csv` for every task/state and arm. Arms start from the same named initial state, then follow separate policy-dependent trajectories; results are paired by task/state, not by identical post-divergence frames. Historical Fresh/Oracle figures are in `historical_reproduction_audit.json` and are context, not substitutes for contemporaneous arms.
+
+## Reuse, role exposure, provenance, and time
+
+- Effective reuse and semantic-background-to-reuse conversion use the denominators in `summary.json`.
+- Actual K and V projection skip totals and their denominator are in `projection_skip_metrics.csv`.
+- Fractional role exposure is in `role_reuse_exposure_metrics.csv`; it is an overlap diagnostic, not evidence that a particular stale token caused a failure.
+- Source step, generation and age per decision are in `cache_provenance_metrics.csv`; within-run semantic mask changes are in `temporal_consistency_metrics.csv`.
+- Primary timing starts after the simulator observation exists and includes policy image transform, policy call (including semantic selection and refresh attention capture), and action decode. It excludes simulator oracle labeling, environment step, diagnostics I/O and one-time per-task text encoding. See `integrated_latency_metrics.json` and paired scenario timing. Any missing synchronization or incompatible historical timing makes a speedup claim inconclusive. Projection savings alone are not speedup.
+
+## Deployment-query baseline and common observations
+
+The frozen deployment-query quality diagnostic on the initial settled observation is in `deployment_query_quality_baseline.csv`; this uses GT only for analysis and does not filter runtime queries. A saved-record common-observation replay and the resulting `common_observation_replay.csv` are produced as a separate instrumented analysis stage. They are not live policy timing or closed-loop outcomes.
+
+## Invalidated attempts
+
+`invalidated_attempts.csv` lists preflight-only diagnostic records superseded after a 224x224 policy-RGB versus 256x256 raw-image validator mismatch. They are not included as primary episodes. No valid failed policy outcome is discarded or retried until success.
+
+## Interpretation
+
+Compare E2 and E3 on success overlap, per-cell steps, actual reused tokens, K/V rows, manipulation/destination exposure, common-observation replay and per-action latency. This experiment cannot establish that E3's trained block 24 alone caused any difference, cannot establish universal cache safety, and cannot claim inference speedup without trustworthy end-to-end latency evidence. Further evaluation is justified only if behavioral preservation and measured runtime trade-offs warrant it; report failures and unresolved measurement limitations without changing frozen thresholds or cache rules.
+
+## Reproduction
+
+Run `python run.py --mode preflight` followed by `python run.py --mode run` in the validated `trackb-v1-coco-object-20261126` container from the experiment worktree. The run entry point refuses to proceed unless a passing preflight matches the exact fingerprint. `analyze.py` aggregates saved episode artifacts without rerunning the policy. Large per-decision NPZ diagnostics remain in local ignored storage; only compact reports, metrics and selected figures are published.

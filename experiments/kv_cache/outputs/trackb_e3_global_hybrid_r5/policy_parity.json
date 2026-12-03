@@ -1,0 +1,34 @@
+{
+  "adapted_block24_calls": 1,
+  "all_policy_consumed_features_unchanged": true,
+  "comparisons": [
+    {
+      "action_tokens_equal": true,
+      "block23_equal": true,
+      "block24_calls_adapted": 1,
+      "block24_calls_baseline": 1,
+      "fused_equal": true,
+      "projector_equal": true,
+      "task_id": 4
+    },
+    {
+      "action_tokens_equal": true,
+      "block23_equal": true,
+      "block24_calls_adapted": 1,
+      "block24_calls_baseline": 1,
+      "fused_equal": true,
+      "projector_equal": true,
+      "task_id": 5
+    },
+    {
+      "action_tokens_equal": true,
+      "block23_equal": true,
+      "block24_calls_adapted": 1,
+      "block24_calls_baseline": 1,
+      "fused_equal": true,
+      "projector_equal": true,
+      "task_id": 7
+    }
+  ],
+  "status": "passed"
+}

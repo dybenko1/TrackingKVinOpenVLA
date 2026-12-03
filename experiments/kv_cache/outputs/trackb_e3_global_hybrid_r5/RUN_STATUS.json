@@ -1,0 +1,272 @@
+{
+  "active": null,
+  "analysis_unix": 1796309011.1540434,
+  "completed_episodes": [
+    {
+      "arm": "e2_r5",
+      "state_id": 0,
+      "steps": 127,
+      "success": true,
+      "task_id": 4
+    },
+    {
+      "arm": "e2_r5",
+      "state_id": 1,
+      "steps": 220,
+      "success": false,
+      "task_id": 4
+    },
+    {
+      "arm": "e2_r5",
+      "state_id": 2,
+      "steps": 139,
+      "success": true,
+      "task_id": 4
+    },
+    {
+      "arm": "e2_r5",
+      "state_id": 0,
+      "steps": 102,
+      "success": true,
+      "task_id": 5
+    },
+    {
+      "arm": "e2_r5",
+      "state_id": 1,
+      "steps": 95,
+      "success": true,
+      "task_id": 5
+    },
+    {
+      "arm": "e2_r5",
+      "state_id": 2,
+      "steps": 91,
+      "success": true,
+      "task_id": 5
+    },
+    {
+      "arm": "e2_r5",
+      "state_id": 0,
+      "steps": 110,
+      "success": true,
+      "task_id": 7
+    },
+    {
+      "arm": "e2_r5",
+      "state_id": 1,
+      "steps": 106,
+      "success": true,
+      "task_id": 7
+    },
+    {
+      "arm": "e2_r5",
+      "state_id": 2,
+      "steps": 119,
+      "success": true,
+      "task_id": 7
+    },
+    {
+      "arm": "e3_global_r5",
+      "state_id": 0,
+      "steps": 119,
+      "success": true,
+      "task_id": 4
+    },
+    {
+      "arm": "e3_global_r5",
+      "state_id": 1,
+      "steps": 141,
+      "success": true,
+      "task_id": 4
+    },
+    {
+      "arm": "e3_global_r5",
+      "state_id": 2,
+      "steps": 132,
+      "success": true,
+      "task_id": 4
+    },
+    {
+      "arm": "e3_global_r5",
+      "state_id": 0,
+      "steps": 96,
+      "success": true,
+      "task_id": 5
+    },
+    {
+      "arm": "e3_global_r5",
+      "state_id": 1,
+      "steps": 96,
+      "success": true,
+      "task_id": 5
+    },
+    {
+      "arm": "e3_global_r5",
+      "state_id": 2,
+      "steps": 220,
+      "success": false,
+      "task_id": 5
+    },
+    {
+      "arm": "e3_global_r5",
+      "state_id": 0,
+      "steps": 99,
+      "success": true,
+      "task_id": 7
+    },
+    {
+      "arm": "e3_global_r5",
+      "state_id": 1,
+      "steps": 124,
+      "success": true,
+      "task_id": 7
+    },
+    {
+      "arm": "e3_global_r5",
+      "state_id": 2,
+      "steps": 220,
+      "success": false,
+      "task_id": 7
+    },
+    {
+      "arm": "fresh",
+      "state_id": 0,
+      "steps": 140,
+      "success": true,
+      "task_id": 4
+    },
+    {
+      "arm": "fresh",
+      "state_id": 1,
+      "steps": 145,
+      "success": true,
+      "task_id": 4
+    },
+    {
+      "arm": "fresh",
+      "state_id": 2,
+      "steps": 130,
+      "success": true,
+      "task_id": 4
+    },
+    {
+      "arm": "fresh",
+      "state_id": 0,
+      "steps": 105,
+      "success": true,
+      "task_id": 5
+    },
+    {
+      "arm": "fresh",
+      "state_id": 1,
+      "steps": 89,
+      "success": true,
+      "task_id": 5
+    },
+    {
+      "arm": "fresh",
+      "state_id": 2,
+      "steps": 90,
+      "success": true,
+      "task_id": 5
+    },
+    {
+      "arm": "fresh",
+      "state_id": 0,
+      "steps": 111,
+      "success": true,
+      "task_id": 7
+    },
+    {
+      "arm": "fresh",
+      "state_id": 1,
+      "steps": 120,
+      "success": true,
+      "task_id": 7
+    },
+    {
+      "arm": "fresh",
+      "state_id": 2,
+      "steps": 220,
+      "success": false,
+      "task_id": 7
+    },
+    {
+      "arm": "oracle_r5",
+      "state_id": 0,
+      "steps": 129,
+      "success": true,
+      "task_id": 4
+    },
+    {
+      "arm": "oracle_r5",
+      "state_id": 1,
+      "steps": 143,
+      "success": true,
+      "task_id": 4
+    },
+    {
+      "arm": "oracle_r5",
+      "state_id": 2,
+      "steps": 131,
+      "success": true,
+      "task_id": 4
+    },
+    {
+      "arm": "oracle_r5",
+      "state_id": 0,
+      "steps": 111,
+      "success": true,
+      "task_id": 5
+    },
+    {
+      "arm": "oracle_r5",
+      "state_id": 1,
+      "steps": 100,
+      "success": true,
+      "task_id": 5
+    },
+    {
+      "arm": "oracle_r5",
+      "state_id": 2,
+      "steps": 88,
+      "success": true,
+      "task_id": 5
+    },
+    {
+      "arm": "oracle_r5",
+      "state_id": 0,
+      "steps": 152,
+      "success": true,
+      "task_id": 7
+    },
+    {
+      "arm": "oracle_r5",
+      "state_id": 1,
+      "steps": 124,
+      "success": true,
+      "task_id": 7
+    },
+    {
+      "arm": "oracle_r5",
+      "state_id": 2,
+      "steps": 126,
+      "success": true,
+      "task_id": 7
+    }
+  ],
+  "exit_code": null,
+  "failed_stage": null,
+  "failed_unix": 1796308912.0849977,
+  "finished_episodes_unix": 1796308786.5016642,
+  "pending_episodes": 0,
+  "publication_started_unix": 1796309011.4518552,
+  "replay_active": null,
+  "replay_completed": 1150,
+  "replay_total": 1150,
+  "resume_command": "bash experiments/kv_cache/experiments/e3_global_hybrid_r5/pipeline.sh",
+  "run_fingerprint": "fc18cd20705e9125ff86c305f836e7ff3d4ee348a64561b8cb359cd3529c5aed",
+  "started_unix": 1796308785.7691877,
+  "status": "complete_pending_publication",
+  "valid_episodes": 36
+}

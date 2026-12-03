@@ -1,0 +1,138 @@
+{
+  "criterion": "highest manipulated-object role occupancy actually exposed to reuse, deterministic tie-break, deduplicate per arm/task/state",
+  "figures": [
+    {
+      "arm": "e3_global_r5",
+      "decision": 188,
+      "diagnostic_npz": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/diagnostic_records/e3_global_r5/task5_state2/0188.npz",
+      "figure": "visual_gallery/figures/01_e3_global_r5_t5_s2_d188.png",
+      "selection": "highest manipulated-role fractional occupancy exposed to reuse, deduplicated by arm/task/state",
+      "sha256": "096d9fc7ffb90f5c688679dcaf2d6ce66c73661ea38b09d8d16ef26d65e3e911",
+      "source_age": 3,
+      "state_id": 2,
+      "task_id": 5
+    },
+    {
+      "arm": "e3_global_r5",
+      "decision": 108,
+      "diagnostic_npz": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/diagnostic_records/e3_global_r5/task4_state0/0108.npz",
+      "figure": "visual_gallery/figures/02_e3_global_r5_t4_s0_d108.png",
+      "selection": "highest manipulated-role fractional occupancy exposed to reuse, deduplicated by arm/task/state",
+      "sha256": "1e047704358c955f641e1adf6f2020942d766303a67370a25e9917a0c9a4fc49",
+      "source_age": 3,
+      "state_id": 0,
+      "task_id": 4
+    },
+    {
+      "arm": "e3_global_r5",
+      "decision": 129,
+      "diagnostic_npz": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/diagnostic_records/e3_global_r5/task4_state1/0129.npz",
+      "figure": "visual_gallery/figures/03_e3_global_r5_t4_s1_d129.png",
+      "selection": "highest manipulated-role fractional occupancy exposed to reuse, deduplicated by arm/task/state",
+      "sha256": "297b4c1e8e25d2ae22c3b04d4e6e1862f81ab2d52e4755f867e82397fe33f94d",
+      "source_age": 4,
+      "state_id": 1,
+      "task_id": 4
+    },
+    {
+      "arm": "e2_r5",
+      "decision": 122,
+      "diagnostic_npz": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/diagnostic_records/e2_r5/task4_state0/0122.npz",
+      "figure": "visual_gallery/figures/04_e2_r5_t4_s0_d122.png",
+      "selection": "highest manipulated-role fractional occupancy exposed to reuse, deduplicated by arm/task/state",
+      "sha256": "ef1ec8acb92e9785f191dea745656dea2494660abb39b4b3e84b90b14dbaa742",
+      "source_age": 2,
+      "state_id": 0,
+      "task_id": 4
+    },
+    {
+      "arm": "e3_global_r5",
+      "decision": 122,
+      "diagnostic_npz": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/diagnostic_records/e3_global_r5/task4_state2/0122.npz",
+      "figure": "visual_gallery/figures/05_e3_global_r5_t4_s2_d122.png",
+      "selection": "highest manipulated-role fractional occupancy exposed to reuse, deduplicated by arm/task/state",
+      "sha256": "a5b5d6f793d36644584361bc6a2247b93119fd70392653437fade284c08a6b37",
+      "source_age": 2,
+      "state_id": 2,
+      "task_id": 4
+    },
+    {
+      "arm": "e2_r5",
+      "decision": 91,
+      "diagnostic_npz": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/diagnostic_records/e2_r5/task5_state1/0091.npz",
+      "figure": "visual_gallery/figures/06_e2_r5_t5_s1_d91.png",
+      "selection": "highest manipulated-role fractional occupancy exposed to reuse, deduplicated by arm/task/state",
+      "sha256": "f41bf5d051e858f4cf786d0dc292fa1a4ed838fc2f2b5e21ddd5e809b78f2309",
+      "source_age": 1,
+      "state_id": 1,
+      "task_id": 5
+    },
+    {
+      "arm": "e2_r5",
+      "decision": 86,
+      "diagnostic_npz": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/diagnostic_records/e2_r5/task5_state2/0086.npz",
+      "figure": "visual_gallery/figures/07_e2_r5_t5_s2_d86.png",
+      "selection": "highest manipulated-role fractional occupancy exposed to reuse, deduplicated by arm/task/state",
+      "sha256": "a38f54c8be84dc1ed4c466a7783631638b3a16f58630e319635584eb6ee5d595",
+      "source_age": 1,
+      "state_id": 2,
+      "task_id": 5
+    },
+    {
+      "arm": "e2_r5",
+      "decision": 132,
+      "diagnostic_npz": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/diagnostic_records/e2_r5/task4_state2/0132.npz",
+      "figure": "visual_gallery/figures/08_e2_r5_t4_s2_d132.png",
+      "selection": "highest manipulated-role fractional occupancy exposed to reuse, deduplicated by arm/task/state",
+      "sha256": "5114a0d78382ffa2e08effe077f035b5368438238722239219760aa753209ef1",
+      "source_age": 2,
+      "state_id": 2,
+      "task_id": 4
+    },
+    {
+      "arm": "e2_r5",
+      "decision": 107,
+      "diagnostic_npz": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/diagnostic_records/e2_r5/task7_state0/0107.npz",
+      "figure": "visual_gallery/figures/09_e2_r5_t7_s0_d107.png",
+      "selection": "highest manipulated-role fractional occupancy exposed to reuse, deduplicated by arm/task/state",
+      "sha256": "22c18b1434e73e247f9190ea45ba781db47760cdc2b1f26ed8e87c91d7430d24",
+      "source_age": 2,
+      "state_id": 0,
+      "task_id": 7
+    },
+    {
+      "arm": "e3_global_r5",
+      "decision": 23,
+      "diagnostic_npz": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/diagnostic_records/e3_global_r5/task7_state0/0023.npz",
+      "figure": "visual_gallery/figures/10_e3_global_r5_t7_s0_d23.png",
+      "selection": "highest manipulated-role fractional occupancy exposed to reuse, deduplicated by arm/task/state",
+      "sha256": "94f9359155b3b6857882ad6ee55fd94b1733c59f2f75c0cff0c8440334324da7",
+      "source_age": 3,
+      "state_id": 0,
+      "task_id": 7
+    },
+    {
+      "arm": "e2_r5",
+      "decision": 104,
+      "diagnostic_npz": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/diagnostic_records/e2_r5/task7_state1/0104.npz",
+      "figure": "visual_gallery/figures/11_e2_r5_t7_s1_d104.png",
+      "selection": "highest manipulated-role fractional occupancy exposed to reuse, deduplicated by arm/task/state",
+      "sha256": "9e37003bba679158a94c17d1e00061a8241a198d982dc974e7e9e3c34121b155",
+      "source_age": 4,
+      "state_id": 1,
+      "task_id": 7
+    },
+    {
+      "arm": "e2_r5",
+      "decision": 118,
+      "diagnostic_npz": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/diagnostic_records/e2_r5/task7_state2/0118.npz",
+      "figure": "visual_gallery/figures/12_e2_r5_t7_s2_d118.png",
+      "selection": "highest manipulated-role fractional occupancy exposed to reuse, deduplicated by arm/task/state",
+      "sha256": "aa2e41be60336aabed74a0db8c1764f1d5d3c081229a55bb86d19f29f8ad2c1c",
+      "source_age": 3,
+      "state_id": 2,
+      "task_id": 7
+    }
+  ],
+  "status": "complete"
+}

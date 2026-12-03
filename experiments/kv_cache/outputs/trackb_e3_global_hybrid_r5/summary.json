@@ -1,0 +1,513 @@
+{
+  "all_scenario_pairs": [
+    {
+      "e2_r5_steps": 127,
+      "e2_r5_success": 1,
+      "e2_r5_termination": "success",
+      "e3_global_r5_steps": 119,
+      "e3_global_r5_success": 1,
+      "e3_global_r5_termination": "success",
+      "fresh_steps": 140,
+      "fresh_success": 1,
+      "fresh_termination": "success",
+      "oracle_r5_steps": 129,
+      "oracle_r5_success": 1,
+      "oracle_r5_termination": "success",
+      "state_id": 0,
+      "task_id": 4
+    },
+    {
+      "e2_r5_steps": 220,
+      "e2_r5_success": 0,
+      "e2_r5_termination": "horizon",
+      "e3_global_r5_steps": 141,
+      "e3_global_r5_success": 1,
+      "e3_global_r5_termination": "success",
+      "fresh_steps": 145,
+      "fresh_success": 1,
+      "fresh_termination": "success",
+      "oracle_r5_steps": 143,
+      "oracle_r5_success": 1,
+      "oracle_r5_termination": "success",
+      "state_id": 1,
+      "task_id": 4
+    },
+    {
+      "e2_r5_steps": 139,
+      "e2_r5_success": 1,
+      "e2_r5_termination": "success",
+      "e3_global_r5_steps": 132,
+      "e3_global_r5_success": 1,
+      "e3_global_r5_termination": "success",
+      "fresh_steps": 130,
+      "fresh_success": 1,
+      "fresh_termination": "success",
+      "oracle_r5_steps": 131,
+      "oracle_r5_success": 1,
+      "oracle_r5_termination": "success",
+      "state_id": 2,
+      "task_id": 4
+    },
+    {
+      "e2_r5_steps": 102,
+      "e2_r5_success": 1,
+      "e2_r5_termination": "success",
+      "e3_global_r5_steps": 96,
+      "e3_global_r5_success": 1,
+      "e3_global_r5_termination": "success",
+      "fresh_steps": 105,
+      "fresh_success": 1,
+      "fresh_termination": "success",
+      "oracle_r5_steps": 111,
+      "oracle_r5_success": 1,
+      "oracle_r5_termination": "success",
+      "state_id": 0,
+      "task_id": 5
+    },
+    {
+      "e2_r5_steps": 95,
+      "e2_r5_success": 1,
+      "e2_r5_termination": "success",
+      "e3_global_r5_steps": 96,
+      "e3_global_r5_success": 1,
+      "e3_global_r5_termination": "success",
+      "fresh_steps": 89,
+      "fresh_success": 1,
+      "fresh_termination": "success",
+      "oracle_r5_steps": 100,
+      "oracle_r5_success": 1,
+      "oracle_r5_termination": "success",
+      "state_id": 1,
+      "task_id": 5
+    },
+    {
+      "e2_r5_steps": 91,
+      "e2_r5_success": 1,
+      "e2_r5_termination": "success",
+      "e3_global_r5_steps": 220,
+      "e3_global_r5_success": 0,
+      "e3_global_r5_termination": "horizon",
+      "fresh_steps": 90,
+      "fresh_success": 1,
+      "fresh_termination": "success",
+      "oracle_r5_steps": 88,
+      "oracle_r5_success": 1,
+      "oracle_r5_termination": "success",
+      "state_id": 2,
+      "task_id": 5
+    },
+    {
+      "e2_r5_steps": 110,
+      "e2_r5_success": 1,
+      "e2_r5_termination": "success",
+      "e3_global_r5_steps": 99,
+      "e3_global_r5_success": 1,
+      "e3_global_r5_termination": "success",
+      "fresh_steps": 111,
+      "fresh_success": 1,
+      "fresh_termination": "success",
+      "oracle_r5_steps": 152,
+      "oracle_r5_success": 1,
+      "oracle_r5_termination": "success",
+      "state_id": 0,
+      "task_id": 7
+    },
+    {
+      "e2_r5_steps": 106,
+      "e2_r5_success": 1,
+      "e2_r5_termination": "success",
+      "e3_global_r5_steps": 124,
+      "e3_global_r5_success": 1,
+      "e3_global_r5_termination": "success",
+      "fresh_steps": 120,
+      "fresh_success": 1,
+      "fresh_termination": "success",
+      "oracle_r5_steps": 124,
+      "oracle_r5_success": 1,
+      "oracle_r5_termination": "success",
+      "state_id": 1,
+      "task_id": 7
+    },
+    {
+      "e2_r5_steps": 119,
+      "e2_r5_success": 1,
+      "e2_r5_termination": "success",
+      "e3_global_r5_steps": 220,
+      "e3_global_r5_success": 0,
+      "e3_global_r5_termination": "horizon",
+      "fresh_steps": 220,
+      "fresh_success": 0,
+      "fresh_termination": "horizon",
+      "oracle_r5_steps": 126,
+      "oracle_r5_success": 1,
+      "oracle_r5_termination": "success",
+      "state_id": 2,
+      "task_id": 7
+    }
+  ],
+  "arms": {
+    "e2_r5": {
+      "actual_k_projection_rows_skipped": 810176,
+      "actual_v_projection_rows_skipped": 810176,
+      "component_timing_ms": {
+        "action_decode_mean": 0.04302039045972348,
+        "attention_ranking_mean": 0.11153646718386924,
+        "model_policy_call_mean": 1490.5177052904469,
+        "refresh_attention_capture_mean": 3.784804435369248,
+        "selection_mean": 1.4544143929594255,
+        "semantic_selection_mean": 1.3428779257755563
+      },
+      "decisions": 1109,
+      "effective_reused_visual_tokens": 25318,
+      "episodes": 9,
+      "latency_ms": {
+        "max": 1817.779196993797,
+        "mean": 1514.85000103515,
+        "median": 1525.6697029981297,
+        "min": 1411.3275510026142,
+        "p95": 1568.419015602558
+      },
+      "mean_attention_protected_tokens": 3.2515779981965736,
+      "mean_effective_reuse_tokens_on_reuse_decisions": 28.64027149321267,
+      "mean_semantic_fg_tokens": 224.08115419296664,
+      "mean_source_semantic_fg_tokens_reused": 2.7160633484162897,
+      "mean_steps": 123.22222222222223,
+      "refresh_decisions": 225,
+      "reuse_coverage_all_decisions": 0.08917803201082056,
+      "reuse_decisions": 884,
+      "role_metrics": {
+        "destination_objects": {
+          "fractional_role_mass_exposed_to_reuse": 0.2459378682933312,
+          "mean_final_recompute_recall_per_visible_frame": 0.7283365828160623,
+          "mean_semantic_fg_recall_per_visible_frame": 0.727865403423185,
+          "reuse_decision_visible_fractional_patch_mass": 4481.408134698868,
+          "reused_fractional_role_patch_mass": 1102.1479636002332
+        },
+        "manipulated_objects": {
+          "fractional_role_mass_exposed_to_reuse": 0.11473727868543544,
+          "mean_final_recompute_recall_per_visible_frame": 0.8731711792051657,
+          "mean_semantic_fg_recall_per_visible_frame": 0.8720920092171786,
+          "reuse_decision_visible_fractional_patch_mass": 2272.6275480389595,
+          "reused_fractional_role_patch_mass": 260.7551003275439
+        },
+        "robot_arm": {
+          "fractional_role_mass_exposed_to_reuse": 0.05020359899651524,
+          "mean_final_recompute_recall_per_visible_frame": 0.9638850818462905,
+          "mean_semantic_fg_recall_per_visible_frame": 0.9630288075390326,
+          "reuse_decision_visible_fractional_patch_mass": 21384.250274658203,
+          "reused_fractional_role_patch_mass": 1073.5663256300613
+        },
+        "robot_gripper": {
+          "fractional_role_mass_exposed_to_reuse": 0.05473765739651929,
+          "mean_final_recompute_recall_per_visible_frame": 0.9341816867763013,
+          "mean_semantic_fg_recall_per_visible_frame": 0.9329993911860116,
+          "reuse_decision_visible_fractional_patch_mass": 5587.505085706711,
+          "reused_fractional_role_patch_mass": 305.8469390827231
+        },
+        "robot_mount": {
+          "fractional_role_mass_exposed_to_reuse": 0.003818054823490137,
+          "mean_final_recompute_recall_per_visible_frame": 0.9962119710563646,
+          "mean_semantic_fg_recall_per_visible_frame": 0.9962098406068477,
+          "reuse_decision_visible_fractional_patch_mass": 4201.305948138237,
+          "reused_fractional_role_patch_mass": 16.040816440247
+        },
+        "task_relevant_fixtures": {
+          "fractional_role_mass_exposed_to_reuse": null,
+          "mean_final_recompute_recall_per_visible_frame": null,
+          "mean_semantic_fg_recall_per_visible_frame": null,
+          "reuse_decision_visible_fractional_patch_mass": 0.0,
+          "reused_fractional_role_patch_mass": 0.0
+        },
+        "task_relevant_objects": {
+          "fractional_role_mass_exposed_to_reuse": null,
+          "mean_final_recompute_recall_per_visible_frame": null,
+          "mean_semantic_fg_recall_per_visible_frame": null,
+          "reuse_decision_visible_fractional_patch_mass": 0.0,
+          "reused_fractional_role_patch_mass": 0.0
+        }
+      },
+      "semantic_candidate_bg_tokens_all_decisions": 35398,
+      "semantic_candidate_bg_tokens_reuse_decisions": 28187,
+      "semantic_to_effective_reuse_all_decisions": 0.7152381490479688,
+      "semantic_to_effective_reuse_nonrefresh": 0.8982154894100117,
+      "success_rate": 0.8888888888888888,
+      "successes": 8,
+      "visual_kv_rows_skipped_fraction": 0.08917803201082056
+    },
+    "e3_global_r5": {
+      "actual_k_projection_rows_skipped": 1260896,
+      "actual_v_projection_rows_skipped": 1260896,
+      "component_timing_ms": {
+        "action_decode_mean": 0.043253894172643956,
+        "attention_ranking_mean": 0.11368089022433031,
+        "model_policy_call_mean": 1495.1978693353653,
+        "refresh_attention_capture_mean": 3.816483367815165,
+        "selection_mean": 1.453724329706368,
+        "semantic_selection_mean": 1.3400434394820377
+      },
+      "decisions": 1247,
+      "effective_reused_visual_tokens": 39403,
+      "episodes": 9,
+      "latency_ms": {
+        "max": 1912.3191319959005,
+        "mean": 1519.940041607783,
+        "median": 1525.600900000427,
+        "min": 1411.6330980032217,
+        "p95": 1590.8358512984705
+      },
+      "mean_attention_protected_tokens": 4.456295108259823,
+      "mean_effective_reuse_tokens_on_reuse_decisions": 39.640845070422536,
+      "mean_semantic_fg_tokens": 211.82598235765838,
+      "mean_source_semantic_fg_tokens_reused": 4.2152917505030185,
+      "mean_steps": 138.55555555555554,
+      "refresh_decisions": 253,
+      "reuse_coverage_all_decisions": 0.12343060846030474,
+      "reuse_decisions": 994,
+      "role_metrics": {
+        "destination_objects": {
+          "fractional_role_mass_exposed_to_reuse": 0.4010806167760161,
+          "mean_final_recompute_recall_per_visible_frame": 0.5597647291129424,
+          "mean_semantic_fg_recall_per_visible_frame": 0.5593876715311847,
+          "reuse_decision_visible_fractional_patch_mass": 4392.801050186157,
+          "reused_fractional_role_patch_mass": 1761.8673545829952
+        },
+        "manipulated_objects": {
+          "fractional_role_mass_exposed_to_reuse": 0.22930044352278242,
+          "mean_final_recompute_recall_per_visible_frame": 0.7560228845104575,
+          "mean_semantic_fg_recall_per_visible_frame": 0.7512192053140799,
+          "reuse_decision_visible_fractional_patch_mass": 2799.2193807959557,
+          "reused_fractional_role_patch_mass": 641.862245534081
+        },
+        "robot_arm": {
+          "fractional_role_mass_exposed_to_reuse": 0.046363386019522224,
+          "mean_final_recompute_recall_per_visible_frame": 0.9584981508989189,
+          "mean_semantic_fg_recall_per_visible_frame": 0.9532158496194394,
+          "reuse_decision_visible_fractional_patch_mass": 24843.56156349182,
+          "reused_fractional_role_patch_mass": 1151.8316348679364
+        },
+        "robot_gripper": {
+          "fractional_role_mass_exposed_to_reuse": 0.06560469351101551,
+          "mean_final_recompute_recall_per_visible_frame": 0.9181098306332002,
+          "mean_semantic_fg_recall_per_visible_frame": 0.916471978140145,
+          "reuse_decision_visible_fractional_patch_mass": 6596.948960542679,
+          "reused_fractional_role_patch_mass": 432.79081466421485
+        },
+        "robot_mount": {
+          "fractional_role_mass_exposed_to_reuse": 0.04259231693207632,
+          "mean_final_recompute_recall_per_visible_frame": 0.9520042956072565,
+          "mean_semantic_fg_recall_per_visible_frame": 0.9493634270917872,
+          "reuse_decision_visible_fractional_patch_mass": 4947.117146924138,
+          "reused_fractional_role_patch_mass": 210.70918142190203
+        },
+        "task_relevant_fixtures": {
+          "fractional_role_mass_exposed_to_reuse": null,
+          "mean_final_recompute_recall_per_visible_frame": null,
+          "mean_semantic_fg_recall_per_visible_frame": null,
+          "reuse_decision_visible_fractional_patch_mass": 0.0,
+          "reused_fractional_role_patch_mass": 0.0
+        },
+        "task_relevant_objects": {
+          "fractional_role_mass_exposed_to_reuse": null,
+          "mean_final_recompute_recall_per_visible_frame": null,
+          "mean_semantic_fg_recall_per_visible_frame": null,
+          "reuse_decision_visible_fractional_patch_mass": 0.0,
+          "reused_fractional_role_patch_mass": 0.0
+        }
+      },
+      "semantic_candidate_bg_tokens_all_decisions": 55085,
+      "semantic_candidate_bg_tokens_reuse_decisions": 43828,
+      "semantic_to_effective_reuse_all_decisions": 0.7153126985567759,
+      "semantic_to_effective_reuse_nonrefresh": 0.8990371452039791,
+      "success_rate": 0.7777777777777778,
+      "successes": 7,
+      "visual_kv_rows_skipped_fraction": 0.12343060846030474
+    },
+    "fresh": {
+      "actual_k_projection_rows_skipped": 0,
+      "actual_v_projection_rows_skipped": 0,
+      "component_timing_ms": {
+        "action_decode_mean": 0.06510847898544339,
+        "attention_ranking_mean": 0.0,
+        "model_policy_call_mean": 1396.8707892798525,
+        "refresh_attention_capture_mean": null,
+        "selection_mean": 0.0,
+        "semantic_selection_mean": 0.0
+      },
+      "decisions": 1150,
+      "effective_reused_visual_tokens": 0,
+      "episodes": 9,
+      "latency_ms": {
+        "max": 1815.0378380087204,
+        "mean": 1408.419102301034,
+        "median": 1406.9499034958426,
+        "min": 1399.2067910003243,
+        "p95": 1417.4413781955082
+      },
+      "mean_attention_protected_tokens": 0.0,
+      "mean_effective_reuse_tokens_on_reuse_decisions": null,
+      "mean_semantic_fg_tokens": 0.0,
+      "mean_source_semantic_fg_tokens_reused": null,
+      "mean_steps": 127.77777777777777,
+      "refresh_decisions": 1150,
+      "reuse_coverage_all_decisions": 0.0,
+      "reuse_decisions": 0,
+      "role_metrics": {
+        "destination_objects": {
+          "fractional_role_mass_exposed_to_reuse": null,
+          "mean_final_recompute_recall_per_visible_frame": 1.0,
+          "mean_semantic_fg_recall_per_visible_frame": 0.0,
+          "reuse_decision_visible_fractional_patch_mass": 0,
+          "reused_fractional_role_patch_mass": 0
+        },
+        "manipulated_objects": {
+          "fractional_role_mass_exposed_to_reuse": null,
+          "mean_final_recompute_recall_per_visible_frame": 1.0,
+          "mean_semantic_fg_recall_per_visible_frame": 0.0,
+          "reuse_decision_visible_fractional_patch_mass": 0,
+          "reused_fractional_role_patch_mass": 0
+        },
+        "robot_arm": {
+          "fractional_role_mass_exposed_to_reuse": null,
+          "mean_final_recompute_recall_per_visible_frame": 1.0,
+          "mean_semantic_fg_recall_per_visible_frame": 0.0,
+          "reuse_decision_visible_fractional_patch_mass": 0,
+          "reused_fractional_role_patch_mass": 0
+        },
+        "robot_gripper": {
+          "fractional_role_mass_exposed_to_reuse": null,
+          "mean_final_recompute_recall_per_visible_frame": 1.0,
+          "mean_semantic_fg_recall_per_visible_frame": 0.0,
+          "reuse_decision_visible_fractional_patch_mass": 0,
+          "reused_fractional_role_patch_mass": 0
+        },
+        "robot_mount": {
+          "fractional_role_mass_exposed_to_reuse": null,
+          "mean_final_recompute_recall_per_visible_frame": 1.0,
+          "mean_semantic_fg_recall_per_visible_frame": 0.0,
+          "reuse_decision_visible_fractional_patch_mass": 0,
+          "reused_fractional_role_patch_mass": 0
+        },
+        "task_relevant_fixtures": {
+          "fractional_role_mass_exposed_to_reuse": null,
+          "mean_final_recompute_recall_per_visible_frame": null,
+          "mean_semantic_fg_recall_per_visible_frame": null,
+          "reuse_decision_visible_fractional_patch_mass": 0,
+          "reused_fractional_role_patch_mass": 0
+        },
+        "task_relevant_objects": {
+          "fractional_role_mass_exposed_to_reuse": null,
+          "mean_final_recompute_recall_per_visible_frame": null,
+          "mean_semantic_fg_recall_per_visible_frame": null,
+          "reuse_decision_visible_fractional_patch_mass": 0,
+          "reused_fractional_role_patch_mass": 0
+        }
+      },
+      "semantic_candidate_bg_tokens_all_decisions": 0,
+      "semantic_candidate_bg_tokens_reuse_decisions": 0,
+      "semantic_to_effective_reuse_all_decisions": null,
+      "semantic_to_effective_reuse_nonrefresh": null,
+      "success_rate": 0.8888888888888888,
+      "successes": 8,
+      "visual_kv_rows_skipped_fraction": 0.0
+    },
+    "oracle_r5": {
+      "actual_k_projection_rows_skipped": 3238272,
+      "actual_v_projection_rows_skipped": 3238272,
+      "component_timing_ms": {
+        "action_decode_mean": 0.0594848579698853,
+        "attention_ranking_mean": 0.11069874618323924,
+        "model_policy_call_mean": 1470.7046664974293,
+        "refresh_attention_capture_mean": 3.905057178473928,
+        "selection_mean": 0.11243965102461305,
+        "semantic_selection_mean": 0.0017409048413738028
+      },
+      "decisions": 1104,
+      "effective_reused_visual_tokens": 101196,
+      "episodes": 9,
+      "latency_ms": {
+        "max": 1904.4071559910662,
+        "mean": 1495.7472631911883,
+        "median": 1499.44221250189,
+        "min": 1409.4612040062202,
+        "p95": 1560.8983947429804
+      },
+      "mean_attention_protected_tokens": 12.88586956521739,
+      "mean_effective_reuse_tokens_on_reuse_decisions": 115.12627986348123,
+      "mean_semantic_fg_tokens": 127.95742753623189,
+      "mean_source_semantic_fg_tokens_reused": 0.8407281001137656,
+      "mean_steps": 122.66666666666667,
+      "refresh_decisions": 225,
+      "reuse_coverage_all_decisions": 0.35805876358695654,
+      "reuse_decisions": 879,
+      "role_metrics": {
+        "destination_objects": {
+          "fractional_role_mass_exposed_to_reuse": 0.6761458342100826,
+          "mean_final_recompute_recall_per_visible_frame": 0.3126399737737012,
+          "mean_semantic_fg_recall_per_visible_frame": 0.30856023132883303,
+          "reuse_decision_visible_fractional_patch_mass": 4415.158180832863,
+          "reused_fractional_role_patch_mass": 2985.2908113487065
+        },
+        "manipulated_objects": {
+          "fractional_role_mass_exposed_to_reuse": 0.3885408298008499,
+          "mean_final_recompute_recall_per_visible_frame": 0.5537124474263375,
+          "mean_semantic_fg_recall_per_visible_frame": 0.5365721282063717,
+          "reuse_decision_visible_fractional_patch_mass": 2364.1173483729362,
+          "reused_fractional_role_patch_mass": 918.5561162834056
+        },
+        "robot_arm": {
+          "fractional_role_mass_exposed_to_reuse": 0.5750076519395172,
+          "mean_final_recompute_recall_per_visible_frame": 0.37242956141320366,
+          "mean_semantic_fg_recall_per_visible_frame": 0.3233597129532743,
+          "reuse_decision_visible_fractional_patch_mass": 19649.28603744507,
+          "reused_fractional_role_patch_mass": 11298.48982667923
+        },
+        "robot_gripper": {
+          "fractional_role_mass_exposed_to_reuse": 0.37392970028297023,
+          "mean_final_recompute_recall_per_visible_frame": 0.6077461383563628,
+          "mean_semantic_fg_recall_per_visible_frame": 0.5823757496343561,
+          "reuse_decision_visible_fractional_patch_mass": 5636.290793895721,
+          "reused_fractional_role_patch_mass": 2107.5765272690915
+        },
+        "robot_mount": {
+          "fractional_role_mass_exposed_to_reuse": 0.3540494289793805,
+          "mean_final_recompute_recall_per_visible_frame": 0.6307430730177683,
+          "mean_semantic_fg_recall_per_visible_frame": 0.6085298270142326,
+          "reuse_decision_visible_fractional_patch_mass": 4168.275340616703,
+          "reused_fractional_role_patch_mass": 1475.7755041741766
+        },
+        "task_relevant_fixtures": {
+          "fractional_role_mass_exposed_to_reuse": null,
+          "mean_final_recompute_recall_per_visible_frame": null,
+          "mean_semantic_fg_recall_per_visible_frame": null,
+          "reuse_decision_visible_fractional_patch_mass": 0.0,
+          "reused_fractional_role_patch_mass": 0.0
+        },
+        "task_relevant_objects": {
+          "fractional_role_mass_exposed_to_reuse": null,
+          "mean_final_recompute_recall_per_visible_frame": null,
+          "mean_semantic_fg_recall_per_visible_frame": null,
+          "reuse_decision_visible_fractional_patch_mass": 0.0,
+          "reused_fractional_role_patch_mass": 0.0
+        }
+      },
+      "semantic_candidate_bg_tokens_all_decisions": 141359,
+      "semantic_candidate_bg_tokens_reuse_decisions": 112520,
+      "semantic_to_effective_reuse_all_decisions": 0.715879427556788,
+      "semantic_to_effective_reuse_nonrefresh": 0.8993601137575542,
+      "success_rate": 1.0,
+      "successes": 9,
+      "visual_kv_rows_skipped_fraction": 0.35805876358695654
+    }
+  },
+  "denominator_definitions": {
+    "k_v_skip_fraction": "(actual K rows skipped + actual V rows skipped)/(2 * 32 layers * 256 visual positions * all decisions)",
+    "reuse_coverage": "sum actually reused visual patch tokens / (256 * all policy decisions); full refresh decisions contribute zero reused tokens",
+    "role_exposure": "fractional ground-truth role occupancy summed only on selective-reuse decisions; not a causal failure attribution",
+    "semantic_candidate_bg": "sum current semantic BG patch positions across decisions; the non-refresh-only conversion removes mandatory refreshes from denominator"
+  },
+  "limitation": "This is a nine-scenario regression benchmark, not an independent holdout. Different policy arms follow their own post-action trajectories; pair by task/state only.",
+  "n_valid_episodes": 36,
+  "run_fingerprint": "fc18cd20705e9125ff86c305f836e7ff3d4ee348a64561b8cb359cd3529c5aed",
+  "scenarios": 9,
+  "status": "behavioral_analysis_complete"
+}

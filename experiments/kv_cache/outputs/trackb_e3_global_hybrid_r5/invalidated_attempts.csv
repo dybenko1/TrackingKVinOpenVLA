@@ -1,0 +1,2 @@
+attempt,reason,classification
+preflight_e2_r5_task4_state0 and preflight_e3_global_r5_task4_state0 (first diagnostic capture),superseded after validator exposed a 224x224 policy RGB versus 256x256 raw observation geometry assumption; fixed to store both geometries distinctly and reran preflight successfully,preflight-only diagnostic attempt; not a primary episode; successful six-step replacements are recorded under preflight_* directories
