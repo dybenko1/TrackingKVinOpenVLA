@@ -261,12 +261,16 @@
   "finished_episodes_unix": 1796308786.5016642,
   "pending_episodes": 0,
   "publication_started_unix": 1796309011.4518552,
+  "publication_verified": true,
+  "publication_verified_unix": 1796309034.4622262,
+  "published_artifact_commit": "4286f0498210799b319962d475844aab62797150",
+  "remote_branch_verified": true,
   "replay_active": null,
   "replay_completed": 1150,
   "replay_total": 1150,
   "resume_command": "bash experiments/kv_cache/experiments/e3_global_hybrid_r5/pipeline.sh",
   "run_fingerprint": "fc18cd20705e9125ff86c305f836e7ff3d4ee348a64561b8cb359cd3529c5aed",
   "started_unix": 1796308785.7691877,
-  "status": "complete_pending_publication",
+  "status": "complete",
   "valid_episodes": 36
 }
