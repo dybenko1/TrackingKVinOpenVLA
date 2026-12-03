@@ -1,0 +1,70 @@
+{
+  "action_and_fused_outputs_equal": true,
+  "adapted_block_sha256": "7ee1fe84b9cec2220d5a7bd3d9c5e3eb2c3a05e9b54679d0e065e671ed8564b4",
+  "adapted_block_source": "/opt/openvla/cache/datasets/trackb_talk2dino_openvla_e3_libero_expanded/checkpoints/best_development.pt",
+  "interpretation": "The modified block-24 checkpoint was substituted only in the existing final-block slot. The OpenVLA fused features and deterministic actions remained equal; no policy weights were saved or changed.",
+  "observations": [
+    {
+      "action_bitwise_equal": true,
+      "action_max_abs_diff": 0.0,
+      "adapted_block24_calls": 1,
+      "adapted_block_action_ms": 844.5327390072634,
+      "baseline_action_ms": 1649.2123909993097,
+      "baseline_block24_calls": 1,
+      "block23_bitwise_equal": true,
+      "fused_features_bitwise_equal": true,
+      "fused_features_max_abs_diff": 0.0,
+      "fused_shape": [
+        1,
+        256,
+        2176
+      ],
+      "projector_bitwise_equal": true,
+      "suite": "libero_10",
+      "task_id": "libero_10/KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it",
+      "uid": "development:libero_10/KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it:demo_13:0"
+    },
+    {
+      "action_bitwise_equal": true,
+      "action_max_abs_diff": 0.0,
+      "adapted_block24_calls": 1,
+      "adapted_block_action_ms": 840.1874970004428,
+      "baseline_action_ms": 841.5215470013209,
+      "baseline_block24_calls": 1,
+      "block23_bitwise_equal": true,
+      "fused_features_bitwise_equal": true,
+      "fused_features_max_abs_diff": 0.0,
+      "fused_shape": [
+        1,
+        256,
+        2176
+      ],
+      "projector_bitwise_equal": true,
+      "suite": "libero_10",
+      "task_id": "libero_10/LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket",
+      "uid": "development:libero_10/LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket:demo_30:0"
+    },
+    {
+      "action_bitwise_equal": true,
+      "action_max_abs_diff": 0.0,
+      "adapted_block24_calls": 1,
+      "adapted_block_action_ms": 841.2337430054322,
+      "baseline_action_ms": 846.7465799913043,
+      "baseline_block24_calls": 1,
+      "block23_bitwise_equal": true,
+      "fused_features_bitwise_equal": true,
+      "fused_features_max_abs_diff": 0.0,
+      "fused_shape": [
+        1,
+        256,
+        2176
+      ],
+      "projector_bitwise_equal": true,
+      "suite": "libero_10",
+      "task_id": "libero_10/STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy",
+      "uid": "development:libero_10/STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy:demo_41:0"
+    }
+  ],
+  "policy_checkpoint_revision": "962318cec55ac10993ff0f5f43eda9a270b4c873",
+  "status": "passed"
+}

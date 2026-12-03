@@ -1,0 +1,33 @@
+{
+  "device": "Orin",
+  "interpretation": "Standalone block+attention+scoring is an upper-bound sidecar measurement because OpenVLA already executes block 24 in its normal visual pass. Scoring-from-captured-features estimates the additional language/postprocessing stage; it is not end-to-end policy acceleration.",
+  "observations": [
+    {
+      "full_one_block_plus_attention_and_scoring_ms_mean": 4.016485399915837,
+      "full_one_block_plus_attention_and_scoring_ms_p50": 3.8559740060009062,
+      "scoring_from_captured_features_ms_mean": 2.1903472050325945,
+      "scoring_from_captured_features_ms_p50": 2.182993004680611,
+      "uid": "development:libero_10/KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it:demo_13:0"
+    },
+    {
+      "full_one_block_plus_attention_and_scoring_ms_mean": 3.833299406687729,
+      "full_one_block_plus_attention_and_scoring_ms_p50": 3.831622001598589,
+      "scoring_from_captured_features_ms_mean": 2.211204599007033,
+      "scoring_from_captured_features_ms_p50": 2.2098729969002306,
+      "uid": "development:libero_10/LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket:demo_30:0"
+    },
+    {
+      "full_one_block_plus_attention_and_scoring_ms_mean": 3.8321794039802626,
+      "full_one_block_plus_attention_and_scoring_ms_p50": 3.8353020063368604,
+      "scoring_from_captured_features_ms_mean": 2.194046400836669,
+      "scoring_from_captured_features_ms_p50": 2.1907699992880225,
+      "uid": "development:libero_10/STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy:demo_41:0"
+    }
+  ],
+  "peak_allocated_bytes": 15283352576,
+  "peak_reserved_bytes": 15334375424,
+  "policy_action_latency_ms": {
+    "adapted_block_mean": 841.9846596710462,
+    "baseline_mean": 1112.4935059973116
+  }
+}

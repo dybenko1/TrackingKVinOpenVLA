@@ -1,0 +1,816 @@
+{
+  "by_split": {
+    "demo_holdout": {
+      "expected_cross_role_pooling_underestimate_patch_equivalents": {
+        "max": 5.678571701049805,
+        "mean": 2.78349541220814
+      },
+      "frames_with_pixel_union_internal_residual_gt_1e-6": 0,
+      "frames_with_unexplained_legacy_residual_gt_1e-6": 0,
+      "largest_legacy_mae_examples": [
+        {
+          "demo": "demo_8",
+          "expected_cross_role_pooling_underestimate_patch_equivalents": 5.678571701049805,
+          "frame_index": 100,
+          "legacy_rolewise_oracle_patch_mae": 0.0,
+          "missing_fg_patch_equivalents": 0.0,
+          "mixed_instance_patch_count": 29,
+          "oracle_union_patch_mae": 0.0221819207072258,
+          "pixel_union_vs_independent_role_sum_patch_mae": 9.458744898438454e-10,
+          "split": "demo_holdout",
+          "task_id": "libero_10/STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy",
+          "unexplained_fg_patch_equivalents": 5.678571701049805
+        },
+        {
+          "demo": "demo_6",
+          "expected_cross_role_pooling_underestimate_patch_equivalents": 5.591836929321289,
+          "frame_index": 189,
+          "legacy_rolewise_oracle_patch_mae": 0.0,
+          "missing_fg_patch_equivalents": 0.0,
+          "mixed_instance_patch_count": 21,
+          "oracle_union_patch_mae": 0.021843113005161285,
+          "pixel_union_vs_independent_role_sum_patch_mae": 0.0,
+          "split": "demo_holdout",
+          "task_id": "libero_10/KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it",
+          "unexplained_fg_patch_equivalents": 5.591836929321289
+        },
+        {
+          "demo": "demo_6",
+          "expected_cross_role_pooling_underestimate_patch_equivalents": 5.31632661819458,
+          "frame_index": 210,
+          "legacy_rolewise_oracle_patch_mae": 0.0,
+          "missing_fg_patch_equivalents": 0.0,
+          "mixed_instance_patch_count": 25,
+          "oracle_union_patch_mae": 0.02076690085232258,
+          "pixel_union_vs_independent_role_sum_patch_mae": 6.984919309616089e-10,
+          "split": "demo_holdout",
+          "task_id": "libero_10/KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it",
+          "unexplained_fg_patch_equivalents": 5.31632661819458
+        },
+        {
+          "demo": "demo_12",
+          "expected_cross_role_pooling_underestimate_patch_equivalents": 5.153061389923096,
+          "frame_index": 100,
+          "legacy_rolewise_oracle_patch_mae": 0.0,
+          "missing_fg_patch_equivalents": 0.0,
+          "mixed_instance_patch_count": 25,
+          "oracle_union_patch_mae": 0.020129146054387093,
+          "pixel_union_vs_independent_role_sum_patch_mae": 2.9103830456733704e-10,
+          "split": "demo_holdout",
+          "task_id": "libero_10/STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy",
+          "unexplained_fg_patch_equivalents": 5.153061389923096
+        },
+        {
+          "demo": "demo_6",
+          "expected_cross_role_pooling_underestimate_patch_equivalents": 5.076530456542969,
+          "frame_index": 231,
+          "legacy_rolewise_oracle_patch_mae": 0.0,
+          "missing_fg_patch_equivalents": 0.0,
+          "mixed_instance_patch_count": 22,
+          "oracle_union_patch_mae": 0.01983019709587097,
+          "pixel_union_vs_independent_role_sum_patch_mae": 7.275957614183426e-10,
+          "split": "demo_holdout",
+          "task_id": "libero_10/KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it",
+          "unexplained_fg_patch_equivalents": 5.076530456542969
+        },
+        {
+          "demo": "demo_17",
+          "expected_cross_role_pooling_underestimate_patch_equivalents": 5.061224460601807,
+          "frame_index": 99,
+          "legacy_rolewise_oracle_patch_mae": 0.0,
+          "missing_fg_patch_equivalents": 0.0,
+          "mixed_instance_patch_count": 27,
+          "oracle_union_patch_mae": 0.019770408049225807,
+          "pixel_union_vs_independent_role_sum_patch_mae": 3.637978807091713e-10,
+          "split": "demo_holdout",
+          "task_id": "libero_10/STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy",
+          "unexplained_fg_patch_equivalents": 5.061224460601807
+        },
+        {
+          "demo": "demo_18",
+          "expected_cross_role_pooling_underestimate_patch_equivalents": 5.051020622253418,
+          "frame_index": 172,
+          "legacy_rolewise_oracle_patch_mae": 0.0,
+          "missing_fg_patch_equivalents": 0.0,
+          "mixed_instance_patch_count": 24,
+          "oracle_union_patch_mae": 0.019730549305677414,
+          "pixel_union_vs_independent_role_sum_patch_mae": 2.3283064365386963e-10,
+          "split": "demo_holdout",
+          "task_id": "libero_10/KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it",
+          "unexplained_fg_patch_equivalents": 5.051020622253418
+        },
+        {
+          "demo": "demo_18",
+          "expected_cross_role_pooling_underestimate_patch_equivalents": 5.030611991882324,
+          "frame_index": 155,
+          "legacy_rolewise_oracle_patch_mae": 0.0,
+          "missing_fg_patch_equivalents": 0.0,
+          "mixed_instance_patch_count": 21,
+          "oracle_union_patch_mae": 0.019650829955935478,
+          "pixel_union_vs_independent_role_sum_patch_mae": 4.656612873077393e-10,
+          "split": "demo_holdout",
+          "task_id": "libero_10/KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it",
+          "unexplained_fg_patch_equivalents": 5.030612468719482
+        },
+        {
+          "demo": "demo_5",
+          "expected_cross_role_pooling_underestimate_patch_equivalents": 4.959183692932129,
+          "frame_index": 188,
+          "legacy_rolewise_oracle_patch_mae": 0.0,
+          "missing_fg_patch_equivalents": 0.0,
+          "mixed_instance_patch_count": 28,
+          "oracle_union_patch_mae": 0.01937181130051613,
+          "pixel_union_vs_independent_role_sum_patch_mae": 6.984919309616089e-10,
+          "split": "demo_holdout",
+          "task_id": "libero_10/KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it",
+          "unexplained_fg_patch_equivalents": 4.959183692932129
+        },
+        {
+          "demo": "demo_29",
+          "expected_cross_role_pooling_underestimate_patch_equivalents": 4.948979377746582,
+          "frame_index": 340,
+          "legacy_rolewise_oracle_patch_mae": 0.0,
+          "missing_fg_patch_equivalents": 0.0,
+          "mixed_instance_patch_count": 20,
+          "oracle_union_patch_mae": 0.019331950694322586,
+          "pixel_union_vs_independent_role_sum_patch_mae": 2.3283064365386963e-10,
+          "split": "demo_holdout",
+          "task_id": "libero_90/KITCHEN_SCENE4_put_the_wine_bottle_on_the_wine_rack",
+          "unexplained_fg_patch_equivalents": 4.948979377746582
+        }
+      ],
+      "legacy_rolewise_oracle_patch_mae": {
+        "max": 6.984919309616089e-10,
+        "mean": 5.096959891185786e-12
+      },
+      "missing_fg_patch_equivalents": {
+        "max": 5.960464477539063e-08,
+        "mean": 9.701276818911235e-11
+      },
+      "mixed_instance_patch_count_total": 12884,
+      "oracle_union_patch_mae": {
+        "max": 0.0221819207072258,
+        "mean": 0.010873029032457756
+      },
+      "pixel_union_vs_independent_role_sum_patch_mae": {
+        "max": 1.6298145055770874e-09,
+        "mean": 3.787476998695638e-10
+      },
+      "rows": 768,
+      "unexplained_fg_patch_equivalents": {
+        "max": 5.678571701049805,
+        "mean": 2.783495432153965
+      }
+    },
+    "development": {
+      "expected_cross_role_pooling_underestimate_patch_equivalents": {
+        "max": 5.581632614135742,
+        "mean": 2.7817725781868727
+      },
+      "frames_with_pixel_union_internal_residual_gt_1e-6": 0,
+      "frames_with_unexplained_legacy_residual_gt_1e-6": 0,
+      "largest_legacy_mae_examples": [
+        {
+          "demo": "demo_27",
+          "expected_cross_role_pooling_underestimate_patch_equivalents": 5.581632614135742,
+          "frame_index": 101,
+          "legacy_rolewise_oracle_patch_mae": 0.0,
+          "missing_fg_patch_equivalents": 0.0,
+          "mixed_instance_patch_count": 25,
+          "oracle_union_patch_mae": 0.021803252398967743,
+          "pixel_union_vs_independent_role_sum_patch_mae": 9.458744898438454e-10,
+          "split": "development",
+          "task_id": "libero_10/STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy",
+          "unexplained_fg_patch_equivalents": 5.581632614135742
+        },
+        {
+          "demo": "demo_13",
+          "expected_cross_role_pooling_underestimate_patch_equivalents": 5.51530647277832,
+          "frame_index": 201,
+          "legacy_rolewise_oracle_patch_mae": 0.0,
+          "missing_fg_patch_equivalents": 0.0,
+          "mixed_instance_patch_count": 21,
+          "oracle_union_patch_mae": 0.021544165909290314,
+          "pixel_union_vs_independent_role_sum_patch_mae": 5.820766091346741e-10,
+          "split": "development",
+          "task_id": "libero_10/KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it",
+          "unexplained_fg_patch_equivalents": 5.51530647277832
+        },
+        {
+          "demo": "demo_35",
+          "expected_cross_role_pooling_underestimate_patch_equivalents": 5.464285850524902,
+          "frame_index": 163,
+          "legacy_rolewise_oracle_patch_mae": 0.0,
+          "missing_fg_patch_equivalents": 0.0,
+          "mixed_instance_patch_count": 24,
+          "oracle_union_patch_mae": 0.0213448628783226,
+          "pixel_union_vs_independent_role_sum_patch_mae": 4.656612873077393e-10,
+          "split": "development",
+          "task_id": "libero_10/KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it",
+          "unexplained_fg_patch_equivalents": 5.464284896850586
+        },
+        {
+          "demo": "demo_27",
+          "expected_cross_role_pooling_underestimate_patch_equivalents": 5.397958755493164,
+          "frame_index": 84,
+          "legacy_rolewise_oracle_patch_mae": 0.0,
+          "missing_fg_patch_equivalents": 0.0,
+          "mixed_instance_patch_count": 22,
+          "oracle_union_patch_mae": 0.021085776388645172,
+          "pixel_union_vs_independent_role_sum_patch_mae": 6.984919309616089e-10,
+          "split": "development",
+          "task_id": "libero_10/STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy",
+          "unexplained_fg_patch_equivalents": 5.397958755493164
+        },
+        {
+          "demo": "demo_27",
+          "expected_cross_role_pooling_underestimate_patch_equivalents": 5.352040767669678,
+          "frame_index": 93,
+          "legacy_rolewise_oracle_patch_mae": 0.0,
+          "missing_fg_patch_equivalents": 0.0,
+          "mixed_instance_patch_count": 24,
+          "oracle_union_patch_mae": 0.02090640924870968,
+          "pixel_union_vs_independent_role_sum_patch_mae": 1.178705133497715e-09,
+          "split": "development",
+          "task_id": "libero_10/STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy",
+          "unexplained_fg_patch_equivalents": 5.352040767669678
+        },
+        {
+          "demo": "demo_35",
+          "expected_cross_role_pooling_underestimate_patch_equivalents": 5.239796161651611,
+          "frame_index": 151,
+          "legacy_rolewise_oracle_patch_mae": 0.0,
+          "missing_fg_patch_equivalents": 0.0,
+          "mixed_instance_patch_count": 21,
+          "oracle_union_patch_mae": 0.020467953756451607,
+          "pixel_union_vs_independent_role_sum_patch_mae": 4.656612873077393e-10,
+          "split": "development",
+          "task_id": "libero_10/KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it",
+          "unexplained_fg_patch_equivalents": 5.239796161651611
+        },
+        {
+          "demo": "demo_2",
+          "expected_cross_role_pooling_underestimate_patch_equivalents": 5.168367385864258,
+          "frame_index": 152,
+          "legacy_rolewise_oracle_patch_mae": 0.0,
+          "missing_fg_patch_equivalents": 0.0,
+          "mixed_instance_patch_count": 25,
+          "oracle_union_patch_mae": 0.020188935101032257,
+          "pixel_union_vs_independent_role_sum_patch_mae": 2.6193447411060333e-10,
+          "split": "development",
+          "task_id": "libero_10/KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it",
+          "unexplained_fg_patch_equivalents": 5.168367385864258
+        },
+        {
+          "demo": "demo_3",
+          "expected_cross_role_pooling_underestimate_patch_equivalents": 5.158163070678711,
+          "frame_index": 251,
+          "legacy_rolewise_oracle_patch_mae": 0.0,
+          "missing_fg_patch_equivalents": 0.0,
+          "mixed_instance_patch_count": 25,
+          "oracle_union_patch_mae": 0.020149074494838715,
+          "pixel_union_vs_independent_role_sum_patch_mae": 2.9103830456733704e-10,
+          "split": "development",
+          "task_id": "libero_10/KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it",
+          "unexplained_fg_patch_equivalents": 5.158163070678711
+        },
+        {
+          "demo": "demo_49",
+          "expected_cross_role_pooling_underestimate_patch_equivalents": 5.107142448425293,
+          "frame_index": 163,
+          "legacy_rolewise_oracle_patch_mae": 0.0,
+          "missing_fg_patch_equivalents": 0.0,
+          "mixed_instance_patch_count": 21,
+          "oracle_union_patch_mae": 0.0199497751891613,
+          "pixel_union_vs_independent_role_sum_patch_mae": 2.3283064365386963e-10,
+          "split": "development",
+          "task_id": "libero_10/KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it",
+          "unexplained_fg_patch_equivalents": 5.107142448425293
+        },
+        {
+          "demo": "demo_27",
+          "expected_cross_role_pooling_underestimate_patch_equivalents": 5.051020622253418,
+          "frame_index": 147,
+          "legacy_rolewise_oracle_patch_mae": 0.0,
+          "missing_fg_patch_equivalents": 0.0,
+          "mixed_instance_patch_count": 23,
+          "oracle_union_patch_mae": 0.019730549305677414,
+          "pixel_union_vs_independent_role_sum_patch_mae": 9.313225746154785e-10,
+          "split": "development",
+          "task_id": "libero_10/KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it",
+          "unexplained_fg_patch_equivalents": 5.051020622253418
+        }
+      ],
+      "legacy_rolewise_oracle_patch_mae": {
+        "max": 3.4924596548080444e-10,
+        "mean": 6.3159354289786685e-12
+      },
+      "missing_fg_patch_equivalents": {
+        "max": 5.960464477539063e-08,
+        "mean": 1.4228539334403145e-10
+      },
+      "mixed_instance_patch_count_total": 19277,
+      "oracle_union_patch_mae": {
+        "max": 0.021803252398967743,
+        "mean": 0.010866299255616873
+      },
+      "pixel_union_vs_independent_role_sum_patch_mae": {
+        "max": 1.5133991837501526e-09,
+        "mean": 3.6570529320872286e-10
+      },
+      "rows": 1152,
+      "unexplained_fg_patch_equivalents": {
+        "max": 5.581632614135742,
+        "mean": 2.7817726094379194
+      }
+    },
+    "task_disjoint_final": {
+      "expected_cross_role_pooling_underestimate_patch_equivalents": {
+        "max": 5.219387054443359,
+        "mean": 2.672379863810622
+      },
+      "frames_with_pixel_union_internal_residual_gt_1e-6": 0,
+      "frames_with_unexplained_legacy_residual_gt_1e-6": 0,
+      "largest_legacy_mae_examples": [
+        {
+          "demo": "demo_12",
+          "expected_cross_role_pooling_underestimate_patch_equivalents": 5.219387054443359,
+          "frame_index": 119,
+          "legacy_rolewise_oracle_patch_mae": 0.0,
+          "missing_fg_patch_equivalents": 0.0,
+          "mixed_instance_patch_count": 22,
+          "oracle_union_patch_mae": 0.020388230681419373,
+          "pixel_union_vs_independent_role_sum_patch_mae": 6.984919309616089e-10,
+          "split": "task_disjoint_final",
+          "task_id": "libero_90/KITCHEN_SCENE10_put_the_butter_at_the_front_in_the_top_drawer_of_the_cabinet_and_close_it",
+          "unexplained_fg_patch_equivalents": 5.219387054443359
+        },
+        {
+          "demo": "demo_15",
+          "expected_cross_role_pooling_underestimate_patch_equivalents": 5.1020402908325195,
+          "frame_index": 111,
+          "legacy_rolewise_oracle_patch_mae": 0.0,
+          "missing_fg_patch_equivalents": 0.0,
+          "mixed_instance_patch_count": 22,
+          "oracle_union_patch_mae": 0.01992984488606453,
+          "pixel_union_vs_independent_role_sum_patch_mae": 2.3283064365386963e-10,
+          "split": "task_disjoint_final",
+          "task_id": "libero_90/KITCHEN_SCENE10_put_the_butter_at_the_front_in_the_top_drawer_of_the_cabinet_and_close_it",
+          "unexplained_fg_patch_equivalents": 5.1020402908325195
+        },
+        {
+          "demo": "demo_48",
+          "expected_cross_role_pooling_underestimate_patch_equivalents": 5.076530456542969,
+          "frame_index": 81,
+          "legacy_rolewise_oracle_patch_mae": 0.0,
+          "missing_fg_patch_equivalents": 0.0,
+          "mixed_instance_patch_count": 25,
+          "oracle_union_patch_mae": 0.01983019709587097,
+          "pixel_union_vs_independent_role_sum_patch_mae": 9.458744898438454e-10,
+          "split": "task_disjoint_final",
+          "task_id": "libero_90/STUDY_SCENE3_pick_up_the_red_mug_and_place_it_to_the_right_of_the_caddy",
+          "unexplained_fg_patch_equivalents": 5.076530456542969
+        },
+        {
+          "demo": "demo_39",
+          "expected_cross_role_pooling_underestimate_patch_equivalents": 4.775509834289551,
+          "frame_index": 53,
+          "legacy_rolewise_oracle_patch_mae": 0.0,
+          "missing_fg_patch_equivalents": 0.0,
+          "mixed_instance_patch_count": 21,
+          "oracle_union_patch_mae": 0.018654335290193558,
+          "pixel_union_vs_independent_role_sum_patch_mae": 2.3283064365386963e-10,
+          "split": "task_disjoint_final",
+          "task_id": "libero_90/KITCHEN_SCENE2_stack_the_black_bowl_at_the_front_on_the_black_bowl_in_the_middle",
+          "unexplained_fg_patch_equivalents": 4.775509834289551
+        },
+        {
+          "demo": "demo_28",
+          "expected_cross_role_pooling_underestimate_patch_equivalents": 4.739796161651611,
+          "frame_index": 113,
+          "legacy_rolewise_oracle_patch_mae": 0.0,
+          "missing_fg_patch_equivalents": 0.0,
+          "mixed_instance_patch_count": 24,
+          "oracle_union_patch_mae": 0.018514828756451607,
+          "pixel_union_vs_independent_role_sum_patch_mae": 2.3283064365386963e-10,
+          "split": "task_disjoint_final",
+          "task_id": "libero_90/KITCHEN_SCENE10_put_the_butter_at_the_front_in_the_top_drawer_of_the_cabinet_and_close_it",
+          "unexplained_fg_patch_equivalents": 4.739796161651611
+        },
+        {
+          "demo": "demo_18",
+          "expected_cross_role_pooling_underestimate_patch_equivalents": 4.734694004058838,
+          "frame_index": 93,
+          "legacy_rolewise_oracle_patch_mae": 0.0,
+          "missing_fg_patch_equivalents": 0.0,
+          "mixed_instance_patch_count": 24,
+          "oracle_union_patch_mae": 0.018494898453354836,
+          "pixel_union_vs_independent_role_sum_patch_mae": 9.74978320300579e-10,
+          "split": "task_disjoint_final",
+          "task_id": "libero_90/STUDY_SCENE3_pick_up_the_red_mug_and_place_it_to_the_right_of_the_caddy",
+          "unexplained_fg_patch_equivalents": 4.734694004058838
+        },
+        {
+          "demo": "demo_19",
+          "expected_cross_role_pooling_underestimate_patch_equivalents": 4.729592323303223,
+          "frame_index": 87,
+          "legacy_rolewise_oracle_patch_mae": 0.0,
+          "missing_fg_patch_equivalents": 0.0,
+          "mixed_instance_patch_count": 22,
+          "oracle_union_patch_mae": 0.018474970012903214,
+          "pixel_union_vs_independent_role_sum_patch_mae": 2.3283064365386963e-10,
+          "split": "task_disjoint_final",
+          "task_id": "libero_90/KITCHEN_SCENE2_stack_the_black_bowl_at_the_front_on_the_black_bowl_in_the_middle",
+          "unexplained_fg_patch_equivalents": 4.729592323303223
+        },
+        {
+          "demo": "demo_15",
+          "expected_cross_role_pooling_underestimate_patch_equivalents": 4.7295918464660645,
+          "frame_index": 103,
+          "legacy_rolewise_oracle_patch_mae": 0.0,
+          "missing_fg_patch_equivalents": 0.0,
+          "mixed_instance_patch_count": 19,
+          "oracle_union_patch_mae": 0.018474968150258064,
+          "pixel_union_vs_independent_role_sum_patch_mae": 6.984919309616089e-10,
+          "split": "task_disjoint_final",
+          "task_id": "libero_90/KITCHEN_SCENE10_put_the_butter_at_the_front_in_the_top_drawer_of_the_cabinet_and_close_it",
+          "unexplained_fg_patch_equivalents": 4.7295918464660645
+        },
+        {
+          "demo": "demo_24",
+          "expected_cross_role_pooling_underestimate_patch_equivalents": 4.658163070678711,
+          "frame_index": 92,
+          "legacy_rolewise_oracle_patch_mae": 0.0,
+          "missing_fg_patch_equivalents": 0.0,
+          "mixed_instance_patch_count": 19,
+          "oracle_union_patch_mae": 0.018195949494838715,
+          "pixel_union_vs_independent_role_sum_patch_mae": 4.656612873077393e-10,
+          "split": "task_disjoint_final",
+          "task_id": "libero_90/KITCHEN_SCENE10_put_the_butter_at_the_front_in_the_top_drawer_of_the_cabinet_and_close_it",
+          "unexplained_fg_patch_equivalents": 4.658163070678711
+        },
+        {
+          "demo": "demo_39",
+          "expected_cross_role_pooling_underestimate_patch_equivalents": 4.6530609130859375,
+          "frame_index": 48,
+          "legacy_rolewise_oracle_patch_mae": 0.0,
+          "missing_fg_patch_equivalents": 0.0,
+          "mixed_instance_patch_count": 22,
+          "oracle_union_patch_mae": 0.018176019191741943,
+          "pixel_union_vs_independent_role_sum_patch_mae": 6.984919309616089e-10,
+          "split": "task_disjoint_final",
+          "task_id": "libero_90/KITCHEN_SCENE2_stack_the_black_bowl_at_the_front_on_the_black_bowl_in_the_middle",
+          "unexplained_fg_patch_equivalents": 4.6530609130859375
+        }
+      ],
+      "legacy_rolewise_oracle_patch_mae": {
+        "max": 0.0,
+        "mean": 0.0
+      },
+      "missing_fg_patch_equivalents": {
+        "max": 0.0,
+        "mean": 0.0
+      },
+      "mixed_instance_patch_count_total": 8743,
+      "oracle_union_patch_mae": {
+        "max": 0.020388230681419373,
+        "mean": 0.010438983970137391
+      },
+      "pixel_union_vs_independent_role_sum_patch_mae": {
+        "max": 1.6443664208054543e-09,
+        "mean": 3.843373027242099e-10
+      },
+      "rows": 576,
+      "unexplained_fg_patch_equivalents": {
+        "max": 5.219387054443359,
+        "mean": 2.672379896355172
+      }
+    },
+    "train_new": {
+      "expected_cross_role_pooling_underestimate_patch_equivalents": {
+        "max": 5.94897985458374,
+        "mean": 2.748411962002516
+      },
+      "frames_with_pixel_union_internal_residual_gt_1e-6": 0,
+      "frames_with_unexplained_legacy_residual_gt_1e-6": 0,
+      "largest_legacy_mae_examples": [
+        {
+          "demo": "demo_17",
+          "expected_cross_role_pooling_underestimate_patch_equivalents": 5.94897985458374,
+          "frame_index": 137,
+          "legacy_rolewise_oracle_patch_mae": 0.0,
+          "missing_fg_patch_equivalents": 0.0,
+          "mixed_instance_patch_count": 25,
+          "oracle_union_patch_mae": 0.023238202556967735,
+          "pixel_union_vs_independent_role_sum_patch_mae": 2.3283064365386963e-10,
+          "split": "train_new",
+          "task_id": "libero_10/KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it",
+          "unexplained_fg_patch_equivalents": 5.94897985458374
+        },
+        {
+          "demo": "demo_23",
+          "expected_cross_role_pooling_underestimate_patch_equivalents": 5.908163547515869,
+          "frame_index": 183,
+          "legacy_rolewise_oracle_patch_mae": 0.0,
+          "missing_fg_patch_equivalents": 0.0,
+          "mixed_instance_patch_count": 24,
+          "oracle_union_patch_mae": 0.023078761994838715,
+          "pixel_union_vs_independent_role_sum_patch_mae": 4.656612873077393e-10,
+          "split": "train_new",
+          "task_id": "libero_10/KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it",
+          "unexplained_fg_patch_equivalents": 5.908163070678711
+        },
+        {
+          "demo": "demo_31",
+          "expected_cross_role_pooling_underestimate_patch_equivalents": 5.867346286773682,
+          "frame_index": 190,
+          "legacy_rolewise_oracle_patch_mae": 0.0,
+          "missing_fg_patch_equivalents": 0.0,
+          "mixed_instance_patch_count": 25,
+          "oracle_union_patch_mae": 0.022919321432709694,
+          "pixel_union_vs_independent_role_sum_patch_mae": 2.3283064365386963e-10,
+          "split": "train_new",
+          "task_id": "libero_10/KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it",
+          "unexplained_fg_patch_equivalents": 5.867346286773682
+        },
+        {
+          "demo": "demo_44",
+          "expected_cross_role_pooling_underestimate_patch_equivalents": 5.7704081535339355,
+          "frame_index": 101,
+          "legacy_rolewise_oracle_patch_mae": 0.0,
+          "missing_fg_patch_equivalents": 0.0,
+          "mixed_instance_patch_count": 25,
+          "oracle_union_patch_mae": 0.022540658712387085,
+          "pixel_union_vs_independent_role_sum_patch_mae": 1.0622898116707802e-09,
+          "split": "train_new",
+          "task_id": "libero_10/STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy",
+          "unexplained_fg_patch_equivalents": 5.770408630371094
+        },
+        {
+          "demo": "demo_17",
+          "expected_cross_role_pooling_underestimate_patch_equivalents": 5.75,
+          "frame_index": 143,
+          "legacy_rolewise_oracle_patch_mae": 0.0,
+          "missing_fg_patch_equivalents": 0.0,
+          "mixed_instance_patch_count": 26,
+          "oracle_union_patch_mae": 0.0224609375,
+          "pixel_union_vs_independent_role_sum_patch_mae": 6.984919309616089e-10,
+          "split": "train_new",
+          "task_id": "libero_10/KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it",
+          "unexplained_fg_patch_equivalents": 5.75
+        },
+        {
+          "demo": "demo_23",
+          "expected_cross_role_pooling_underestimate_patch_equivalents": 5.7040815353393555,
+          "frame_index": 175,
+          "legacy_rolewise_oracle_patch_mae": 0.0,
+          "missing_fg_patch_equivalents": 0.0,
+          "mixed_instance_patch_count": 24,
+          "oracle_union_patch_mae": 0.022281568497419357,
+          "pixel_union_vs_independent_role_sum_patch_mae": 6.984919309616089e-10,
+          "split": "train_new",
+          "task_id": "libero_10/KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it",
+          "unexplained_fg_patch_equivalents": 5.7040815353393555
+        },
+        {
+          "demo": "demo_0",
+          "expected_cross_role_pooling_underestimate_patch_equivalents": 5.663265228271484,
+          "frame_index": 119,
+          "legacy_rolewise_oracle_patch_mae": 0.0,
+          "missing_fg_patch_equivalents": 0.0,
+          "mixed_instance_patch_count": 23,
+          "oracle_union_patch_mae": 0.022122129797935486,
+          "pixel_union_vs_independent_role_sum_patch_mae": 7.130438461899757e-10,
+          "split": "train_new",
+          "task_id": "libero_10/STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy",
+          "unexplained_fg_patch_equivalents": 5.663265228271484
+        },
+        {
+          "demo": "demo_22",
+          "expected_cross_role_pooling_underestimate_patch_equivalents": 5.658163547515869,
+          "frame_index": 105,
+          "legacy_rolewise_oracle_patch_mae": 0.0,
+          "missing_fg_patch_equivalents": 0.0,
+          "mixed_instance_patch_count": 26,
+          "oracle_union_patch_mae": 0.022102201357483864,
+          "pixel_union_vs_independent_role_sum_patch_mae": 5.820766091346741e-10,
+          "split": "train_new",
+          "task_id": "libero_10/STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy",
+          "unexplained_fg_patch_equivalents": 5.658163547515869
+        },
+        {
+          "demo": "demo_36",
+          "expected_cross_role_pooling_underestimate_patch_equivalents": 5.607142448425293,
+          "frame_index": 273,
+          "legacy_rolewise_oracle_patch_mae": 0.0,
+          "missing_fg_patch_equivalents": 0.0,
+          "mixed_instance_patch_count": 28,
+          "oracle_union_patch_mae": 0.0219029001891613,
+          "pixel_union_vs_independent_role_sum_patch_mae": 6.984919309616089e-10,
+          "split": "train_new",
+          "task_id": "libero_10/KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it",
+          "unexplained_fg_patch_equivalents": 5.607142448425293
+        },
+        {
+          "demo": "demo_32",
+          "expected_cross_role_pooling_underestimate_patch_equivalents": 5.596938133239746,
+          "frame_index": 167,
+          "legacy_rolewise_oracle_patch_mae": 0.0,
+          "missing_fg_patch_equivalents": 0.0,
+          "mixed_instance_patch_count": 24,
+          "oracle_union_patch_mae": 0.021863039582967758,
+          "pixel_union_vs_independent_role_sum_patch_mae": 6.984919309616089e-10,
+          "split": "train_new",
+          "task_id": "libero_10/KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it",
+          "unexplained_fg_patch_equivalents": 5.596938133239746
+        }
+      ],
+      "legacy_rolewise_oracle_patch_mae": {
+        "max": 8.149072527885437e-10,
+        "mean": 9.356881491839886e-12
+      },
+      "missing_fg_patch_equivalents": {
+        "max": 1.341104507446289e-07,
+        "mean": 6.933696568012238e-10
+      },
+      "mixed_instance_patch_count_total": 133652,
+      "oracle_union_patch_mae": {
+        "max": 0.023238202556967735,
+        "mean": 0.01073598433547886
+      },
+      "pixel_union_vs_independent_role_sum_patch_mae": {
+        "max": 2.1245796233415604e-09,
+        "mean": 3.781833584071137e-10
+      },
+      "rows": 8000,
+      "unexplained_fg_patch_equivalents": {
+        "max": 5.94897985458374,
+        "mean": 2.7484119892194867
+      }
+    },
+    "train_old": {
+      "expected_cross_role_pooling_underestimate_patch_equivalents": {
+        "max": 5.831632614135742,
+        "mean": 2.475622428480536
+      },
+      "frames_with_pixel_union_internal_residual_gt_1e-6": 0,
+      "frames_with_unexplained_legacy_residual_gt_1e-6": 0,
+      "largest_legacy_mae_examples": [
+        {
+          "demo": "demo_40",
+          "expected_cross_role_pooling_underestimate_patch_equivalents": 5.831632614135742,
+          "frame_index": 69,
+          "legacy_rolewise_oracle_patch_mae": 0.0,
+          "missing_fg_patch_equivalents": 0.0,
+          "mixed_instance_patch_count": 26,
+          "oracle_union_patch_mae": 0.022779814898967743,
+          "pixel_union_vs_independent_role_sum_patch_mae": 4.94765117764473e-10,
+          "split": "train_old",
+          "task_id": "libero_goal/put_the_bowl_on_the_plate",
+          "unexplained_fg_patch_equivalents": 5.831632614135742
+        },
+        {
+          "demo": "demo_7",
+          "expected_cross_role_pooling_underestimate_patch_equivalents": 5.790816783905029,
+          "frame_index": 192,
+          "legacy_rolewise_oracle_patch_mae": 0.0,
+          "missing_fg_patch_equivalents": 0.0,
+          "mixed_instance_patch_count": 25,
+          "oracle_union_patch_mae": 0.02262037806212902,
+          "pixel_union_vs_independent_role_sum_patch_mae": 7.130438461899757e-10,
+          "split": "train_old",
+          "task_id": "libero_goal/open_the_top_drawer_and_put_the_bowl_inside",
+          "unexplained_fg_patch_equivalents": 5.790816783905029
+        },
+        {
+          "demo": "demo_45",
+          "expected_cross_role_pooling_underestimate_patch_equivalents": 5.535714149475098,
+          "frame_index": 98,
+          "legacy_rolewise_oracle_patch_mae": 0.0,
+          "missing_fg_patch_equivalents": 0.0,
+          "mixed_instance_patch_count": 23,
+          "oracle_union_patch_mae": 0.0216238833963871,
+          "pixel_union_vs_independent_role_sum_patch_mae": 7.275957614183426e-10,
+          "split": "train_old",
+          "task_id": "libero_goal/put_the_bowl_on_the_plate",
+          "unexplained_fg_patch_equivalents": 5.535714149475098
+        },
+        {
+          "demo": "demo_27",
+          "expected_cross_role_pooling_underestimate_patch_equivalents": 5.489795684814453,
+          "frame_index": 82,
+          "legacy_rolewise_oracle_patch_mae": 0.0,
+          "missing_fg_patch_equivalents": 0.0,
+          "mixed_instance_patch_count": 22,
+          "oracle_union_patch_mae": 0.021444514393806458,
+          "pixel_union_vs_independent_role_sum_patch_mae": 1.3969838619232178e-09,
+          "split": "train_old",
+          "task_id": "libero_goal/put_the_bowl_on_the_plate",
+          "unexplained_fg_patch_equivalents": 5.489795684814453
+        },
+        {
+          "demo": "demo_22",
+          "expected_cross_role_pooling_underestimate_patch_equivalents": 5.443877220153809,
+          "frame_index": 72,
+          "legacy_rolewise_oracle_patch_mae": 0.0,
+          "missing_fg_patch_equivalents": 0.0,
+          "mixed_instance_patch_count": 23,
+          "oracle_union_patch_mae": 0.021265145391225815,
+          "pixel_union_vs_independent_role_sum_patch_mae": 1.1641532182693481e-10,
+          "split": "train_old",
+          "task_id": "libero_goal/put_the_bowl_on_the_plate",
+          "unexplained_fg_patch_equivalents": 5.443877220153809
+        },
+        {
+          "demo": "demo_5",
+          "expected_cross_role_pooling_underestimate_patch_equivalents": 5.423469543457031,
+          "frame_index": 95,
+          "legacy_rolewise_oracle_patch_mae": 0.0,
+          "missing_fg_patch_equivalents": 0.0,
+          "mixed_instance_patch_count": 20,
+          "oracle_union_patch_mae": 0.02118542790412903,
+          "pixel_union_vs_independent_role_sum_patch_mae": 4.656612873077393e-10,
+          "split": "train_old",
+          "task_id": "libero_spatial/pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate",
+          "unexplained_fg_patch_equivalents": 5.423469543457031
+        },
+        {
+          "demo": "demo_27",
+          "expected_cross_role_pooling_underestimate_patch_equivalents": 5.418367385864258,
+          "frame_index": 78,
+          "legacy_rolewise_oracle_patch_mae": 0.0,
+          "missing_fg_patch_equivalents": 0.0,
+          "mixed_instance_patch_count": 22,
+          "oracle_union_patch_mae": 0.021165497601032257,
+          "pixel_union_vs_independent_role_sum_patch_mae": 4.656612873077393e-10,
+          "split": "train_old",
+          "task_id": "libero_goal/put_the_bowl_on_the_plate",
+          "unexplained_fg_patch_equivalents": 5.418367385864258
+        },
+        {
+          "demo": "demo_18",
+          "expected_cross_role_pooling_underestimate_patch_equivalents": 5.38265323638916,
+          "frame_index": 175,
+          "legacy_rolewise_oracle_patch_mae": 0.0,
+          "missing_fg_patch_equivalents": 0.0,
+          "mixed_instance_patch_count": 21,
+          "oracle_union_patch_mae": 0.021025989204645157,
+          "pixel_union_vs_independent_role_sum_patch_mae": 0.0,
+          "split": "train_old",
+          "task_id": "libero_goal/open_the_top_drawer_and_put_the_bowl_inside",
+          "unexplained_fg_patch_equivalents": 5.38265323638916
+        },
+        {
+          "demo": "demo_45",
+          "expected_cross_role_pooling_underestimate_patch_equivalents": 5.36734676361084,
+          "frame_index": 103,
+          "legacy_rolewise_oracle_patch_mae": 0.0,
+          "missing_fg_patch_equivalents": 0.0,
+          "mixed_instance_patch_count": 24,
+          "oracle_union_patch_mae": 0.020966198295354843,
+          "pixel_union_vs_independent_role_sum_patch_mae": 9.313225746154785e-10,
+          "split": "train_old",
+          "task_id": "libero_goal/put_the_bowl_on_the_plate",
+          "unexplained_fg_patch_equivalents": 5.36734676361084
+        },
+        {
+          "demo": "demo_17",
+          "expected_cross_role_pooling_underestimate_patch_equivalents": 5.301020622253418,
+          "frame_index": 83,
+          "legacy_rolewise_oracle_patch_mae": 0.0,
+          "missing_fg_patch_equivalents": 0.0,
+          "mixed_instance_patch_count": 23,
+          "oracle_union_patch_mae": 0.020707111805677414,
+          "pixel_union_vs_independent_role_sum_patch_mae": 4.656612873077393e-10,
+          "split": "train_old",
+          "task_id": "libero_goal/put_the_bowl_on_the_plate",
+          "unexplained_fg_patch_equivalents": 5.301020622253418
+        }
+      ],
+      "legacy_rolewise_oracle_patch_mae": {
+        "max": 0.0,
+        "mean": 0.0
+      },
+      "missing_fg_patch_equivalents": {
+        "max": 0.0,
+        "mean": 0.0
+      },
+      "mixed_instance_patch_count_total": 129111,
+      "oracle_union_patch_mae": {
+        "max": 0.022779814898967743,
+        "mean": 0.00967040019754495
+      },
+      "pixel_union_vs_independent_role_sum_patch_mae": {
+        "max": 1.5352270565927029e-09,
+        "mean": 3.432760422583669e-10
+      },
+      "rows": 8000,
+      "unexplained_fg_patch_equivalents": {
+        "max": 5.831632614135742,
+        "mean": 2.475622450571507
+      }
+    }
+  },
+  "rows_with_pixel_audit": 18496,
+  "schema_version": 1
+}

@@ -1,0 +1,122 @@
+{
+  "adapted_patch_shape": [
+    4,
+    256,
+    1024
+  ],
+  "attention_shape": [
+    4,
+    16,
+    256
+  ],
+  "base_dino_frozen_gradients": false,
+  "clip_text_model": {
+    "context_length": 77,
+    "determinism_max_abs_difference": 0.0,
+    "embedding_dim": 512,
+    "heads": 8,
+    "layers": 12,
+    "missing": [],
+    "model": "ViT-B/16",
+    "probe_finite": true,
+    "probe_shape": [
+      2,
+      512
+    ],
+    "sha256": "5806e77cd80f8b59890b7e101eabd078d9fb84e6937f9e85e4ecb61988df416f",
+    "source": "/opt/openvla/cache/models/openai/clip/ViT-B-16.pt",
+    "source_repository": "openai/CLIP",
+    "strict_text_state_load": true,
+    "text_keys": 149,
+    "text_only_no_vision_tower": true,
+    "tokenizer": "OpenCLIP ViT-B-16 OpenAI BPE; EOT id 49407 checked",
+    "transformer_width": 512,
+    "unexpected": [],
+    "visual_tower_loaded": false
+  },
+  "cuda_free_before_bytes": 41789652992,
+  "cuda_peak_allocated_bytes": 15154762240,
+  "cuda_peak_reserved_bytes": 15216934912,
+  "cuda_total_bytes": 65893371904,
+  "device": "Orin",
+  "elapsed_seconds": 22.56029748916626,
+  "final_norm_frozen_gradients": false,
+  "gradient_norm_sums": {
+    "block24": 1.884030997287482,
+    "projection": 1.160917516797781
+  },
+  "losses": {
+    "category": 0.9901658296585083,
+    "preserve": 1.0555842891335487e-05,
+    "task": 0.9917883276939392,
+    "total": 0.7928648591041565
+  },
+  "mlp_output_shape": [
+    4,
+    4,
+    1024
+  ],
+  "optimizer_only_block24_and_mlp": true,
+  "physical_batch_size": 4,
+  "policy_forward_called": false,
+  "real_cached_input_shape": [
+    4,
+    261,
+    1024
+  ],
+  "status": "passed",
+  "trainable_parameter_metadata": {
+    "attention_backend": "sdpa",
+    "block_params": 12598272,
+    "config_keys": [
+      "norm_stats",
+      "n_action_bins",
+      "vision_backbone_id",
+      "llm_backbone_id",
+      "arch_specifier",
+      "output_projector_states",
+      "use_fused_vision_backbone",
+      "timm_model_ids",
+      "timm_override_act_layers",
+      "image_sizes",
+      "image_resize_strategy",
+      "hf_llm_id",
+      "llm_max_length",
+      "pad_token_id",
+      "pad_to_multiple_of",
+      "text_config",
+      "return_dict",
+      "output_hidden_states",
+      "output_attentions",
+      "torchscript",
+      "torch_dtype",
+      "use_bfloat16",
+      "tf_legacy_loss",
+      "pruned_heads",
+      "tie_word_embeddings",
+      "chunk_size_feed_forward",
+      "is_encoder_decoder",
+      "is_decoder",
+      "cross_attention_hidden_size",
+      "add_cross_attention"
+    ],
+    "dino_blocks": 24,
+    "dino_heads": 16,
+    "dino_register_tokens": 4,
+    "dino_timm_identifier": "vit_large_patch14_reg4_dinov2.lvd142m",
+    "dino_width": 1024,
+    "e2_epoch": 9,
+    "e2_sha256": "236f6ab9a3456e544fee8a37e20f0593be914f4d7527033f907656cf38819bb9",
+    "fused_visual_width_expected": 2176,
+    "load_code": "E2.load_native_dino",
+    "model_id": "openvla/openvla-7b-finetuned-libero-spatial",
+    "openvla_revision": "962318cec55ac10993ff0f5f43eda9a270b4c873",
+    "projection_params": 1574912,
+    "resolved_revision": "962318cec55ac10993ff0f5f43eda9a270b4c873",
+    "resolved_snapshot": "/data/models/huggingface/models--openvla--openvla-7b-finetuned-libero-spatial/snapshots/962318cec55ac10993ff0f5f43eda9a270b4c873",
+    "revision": "962318cec55ac10993ff0f5f43eda9a270b4c873",
+    "trainable_params": 14173184,
+    "transformers_version": "4.49.0",
+    "vision_backbone_id": null
+  }
+}

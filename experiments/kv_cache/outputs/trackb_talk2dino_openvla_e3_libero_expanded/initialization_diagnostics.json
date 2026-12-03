@@ -1,0 +1,45 @@
+{
+  "development_valid_role_patch_equivalents": {
+    "destination_object": 5505.333984375,
+    "manipulated_object": 5866.83203125,
+    "task_fixture": 16974.025390625
+  },
+  "disposable_block_update_norm": 0.0035406460519880056,
+  "disposable_mlp_update_norm": 0.012543603777885437,
+  "e2_clean_parity_max_abs": 1.1920928955078125e-07,
+  "e2_raw_parity_max_abs": 8.940696716308594e-08,
+  "fp32_training_forward_max_abs_delta": 0.09795665740966797,
+  "fp32_training_forward_mean_abs_delta": 0.0026174532249569893,
+  "gradient_norms_by_weighted_loss_and_parameter_group": {
+    "total": {
+      "block24": 1.1088238954544067,
+      "projection_mlp": 1.326951503753662
+    },
+    "weighted_category": {
+      "block24": 0.15602156519889832,
+      "projection_mlp": 0.21434563398361206
+    },
+    "weighted_preservation": {
+      "block24": 0.0003560189506970346,
+      "projection_mlp": 0.0
+    },
+    "weighted_task": {
+      "block24": 0.9729949831962585,
+      "projection_mlp": 1.1262866258621216
+    }
+  },
+  "preservation_projection_gradient_expected_zero": true,
+  "state_restored_after_disposable_update": true,
+  "teacher_max_abs_drift_at_initialization": 2.9802322387695312e-08,
+  "teacher_parity_dtype": "torch.bfloat16",
+  "teacher_parity_rows": [
+    8672,
+    8673,
+    8674,
+    8675
+  ],
+  "tolerance": {
+    "score_parity": 1e-06,
+    "teacher_drift": 0.02
+  }
+}

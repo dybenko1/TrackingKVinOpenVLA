@@ -1,0 +1,1292 @@
+{
+  "combinations": {
+    "adapted_block__e2_mlp": {
+      "block24_state_sha256": "176329b974cc2769935ac8211b71fa357c01b9afd3dd0e936c9ec9468bb06a56",
+      "checkpoint_file_sha256": "7ee1fe84b9cec2220d5a7bd3d9c5e3eb2c3a05e9b54679d0e065e671ed8564b4",
+      "development_frozen_thresholds": {
+        "clean": {
+          "bg_coverage": 0.4544745551215278,
+          "bg_iou": 0.5918119301503167,
+          "bg_precision": 0.9961486900367729,
+          "bg_recall": 0.593169138641838,
+          "complete_relevant_instance_misses": 11,
+          "context_object_recall": NaN,
+          "destination_object_recall": 0.9789508521468403,
+          "development_role_positive_patch_mass": {
+            "destination_object_recall": 5505.334266662598,
+            "manipulated_object_recall": 5866.8319091796875,
+            "task_fixture_recall": 16974.025871276855
+          },
+          "fg_iou": 0.429436330577338,
+          "fg_precision": 0.43081418018670886,
+          "fg_recall": 0.9926075124397901,
+          "manipulated_object_recall": 0.9813672726663664,
+          "measurable_role_floors": [
+            "destination_object_recall",
+            "manipulated_object_recall",
+            "task_fixture_recall"
+          ],
+          "robot_arm_recall": 0.9990098839616013,
+          "robot_gripper_recall": 0.9985497556238078,
+          "robot_mount_recall": 0.9932520140233692,
+          "secondary_role_recall": 0.9792602734230732,
+          "task_fixture_recall": 0.9774626954560129,
+          "threshold": 0.38799999999999996,
+          "unmeasurable_role_floors": [],
+          "visible_relevant_instances": 2486
+        },
+        "raw": {
+          "bg_coverage": 0.4425252278645833,
+          "bg_iou": 0.5764595338881922,
+          "bg_precision": 0.9963386251177658,
+          "bg_recall": 0.577683292791883,
+          "complete_relevant_instance_misses": 15,
+          "context_object_recall": NaN,
+          "destination_object_recall": 0.974222299285648,
+          "development_role_positive_patch_mass": {
+            "destination_object_recall": 5505.334266662598,
+            "manipulated_object_recall": 5866.8319091796875,
+            "task_fixture_recall": 16974.025871276855
+          },
+          "fg_iou": 0.4205907033819345,
+          "fg_precision": 0.42181311278656847,
+          "fg_recall": 0.9931568700338914,
+          "manipulated_object_recall": 0.9810496645107794,
+          "measurable_role_floors": [
+            "destination_object_recall",
+            "manipulated_object_recall",
+            "task_fixture_recall"
+          ],
+          "robot_arm_recall": 0.9991582081737368,
+          "robot_gripper_recall": 0.9985766574317021,
+          "robot_mount_recall": 0.9942976664901512,
+          "secondary_role_recall": 0.9787812791768746,
+          "task_fixture_recall": 0.9810718737341967,
+          "threshold": 0.39899999999999997,
+          "unmeasurable_role_floors": [],
+          "visible_relevant_instances": 2486
+        }
+      },
+      "e2_projection_file_sha256": "236f6ab9a3456e544fee8a37e20f0593be914f4d7527033f907656cf38819bb9",
+      "final": {
+        "clean": {
+          "bg_coverage": 0.5185750325520834,
+          "bg_iou": 0.6694834606922164,
+          "bg_precision": 0.9957111306311279,
+          "bg_recall": 0.6714196300539864,
+          "context_object_recall": NaN,
+          "destination_object_recall": 0.9499531984329224,
+          "fg_iou": 0.47293041648562356,
+          "fg_precision": 0.4751152736933199,
+          "fg_recall": 0.9903700437149243,
+          "fn_fractional": 327.956974029541,
+          "fp_fractional": 37261.04183578491,
+          "manipulated_object_recall": 0.9676283597946167,
+          "mean_per_frame": {
+            "bg_coverage": 0.5185750325520834,
+            "bg_iou": 0.6579997312825692,
+            "bg_precision": 0.9962689510373678,
+            "bg_recall": 0.6601555882169053,
+            "fg_iou": 0.4930198742586249,
+            "fg_precision": 0.49622524446759136,
+            "fg_recall": 0.9892233792422663
+          },
+          "robot_arm_recall": 0.9990851283073425,
+          "robot_gripper_recall": 0.9972569346427917,
+          "robot_mount_recall": 0.9932735562324524,
+          "role_diagnostics": {
+            "mixed_instance_patch_count": 8743,
+            "roles": {
+              "context_object": {
+                "complete_instance_misses": 0,
+                "own_query_recall": NaN,
+                "query_win_fraction_of_role_patch_mass": NaN,
+                "union_protection_recall": NaN,
+                "valid_instances": 0
+              },
+              "destination_object": {
+                "complete_instance_misses": 2,
+                "own_query_recall": 0.9460608401204238,
+                "query_win_fraction_of_role_patch_mass": 0.9177043659527464,
+                "union_protection_recall": 0.9499531984329224,
+                "valid_instances": 381
+              },
+              "manipulated_object": {
+                "complete_instance_misses": 20,
+                "own_query_recall": 0.9468475339790314,
+                "query_win_fraction_of_role_patch_mass": 0.2620003578236057,
+                "union_protection_recall": 0.9676283597946167,
+                "valid_instances": 567
+              },
+              "robot_arm": {
+                "complete_instance_misses": 0,
+                "own_query_recall": 0.9985880569342024,
+                "query_win_fraction_of_role_patch_mass": 0.9919615897849922,
+                "union_protection_recall": 0.9990851283073425,
+                "valid_instances": 576
+              },
+              "robot_gripper": {
+                "complete_instance_misses": 0,
+                "own_query_recall": 0.9828639124793707,
+                "query_win_fraction_of_role_patch_mass": 0.25357672454066155,
+                "union_protection_recall": 0.9972569346427917,
+                "valid_instances": 576
+              },
+              "robot_mount": {
+                "complete_instance_misses": 0,
+                "own_query_recall": 0.9691494067669183,
+                "query_win_fraction_of_role_patch_mass": 0.00022685253629112944,
+                "union_protection_recall": 0.9932735562324524,
+                "valid_instances": 288
+              },
+              "task_fixture": {
+                "complete_instance_misses": 0,
+                "own_query_recall": 0.9970726921623079,
+                "query_win_fraction_of_role_patch_mass": 0.9831140507348806,
+                "union_protection_recall": 0.9970725774765015,
+                "valid_instances": 192
+              }
+            },
+            "valid_instance_count": 2580
+          },
+          "task_fixture_recall": 0.9970725774765015,
+          "threshold": 0.38799999999999996,
+          "tn_fractional": 76139.04302597046,
+          "tp_fractional": 33727.95816421509
+        },
+        "raw": {
+          "bg_coverage": 0.5129665798611112,
+          "bg_iou": 0.6623843709914657,
+          "bg_precision": 0.9958203864438013,
+          "bg_recall": 0.6642310199541341,
+          "context_object_recall": NaN,
+          "destination_object_recall": 0.9504459500312805,
+          "fg_iou": 0.4677494162335218,
+          "fg_precision": 0.46980852691397124,
+          "fg_recall": 0.9907168558499302,
+          "fn_fractional": 316.14596939086914,
+          "fp_fractional": 38076.23083114624,
+          "manipulated_object_recall": 0.9687293767929077,
+          "mean_per_frame": {
+            "bg_coverage": 0.5129665798611112,
+            "bg_iou": 0.6504346475339639,
+            "bg_precision": 0.9964074461546808,
+            "bg_recall": 0.6525084074428267,
+            "fg_iou": 0.48910511567761744,
+            "fg_precision": 0.4921563843538757,
+            "fg_recall": 0.9895745493247841
+          },
+          "robot_arm_recall": 0.9991652369499207,
+          "robot_gripper_recall": 0.9976881742477417,
+          "robot_mount_recall": 0.9943658113479614,
+          "role_diagnostics": {
+            "mixed_instance_patch_count": 8743,
+            "roles": {
+              "context_object": {
+                "complete_instance_misses": 0,
+                "own_query_recall": NaN,
+                "query_win_fraction_of_role_patch_mass": NaN,
+                "union_protection_recall": NaN,
+                "valid_instances": 0
+              },
+              "destination_object": {
+                "complete_instance_misses": 1,
+                "own_query_recall": 0.9476952641720218,
+                "query_win_fraction_of_role_patch_mass": 0.9177043659527464,
+                "union_protection_recall": 0.9504459500312805,
+                "valid_instances": 381
+              },
+              "manipulated_object": {
+                "complete_instance_misses": 18,
+                "own_query_recall": 0.9486113513342299,
+                "query_win_fraction_of_role_patch_mass": 0.26197706610582133,
+                "union_protection_recall": 0.9687293767929077,
+                "valid_instances": 567
+              },
+              "robot_arm": {
+                "complete_instance_misses": 0,
+                "own_query_recall": 0.9986678577081693,
+                "query_win_fraction_of_role_patch_mass": 0.9919625780777289,
+                "union_protection_recall": 0.9991652369499207,
+                "valid_instances": 576
+              },
+              "robot_gripper": {
+                "complete_instance_misses": 0,
+                "own_query_recall": 0.9832017906093827,
+                "query_win_fraction_of_role_patch_mass": 0.2539596991134087,
+                "union_protection_recall": 0.9976881742477417,
+                "valid_instances": 576
+              },
+              "robot_mount": {
+                "complete_instance_misses": 0,
+                "own_query_recall": 0.9734718602272209,
+                "query_win_fraction_of_role_patch_mass": 0.00022685253629112944,
+                "union_protection_recall": 0.9943658113479614,
+                "valid_instances": 288
+              },
+              "task_fixture": {
+                "complete_instance_misses": 0,
+                "own_query_recall": 0.9974912955239992,
+                "query_win_fraction_of_role_patch_mass": 0.9831140507348806,
+                "union_protection_recall": 0.9974913001060486,
+                "valid_instances": 192
+              }
+            },
+            "valid_instance_count": 2580
+          },
+          "task_fixture_recall": 0.9974913001060486,
+          "threshold": 0.39899999999999997,
+          "tn_fractional": 75323.85403060913,
+          "tp_fractional": 33739.76916885376
+        }
+      },
+      "interpretation": "selected adapted block with E2 MLP",
+      "projection_source": "E2 epoch 9",
+      "projection_state_sha256": "600c8d3f3e6b1756e01094d6a53a152e78851bd73bd2a56e125238867c447a48",
+      "selected_checkpoint_epoch": 26
+    },
+    "adapted_block__expanded_mlp": {
+      "block24_state_sha256": "176329b974cc2769935ac8211b71fa357c01b9afd3dd0e936c9ec9468bb06a56",
+      "checkpoint_file_sha256": "7ee1fe84b9cec2220d5a7bd3d9c5e3eb2c3a05e9b54679d0e065e671ed8564b4",
+      "development_frozen_thresholds": {
+        "clean": {
+          "bg_coverage": 0.6457417805989584,
+          "bg_iou": 0.8427540277290514,
+          "bg_precision": 0.9978763880771465,
+          "bg_recall": 0.8442682153272788,
+          "complete_relevant_instance_misses": 1,
+          "context_object_recall": NaN,
+          "destination_object_recall": 0.9932278099593616,
+          "development_role_positive_patch_mass": {
+            "destination_object_recall": 5505.334266662598,
+            "manipulated_object_recall": 5866.8319091796875,
+            "task_fixture_recall": 16974.025871276855
+          },
+          "fg_iou": 0.6619223057405234,
+          "fg_precision": 0.6644845535048288,
+          "fg_recall": 0.9942082928003896,
+          "manipulated_object_recall": 0.9814708735728463,
+          "measurable_role_floors": [
+            "destination_object_recall",
+            "manipulated_object_recall",
+            "task_fixture_recall"
+          ],
+          "robot_arm_recall": 0.9959064026361091,
+          "robot_gripper_recall": 0.9949585199667761,
+          "robot_mount_recall": 0.9879614861663594,
+          "secondary_role_recall": 0.9900974973163074,
+          "task_fixture_recall": 0.9955938084167146,
+          "threshold": 0.416,
+          "unmeasurable_role_floors": [],
+          "visible_relevant_instances": 2486
+        },
+        "raw": {
+          "bg_coverage": 0.6480780707465278,
+          "bg_iou": 0.8457437048775909,
+          "bg_precision": 0.9978419261051898,
+          "bg_recall": 0.8472935104484591,
+          "complete_relevant_instance_misses": 1,
+          "context_object_recall": NaN,
+          "destination_object_recall": 0.9924022440126753,
+          "development_role_positive_patch_mass": {
+            "destination_object_recall": 5505.334266662598,
+            "manipulated_object_recall": 5866.8319091796875,
+            "task_fixture_recall": 16974.025871276855
+          },
+          "fg_iou": 0.666170798440488,
+          "fg_precision": 0.668818279728961,
+          "fg_recall": 0.9940930105706738,
+          "manipulated_object_recall": 0.9803225732370434,
+          "measurable_role_floors": [
+            "destination_object_recall",
+            "manipulated_object_recall",
+            "task_fixture_recall"
+          ],
+          "robot_arm_recall": 0.9957646645161664,
+          "robot_gripper_recall": 0.9947428036743763,
+          "robot_mount_recall": 0.9880011088235862,
+          "secondary_role_recall": 0.9894994422242139,
+          "task_fixture_recall": 0.995773509422923,
+          "threshold": 0.429,
+          "unmeasurable_role_floors": [],
+          "visible_relevant_instances": 2486
+        }
+      },
+      "e2_projection_file_sha256": "236f6ab9a3456e544fee8a37e20f0593be914f4d7527033f907656cf38819bb9",
+      "final": {
+        "clean": {
+          "bg_coverage": 0.6211005316840278,
+          "bg_iou": 0.8021032303898201,
+          "bg_precision": 0.9962045306662723,
+          "bg_recall": 0.8045619370770042,
+          "context_object_recall": NaN,
+          "destination_object_recall": 0.9889004230499268,
+          "fg_iou": 0.5995934129849227,
+          "fg_precision": 0.6033238545813604,
+          "fg_recall": 0.9897930195821083,
+          "fn_fractional": 347.60805892944336,
+          "fp_fractional": 22162.692920684814,
+          "manipulated_object_recall": 0.9439457654953003,
+          "mean_per_frame": {
+            "bg_coverage": 0.6211005316840278,
+            "bg_iou": 0.7975302577939632,
+            "bg_precision": 0.9961138876550145,
+            "bg_recall": 0.7999980044866155,
+            "fg_iou": 0.5952031660393866,
+            "fg_precision": 0.5990899398599256,
+            "fg_recall": 0.9893273190419808
+          },
+          "robot_arm_recall": 0.9949077367782593,
+          "robot_gripper_recall": 0.9907534718513489,
+          "robot_mount_recall": 0.9912785887718201,
+          "role_diagnostics": {
+            "mixed_instance_patch_count": 8743,
+            "roles": {
+              "context_object": {
+                "complete_instance_misses": 0,
+                "own_query_recall": NaN,
+                "query_win_fraction_of_role_patch_mass": NaN,
+                "union_protection_recall": NaN,
+                "valid_instances": 0
+              },
+              "destination_object": {
+                "complete_instance_misses": 16,
+                "own_query_recall": 0.9851338885607562,
+                "query_win_fraction_of_role_patch_mass": 0.9503828164742523,
+                "union_protection_recall": 0.9889004230499268,
+                "valid_instances": 381
+              },
+              "manipulated_object": {
+                "complete_instance_misses": 31,
+                "own_query_recall": 0.9040091515811319,
+                "query_win_fraction_of_role_patch_mass": 0.5244184688807452,
+                "union_protection_recall": 0.9439457654953003,
+                "valid_instances": 567
+              },
+              "robot_arm": {
+                "complete_instance_misses": 0,
+                "own_query_recall": 0.9935956475112999,
+                "query_win_fraction_of_role_patch_mass": 0.96395570697751,
+                "union_protection_recall": 0.9949077367782593,
+                "valid_instances": 576
+              },
+              "robot_gripper": {
+                "complete_instance_misses": 0,
+                "own_query_recall": 0.9694351338229895,
+                "query_win_fraction_of_role_patch_mass": 0.7905024335377404,
+                "union_protection_recall": 0.9907534718513489,
+                "valid_instances": 576
+              },
+              "robot_mount": {
+                "complete_instance_misses": 1,
+                "own_query_recall": 0.939743147887775,
+                "query_win_fraction_of_role_patch_mass": 0.7592160138405738,
+                "union_protection_recall": 0.9912785887718201,
+                "valid_instances": 288
+              },
+              "task_fixture": {
+                "complete_instance_misses": 0,
+                "own_query_recall": 0.9941429699187933,
+                "query_win_fraction_of_role_patch_mass": 0.9474922119066651,
+                "union_protection_recall": 0.9943185448646545,
+                "valid_instances": 192
+              }
+            },
+            "valid_instance_count": 2580
+          },
+          "task_fixture_recall": 0.9943185448646545,
+          "threshold": 0.416,
+          "tn_fractional": 91237.39194107056,
+          "tp_fractional": 33708.307079315186
+        },
+        "raw": {
+          "bg_coverage": 0.6232977973090278,
+          "bg_iou": 0.8046884979200599,
+          "bg_precision": 0.9960374541513475,
+          "bg_recall": 0.8072728206967157,
+          "context_object_recall": NaN,
+          "destination_object_recall": 0.9881266355514526,
+          "fg_iou": 0.602593493835375,
+          "fg_precision": 0.6065443950499725,
+          "fg_recall": 0.9893060096924302,
+          "fn_fractional": 364.1936264038086,
+          "fp_fractional": 21855.27848815918,
+          "manipulated_object_recall": 0.9426034092903137,
+          "mean_per_frame": {
+            "bg_coverage": 0.6232977973090278,
+            "bg_iou": 0.8001524922646435,
+            "bg_precision": 0.9959344970799907,
+            "bg_recall": 0.802750272844243,
+            "fg_iou": 0.598042621526597,
+            "fg_precision": 0.6021497885797996,
+            "fg_recall": 0.9888632942024587
+          },
+          "robot_arm_recall": 0.9945530891418457,
+          "robot_gripper_recall": 0.9904006123542786,
+          "robot_mount_recall": 0.9915139079093933,
+          "role_diagnostics": {
+            "mixed_instance_patch_count": 8743,
+            "roles": {
+              "context_object": {
+                "complete_instance_misses": 0,
+                "own_query_recall": NaN,
+                "query_win_fraction_of_role_patch_mass": NaN,
+                "union_protection_recall": NaN,
+                "valid_instances": 0
+              },
+              "destination_object": {
+                "complete_instance_misses": 18,
+                "own_query_recall": 0.9838204813902535,
+                "query_win_fraction_of_role_patch_mass": 0.9503828164742523,
+                "union_protection_recall": 0.9881266355514526,
+                "valid_instances": 381
+              },
+              "manipulated_object": {
+                "complete_instance_misses": 38,
+                "own_query_recall": 0.897240321859704,
+                "query_win_fraction_of_role_patch_mass": 0.5243591693578163,
+                "union_protection_recall": 0.9426034092903137,
+                "valid_instances": 567
+              },
+              "robot_arm": {
+                "complete_instance_misses": 0,
+                "own_query_recall": 0.9931772929917925,
+                "query_win_fraction_of_role_patch_mass": 0.9639662120996095,
+                "union_protection_recall": 0.9945530891418457,
+                "valid_instances": 576
+              },
+              "robot_gripper": {
+                "complete_instance_misses": 0,
+                "own_query_recall": 0.9667648056831727,
+                "query_win_fraction_of_role_patch_mass": 0.7905024335377404,
+                "union_protection_recall": 0.9904006123542786,
+                "valid_instances": 576
+              },
+              "robot_mount": {
+                "complete_instance_misses": 1,
+                "own_query_recall": 0.936500359302028,
+                "query_win_fraction_of_role_patch_mass": 0.7592160138405738,
+                "union_protection_recall": 0.9915139079093933,
+                "valid_instances": 288
+              },
+              "task_fixture": {
+                "complete_instance_misses": 0,
+                "own_query_recall": 0.9935791273152673,
+                "query_win_fraction_of_role_patch_mass": 0.9474922119066651,
+                "union_protection_recall": 0.9937694072723389,
+                "valid_instances": 192
+              }
+            },
+            "valid_instance_count": 2580
+          },
+          "task_fixture_recall": 0.9937694072723389,
+          "threshold": 0.429,
+          "tn_fractional": 91544.80637359619,
+          "tp_fractional": 33691.72151184082
+        }
+      },
+      "interpretation": "selected expanded pair",
+      "projection_source": "selected expanded checkpoint",
+      "projection_state_sha256": "5f0dd4a27997172321b1ffe03a4fbacb2254753e634ebffcca71f7506c54a5a9",
+      "selected_checkpoint_epoch": 26
+    },
+    "original_block__e2_mlp": {
+      "block24_state_sha256": "b370e9abad060a3ba23ebdc9559a35282d2abc81e4219458736ae8898c1990dd",
+      "checkpoint_file_sha256": null,
+      "development_frozen_thresholds": {
+        "clean": {
+          "bg_coverage": 0.3205227322048611,
+          "bg_iou": 0.41711127577356266,
+          "bg_precision": 0.9952201894110358,
+          "bg_recall": 0.4179485471792981,
+          "complete_relevant_instance_misses": 0,
+          "context_object_recall": NaN,
+          "destination_object_recall": 0.992428832058566,
+          "development_role_positive_patch_mass": {
+            "destination_object_recall": 5505.334266662598,
+            "manipulated_object_recall": 5866.8319091796875,
+            "task_fixture_recall": 16974.025871276855
+          },
+          "fg_iou": 0.3454260900031358,
+          "fg_precision": 0.34620493265715674,
+          "fg_recall": 0.9935294368637256,
+          "manipulated_object_recall": 0.9904480565725501,
+          "measurable_role_floors": [
+            "destination_object_recall",
+            "manipulated_object_recall",
+            "task_fixture_recall"
+          ],
+          "robot_arm_recall": 0.9993598633142289,
+          "robot_gripper_recall": 0.9994159516814524,
+          "robot_mount_recall": 0.9884898996599915,
+          "secondary_role_recall": 0.98501165678609,
+          "task_fixture_recall": 0.9721580817271539,
+          "threshold": 0.40399999999999997,
+          "unmeasurable_role_floors": [],
+          "visible_relevant_instances": 2486
+        },
+        "raw": {
+          "bg_coverage": 0.3389316134982639,
+          "bg_iou": 0.4409895460905615,
+          "bg_precision": 0.9951773910594973,
+          "bg_recall": 0.4419339705506664,
+          "complete_relevant_instance_misses": 1,
+          "context_object_recall": NaN,
+          "destination_object_recall": 0.9861916482199616,
+          "development_role_positive_patch_mass": {
+            "destination_object_recall": 5505.334266662598,
+            "manipulated_object_recall": 5866.8319091796875,
+            "task_fixture_recall": 16974.025871276855
+          },
+          "fg_iou": 0.35481341270932765,
+          "fg_precision": 0.3556907119750585,
+          "fg_recall": 0.993096542078076,
+          "manipulated_object_recall": 0.989333152345732,
+          "measurable_role_floors": [
+            "destination_object_recall",
+            "manipulated_object_recall",
+            "task_fixture_recall"
+          ],
+          "robot_arm_recall": 0.9993328677520927,
+          "robot_gripper_recall": 0.9993105193177931,
+          "robot_mount_recall": 0.9893121624999077,
+          "secondary_role_recall": 0.9822862541405447,
+          "task_fixture_recall": 0.9713339618559405,
+          "threshold": 0.417,
+          "unmeasurable_role_floors": [],
+          "visible_relevant_instances": 2486
+        }
+      },
+      "e2_projection_file_sha256": "236f6ab9a3456e544fee8a37e20f0593be914f4d7527033f907656cf38819bb9",
+      "final": {
+        "clean": {
+          "bg_coverage": 0.4215359157986111,
+          "bg_iou": 0.544409783411302,
+          "bg_precision": 0.9956052532764954,
+          "bg_recall": 0.5457212083095302,
+          "context_object_recall": NaN,
+          "destination_object_recall": 0.9542391300201416,
+          "fg_iou": 0.39479122463471117,
+          "fg_precision": 0.3960555519637627,
+          "fg_recall": 0.9919788187828542,
+          "fn_fractional": 273.1686668395996,
+          "fp_fractional": 51515.25352859497,
+          "manipulated_object_recall": 0.9909451603889465,
+          "mean_per_frame": {
+            "bg_coverage": 0.4215359157986111,
+            "bg_iou": 0.5345709412459635,
+            "bg_precision": 0.9958925421572504,
+            "bg_recall": 0.5359736807789258,
+            "fg_iou": 0.3950729598159843,
+            "fg_precision": 0.39651271679002353,
+            "fg_recall": 0.9915189372372638
+          },
+          "robot_arm_recall": 0.9997970461845398,
+          "robot_gripper_recall": 0.9994765520095825,
+          "robot_mount_recall": 0.9886322021484375,
+          "role_diagnostics": {
+            "mixed_instance_patch_count": 8743,
+            "roles": {
+              "context_object": {
+                "complete_instance_misses": 0,
+                "own_query_recall": NaN,
+                "query_win_fraction_of_role_patch_mass": NaN,
+                "union_protection_recall": NaN,
+                "valid_instances": 0
+              },
+              "destination_object": {
+                "complete_instance_misses": 1,
+                "own_query_recall": 0.950467679861733,
+                "query_win_fraction_of_role_patch_mass": 0.9049007807247997,
+                "union_protection_recall": 0.9542391300201416,
+                "valid_instances": 381
+              },
+              "manipulated_object": {
+                "complete_instance_misses": 7,
+                "own_query_recall": 0.981073996396721,
+                "query_win_fraction_of_role_patch_mass": 0.2071291426580858,
+                "union_protection_recall": 0.9909451603889465,
+                "valid_instances": 567
+              },
+              "robot_arm": {
+                "complete_instance_misses": 0,
+                "own_query_recall": 0.9993156704827695,
+                "query_win_fraction_of_role_patch_mass": 0.9918072943309238,
+                "union_protection_recall": 0.9997970461845398,
+                "valid_instances": 576
+              },
+              "robot_gripper": {
+                "complete_instance_misses": 0,
+                "own_query_recall": 0.992141712880263,
+                "query_win_fraction_of_role_patch_mass": 8.799174499848556e-05,
+                "union_protection_recall": 0.9994765520095825,
+                "valid_instances": 576
+              },
+              "robot_mount": {
+                "complete_instance_misses": 0,
+                "own_query_recall": 0.8852468618688633,
+                "query_win_fraction_of_role_patch_mass": 0.0,
+                "union_protection_recall": 0.9886322021484375,
+                "valid_instances": 288
+              },
+              "task_fixture": {
+                "complete_instance_misses": 0,
+                "own_query_recall": 0.9913828941977254,
+                "query_win_fraction_of_role_patch_mass": 0.9711745719064311,
+                "union_protection_recall": 0.9915740489959717,
+                "valid_instances": 192
+              }
+            },
+            "valid_instance_count": 2580
+          },
+          "task_fixture_recall": 0.9915740489959717,
+          "threshold": 0.40399999999999997,
+          "tn_fractional": 61884.8313331604,
+          "tp_fractional": 33782.74647140503
+        },
+        "raw": {
+          "bg_coverage": 0.4311659071180556,
+          "bg_iou": 0.5558717729278987,
+          "bg_precision": 0.9945198334363278,
+          "bg_recall": 0.5575796706615982,
+          "context_object_recall": NaN,
+          "destination_object_recall": 0.9364566206932068,
+          "fg_iou": 0.40020100458907587,
+          "fg_precision": 0.40186338620925,
+          "fg_recall": 0.9897692360234395,
+          "fn_fractional": 348.41802978515625,
+          "fp_fractional": 50170.50289154053,
+          "manipulated_object_recall": 0.989846408367157,
+          "mean_per_frame": {
+            "bg_coverage": 0.4311659071180556,
+            "bg_iou": 0.5458314836366597,
+            "bg_precision": 0.9949740568500095,
+            "bg_recall": 0.5476636652645781,
+            "fg_iou": 0.39945644929659285,
+            "fg_precision": 0.40135682786765203,
+            "fg_recall": 0.989046594720318
+          },
+          "robot_arm_recall": 0.999744176864624,
+          "robot_gripper_recall": 0.9993520975112915,
+          "robot_mount_recall": 0.9904552698135376,
+          "role_diagnostics": {
+            "mixed_instance_patch_count": 8743,
+            "roles": {
+              "context_object": {
+                "complete_instance_misses": 0,
+                "own_query_recall": NaN,
+                "query_win_fraction_of_role_patch_mass": NaN,
+                "union_protection_recall": NaN,
+                "valid_instances": 0
+              },
+              "destination_object": {
+                "complete_instance_misses": 1,
+                "own_query_recall": 0.9329153892380492,
+                "query_win_fraction_of_role_patch_mass": 0.904396183902515,
+                "union_protection_recall": 0.9364566206932068,
+                "valid_instances": 381
+              },
+              "manipulated_object": {
+                "complete_instance_misses": 6,
+                "own_query_recall": 0.9791874162301775,
+                "query_win_fraction_of_role_patch_mass": 0.20674593753938947,
+                "union_protection_recall": 0.989846408367157,
+                "valid_instances": 567
+              },
+              "robot_arm": {
+                "complete_instance_misses": 0,
+                "own_query_recall": 0.9992141923355793,
+                "query_win_fraction_of_role_patch_mass": 0.9916995785253869,
+                "union_protection_recall": 0.999744176864624,
+                "valid_instances": 576
+              },
+              "robot_gripper": {
+                "complete_instance_misses": 0,
+                "own_query_recall": 0.9912877367756778,
+                "query_win_fraction_of_role_patch_mass": 8.799174499848556e-05,
+                "union_protection_recall": 0.9993520975112915,
+                "valid_instances": 576
+              },
+              "robot_mount": {
+                "complete_instance_misses": 0,
+                "own_query_recall": 0.885742636607415,
+                "query_win_fraction_of_role_patch_mass": 0.0,
+                "union_protection_recall": 0.9904552698135376,
+                "valid_instances": 288
+              },
+              "task_fixture": {
+                "complete_instance_misses": 0,
+                "own_query_recall": 0.9906704874056935,
+                "query_win_fraction_of_role_patch_mass": 0.9711885220783412,
+                "union_protection_recall": 0.99098801612854,
+                "valid_instances": 192
+              }
+            },
+            "valid_instance_count": 2580
+          },
+          "task_fixture_recall": 0.99098801612854,
+          "threshold": 0.417,
+          "tn_fractional": 63229.581970214844,
+          "tp_fractional": 33707.49710845947
+        }
+      },
+      "interpretation": "E2 reference",
+      "projection_source": "E2 epoch 9",
+      "projection_state_sha256": "600c8d3f3e6b1756e01094d6a53a152e78851bd73bd2a56e125238867c447a48",
+      "selected_checkpoint_epoch": 26
+    },
+    "original_block__expanded_mlp": {
+      "block24_state_sha256": "b370e9abad060a3ba23ebdc9559a35282d2abc81e4219458736ae8898c1990dd",
+      "checkpoint_file_sha256": null,
+      "development_frozen_thresholds": {
+        "clean": {
+          "bg_coverage": 0.583160400390625,
+          "bg_iou": 0.758446394296567,
+          "bg_precision": 0.9958148609854997,
+          "bg_recall": 0.7608717062698394,
+          "complete_relevant_instance_misses": 65,
+          "context_object_recall": NaN,
+          "destination_object_recall": 0.9963318497733052,
+          "development_role_positive_patch_mass": {
+            "destination_object_recall": 5505.334266662598,
+            "manipulated_object_recall": 5866.8319091796875,
+            "task_fixture_recall": 16974.025871276855
+          },
+          "fg_iou": 0.5588859394249821,
+          "fg_precision": 0.5621582320026409,
+          "fg_recall": 0.9896920935199695,
+          "manipulated_object_recall": 0.9800930268600644,
+          "measurable_role_floors": [
+            "destination_object_recall",
+            "manipulated_object_recall",
+            "task_fixture_recall"
+          ],
+          "robot_arm_recall": 0.9985698268512012,
+          "robot_gripper_recall": 0.9949428677735502,
+          "robot_mount_recall": 0.916804783515159,
+          "secondary_role_recall": 0.9892836985721641,
+          "task_fixture_recall": 0.9914262190831229,
+          "threshold": 0.43799999999999994,
+          "unmeasurable_role_floors": [],
+          "visible_relevant_instances": 2486
+        },
+        "raw": {
+          "bg_coverage": 0.5806715223524306,
+          "bg_iou": 0.7554502048917663,
+          "bg_precision": 0.9959880120904034,
+          "bg_recall": 0.7577561066085128,
+          "complete_relevant_instance_misses": 77,
+          "context_object_recall": NaN,
+          "destination_object_recall": 0.9962483074108451,
+          "development_role_positive_patch_mass": {
+            "destination_object_recall": 5505.334266662598,
+            "manipulated_object_recall": 5866.8319091796875,
+            "task_fixture_recall": 16974.025871276855
+          },
+          "fg_iou": 0.5559972849725727,
+          "fg_precision": 0.5590862177464501,
+          "fg_recall": 0.9901607340554192,
+          "manipulated_object_recall": 0.981012336615501,
+          "measurable_role_floors": [
+            "destination_object_recall",
+            "manipulated_object_recall",
+            "task_fixture_recall"
+          ],
+          "robot_arm_recall": 0.9986242828066977,
+          "robot_gripper_recall": 0.9950362904328063,
+          "robot_mount_recall": 0.9192194416783295,
+          "secondary_role_recall": 0.9898434495837782,
+          "task_fixture_recall": 0.9922697047249884,
+          "threshold": 0.45099999999999996,
+          "unmeasurable_role_floors": [],
+          "visible_relevant_instances": 2486
+        }
+      },
+      "e2_projection_file_sha256": "236f6ab9a3456e544fee8a37e20f0593be914f4d7527033f907656cf38819bb9",
+      "final": {
+        "clean": {
+          "bg_coverage": 0.5838758680555556,
+          "bg_iou": 0.7465535691797508,
+          "bg_precision": 0.9904452370259204,
+          "bg_recall": 0.7519692179325911,
+          "context_object_recall": NaN,
+          "destination_object_recall": 0.9918342232704163,
+          "fg_iou": 0.5344465156336068,
+          "fg_precision": 0.5416116079730814,
+          "fg_recall": 0.975844816688172,
+          "fn_fractional": 822.6268730163574,
+          "fp_fractional": 28126.71173477173,
+          "manipulated_object_recall": 0.9383874535560608,
+          "mean_per_frame": {
+            "bg_coverage": 0.5838758680555556,
+            "bg_iou": 0.742306647930729,
+            "bg_precision": 0.9891349134607234,
+            "bg_recall": 0.747733263875515,
+            "fg_iou": 0.5297919744471307,
+            "fg_precision": 0.5365046527676635,
+            "fg_recall": 0.9789373173333747
+          },
+          "robot_arm_recall": 0.9975139498710632,
+          "robot_gripper_recall": 0.9876573085784912,
+          "robot_mount_recall": 0.8593798875808716,
+          "role_diagnostics": {
+            "mixed_instance_patch_count": 8743,
+            "roles": {
+              "context_object": {
+                "complete_instance_misses": 0,
+                "own_query_recall": NaN,
+                "query_win_fraction_of_role_patch_mass": NaN,
+                "union_protection_recall": NaN,
+                "valid_instances": 0
+              },
+              "destination_object": {
+                "complete_instance_misses": 16,
+                "own_query_recall": 0.9828094081291853,
+                "query_win_fraction_of_role_patch_mass": 0.9478127549278161,
+                "union_protection_recall": 0.9918342232704163,
+                "valid_instances": 381
+              },
+              "manipulated_object": {
+                "complete_instance_misses": 75,
+                "own_query_recall": 0.7785299434988839,
+                "query_win_fraction_of_role_patch_mass": 0.4131873839973664,
+                "union_protection_recall": 0.9383874535560608,
+                "valid_instances": 567
+              },
+              "robot_arm": {
+                "complete_instance_misses": 0,
+                "own_query_recall": 0.9966294342592951,
+                "query_win_fraction_of_role_patch_mass": 0.9671756977958604,
+                "union_protection_recall": 0.9975139498710632,
+                "valid_instances": 576
+              },
+              "robot_gripper": {
+                "complete_instance_misses": 0,
+                "own_query_recall": 0.9413739829317416,
+                "query_win_fraction_of_role_patch_mass": 0.6062491890346576,
+                "union_protection_recall": 0.9876573085784912,
+                "valid_instances": 576
+              },
+              "robot_mount": {
+                "complete_instance_misses": 2,
+                "own_query_recall": 0.7606531220294109,
+                "query_win_fraction_of_role_patch_mass": 0.6214164397240971,
+                "union_protection_recall": 0.8593798875808716,
+                "valid_instances": 288
+              },
+              "task_fixture": {
+                "complete_instance_misses": 0,
+                "own_query_recall": 0.9173040511920889,
+                "query_win_fraction_of_role_patch_mass": 0.9456362671935623,
+                "union_protection_recall": 0.9398414492607117,
+                "valid_instances": 192
+              }
+            },
+            "valid_instance_count": 2580
+          },
+          "task_fixture_recall": 0.9398414492607117,
+          "threshold": 0.43799999999999994,
+          "tn_fractional": 85273.37312698364,
+          "tp_fractional": 33233.28826522827
+        },
+        "raw": {
+          "bg_coverage": 0.5808987087673612,
+          "bg_iou": 0.7434686463671123,
+          "bg_precision": 0.9909763642802123,
+          "bg_recall": 0.7485361456178031,
+          "context_object_recall": NaN,
+          "destination_object_recall": 0.9923166632652283,
+          "fg_iou": 0.5319154059901076,
+          "fg_precision": 0.5385682223562642,
+          "fg_recall": 0.9773038674276632,
+          "fn_fractional": 772.9375648498535,
+          "fp_fractional": 28516.022426605225,
+          "manipulated_object_recall": 0.9417222142219543,
+          "mean_per_frame": {
+            "bg_coverage": 0.5808987087673612,
+            "bg_iou": 0.739080976283489,
+            "bg_precision": 0.9896898530586,
+            "bg_recall": 0.744155924285504,
+            "fg_iou": 0.5270057501437885,
+            "fg_precision": 0.5332414201727323,
+            "fg_recall": 0.9802448746842624
+          },
+          "robot_arm_recall": 0.997586190700531,
+          "robot_gripper_recall": 0.9884319305419922,
+          "robot_mount_recall": 0.8653151392936707,
+          "role_diagnostics": {
+            "mixed_instance_patch_count": 8743,
+            "roles": {
+              "context_object": {
+                "complete_instance_misses": 0,
+                "own_query_recall": NaN,
+                "query_win_fraction_of_role_patch_mass": NaN,
+                "union_protection_recall": NaN,
+                "valid_instances": 0
+              },
+              "destination_object": {
+                "complete_instance_misses": 17,
+                "own_query_recall": 0.9828522409785949,
+                "query_win_fraction_of_role_patch_mass": 0.9479480525957549,
+                "union_protection_recall": 0.9923166632652283,
+                "valid_instances": 381
+              },
+              "manipulated_object": {
+                "complete_instance_misses": 82,
+                "own_query_recall": 0.7652033581358425,
+                "query_win_fraction_of_role_patch_mass": 0.4135049315494537,
+                "union_protection_recall": 0.9417222142219543,
+                "valid_instances": 567
+              },
+              "robot_arm": {
+                "complete_instance_misses": 0,
+                "own_query_recall": 0.996706609980341,
+                "query_win_fraction_of_role_patch_mass": 0.9672400642582683,
+                "union_protection_recall": 0.997586190700531,
+                "valid_instances": 576
+              },
+              "robot_gripper": {
+                "complete_instance_misses": 0,
+                "own_query_recall": 0.9400606627848104,
+                "query_win_fraction_of_role_patch_mass": 0.6066138876090271,
+                "union_protection_recall": 0.9884319305419922,
+                "valid_instances": 576
+              },
+              "robot_mount": {
+                "complete_instance_misses": 1,
+                "own_query_recall": 0.7611235199355056,
+                "query_win_fraction_of_role_patch_mass": 0.6214164397240971,
+                "union_protection_recall": 0.8653151392936707,
+                "valid_instances": 288
+              },
+              "task_fixture": {
+                "complete_instance_misses": 0,
+                "own_query_recall": 0.922643531450071,
+                "query_win_fraction_of_role_patch_mass": 0.9456362671935623,
+                "union_protection_recall": 0.9443044066429138,
+                "valid_instances": 192
+              }
+            },
+            "valid_instance_count": 2580
+          },
+          "task_fixture_recall": 0.9443044066429138,
+          "threshold": 0.45099999999999996,
+          "tn_fractional": 84884.06243515015,
+          "tp_fractional": 33282.977573394775
+        }
+      },
+      "interpretation": "expanded MLP with original block",
+      "projection_source": "selected expanded checkpoint",
+      "projection_state_sha256": "5f0dd4a27997172321b1ffe03a4fbacb2254753e634ebffcca71f7506c54a5a9",
+      "selected_checkpoint_epoch": 26
+    }
+  },
+  "development_rows": 1152,
+  "evaluation_split": "task_disjoint_final",
+  "final_rows": 576,
+  "final_unique_demonstrations": 24,
+  "final_unique_task_ids": 6,
+  "matched_test_operating_points_descriptive_only": {
+    "adapted_block__e2_mlp": {
+      "clean": {
+        "at_baseline_test_bg_coverage": {
+          "destination_object_recall": 0.9794683873294727,
+          "destination_object_recall_delta_vs_e2": 0.02522925730933112,
+          "fg_recall": 0.9975686624115728,
+          "fg_recall_delta_vs_e2": 0.005589843628718616,
+          "manipulated_object_recall": 0.99084405694758,
+          "manipulated_object_recall_delta_vs_e2": -0.00010110344136649019,
+          "robot_arm_recall": 0.9997859651997452,
+          "robot_arm_recall_delta_vs_e2": -1.1080984794631377e-05,
+          "robot_gripper_recall": 0.9993683617681377,
+          "robot_gripper_recall_delta_vs_e2": -0.00010819024144481659,
+          "target_bg_coverage": 0.4215359157986111,
+          "task_fixture_recall": 0.9996564702602144,
+          "task_fixture_recall_delta_vs_e2": 0.008082421264242745
+        },
+        "bg_coverage_at_baseline_protection": {
+          "destination_object_recall": {
+            "candidate_bg_coverage": 0.48860446685947684,
+            "delta_vs_e2": 0.06706855106086573,
+            "target": 0.9542391300201416
+          },
+          "fg_recall": {
+            "candidate_bg_coverage": 0.505687708036632,
+            "delta_vs_e2": 0.08415179223802088,
+            "target": 0.9919788187828542
+          },
+          "manipulated_object_recall": {
+            "candidate_bg_coverage": 0.4206960011109281,
+            "delta_vs_e2": -0.0008399146876830188,
+            "target": 0.9909451603889465
+          },
+          "robot_arm_recall": {
+            "candidate_bg_coverage": 0.4142563094462209,
+            "delta_vs_e2": -0.007279606352390222,
+            "target": 0.9997970461845398
+          },
+          "robot_gripper_recall": {
+            "candidate_bg_coverage": 0.4099801903972272,
+            "delta_vs_e2": -0.011555725401383887,
+            "target": 0.9994765520095825
+          },
+          "task_fixture_recall": {
+            "candidate_bg_coverage": 0.576770774719911,
+            "delta_vs_e2": 0.1552348589212999,
+            "target": 0.9915740489959717
+          }
+        }
+      },
+      "raw": {
+        "at_baseline_test_bg_coverage": {
+          "destination_object_recall": 0.9768366524991918,
+          "destination_object_recall_delta_vs_e2": 0.04038003180598504,
+          "fg_recall": 0.9971820168105339,
+          "fg_recall_delta_vs_e2": 0.007412780787094397,
+          "manipulated_object_recall": 0.989434099560234,
+          "manipulated_object_recall_delta_vs_e2": -0.00041230880692300076,
+          "robot_arm_recall": 0.9997609581808076,
+          "robot_arm_recall_delta_vs_e2": 1.678131618354506e-05,
+          "robot_gripper_recall": 0.9994154267591265,
+          "robot_gripper_recall_delta_vs_e2": 6.332924783503113e-05,
+          "target_bg_coverage": 0.4311659071180556,
+          "task_fixture_recall": 0.9996495709609026,
+          "task_fixture_recall_delta_vs_e2": 0.008661554832362528
+        },
+        "bg_coverage_at_baseline_protection": {
+          "destination_object_recall": {
+            "candidate_bg_coverage": 0.510831981604237,
+            "delta_vs_e2": 0.07966607448618146,
+            "target": 0.9364566206932068
+          },
+          "fg_recall": {
+            "candidate_bg_coverage": 0.5215566433873575,
+            "delta_vs_e2": 0.09039073626930194,
+            "target": 0.9897692360234395
+          },
+          "manipulated_object_recall": {
+            "candidate_bg_coverage": 0.42748034308572375,
+            "delta_vs_e2": -0.003685564032331834,
+            "target": 0.989846408367157
+          },
+          "robot_arm_recall": {
+            "candidate_bg_coverage": 0.43588162884965265,
+            "delta_vs_e2": 0.004715721731597067,
+            "target": 0.999744176864624
+          },
+          "robot_gripper_recall": {
+            "candidate_bg_coverage": 0.4400190381190032,
+            "delta_vs_e2": 0.008853131000947645,
+            "target": 0.9993520975112915
+          },
+          "task_fixture_recall": {
+            "candidate_bg_coverage": 0.5830934430944427,
+            "delta_vs_e2": 0.15192753597638708,
+            "target": 0.99098801612854
+          }
+        }
+      }
+    },
+    "adapted_block__expanded_mlp": {
+      "clean": {
+        "at_baseline_test_bg_coverage": {
+          "destination_object_recall": 0.99324107812833,
+          "destination_object_recall_delta_vs_e2": 0.039001948108188356,
+          "fg_recall": 0.9993947860074021,
+          "fg_recall_delta_vs_e2": 0.007415967224547848,
+          "manipulated_object_recall": 0.9970435798999377,
+          "manipulated_object_recall_delta_vs_e2": 0.006098419510991215,
+          "robot_arm_recall": 0.9997103427584901,
+          "robot_arm_recall_delta_vs_e2": -8.67034260496613e-05,
+          "robot_gripper_recall": 0.9996628835311914,
+          "robot_gripper_recall_delta_vs_e2": 0.00018633152160885125,
+          "target_bg_coverage": 0.4215359157986111,
+          "task_fixture_recall": 0.9999831045182688,
+          "task_fixture_recall_delta_vs_e2": 0.008409055522297093
+        },
+        "bg_coverage_at_baseline_protection": {
+          "destination_object_recall": {
+            "candidate_bg_coverage": 0.6310596237693034,
+            "delta_vs_e2": 0.20952370797069225,
+            "target": 0.9542391300201416
+          },
+          "fg_recall": {
+            "candidate_bg_coverage": 0.6077773160296531,
+            "delta_vs_e2": 0.18624140023104202,
+            "target": 0.9919788187828542
+          },
+          "manipulated_object_recall": {
+            "candidate_bg_coverage": 0.5250676213745968,
+            "delta_vs_e2": 0.10353170557598573,
+            "target": 0.9909451603889465
+          },
+          "robot_arm_recall": {
+            "candidate_bg_coverage": 0.3721041042629659,
+            "delta_vs_e2": -0.04943181153564519,
+            "target": 0.9997970461845398
+          },
+          "robot_gripper_recall": {
+            "candidate_bg_coverage": 0.4967902397290133,
+            "delta_vs_e2": 0.07525432393040221,
+            "target": 0.9994765520095825
+          },
+          "task_fixture_recall": {
+            "candidate_bg_coverage": 0.6293493448708268,
+            "delta_vs_e2": 0.20781342907221573,
+            "target": 0.9915740489959717
+          }
+        }
+      },
+      "raw": {
+        "at_baseline_test_bg_coverage": {
+          "destination_object_recall": 0.9924456160668641,
+          "destination_object_recall_delta_vs_e2": 0.05598899537365731,
+          "fg_recall": 0.9993311537319998,
+          "fg_recall_delta_vs_e2": 0.009561917708560297,
+          "manipulated_object_recall": 0.9968231928616859,
+          "manipulated_object_recall_delta_vs_e2": 0.006976784494528876,
+          "robot_arm_recall": 0.9997202401762536,
+          "robot_arm_recall_delta_vs_e2": -2.3936688370418402e-05,
+          "robot_gripper_recall": 0.9996260214769237,
+          "robot_gripper_recall_delta_vs_e2": 0.00027392396563219457,
+          "target_bg_coverage": 0.4311659071180556,
+          "task_fixture_recall": 0.9999933915057145,
+          "task_fixture_recall_delta_vs_e2": 0.009005375377174496
+        },
+        "bg_coverage_at_baseline_protection": {
+          "destination_object_recall": {
+            "candidate_bg_coverage": 0.6540930757707584,
+            "delta_vs_e2": 0.2229271686527028,
+            "target": 0.9364566206932068
+          },
+          "fg_recall": {
+            "candidate_bg_coverage": 0.6207632504106655,
+            "delta_vs_e2": 0.1895973432926099,
+            "target": 0.9897692360234395
+          },
+          "manipulated_object_recall": {
+            "candidate_bg_coverage": 0.5305898638243831,
+            "delta_vs_e2": 0.09942395670632753,
+            "target": 0.989846408367157
+          },
+          "robot_arm_recall": {
+            "candidate_bg_coverage": 0.4223427892628488,
+            "delta_vs_e2": -0.008823117855206786,
+            "target": 0.999744176864624
+          },
+          "robot_gripper_recall": {
+            "candidate_bg_coverage": 0.5189426266404259,
+            "delta_vs_e2": 0.08777671952237032,
+            "target": 0.9993520975112915
+          },
+          "task_fixture_recall": {
+            "candidate_bg_coverage": 0.6325026361253019,
+            "delta_vs_e2": 0.2013367290072463,
+            "target": 0.99098801612854
+          }
+        }
+      }
+    },
+    "original_block__expanded_mlp": {
+      "clean": {
+        "at_baseline_test_bg_coverage": {
+          "destination_object_recall": 0.9979858576196395,
+          "destination_object_recall_delta_vs_e2": 0.04374672759949794,
+          "fg_recall": 0.9986223274841284,
+          "fg_recall_delta_vs_e2": 0.00664350870127417,
+          "manipulated_object_recall": 0.9961645981950582,
+          "manipulated_object_recall_delta_vs_e2": 0.005219437806111671,
+          "robot_arm_recall": 0.999820735411448,
+          "robot_arm_recall_delta_vs_e2": 2.368922690820785e-05,
+          "robot_gripper_recall": 0.9988245570254425,
+          "robot_gripper_recall_delta_vs_e2": -0.0006519949841400363,
+          "target_bg_coverage": 0.4215359157986111,
+          "task_fixture_recall": 0.9979432178953629,
+          "task_fixture_recall_delta_vs_e2": 0.006369168899391209
+        },
+        "bg_coverage_at_baseline_protection": {
+          "destination_object_recall": {
+            "candidate_bg_coverage": 0.6341674483876335,
+            "delta_vs_e2": 0.2126315325890224,
+            "target": 0.9542391300201416
+          },
+          "fg_recall": {
+            "candidate_bg_coverage": 0.5160596619612979,
+            "delta_vs_e2": 0.09452374616268683,
+            "target": 0.9919788187828542
+          },
+          "manipulated_object_recall": {
+            "candidate_bg_coverage": 0.4792008622657698,
+            "delta_vs_e2": 0.057664946467158695,
+            "target": 0.9909451603889465
+          },
+          "robot_arm_recall": {
+            "candidate_bg_coverage": 0.42935890643016916,
+            "delta_vs_e2": 0.007822990631558058,
+            "target": 0.9997970461845398
+          },
+          "robot_gripper_recall": {
+            "candidate_bg_coverage": 0.3584766144793084,
+            "delta_vs_e2": -0.06305930131930271,
+            "target": 0.9994765520095825
+          },
+          "task_fixture_recall": {
+            "candidate_bg_coverage": 0.4807853833956632,
+            "delta_vs_e2": 0.059249467597052075,
+            "target": 0.9915740489959717
+          }
+        }
+      },
+      "raw": {
+        "at_baseline_test_bg_coverage": {
+          "destination_object_recall": 0.9971657166991806,
+          "destination_object_recall_delta_vs_e2": 0.06070909600597385,
+          "fg_recall": 0.9985051581050887,
+          "fg_recall_delta_vs_e2": 0.008735922081649194,
+          "manipulated_object_recall": 0.9958622857689354,
+          "manipulated_object_recall_delta_vs_e2": 0.006015877401778447,
+          "robot_arm_recall": 0.9998116235144885,
+          "robot_arm_recall_delta_vs_e2": 6.744664986446658e-05,
+          "robot_gripper_recall": 0.9987318173401836,
+          "robot_gripper_recall_delta_vs_e2": -0.0006202801711079342,
+          "target_bg_coverage": 0.4311659071180556,
+          "task_fixture_recall": 0.9976980770738073,
+          "task_fixture_recall_delta_vs_e2": 0.006710060945267271
+        },
+        "bg_coverage_at_baseline_protection": {
+          "destination_object_recall": {
+            "candidate_bg_coverage": 0.6508272256783881,
+            "delta_vs_e2": 0.21966131856033255,
+            "target": 0.9364566206932068
+          },
+          "fg_recall": {
+            "candidate_bg_coverage": 0.5323918226147982,
+            "delta_vs_e2": 0.10122591549674265,
+            "target": 0.9897692360234395
+          },
+          "manipulated_object_recall": {
+            "candidate_bg_coverage": 0.48401710485505633,
+            "delta_vs_e2": 0.052851197737000755,
+            "target": 0.989846408367157
+          },
+          "robot_arm_recall": {
+            "candidate_bg_coverage": 0.4596337571926934,
+            "delta_vs_e2": 0.028467850074637813,
+            "target": 0.999744176864624
+          },
+          "robot_gripper_recall": {
+            "candidate_bg_coverage": 0.3980792728454153,
+            "delta_vs_e2": -0.0330866342726403,
+            "target": 0.9993520975112915
+          },
+          "task_fixture_recall": {
+            "candidate_bg_coverage": 0.4905466224949025,
+            "delta_vs_e2": 0.059380715376846915,
+            "target": 0.99098801612854
+          }
+        }
+      }
+    }
+  },
+  "protocol": "Development-only independent RAW/CLEAN calibration for each fixed block/MLP combination; all thresholds frozen before final evaluation. Final score curves are descriptive matched-operating-point analyses only and are not used to choose any threshold/checkpoint. The historical 30-dev/60-eval benchmark remains separate."
+}

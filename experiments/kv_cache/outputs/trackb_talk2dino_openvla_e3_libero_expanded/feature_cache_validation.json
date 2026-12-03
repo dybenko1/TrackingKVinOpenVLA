@@ -1,0 +1,213 @@
+{
+  "arrays": {
+    "block23_fp16": {
+      "path": "/opt/openvla/cache/datasets/trackb_talk2dino_openvla_e3_libero_expanded/block23_fp16.npy",
+      "sha256": "241780ae917abdf565f8cf4a0e51a88e1c9f1467a96bac28c11e4fd994d2fa8c",
+      "shape": [
+        18496,
+        261,
+        1024
+      ]
+    },
+    "instance_query_ids": {
+      "path": "/opt/openvla/cache/datasets/trackb_talk2dino_openvla_e3_libero_expanded/instance_query_ids.npy",
+      "sha256": "a475a49bc70ea044b6bd8f3fb28db494e2a94dc9c1ad100af1ed779b03e0d18f",
+      "shape": [
+        18496,
+        32
+      ]
+    },
+    "instance_roles": {
+      "path": "/opt/openvla/cache/datasets/trackb_talk2dino_openvla_e3_libero_expanded/instance_roles.npy",
+      "sha256": "6e7b38227aa72b2173c089d773fc3a73ab6e7da2904cd9e6dbefedc81a5789b3",
+      "shape": [
+        18496,
+        32
+      ]
+    },
+    "instance_targets_fp16": {
+      "path": "/opt/openvla/cache/datasets/trackb_talk2dino_openvla_e3_libero_expanded/instance_targets_fp16.npy",
+      "sha256": "c41cd378a421e5816e76ba0b5e59a82b464e7fa1a4300944852c114e8fa6b7f6",
+      "shape": [
+        18496,
+        32,
+        256
+      ]
+    },
+    "instance_valid": {
+      "path": "/opt/openvla/cache/datasets/trackb_talk2dino_openvla_e3_libero_expanded/instance_valid.npy",
+      "sha256": "368cef7aa4f1cd20593de17ae65b30ffe9acc148d0e5b9c7af7313a1d79988f1",
+      "shape": [
+        18496,
+        32
+      ]
+    },
+    "query_role_ids": {
+      "path": "/opt/openvla/cache/datasets/trackb_talk2dino_openvla_e3_libero_expanded/query_role_ids.npy",
+      "sha256": "238dff8432a23d69cf0634d3f87a5978934a476e89c9a24b2f02b6db9a3b1a3e",
+      "shape": [
+        18496,
+        12
+      ]
+    },
+    "query_targets_fp16": {
+      "path": "/opt/openvla/cache/datasets/trackb_talk2dino_openvla_e3_libero_expanded/query_targets_fp16.npy",
+      "sha256": "5872f96afe47adc98ec79ded50ee4502e9f310548e80898ad55fcdf92eba2a4b",
+      "shape": [
+        18496,
+        12,
+        256
+      ]
+    },
+    "query_valid": {
+      "path": "/opt/openvla/cache/datasets/trackb_talk2dino_openvla_e3_libero_expanded/query_valid.npy",
+      "sha256": "e61a945fa2810942d7ded66911f12ed7acedc290572a9301b4accb7f2e1182c0",
+      "shape": [
+        18496,
+        12
+      ]
+    },
+    "roles_fp16": {
+      "path": "/opt/openvla/cache/datasets/trackb_talk2dino_openvla_e3_libero_expanded/roles_fp16.npy",
+      "sha256": "47cea249fecc8d093117a53bd48e56b4de8d9ff506fd42885cd12442528a88d1",
+      "shape": [
+        18496,
+        7,
+        256
+      ]
+    },
+    "split": {
+      "path": "/opt/openvla/cache/datasets/trackb_talk2dino_openvla_e3_libero_expanded/split.npy",
+      "sha256": "52b749ecc4307d1b7b1f01693a4a3a1ca3eda1001880a078f32214c3f2930d98",
+      "shape": [
+        18496
+      ]
+    },
+    "task_targets_fp16": {
+      "path": "/opt/openvla/cache/datasets/trackb_talk2dino_openvla_e3_libero_expanded/task_targets_fp16.npy",
+      "sha256": "11b4d43204338283ea5e492c6bbb81ef58ddf0024e01953439ac67b8dae60ada",
+      "shape": [
+        18496,
+        256
+      ]
+    },
+    "teacher_fp16": {
+      "path": "/opt/openvla/cache/datasets/trackb_talk2dino_openvla_e3_libero_expanded/teacher_fp16.npy",
+      "sha256": "0c156c6de213776c96779912498f992dc65a646adb46d9adbe4c077f2e33eb3b",
+      "shape": [
+        18496,
+        256,
+        1024
+      ]
+    },
+    "text_fp16": {
+      "path": "/opt/openvla/cache/datasets/trackb_talk2dino_openvla_e3_libero_expanded/text_fp16.npy",
+      "sha256": "46104ca6a63f453fe8a789c35907411513f7c3d6074ebceef6d0604131a665e3",
+      "shape": [
+        18496,
+        12,
+        512
+      ]
+    },
+    "valid_fp16": {
+      "path": "/opt/openvla/cache/datasets/trackb_talk2dino_openvla_e3_libero_expanded/valid_fp16.npy",
+      "sha256": "475eefd945636c12cace71dc79f16ac9b9c9b3d6c363f6883ae27baf10728c33",
+      "shape": [
+        18496,
+        256
+      ]
+    }
+  },
+  "backbone": "TIMM DINOv2 ViT-L/14-reg4; unmodified OpenVLA weights",
+  "block24_continuation_parity_tolerance": 0.02,
+  "cached_sequence": "raw complete 261-token input to block24, before final block; positions 0 CLS, 1:5 registers, 5:261 spatial patches",
+  "clip": "OpenAI CLIP ViT-B/16 official weights, seven Talk2DINO templates averaged by phrase",
+  "clip_sha256": "5806e77cd80f8b59890b7e101eabd078d9fb84e6937f9e85e4ecb61988df416f",
+  "dtype": "float16 features/targets; uint8 masks and split",
+  "label_archive_sha256": "8ca0b5a6f09fbd17cb56b2ae32b4dba4e43806dd566b91c67ac41f6ccf0485cf",
+  "new_dino_extraction_count": 10829,
+  "old_cache_source": "/opt/openvla/cache/datasets/object_centric_slot_attention_stage1/features/train",
+  "old_source_manifest_sha256": "a4947568c81118e719258c79d995947919e80d0ef95a4486b8489e2760517a0f",
+  "old_source_uid_count": 24000,
+  "openvla_resolved_snapshot": "/data/models/huggingface/models--openvla--openvla-7b-finetuned-libero-spatial/snapshots/962318cec55ac10993ff0f5f43eda9a270b4c873",
+  "openvla_revision": "962318cec55ac10993ff0f5f43eda9a270b4c873",
+  "records_path": "/opt/openvla/cache/datasets/trackb_talk2dino_openvla_e3_libero_expanded/records.json",
+  "reused_old_feature_count": 7667,
+  "row_count": 18496,
+  "shapes": {
+    "block23_fp16": [
+      18496,
+      261,
+      1024
+    ],
+    "instance_query_ids": [
+      18496,
+      32
+    ],
+    "instance_roles": [
+      18496,
+      32
+    ],
+    "instance_targets_fp16": [
+      18496,
+      32,
+      256
+    ],
+    "instance_valid": [
+      18496,
+      32
+    ],
+    "query_role_ids": [
+      18496,
+      12
+    ],
+    "query_targets_fp16": [
+      18496,
+      12,
+      256
+    ],
+    "query_valid": [
+      18496,
+      12
+    ],
+    "roles_fp16": [
+      18496,
+      7,
+      256
+    ],
+    "split": [
+      18496
+    ],
+    "task_targets_fp16": [
+      18496,
+      256
+    ],
+    "teacher_fp16": [
+      18496,
+      256,
+      1024
+    ],
+    "text_fp16": [
+      18496,
+      12,
+      512
+    ],
+    "valid_fp16": [
+      18496,
+      256
+    ]
+  },
+  "split_counts": {
+    "demo_holdout": 768,
+    "development": 1152,
+    "task_disjoint_final": 576,
+    "train_new": 8000,
+    "train_old": 8000
+  },
+  "state_observation_alignment": "labels use simulator state t+1 for HDF5 observation t; terminal unpaired observations excluded/replaced",
+  "status": "complete",
+  "teacher": "frozen native OpenVLA block24 plus final LayerNorm, spatial positions 5:261",
+  "training_count": 16000,
+  "training_split_code": 0,
+  "training_split_code_note": "train_old and train_new both use split.npy code 0; split_counts retains separate provenance counts"
+}

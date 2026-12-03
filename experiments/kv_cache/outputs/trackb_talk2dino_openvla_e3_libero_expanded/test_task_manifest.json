@@ -1,0 +1,57 @@
+{
+  "e2_warm_start_training_task_ids": [
+    "libero_goal/open_the_middle_drawer_of_the_cabinet",
+    "libero_goal/put_the_bowl_on_the_plate",
+    "libero_object/pick_up_the_alphabet_soup_and_place_it_in_the_basket",
+    "libero_object/pick_up_the_butter_and_place_it_in_the_basket",
+    "libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+    "libero_spatial/pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate"
+  ],
+  "frozen_before_feature_extraction": true,
+  "historical_30_dev_60_eval_manifest_sha256": "5d37bf6b7d05dfe8e863f85f45795d17590c38ae0db52bd5fdf2807b0718c60f",
+  "historical_protocol_preserved_separately": true,
+  "new_train_task_ids": [
+    "libero_10/KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it",
+    "libero_10/KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it",
+    "libero_10/LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket",
+    "libero_10/STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy",
+    "libero_90/KITCHEN_SCENE3_put_the_moka_pot_on_the_stove",
+    "libero_90/KITCHEN_SCENE4_put_the_wine_bottle_on_the_wine_rack",
+    "libero_90/KITCHEN_SCENE7_put_the_white_bowl_on_the_plate",
+    "libero_90/KITCHEN_SCENE9_turn_on_the_stove_and_put_the_frying_pan_on_it",
+    "libero_90/LIVING_ROOM_SCENE1_pick_up_the_tomato_sauce_and_put_it_in_the_basket",
+    "libero_90/LIVING_ROOM_SCENE4_stack_the_left_bowl_on_the_right_bowl_and_place_them_in_the_tray",
+    "libero_90/LIVING_ROOM_SCENE6_put_the_chocolate_pudding_to_the_left_of_the_plate",
+    "libero_90/STUDY_SCENE4_pick_up_the_book_on_the_right_and_place_it_under_the_cabinet_shelf"
+  ],
+  "old_stage1_train_task_ids": [
+    "libero_goal/open_the_middle_drawer_of_the_cabinet",
+    "libero_goal/open_the_top_drawer_and_put_the_bowl_inside",
+    "libero_goal/put_the_bowl_on_the_plate",
+    "libero_goal/put_the_wine_bottle_on_the_rack",
+    "libero_object/pick_up_the_alphabet_soup_and_place_it_in_the_basket",
+    "libero_object/pick_up_the_butter_and_place_it_in_the_basket",
+    "libero_object/pick_up_the_salad_dressing_and_place_it_in_the_basket",
+    "libero_object/pick_up_the_tomato_sauce_and_place_it_in_the_basket",
+    "libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+    "libero_spatial/pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate",
+    "libero_spatial/pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate",
+    "libero_spatial/pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate"
+  ],
+  "schema_version": 1,
+  "seed": 123,
+  "sha256": "5450b79fec9fde611d045196ac135f16724f5767fa3224b69e159d98af5620fd",
+  "source_dataset": "yifengzhu-hf/LIBERO-datasets",
+  "source_revision": "f13aa24a3da8c43c7225569f28c562979fa0e35a",
+  "task_disjoint_final_task_ids": [
+    "libero_90/KITCHEN_SCENE10_put_the_butter_at_the_front_in_the_top_drawer_of_the_cabinet_and_close_it",
+    "libero_90/KITCHEN_SCENE2_stack_the_black_bowl_at_the_front_on_the_black_bowl_in_the_middle",
+    "libero_90/LIVING_ROOM_SCENE2_pick_up_the_orange_juice_and_put_it_in_the_basket",
+    "libero_90/LIVING_ROOM_SCENE4_pick_up_the_salad_dressing_and_put_it_in_the_tray",
+    "libero_90/LIVING_ROOM_SCENE5_put_the_yellow_and_white_mug_on_the_right_plate",
+    "libero_90/STUDY_SCENE3_pick_up_the_red_mug_and_place_it_to_the_right_of_the_caddy"
+  ],
+  "test_vs_e2_training_overlap": [],
+  "test_vs_new_training_overlap": [],
+  "test_vs_old_training_overlap": []
+}

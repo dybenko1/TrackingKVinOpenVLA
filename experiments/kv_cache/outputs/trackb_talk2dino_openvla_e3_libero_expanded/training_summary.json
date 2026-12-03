@@ -1,0 +1,251 @@
+{
+  "best_checkpoint_path": "/opt/openvla/cache/datasets/trackb_talk2dino_openvla_e3_libero_expanded/checkpoints/best_development.pt",
+  "best_checkpoint_sha256": "7ee1fe84b9cec2220d5a7bd3d9c5e3eb2c3a05e9b54679d0e065e671ed8564b4",
+  "best_development": {
+    "development": {
+      "bg_coverage": 0.6480780707465278,
+      "bg_iou": 0.8457437048775909,
+      "bg_precision": 0.9978419261051898,
+      "bg_recall": 0.8472935104484591,
+      "complete_relevant_instance_misses": 1,
+      "context_object_recall": NaN,
+      "destination_object_recall": 0.9924022440126753,
+      "development_role_positive_patch_mass": {
+        "destination_object_recall": 5505.334266662598,
+        "manipulated_object_recall": 5866.8319091796875,
+        "task_fixture_recall": 16974.025871276855
+      },
+      "fg_iou": 0.666170798440488,
+      "fg_precision": 0.668818279728961,
+      "fg_recall": 0.9940930105706738,
+      "manipulated_object_recall": 0.9803225732370434,
+      "measurable_role_floors": [
+        "destination_object_recall",
+        "manipulated_object_recall",
+        "task_fixture_recall"
+      ],
+      "robot_arm_recall": 0.9957646645161664,
+      "robot_gripper_recall": 0.9947428036743763,
+      "robot_mount_recall": 0.9880011088235862,
+      "secondary_role_recall": 0.9894994422242139,
+      "task_fixture_recall": 0.995773509422923,
+      "threshold": 0.429,
+      "unmeasurable_role_floors": [],
+      "visible_relevant_instances": 2486
+    },
+    "epoch": 26,
+    "map": "raw",
+    "score": [
+      3,
+      0.6480780707465278,
+      -1,
+      -6500
+    ],
+    "threshold": 0.429
+  },
+  "best_trained_diagnostic": {
+    "development": {
+      "bg_coverage": 0.6480780707465278,
+      "bg_iou": 0.8457437048775909,
+      "bg_precision": 0.9978419261051898,
+      "bg_recall": 0.8472935104484591,
+      "complete_relevant_instance_misses": 1,
+      "context_object_recall": NaN,
+      "destination_object_recall": 0.9924022440126753,
+      "development_role_positive_patch_mass": {
+        "destination_object_recall": 5505.334266662598,
+        "manipulated_object_recall": 5866.8319091796875,
+        "task_fixture_recall": 16974.025871276855
+      },
+      "fg_iou": 0.666170798440488,
+      "fg_precision": 0.668818279728961,
+      "fg_recall": 0.9940930105706738,
+      "manipulated_object_recall": 0.9803225732370434,
+      "measurable_role_floors": [
+        "destination_object_recall",
+        "manipulated_object_recall",
+        "task_fixture_recall"
+      ],
+      "robot_arm_recall": 0.9957646645161664,
+      "robot_gripper_recall": 0.9947428036743763,
+      "robot_mount_recall": 0.9880011088235862,
+      "secondary_role_recall": 0.9894994422242139,
+      "task_fixture_recall": 0.995773509422923,
+      "threshold": 0.429,
+      "unmeasurable_role_floors": [],
+      "visible_relevant_instances": 2486
+    },
+    "epoch": 26,
+    "map": "raw",
+    "optimizer_step": 6500,
+    "score": [
+      3,
+      0.6480780707465278,
+      -1,
+      -6500
+    ],
+    "threshold": 0.429
+  },
+  "config": {
+    "additional_images": 8000,
+    "aggregate_floor_targets": {
+      "pooled_fractional_bg_precision": 0.995,
+      "pooled_fractional_fg_recall": 0.98
+    },
+    "alpha": 10.0,
+    "bias": 0.0,
+    "category_loss": {
+      "bce": 0.7,
+      "dice": 0.3,
+      "positive_weight": 4.0
+    },
+    "clean_lambda_bg": 0.2,
+    "clip_checkpoint_sha256": "5806e77cd80f8b59890b7e101eabd078d9fb84e6937f9e85e4ecb61988df416f",
+    "dino_model": "vit_large_patch14_reg4_dinov2.lvd142m",
+    "dino_policy_checkpoint": "openvla/openvla-7b-finetuned-libero-spatial",
+    "e2_projection_epoch": 9,
+    "e2_projection_sha256": "236f6ab9a3456e544fee8a37e20f0593be914f4d7527033f907656cf38819bb9",
+    "early_stopping_patience": 6,
+    "effective_batch_size": 64,
+    "evaluation_events": [
+      "epoch_zero",
+      "optimizer_step_50",
+      "optimizer_step_125",
+      "end_epoch_1",
+      "every_full_epoch_after"
+    ],
+    "existing_stage1_images": 8000,
+    "experiment": "E3 Expanded LIBERO-only joint adaptation",
+    "frozen": [
+      "DINO blocks 0-22",
+      "patch/position/register embeddings",
+      "final norm",
+      "CLIP ViT-B/16",
+      "OpenVLA projector",
+      "Llama"
+    ],
+    "gradient_clip_norm": 1.0,
+    "grid": [
+      16,
+      16
+    ],
+    "historical_benchmark": "preserve paired 30-development/60-evaluation frame protocol; never use it for checkpoint selection",
+    "image_size": [
+      224,
+      224
+    ],
+    "loss_weights": {
+      "category": 0.35,
+      "feature_preservation": 0.2,
+      "task": 0.45
+    },
+    "lr_block24": 1e-06,
+    "lr_projection": 1e-05,
+    "max_epochs": 30,
+    "minimum_epochs": 1,
+    "new_task_identity_target": 12,
+    "no_coco_or_bridgedata": true,
+    "no_kv_changes": true,
+    "no_policy_rollouts": true,
+    "openvla_revision": "962318cec55ac10993ff0f5f43eda9a270b4c873",
+    "optimizer": "AdamW",
+    "physical_batch_size": 4,
+    "precision": "fp32 trainable weights; autocast bfloat16 only if smoke gate passes",
+    "primary_evaluation": "development-only calibrated RAW selection with role floors; original CLEAN is independently calibrated secondary",
+    "projection": [
+      512,
+      1024,
+      1024
+    ],
+    "role_floor_targets": {
+      "destination_object_recall": 0.95,
+      "manipulated_object_recall": 0.98,
+      "task_fixture_recall": 0.9
+    },
+    "seed": 123,
+    "selection_rule": "among candidates meeting aggregate and visible-role floors maximize background coverage, then minimize complete relevant-object misses, then prefer earlier checkpoint; if none qualify choose best aggregate-feasible diagnostic and report role deficits",
+    "task_loss": {
+      "bce": 0.7,
+      "dice": 0.3,
+      "positive_weight": 4.0
+    },
+    "train_target_images": 16000,
+    "trainable": [
+      "DINOv2.blocks.23",
+      "Talk2DINO projection MLP"
+    ],
+    "training_tasks_total_target": 24,
+    "warmup_epochs": 1,
+    "weight_decay_block24": 0.01,
+    "weight_decay_projection": 0.0
+  },
+  "early_stopped": false,
+  "epoch_zero_checkpoint_path": "/opt/openvla/cache/datasets/trackb_talk2dino_openvla_e3_libero_expanded/checkpoints/epoch_000.pt",
+  "epoch_zero_checkpoint_sha256": "2ec000b3757aa1ad87db04d0ba521c2de84b875795ddb00ea8c1cdadba96b301",
+  "epochs_completed": 30,
+  "epochs_target": 30,
+  "feature_manifest_sha256": "61c2d6d2f83a07d1fab8f184a4a302731bc10e827463a7f16c81b363edde8c6a",
+  "final_checkpoint_path": "/opt/openvla/cache/datasets/trackb_talk2dino_openvla_e3_libero_expanded/checkpoints/final.pt",
+  "final_checkpoint_sha256": "a1d3893a0f7c0ce6a2b42f4b2d796268da72288b17e1c6be23ec92d201d73a27",
+  "history_rows": 31,
+  "initialization_diagnostics_path": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_talk2dino_openvla_e3_libero_expanded/initialization_diagnostics.json",
+  "latest_checkpoint_path": "/opt/openvla/cache/datasets/trackb_talk2dino_openvla_e3_libero_expanded/checkpoints/latest.pt",
+  "latest_checkpoint_sha256": "bffa9092739daf27df2809f68dc861b4ac8556e1b85323895729c41e7ec5f848",
+  "max_epochs": 30,
+  "model_initialization": {
+    "attention_backend": "sdpa",
+    "block_params": 12598272,
+    "config_keys": [
+      "norm_stats",
+      "n_action_bins",
+      "vision_backbone_id",
+      "llm_backbone_id",
+      "arch_specifier",
+      "output_projector_states",
+      "use_fused_vision_backbone",
+      "timm_model_ids",
+      "timm_override_act_layers",
+      "image_sizes",
+      "image_resize_strategy",
+      "hf_llm_id",
+      "llm_max_length",
+      "pad_token_id",
+      "pad_to_multiple_of",
+      "text_config",
+      "return_dict",
+      "output_hidden_states",
+      "output_attentions",
+      "torchscript",
+      "torch_dtype",
+      "use_bfloat16",
+      "tf_legacy_loss",
+      "pruned_heads",
+      "tie_word_embeddings",
+      "chunk_size_feed_forward",
+      "is_encoder_decoder",
+      "is_decoder",
+      "cross_attention_hidden_size",
+      "add_cross_attention"
+    ],
+    "dino_blocks": 24,
+    "dino_heads": 16,
+    "dino_register_tokens": 4,
+    "dino_timm_identifier": "vit_large_patch14_reg4_dinov2.lvd142m",
+    "dino_width": 1024,
+    "e2_epoch": 9,
+    "e2_sha256": "236f6ab9a3456e544fee8a37e20f0593be914f4d7527033f907656cf38819bb9",
+    "fused_visual_width_expected": 2176,
+    "load_code": "E2.load_native_dino",
+    "model_id": "openvla/openvla-7b-finetuned-libero-spatial",
+    "openvla_revision": "962318cec55ac10993ff0f5f43eda9a270b4c873",
+    "projection_params": 1574912,
+    "resolved_revision": "962318cec55ac10993ff0f5f43eda9a270b4c873",
+    "resolved_snapshot": "/data/models/huggingface/models--openvla--openvla-7b-finetuned-libero-spatial/snapshots/962318cec55ac10993ff0f5f43eda9a270b4c873",
+    "revision": "962318cec55ac10993ff0f5f43eda9a270b4c873",
+    "trainable_params": 14173184,
+    "transformers_version": "4.49.0",
+    "vision_backbone_id": null
+  },
+  "schema_version": 1,
+  "state": "complete"
+}

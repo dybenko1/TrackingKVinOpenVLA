@@ -1,0 +1,167 @@
+{
+  "checkpoint_sha256": "2ec000b3757aa1ad87db04d0ba521c2de84b875795ddb00ea8c1cdadba96b301",
+  "clean_development_operating_point": {
+    "bg_coverage": 0.3205227322048611,
+    "bg_iou": 0.41711127577356266,
+    "bg_precision": 0.9952201894110358,
+    "bg_recall": 0.4179485471792981,
+    "complete_relevant_instance_misses": 0,
+    "context_object_recall": NaN,
+    "destination_object_recall": 0.992428832058566,
+    "development_role_positive_patch_mass": {
+      "destination_object_recall": 5505.334266662598,
+      "manipulated_object_recall": 5866.8319091796875,
+      "task_fixture_recall": 16974.025871276855
+    },
+    "fg_iou": 0.3454260900031358,
+    "fg_precision": 0.34620493265715674,
+    "fg_recall": 0.9935294368637256,
+    "manipulated_object_recall": 0.9904480565725501,
+    "measurable_role_floors": [
+      "destination_object_recall",
+      "manipulated_object_recall",
+      "task_fixture_recall"
+    ],
+    "robot_arm_recall": 0.9993598633142289,
+    "robot_gripper_recall": 0.9994159516814524,
+    "robot_mount_recall": 0.9884898996599915,
+    "secondary_role_recall": 0.98501165678609,
+    "task_fixture_recall": 0.9721580817271539,
+    "threshold": 0.40399999999999997,
+    "unmeasurable_role_floors": [],
+    "visible_relevant_instances": 2486
+  },
+  "development_images": 1152,
+  "development_operating_point": {
+    "bg_coverage": 0.3389316134982639,
+    "bg_iou": 0.4409895460905615,
+    "bg_precision": 0.9951773910594973,
+    "bg_recall": 0.4419339705506664,
+    "complete_relevant_instance_misses": 1,
+    "context_object_recall": NaN,
+    "destination_object_recall": 0.9861916482199616,
+    "development_role_positive_patch_mass": {
+      "destination_object_recall": 5505.334266662598,
+      "manipulated_object_recall": 5866.8319091796875,
+      "task_fixture_recall": 16974.025871276855
+    },
+    "fg_iou": 0.35481341270932765,
+    "fg_precision": 0.3556907119750585,
+    "fg_recall": 0.993096542078076,
+    "manipulated_object_recall": 0.989333152345732,
+    "measurable_role_floors": [
+      "destination_object_recall",
+      "manipulated_object_recall",
+      "task_fixture_recall"
+    ],
+    "robot_arm_recall": 0.9993328677520927,
+    "robot_gripper_recall": 0.9993105193177931,
+    "robot_mount_recall": 0.9893121624999077,
+    "secondary_role_recall": 0.9822862541405447,
+    "task_fixture_recall": 0.9713339618559405,
+    "threshold": 0.417,
+    "unmeasurable_role_floors": [],
+    "visible_relevant_instances": 2486
+  },
+  "initialization_diagnostics": {
+    "development_valid_role_patch_equivalents": {
+      "destination_object": 5505.333984375,
+      "manipulated_object": 5866.83203125,
+      "task_fixture": 16974.025390625
+    },
+    "disposable_block_update_norm": 0.0035406460519880056,
+    "disposable_mlp_update_norm": 0.012543603777885437,
+    "e2_clean_parity_max_abs": 1.1920928955078125e-07,
+    "e2_raw_parity_max_abs": 8.940696716308594e-08,
+    "fp32_training_forward_max_abs_delta": 0.09795665740966797,
+    "fp32_training_forward_mean_abs_delta": 0.0026174532249569893,
+    "gradient_norms_by_weighted_loss_and_parameter_group": {
+      "total": {
+        "block24": 1.1088238954544067,
+        "projection_mlp": 1.326951503753662
+      },
+      "weighted_category": {
+        "block24": 0.15602156519889832,
+        "projection_mlp": 0.21434563398361206
+      },
+      "weighted_preservation": {
+        "block24": 0.0003560189506970346,
+        "projection_mlp": 0.0
+      },
+      "weighted_task": {
+        "block24": 0.9729949831962585,
+        "projection_mlp": 1.1262866258621216
+      }
+    },
+    "preservation_projection_gradient_expected_zero": true,
+    "state_restored_after_disposable_update": true,
+    "teacher_max_abs_drift_at_initialization": 2.9802322387695312e-08,
+    "teacher_parity_dtype": "torch.bfloat16",
+    "teacher_parity_rows": [
+      8672,
+      8673,
+      8674,
+      8675
+    ],
+    "tolerance": {
+      "score_parity": 1e-06,
+      "teacher_drift": 0.02
+    }
+  },
+  "query_win_diagnostics": {
+    "mixed_instance_patch_count": 19277,
+    "roles": {
+      "context_object": {
+        "complete_instance_misses": 0,
+        "own_query_recall": NaN,
+        "query_win_fraction_of_role_patch_mass": NaN,
+        "union_protection_recall": NaN,
+        "valid_instances": 0
+      },
+      "destination_object": {
+        "complete_instance_misses": 0,
+        "own_query_recall": 0.9933779254923037,
+        "query_win_fraction_of_role_patch_mass": 0.9851612726225472,
+        "union_protection_recall": 0.9937662482261658,
+        "valid_instances": 384
+      },
+      "manipulated_object": {
+        "complete_instance_misses": 1,
+        "own_query_recall": 0.9806686612184442,
+        "query_win_fraction_of_role_patch_mass": 0.2890407815466017,
+        "union_protection_recall": 0.9911867380142212,
+        "valid_instances": 1430
+      },
+      "robot_arm": {
+        "complete_instance_misses": 0,
+        "own_query_recall": 0.9982536958623256,
+        "query_win_fraction_of_role_patch_mass": 0.9894773867258495,
+        "union_protection_recall": 0.9993308186531067,
+        "valid_instances": 1152
+      },
+      "robot_gripper": {
+        "complete_instance_misses": 2,
+        "own_query_recall": 0.9936556733716553,
+        "query_win_fraction_of_role_patch_mass": 0.008026238471685597,
+        "union_protection_recall": 0.9991721510887146,
+        "valid_instances": 1141
+      },
+      "robot_mount": {
+        "complete_instance_misses": 0,
+        "own_query_recall": 0.9137581129302458,
+        "query_win_fraction_of_role_patch_mass": 0.0,
+        "union_protection_recall": 0.9855336546897888,
+        "valid_instances": 768
+      },
+      "task_fixture": {
+        "complete_instance_misses": 0,
+        "own_query_recall": 0.980645180369797,
+        "query_win_fraction_of_role_patch_mass": 0.922920535175327,
+        "union_protection_recall": 0.9811244010925293,
+        "valid_instances": 672
+      }
+    },
+    "valid_instance_count": 5547
+  },
+  "selected_map": "raw"
+}

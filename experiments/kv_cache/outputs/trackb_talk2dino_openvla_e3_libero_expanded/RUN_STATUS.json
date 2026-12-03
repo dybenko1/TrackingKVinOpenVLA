@@ -1,0 +1,7 @@
+{
+  "state": "complete_pending_publication",
+  "stage": "completed_pending_publication",
+  "updated_unix": 1796277008.4469807,
+  "pid": 2764,
+  "log": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_talk2dino_openvla_e3_libero_expanded/logs/pipeline_20261203T054720Z.log"
+}

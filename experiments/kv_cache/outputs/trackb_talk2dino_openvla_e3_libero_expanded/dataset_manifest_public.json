@@ -1,0 +1,510 @@
+{
+  "actions_applied": false,
+  "manifest_sha256": "43e07d27307b60456efa1a93fece1fcd90afbfd30d54706ee57c007ba940aa21",
+  "new_final_tasks": [
+    {
+      "final_demos": [
+        "demo_9",
+        "demo_47",
+        "demo_44",
+        "demo_14"
+      ],
+      "hdf5_sha256": "6542b6fcdde283bf26a01df85c83173709de5ad69bdedc884b4416b1322b1092",
+      "suite": "libero_90",
+      "task_id": "libero_90/LIVING_ROOM_SCENE4_pick_up_the_salad_dressing_and_put_it_in_the_tray"
+    },
+    {
+      "final_demos": [
+        "demo_24",
+        "demo_39",
+        "demo_19",
+        "demo_4"
+      ],
+      "hdf5_sha256": "f4d4ae39d812c212e075bfa1f82ef37a56942bb8c981544468afb0c8ca8c47a4",
+      "suite": "libero_90",
+      "task_id": "libero_90/KITCHEN_SCENE2_stack_the_black_bowl_at_the_front_on_the_black_bowl_in_the_middle"
+    },
+    {
+      "final_demos": [
+        "demo_17",
+        "demo_18",
+        "demo_24",
+        "demo_48"
+      ],
+      "hdf5_sha256": "ec62bb4cf08fa8c6eea7190d59a1c59dae125f9055c70942f114a36dbe81615b",
+      "suite": "libero_90",
+      "task_id": "libero_90/STUDY_SCENE3_pick_up_the_red_mug_and_place_it_to_the_right_of_the_caddy"
+    },
+    {
+      "final_demos": [
+        "demo_8",
+        "demo_41",
+        "demo_36",
+        "demo_24"
+      ],
+      "hdf5_sha256": "dfc434ce6a0915b7a0c998c301291714ff670ee152b604c2deabdb0ba6c9e41b",
+      "suite": "libero_90",
+      "task_id": "libero_90/LIVING_ROOM_SCENE5_put_the_yellow_and_white_mug_on_the_right_plate"
+    },
+    {
+      "final_demos": [
+        "demo_16",
+        "demo_36",
+        "demo_0",
+        "demo_42"
+      ],
+      "hdf5_sha256": "b2fc791059fdbeb5cc7d7c0ef9115c675829dcd9961514f4efaf0275657fda8f",
+      "suite": "libero_90",
+      "task_id": "libero_90/LIVING_ROOM_SCENE2_pick_up_the_orange_juice_and_put_it_in_the_basket"
+    },
+    {
+      "final_demos": [
+        "demo_24",
+        "demo_28",
+        "demo_15",
+        "demo_12"
+      ],
+      "hdf5_sha256": "4bf6959ee71988be431fa9274c9f59287eef5eb6fb10427160df36065bc22838",
+      "suite": "libero_90",
+      "task_id": "libero_90/KITCHEN_SCENE10_put_the_butter_at_the_front_in_the_top_drawer_of_the_cabinet_and_close_it"
+    }
+  ],
+  "new_train_tasks": [
+    {
+      "demo_holdout_demos": [
+        "demo_18",
+        "demo_44",
+        "demo_8",
+        "demo_6"
+      ],
+      "dev_demos": [
+        "demo_13",
+        "demo_2",
+        "demo_35",
+        "demo_3"
+      ],
+      "hdf5_sha256": "1cef1974f76176214dfd1d983a1961507c2b23d54be9dbf9abb2f243f3efacef",
+      "suite": "libero_10",
+      "task_id": "libero_10/KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it",
+      "train_demos": [
+        "demo_41",
+        "demo_25",
+        "demo_32",
+        "demo_43",
+        "demo_26",
+        "demo_24",
+        "demo_36",
+        "demo_45",
+        "demo_31",
+        "demo_23",
+        "demo_17",
+        "demo_28",
+        "demo_21",
+        "demo_1",
+        "demo_14",
+        "demo_5"
+      ]
+    },
+    {
+      "demo_holdout_demos": [
+        "demo_39",
+        "demo_13",
+        "demo_35",
+        "demo_49"
+      ],
+      "dev_demos": [
+        "demo_30",
+        "demo_44",
+        "demo_34",
+        "demo_31"
+      ],
+      "hdf5_sha256": "09fdc7cc0f546ab4b5232907c424670d08791476c69c1ee453b9ea4b70111cff",
+      "suite": "libero_10",
+      "task_id": "libero_10/LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket",
+      "train_demos": [
+        "demo_20",
+        "demo_10",
+        "demo_15",
+        "demo_21",
+        "demo_2",
+        "demo_23",
+        "demo_43",
+        "demo_29",
+        "demo_7",
+        "demo_47",
+        "demo_32",
+        "demo_40",
+        "demo_37",
+        "demo_9",
+        "demo_8",
+        "demo_17"
+      ]
+    },
+    {
+      "demo_holdout_demos": [
+        "demo_12",
+        "demo_17",
+        "demo_20",
+        "demo_8"
+      ],
+      "dev_demos": [
+        "demo_41",
+        "demo_26",
+        "demo_27",
+        "demo_19"
+      ],
+      "hdf5_sha256": "2e0127d0cf73afceacc2c0854e505d5743b6d3d5aaf5572c842f84c6a1c8173b",
+      "suite": "libero_10",
+      "task_id": "libero_10/STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy",
+      "train_demos": [
+        "demo_44",
+        "demo_47",
+        "demo_2",
+        "demo_48",
+        "demo_36",
+        "demo_13",
+        "demo_0",
+        "demo_22",
+        "demo_9",
+        "demo_21",
+        "demo_39",
+        "demo_15",
+        "demo_40",
+        "demo_24",
+        "demo_45",
+        "demo_18"
+      ]
+    },
+    {
+      "demo_holdout_demos": [
+        "demo_5",
+        "demo_39",
+        "demo_43",
+        "demo_0"
+      ],
+      "dev_demos": [
+        "demo_27",
+        "demo_2",
+        "demo_49",
+        "demo_14"
+      ],
+      "hdf5_sha256": "703950f48a3c49dfde61be489ade91527f16e1449b4f29a85f2e51153cef3638",
+      "suite": "libero_10",
+      "task_id": "libero_10/KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it",
+      "train_demos": [
+        "demo_29",
+        "demo_40",
+        "demo_8",
+        "demo_23",
+        "demo_48",
+        "demo_16",
+        "demo_37",
+        "demo_1",
+        "demo_21",
+        "demo_20",
+        "demo_35",
+        "demo_30",
+        "demo_45",
+        "demo_17",
+        "demo_33",
+        "demo_7"
+      ]
+    },
+    {
+      "demo_holdout_demos": [
+        "demo_30",
+        "demo_46",
+        "demo_1",
+        "demo_38"
+      ],
+      "dev_demos": [
+        "demo_31",
+        "demo_32",
+        "demo_0",
+        "demo_40"
+      ],
+      "hdf5_sha256": "6e5dd6cb435e94cd90886e2ae3a5f7145d3034710d7c1605bad1c97d56acb2b3",
+      "suite": "libero_90",
+      "task_id": "libero_90/LIVING_ROOM_SCENE4_stack_the_left_bowl_on_the_right_bowl_and_place_them_in_the_tray",
+      "train_demos": [
+        "demo_42",
+        "demo_26",
+        "demo_19",
+        "demo_22",
+        "demo_7",
+        "demo_3",
+        "demo_11",
+        "demo_49",
+        "demo_4",
+        "demo_10",
+        "demo_47",
+        "demo_43",
+        "demo_15",
+        "demo_5",
+        "demo_44",
+        "demo_37"
+      ]
+    },
+    {
+      "demo_holdout_demos": [
+        "demo_29",
+        "demo_46",
+        "demo_40",
+        "demo_3"
+      ],
+      "dev_demos": [
+        "demo_26",
+        "demo_21",
+        "demo_34",
+        "demo_42"
+      ],
+      "hdf5_sha256": "b665ff76c7444d66a2221062edf0d2f7e86c0a106512552c6f939d69b7be89ab",
+      "suite": "libero_90",
+      "task_id": "libero_90/KITCHEN_SCENE4_put_the_wine_bottle_on_the_wine_rack",
+      "train_demos": [
+        "demo_13",
+        "demo_37",
+        "demo_23",
+        "demo_20",
+        "demo_7",
+        "demo_45",
+        "demo_6",
+        "demo_48",
+        "demo_18",
+        "demo_33",
+        "demo_0",
+        "demo_14",
+        "demo_16",
+        "demo_43",
+        "demo_38",
+        "demo_1"
+      ]
+    },
+    {
+      "demo_holdout_demos": [
+        "demo_14",
+        "demo_45",
+        "demo_22",
+        "demo_46"
+      ],
+      "dev_demos": [
+        "demo_5",
+        "demo_47",
+        "demo_8",
+        "demo_13"
+      ],
+      "hdf5_sha256": "313800f44448efb1e9cd6917781fe5f48681a5ade173abc5a73622f9f3cf1e46",
+      "suite": "libero_90",
+      "task_id": "libero_90/KITCHEN_SCENE9_turn_on_the_stove_and_put_the_frying_pan_on_it",
+      "train_demos": [
+        "demo_26",
+        "demo_31",
+        "demo_16",
+        "demo_28",
+        "demo_34",
+        "demo_38",
+        "demo_11",
+        "demo_17",
+        "demo_2",
+        "demo_32",
+        "demo_12",
+        "demo_24",
+        "demo_7",
+        "demo_19",
+        "demo_37",
+        "demo_20"
+      ]
+    },
+    {
+      "demo_holdout_demos": [
+        "demo_36",
+        "demo_44",
+        "demo_48",
+        "demo_45"
+      ],
+      "dev_demos": [
+        "demo_38",
+        "demo_24",
+        "demo_0",
+        "demo_34"
+      ],
+      "hdf5_sha256": "7bd19c1d5f24da0ce81a2fbb2ff2914842ab033e7e15a7d1f1a44afbe94a374d",
+      "suite": "libero_90",
+      "task_id": "libero_90/LIVING_ROOM_SCENE6_put_the_chocolate_pudding_to_the_left_of_the_plate",
+      "train_demos": [
+        "demo_22",
+        "demo_9",
+        "demo_6",
+        "demo_11",
+        "demo_30",
+        "demo_12",
+        "demo_26",
+        "demo_21",
+        "demo_31",
+        "demo_10",
+        "demo_16",
+        "demo_3",
+        "demo_27",
+        "demo_40",
+        "demo_35",
+        "demo_8"
+      ]
+    },
+    {
+      "demo_holdout_demos": [
+        "demo_25",
+        "demo_33",
+        "demo_36",
+        "demo_18"
+      ],
+      "dev_demos": [
+        "demo_27",
+        "demo_30",
+        "demo_29",
+        "demo_49"
+      ],
+      "hdf5_sha256": "bac9044f5584ebe8f6493dd8ef5235537660131c4c4c66a12abe7bae2a945076",
+      "suite": "libero_90",
+      "task_id": "libero_90/LIVING_ROOM_SCENE1_pick_up_the_tomato_sauce_and_put_it_in_the_basket",
+      "train_demos": [
+        "demo_48",
+        "demo_19",
+        "demo_7",
+        "demo_5",
+        "demo_35",
+        "demo_39",
+        "demo_42",
+        "demo_14",
+        "demo_2",
+        "demo_22",
+        "demo_40",
+        "demo_43",
+        "demo_15",
+        "demo_1",
+        "demo_12",
+        "demo_17"
+      ]
+    },
+    {
+      "demo_holdout_demos": [
+        "demo_45",
+        "demo_4",
+        "demo_46",
+        "demo_19"
+      ],
+      "dev_demos": [
+        "demo_21",
+        "demo_49",
+        "demo_47",
+        "demo_36"
+      ],
+      "hdf5_sha256": "7980c84e18335a4875878b44d0e9db9908908799329018563f199c61d569409c",
+      "suite": "libero_90",
+      "task_id": "libero_90/STUDY_SCENE4_pick_up_the_book_on_the_right_and_place_it_under_the_cabinet_shelf",
+      "train_demos": [
+        "demo_38",
+        "demo_39",
+        "demo_7",
+        "demo_18",
+        "demo_31",
+        "demo_35",
+        "demo_27",
+        "demo_42",
+        "demo_13",
+        "demo_29",
+        "demo_25",
+        "demo_15",
+        "demo_43",
+        "demo_41",
+        "demo_16",
+        "demo_30"
+      ]
+    },
+    {
+      "demo_holdout_demos": [
+        "demo_3",
+        "demo_4",
+        "demo_20",
+        "demo_18"
+      ],
+      "dev_demos": [
+        "demo_27",
+        "demo_28",
+        "demo_39",
+        "demo_35"
+      ],
+      "hdf5_sha256": "945a464c86a50c245316df2592b87e3fbf30a2054517e2bb346462da5899250a",
+      "suite": "libero_90",
+      "task_id": "libero_90/KITCHEN_SCENE7_put_the_white_bowl_on_the_plate",
+      "train_demos": [
+        "demo_46",
+        "demo_34",
+        "demo_13",
+        "demo_17",
+        "demo_6",
+        "demo_49",
+        "demo_21",
+        "demo_0",
+        "demo_45",
+        "demo_11",
+        "demo_14",
+        "demo_19",
+        "demo_9",
+        "demo_48",
+        "demo_7",
+        "demo_26"
+      ]
+    },
+    {
+      "demo_holdout_demos": [
+        "demo_11",
+        "demo_18",
+        "demo_13",
+        "demo_12"
+      ],
+      "dev_demos": [
+        "demo_49",
+        "demo_33",
+        "demo_20",
+        "demo_6"
+      ],
+      "hdf5_sha256": "db4135e756e5a0324e10afbe6106f36c8e54a1fc4d9a171702e0b212773c74cb",
+      "suite": "libero_90",
+      "task_id": "libero_90/KITCHEN_SCENE3_put_the_moka_pot_on_the_stove",
+      "train_demos": [
+        "demo_0",
+        "demo_38",
+        "demo_31",
+        "demo_8",
+        "demo_40",
+        "demo_21",
+        "demo_26",
+        "demo_24",
+        "demo_47",
+        "demo_46",
+        "demo_37",
+        "demo_22",
+        "demo_23",
+        "demo_16",
+        "demo_36",
+        "demo_48"
+      ]
+    }
+  ],
+  "new_training_rows": 8000,
+  "old_stage1_manifest_sha256": "9cc871ba7c6828354748eb3dba8b82f8d9aaef0b74ab29904e6fd4af9d24d550",
+  "old_training_rows": 8000,
+  "schema_version": 3,
+  "seed": 123,
+  "source_hf_dataset": null,
+  "source_revision": null,
+  "split_counts": {
+    "demo_holdout": 768,
+    "development": 1152,
+    "task_disjoint_final": 576,
+    "train_new": 8000,
+    "train_old": 8000
+  },
+  "training_rows": 16000,
+  "training_task_identity_count": 24
+}
