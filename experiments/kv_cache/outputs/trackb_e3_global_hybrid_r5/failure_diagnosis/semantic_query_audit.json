@@ -1,5 +1,6 @@
 {
-  "limitation": "BG-streak records preserve semantic foreground counts but not token indices, per-query score maps, or role-specific query predictions. The replayed oracle labels and actual reused token indices support realized role exposure, but own-query recall, semantic union misses, and semantic-mask transition rates need frozen-model re-inference.",
+  "limitation": "Original episode logs lack per-query score maps and semantic token indices; saved RGBs were re-inferred. Fixture-instance oracle role masks are absent, so cabinet/drawer/ramekin/stove own-query recall is not measurable. Historic attention/streak decisions are evaluated separately from rescored semantic masks.",
+  "recomputed_saved_frame_query_metrics": "role_grounding_metrics.csv and role_grounding_summary.csv; 216 frames, three thresholds, original and diagnostic expanded-query unions",
   "source_manifest": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/task_query_manifest.json",
   "status": "complete",
   "tasks": [

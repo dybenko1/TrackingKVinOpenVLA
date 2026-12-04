@@ -1,25 +1,30 @@
 {
-  "created_unix": 1796371680.377152,
+  "created_unix": 1796381300.5566475,
   "files": [
     {
-      "bytes": 13794,
+      "bytes": 14061,
       "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/EXPERIMENT_REPORT.md",
-      "sha256": "bdf87195070d4b07706bd8d52a66a7bcc383474f08018295547a530ffc13840f"
+      "sha256": "4c8a8395d7dcee9356cd4f78efbbc88617ae5714020cbf3b4a3370b9c39b4ba9"
     },
     {
-      "bytes": 34897,
+      "bytes": 47743,
       "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/DIAGNOSTIC_REPORT.md",
-      "sha256": "e294a074dc073258b555336f2e06f98a47eb368236c067fdd8846fc146ad50f9"
+      "sha256": "e39da0f9dcc28945168250b93f44363c93e1761a6ad61c49a376c4d9fdb5da6a"
     },
     {
-      "bytes": 1338,
+      "bytes": 2371,
       "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/README.md",
-      "sha256": "2d9f959c395082390c8cdb98f8127ac5a03a87190eb24f0647c59610450f7c2b"
+      "sha256": "555f790a3194f1841e95948253d2d18950c32767413e18f0c098d2df2e900d23"
     },
     {
-      "bytes": 3272,
+      "bytes": 4168,
       "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/RUN_STATUS.json",
-      "sha256": "4880a26b8fc5de702bda7bb678a94c9df831b30b0cae3810b4884971967ff4b3"
+      "sha256": "a4bbe45ede60ec3d1bad7219ab04dee20d5540ab95cce92e05e1990fbef19a67"
+    },
+    {
+      "bytes": 3989,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/action_divergence_metrics.csv",
+      "sha256": "3b3479b2f69b0cf3bf5208962df123da717449f7eb973cd3e0c023b8b4f102cc"
     },
     {
       "bytes": 1452545,
@@ -37,6 +42,11 @@
       "sha256": "6a99eca019546f7fc9ee7ee0e9b9e45e966c427d842131b2ab3a6f80b293d623"
     },
     {
+      "bytes": 370,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/attention_interventions_status.json",
+      "sha256": "e7f59e114df48b49d37477f5646b7dc9edd707b9e3baa74c61e2d5effd22983b"
+    },
+    {
       "bytes": 77030,
       "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/attention_protection_overlap.csv",
       "sha256": "420261a65f4e5e4c8b49201adf27183d8c5ae6850e7389c231258fef3ea694da"
@@ -52,14 +62,39 @@
       "sha256": "a4f5dc9c5067673102de90618697dfd50f7e3420b9551b7d87ef261783c08c2b"
     },
     {
+      "bytes": 281,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/completion_replay_status.json",
+      "sha256": "2bb663c6b69f66dd4c7b8b230eab3d47ce08c685b9c078569cf37a70f1d0d398"
+    },
+    {
+      "bytes": 1369,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/completion_summary.json",
+      "sha256": "e5b127f7d2d9c51e929ef997e02ff2c677da4e86bd28212f50b7b899936e214a"
+    },
+    {
+      "bytes": 70457,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/cross_threshold_common_observation_replay.csv",
+      "sha256": "84e9eab00b0bedbe5f475b99eada4c6faee6a1a7ef934c07aa780a9527da9bda"
+    },
+    {
+      "bytes": 1610,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/cross_threshold_summary.csv",
+      "sha256": "64a47418c9d51d007780320384bab9d2ef34e85755c9ba4f23e16f3af609bd57"
+    },
+    {
       "bytes": 2602,
       "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/diagnostic_configuration.json",
       "sha256": "369795c6eb0539cd8c618d376cbdc4d89fc9283ba6e86ae63d6adb4754d93e2d"
     },
     {
-      "bytes": 2724,
+      "bytes": 2718,
       "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/diagnostic_data_gaps.csv",
-      "sha256": "90ffcc3fa2df5fdfa49de7b4c9e6fac846734c5d11966d8b4cfa7e59e2f56f96"
+      "sha256": "bff8e46cfcca4dcf1d4709cf26901f27ee19b9bb431361c5a8a05f8a4491427b"
+    },
+    {
+      "bytes": 482,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/diagnostic_finalize_pipeline_status.json",
+      "sha256": "c8f3c8b63a0d9f55f121867261763259e714f47b401d83641854adb3da387d14"
     },
     {
       "bytes": 12652,
@@ -82,6 +117,21 @@
       "sha256": "0e2fed8fc2318e0dbb37b40a8a2afd78c7399882d709dca6b38adff69c13f6ed"
     },
     {
+      "bytes": 223118,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/figures/cross_threshold_common_observation.png",
+      "sha256": "320453e97733a7e7f270213108ad80894335a1c97ce8f62e3ea4cd4df7a0dc7c"
+    },
+    {
+      "bytes": 80830,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/figures/historical_source_interventions.png",
+      "sha256": "c4ae2d614330d4150b8b95cb9cd90eaee77a62007ffc31048a5a210da6a11046"
+    },
+    {
+      "bytes": 66569,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/figures/layerwise_hidden_state_divergence.png",
+      "sha256": "88919ebf87edccfc12f6442ead53a9b9f9e9ca8c8f465ad82e5fec1c6f74b749"
+    },
+    {
       "bytes": 237948,
       "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/figures/recomputed_context_error.png",
       "sha256": "6101e209fd30298a6252ded8c1c6ca980c61dfb0afe788b3a45fbd36a05a9d73"
@@ -90,6 +140,11 @@
       "bytes": 284954,
       "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/figures/reused_temporal_drift.png",
       "sha256": "e5ca6ad61e81612922d75b794e31146f8c43b23fe78a1d479c0decfe7ff29047"
+    },
+    {
+      "bytes": 67699,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/figures/role_motion_reuse_dynamics.png",
+      "sha256": "7d3ba4d1f045b84bc1a67e04043fd4b42fce61fa58d7d33bd4f947e0736007e1"
     },
     {
       "bytes": 84757,
@@ -102,14 +157,49 @@
       "sha256": "de728b24fdea0970c9158ec0f65f089017bcfaa316ebc2b2746c1de7d8d2985b"
     },
     {
+      "bytes": 65400,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/figures/source_context_vs_temporal_drift.png",
+      "sha256": "32c459abfb6c782a61214b75f0c3af12d0aae1bac4e29eb87af303ab57a465f4"
+    },
+    {
+      "bytes": 33605,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/figures/teacher_forced_js.png",
+      "sha256": "1ec78f80d891ce7cbe11dbcb133be5b5fb2ddadf3de4aff50e549e5d491edd8b"
+    },
+    {
+      "bytes": 275,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/finalization_status.json",
+      "sha256": "cece968dac3b714dc205be982103c21e5b726b2d9481c709d71ec91300e25f1f"
+    },
+    {
       "bytes": 3912,
       "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/first_divergence_summary.csv",
       "sha256": "049adf02ebe872aa0d72c01d394aed4aa30495b730fb371c90a44fefc716b68e"
     },
     {
-      "bytes": 7188,
+      "bytes": 1795,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/historical_intervention_summary.csv",
+      "sha256": "065d96ffbaf1b1e21de28a2ff1291500eb0a9001881b1b2654cbc70ffb4cd8db"
+    },
+    {
+      "bytes": 17082,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/historical_source_interventions.csv",
+      "sha256": "c661dcc7a647816963e07385e44740e61a9d4b5a3af14e248c4e0bb469da87f7"
+    },
+    {
+      "bytes": 3535,
       "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/hypothesis_evidence_summary.json",
-      "sha256": "6cfb5dbd3f80b0277f7ec9f352d9853357d8cf305bc8ac8c870cb997bbf4f053"
+      "sha256": "3d50b76d231596205f90d50850e392a613e961b479ef0c3e2e450281cee16462"
+    },
+    {
+      "bytes": 109312,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/layerwise_hidden_state_metrics.csv",
+      "sha256": "354b44835a3010399eb0365f0cd2d052281602756bd1c604d3734d907a2b0193"
+    },
+    {
+      "bytes": 123,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/layerwise_intervention_status.json",
+      "sha256": "63d9755dd92086c9791f51ebb11a5e07ee49d1d363f11e88d71be4d5d9d6e3e6"
     },
     {
       "bytes": 911513,
@@ -137,9 +227,49 @@
       "sha256": "0da8a6dff2e1eb508106c04295ec6fc895e2e1f728afebea719420042a62baf1"
     },
     {
+      "bytes": 151,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/remaining_diagnostics_status.json",
+      "sha256": "54d5ffa194db1ac96c867d15f183ed67a3cc81bfe1eb915c85e48c8327a20c66"
+    },
+    {
       "bytes": 12617,
       "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/replay_determinism_validation.json",
       "sha256": "cb421ac64e3c80a8760578ea2a2715dec3094ba496f814359eaaa64dcd151a87"
+    },
+    {
+      "bytes": 1517475,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/role_grounding_metrics.csv",
+      "sha256": "e88ba96032db7b2f60a537a9deb35d61b079a2b82e183dcec0dbb10bd210cba2"
+    },
+    {
+      "bytes": 656,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/role_grounding_replay_status.json",
+      "sha256": "dc56209caccc0456739ab716e3a93952113a5ed19a812dda0963d67a9aecf5b1"
+    },
+    {
+      "bytes": 9301,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/role_grounding_summary.csv",
+      "sha256": "b8beb4b48a7a38cc4e8435ffc14d38a862bf14afa687ee6d0cb3807adfa18dd1"
+    },
+    {
+      "bytes": 289982,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/role_motion_dynamics_audit.csv",
+      "sha256": "3f2b67604fa6cd0d7487c3095a0175f0d6bcc93f6c18e8b230c75f518675cce8"
+    },
+    {
+      "bytes": 796,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/role_motion_dynamics_audit.json",
+      "sha256": "e61bc8ee9f6b38fc931f13367f6fe4bf64dbf66813d799d1d60674ff3fcc08fe"
+    },
+    {
+      "bytes": 195,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/role_query_action_interventions_status.json",
+      "sha256": "c229b245be9b13d195a977528786df9417a25fe998534f8ba09d7453f4bd68b2"
+    },
+    {
+      "bytes": 351,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/rolling_cases_status.json",
+      "sha256": "2ff3de5ffa33b2a573dbb63a20748525c5c05e5cb3eda51db4bcf1b61ec83b95"
     },
     {
       "bytes": 1897,
@@ -152,6 +282,26 @@
       "sha256": "4ee08d38299bf194f01eb1b0b292382207053aed4dc34b6ef0ae0f21188480be"
     },
     {
+      "bytes": 162,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/rolling_dense_smoke_status.json",
+      "sha256": "7b774ef830ad1e6b060f2118846273807f89b5473c4c6beedbc676c2e070e08c"
+    },
+    {
+      "bytes": 7807,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/rolling_source_error_summary.csv",
+      "sha256": "fde27dec36de8daaaf878272f5d3f5a01dca4a121e8ff8b293505471c8ef3c06"
+    },
+    {
+      "bytes": 239801,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/rolling_source_history_metrics.csv",
+      "sha256": "68b09c901b74239dfb1d5ac06baf9ba2238d670710615cb838cddd38ee8c5a31"
+    },
+    {
+      "bytes": 219,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/rolling_source_history_status.json",
+      "sha256": "6e9dbdca00b7674f8a6d0988f811748e93436cc51dce17bba7c02dbf56dcf521"
+    },
+    {
       "bytes": 6923,
       "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/run_fingerprints.json",
       "sha256": "f4dfe435ce574e7c75d8e1d90177e55fb2bbb9f2261473492ca51268819bf407"
@@ -162,14 +312,49 @@
       "sha256": "33ebe84b5c7641dc12024b798a922857287e896679a4bf55867f57d3d3fe41f2"
     },
     {
+      "bytes": 719,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/selected_scenario_outcomes.csv",
+      "sha256": "e84ad39b2cc20b8a33161ec0cf33a3a563a7f2d921c8ca6f9570dd51139065dc"
+    },
+    {
+      "bytes": 4328,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/semantic_query_audit.json",
+      "sha256": "5c617421bd7d7ff470046c3df24e891b2919a29de4120b475466e8acab174f35"
+    },
+    {
       "bytes": 448211,
       "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/sequential_attention_feedback_metrics.csv",
       "sha256": "a4f5dc9c5067673102de90618697dfd50f7e3420b9551b7d87ef261783c08c2b"
     },
     {
+      "bytes": 411480,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/sequential_attention_feedback_metrics_pre_overlap.csv",
+      "sha256": "af85a8151a1f604751e1d1b0458d603ffca2abdbbcaf271737d27d562b657942"
+    },
+    {
+      "bytes": 49336,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/sequential_attention_feedback_smoke.csv",
+      "sha256": "d5d77d928cd20f5c7fc8799716096a64224ed38e757119d6b136e15df3c9ecfd"
+    },
+    {
+      "bytes": 751,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/sequential_attention_feedback_smoke_status.json",
+      "sha256": "a11b5f94404731711e77c071aa2024df318f7cf8354c2ad193bbfa23234dd551"
+    },
+    {
+      "bytes": 752,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/sequential_attention_feedback_status.json",
+      "sha256": "6b984ccbf7a8aeb9daac47b37c51da165266f62eb917b9ac03c7b6fb1aed409b"
+    },
+    {
       "bytes": 280605,
       "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/sequential_attention_feedback_summary.json",
       "sha256": "9fece620c41bb4d38542553171146a74e9f53c92401568f9fed5e66e73540e35"
+    },
+    {
+      "bytes": 1387,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/smoke_reconstruction_validation.json",
+      "sha256": "096f5d7cae681ac9bf6f47157ff52ed037adec6b1a8eb4cfe806e5b39770e54a"
     },
     {
       "bytes": 53260,
@@ -182,6 +367,16 @@
       "sha256": "e443a67db13a57c7632ab002a7004f4a9fe639bed66fc3573a0bf8cf08efd65c"
     },
     {
+      "bytes": 47776,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/teacher_forced_action_logits.csv",
+      "sha256": "8e39cc51a97d77f856b6875e181f905cf3682091d7e9cc17cc916930ea585e6f"
+    },
+    {
+      "bytes": 584,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/teacher_forced_summary.csv",
+      "sha256": "b6201444830fd6737e76ecae73852c5462195f9e83c862799fea8ba059520290"
+    },
+    {
       "bytes": 911513,
       "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/temporal_context_error_decomposition.csv",
       "sha256": "b28851196220308ea3757c7d7a4d9f5052488ce8e8e4a1710f075c6ec1b03c88"
@@ -192,14 +387,79 @@
       "sha256": "792ef55182ade053df6939decad3b9034d4a41a7aebed3ca37d0934adbef3ab6"
     },
     {
-      "bytes": 1156,
+      "bytes": 4708,
       "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/visual_gallery/README.md",
-      "sha256": "f6bbc9512250c979c07a8744c878f7fa5e3931a73c019a4efabbf816052edd05"
+      "sha256": "10690b9406292ae8c8d37a63182770ed742f8dd708c7aeb7a22def637e92f00e"
     },
     {
       "bytes": 1412,
       "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/visual_gallery/gallery_manifest.csv",
       "sha256": "aab1a1e274ab5ffb685e60a1fc27884d548bee836758a82a762bd29c4ee1147d"
+    },
+    {
+      "bytes": 292191,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/visual_gallery/mechanistic_panels/fresh_assembled_attention_pair.png",
+      "sha256": "950c62d384d497247efd1fd084e5873ca4270d1dcdce1c505e5c3bf929d6c436"
+    },
+    {
+      "bytes": 286903,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/visual_gallery/mechanistic_panels/task4_state0_step1_source_history.png",
+      "sha256": "f3e4de507e3b231907bd22aacd734f91d8a09e0208ed12419a42872e7f5e7e94"
+    },
+    {
+      "bytes": 286650,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/visual_gallery/mechanistic_panels/task4_state0_step5_source_history.png",
+      "sha256": "576b819dc85c8cc94004f8316c79afbfb28c3bc11614a82a8fa24df253fe4d72"
+    },
+    {
+      "bytes": 287367,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/visual_gallery/mechanistic_panels/task4_state1_step1_source_history.png",
+      "sha256": "f0d5f22f176333e52e9b1e1790505875ec75c1db1d2c0f344aa38880b264779b"
+    },
+    {
+      "bytes": 285621,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/visual_gallery/mechanistic_panels/task4_state1_step5_source_history.png",
+      "sha256": "d5404143705f8f62c5cc7623af9ce4b9639c3170e9d301219533f74164806271"
+    },
+    {
+      "bytes": 285630,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/visual_gallery/mechanistic_panels/task4_state2_step1_source_history.png",
+      "sha256": "80acd873237bb19445e9bbd3b0bd99d61bff0d4901c8bfda1b6dbfa3f2554668"
+    },
+    {
+      "bytes": 284368,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/visual_gallery/mechanistic_panels/task4_state2_step5_source_history.png",
+      "sha256": "7cb336a5a86d2b5aaba81196cff7d92fa3a3436b630b0d06a1d9788d7aceedda"
+    },
+    {
+      "bytes": 284730,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/visual_gallery/mechanistic_panels/task5_state2_step1_source_history.png",
+      "sha256": "bec67b8500c376eebf3e66aad24a0348b749bb745de365120fbbb90e245d1b65"
+    },
+    {
+      "bytes": 285410,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/visual_gallery/mechanistic_panels/task5_state2_step5_source_history.png",
+      "sha256": "749c43a5eb90135c98c255b69fb4a11ea0e54b55832dd45aec6bfc4e094c1854"
+    },
+    {
+      "bytes": 283263,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/visual_gallery/mechanistic_panels/task7_state0_step1_source_history.png",
+      "sha256": "c5c5d1a48c880248a93d535c7b7baf9912f00c772badd3d7156151b8ac0d35c3"
+    },
+    {
+      "bytes": 280542,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/visual_gallery/mechanistic_panels/task7_state0_step5_source_history.png",
+      "sha256": "3b1cc69d052262562bf10ad1003457dbf2b2534feb35b14f24e25e8873c3f33e"
+    },
+    {
+      "bytes": 280260,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/visual_gallery/mechanistic_panels/task7_state2_step1_source_history.png",
+      "sha256": "5a036f8bdd8f37357f37de0dd6f3b7452c73ee24fccdf8950e9465929f5eed97"
+    },
+    {
+      "bytes": 279292,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/visual_gallery/mechanistic_panels/task7_state2_step5_source_history.png",
+      "sha256": "98d9daee5557107c6386c860e085c62750a9849ed6d59dc2b88c7ef035a3f29b"
     },
     {
       "bytes": 157098,
@@ -232,5 +492,5 @@
       "sha256": "6895d38c5a12feedae68b360b8e8b5e11d68f8ff3587e5c79e0f399861959480"
     }
   ],
-  "hash_algorithm": "sha256"
+  "scope": "published compact source reports, CSV/JSON metrics and PNG figures; excludes raw arrays, replay logs and the manifest itself"
 }

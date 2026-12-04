@@ -1,0 +1,68 @@
+{
+  "status": "complete",
+  "paired_step_role_rows": 924,
+  "scenarios": [
+    [
+      "0.475",
+      4,
+      0
+    ],
+    [
+      "0.475",
+      4,
+      1
+    ],
+    [
+      "0.475",
+      4,
+      2
+    ],
+    [
+      "0.475",
+      5,
+      2
+    ],
+    [
+      "0.475",
+      7,
+      0
+    ],
+    [
+      "0.475",
+      7,
+      2
+    ],
+    [
+      "0.500",
+      4,
+      0
+    ],
+    [
+      "0.500",
+      4,
+      1
+    ],
+    [
+      "0.500",
+      4,
+      2
+    ],
+    [
+      "0.500",
+      5,
+      2
+    ],
+    [
+      "0.500",
+      7,
+      0
+    ],
+    [
+      "0.500",
+      7,
+      2
+    ]
+  ],
+  "phase_labels": "not assigned: saved records do not expose verified grasp/contact phase labels; mask motion is reported as a proxy only",
+  "supports_contact_claims": false
+}

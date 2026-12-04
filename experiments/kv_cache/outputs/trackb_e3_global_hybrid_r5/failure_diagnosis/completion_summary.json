@@ -1,0 +1,23 @@
+{
+  "cross_threshold_cells": 12,
+  "cross_threshold_rows": 432,
+  "hidden_state_rows": 1344,
+  "historical_interventions": 84,
+  "limitations": [
+    "No saved, verifiable per-frame grasp/contact event labels; fixed-grid role-mask motion is only a proxy, not a manipulation phase.",
+    "No distinct fixture-instance oracle masks for cabinet, drawer, ramekin, or stove; per-query fixture recall/precision is unavailable.",
+    "Original BG-streak step records did not persist per-query scores or semantic mask indices; frozen inference recomputed query maps on saved RGB, while historic attention/streak decisions remain sourced from recorded masks/replays.",
+    "No new policy-controlled simulator actions were applied; fixed-observation replay cannot estimate closed-loop success.",
+    "Interventions are bounded counterfactuals on selected trajectories, not population-level causal estimates."
+  ],
+  "report": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/DIAGNOSTIC_REPORT.md",
+  "role_grounding_frames": 216,
+  "role_grounding_rows": 3888,
+  "role_grounding_summary_rows": 48,
+  "role_motion_rows": 924,
+  "source_history_rows": 1224,
+  "source_interaction_rows": 1224,
+  "status": "COMPLETE_WITH_DOCUMENTED_LIMITATION",
+  "teacher_forced_points": 108,
+  "visual_panels": 13
+}

@@ -1,0 +1,10 @@
+{
+  "stage": "bounded_rolling_cases",
+  "status": "complete",
+  "completed": 18,
+  "total": 18,
+  "active": null,
+  "error": null,
+  "updated_unix": 1796364035.9527879,
+  "log": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/logs/rolling_cases_20261204T054750Z.log"
+}

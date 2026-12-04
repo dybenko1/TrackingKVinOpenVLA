@@ -6,20 +6,30 @@
     "bounded one-step counterfactual matrix",
     "bounded query-conditioned and oracle-role single-decision action interventions with matched random/high-attention controls",
     "exact same-current-mask sequential attention protected-set and refresh-union overlap",
+    "exact source-context/temporal-drift interaction decomposition",
+    "historical Fresh-source B1/B3 counterfactual substitutions",
+    "layerwise visual hidden-state divergence",
+    "multi-generation rolling source context decomposition",
     "oracle role exposure analysis",
+    "per-query role grounding on saved replay observations",
+    "per-query role grounding over 216 saved observations",
     "recorded-action replay reconstruction (18/18)",
+    "same-observation cross-threshold replay",
     "scenario-cell clustered exploratory bootstrap for sequential attention action differences",
     "sequential fixed-observation attention replay (12 cells x 32 frames; 372 paired selective decisions)",
-    "single-scenario rolling selective-vs-dense equivalence smoke"
+    "single-scenario rolling selective-vs-dense equivalence smoke",
+    "teacher-forced common-prefix action distributions"
   ],
   "counterfactual_cases_completed": 18,
   "counterfactual_cases_expected": 18,
-  "not_completed": [
-    "teacher-forced common-prefix logits and full-vocabulary/action-token-subset distributions",
-    "cross-threshold replay on one identical observation sequence",
-    "B1 historical-source cleaning, B3 historical-source substitution, and multi-generation historical-source context decomposition",
-    "full requested visual suite and manipulation-phase-specific source/dynamics audit"
+  "documented_measurement_limitations": [
+    "No saved, verifiable per-frame grasp/contact event labels; fixed-grid role-mask motion is only a proxy, not a manipulation phase.",
+    "No distinct fixture-instance oracle masks for cabinet, drawer, ramekin, or stove; per-query fixture recall/precision is unavailable.",
+    "Original BG-streak step records did not persist per-query scores or semantic mask indices; frozen inference recomputed query maps on saved RGB, while historic attention/streak decisions remain sourced from recorded masks/replays.",
+    "No new policy-controlled simulator actions were applied; fixed-observation replay cannot estimate closed-loop success.",
+    "Interventions are bounded counterfactuals on selected trajectories, not population-level causal estimates."
   ],
+  "not_completed": [],
   "query_score_map_variant_rows": 16,
   "recorded_action_replay": {
     "episodes": 18,
@@ -125,6 +135,6 @@
     "updated_unix": 1796371252.1667633
   },
   "sequential_frame_rows": 768,
-  "status": "PARTIAL_DIAGNOSTIC",
-  "updated_unix": 1796371680.3533707
+  "status": "COMPLETE_WITH_DOCUMENTED_LIMITATION",
+  "updated_unix": 1796381207.3737829
 }

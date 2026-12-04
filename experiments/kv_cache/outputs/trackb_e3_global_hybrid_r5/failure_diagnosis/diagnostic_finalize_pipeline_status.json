@@ -1,0 +1,8 @@
+{
+  "stage": "complete_partial_diagnostic",
+  "status": "complete",
+  "updated_unix": 1796368743.6670763,
+  "diagnostic_status": "PARTIAL_DIAGNOSTIC",
+  "report": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/DIAGNOSTIC_REPORT.md",
+  "status_json": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/RUN_STATUS.json"
+}

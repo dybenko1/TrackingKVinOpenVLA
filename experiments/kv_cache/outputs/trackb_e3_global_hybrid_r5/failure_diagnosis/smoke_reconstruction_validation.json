@@ -1,0 +1,41 @@
+{
+  "episodes": [
+    {
+      "initial_state_hash_check": true,
+      "initial_state_sha256": "2e3f91b350eaef1b23c2d4ee14c513b2158a106bff7ed6c249b58e2cf89367f4",
+      "instruction": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+      "recorded_steps": 125,
+      "replay_done": false,
+      "rgb_hashes_available_in_source_records": false,
+      "rgb_sequence_sha256": "a79d244aad91ed51ea1df5ae3c52fde4ec84fe18c3c94942c5a58ebbb69299bd",
+      "seed": 7,
+      "settling_steps": 10,
+      "source_sha256": "926a9823e8825caf906511e5458647fd46efe94ab17f8e653087857b90332656",
+      "source_success": true,
+      "state_id": 0,
+      "status": "smoke_partial",
+      "steps": 3,
+      "task_id": 4,
+      "task_name": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate",
+      "threshold": "0.409"
+    }
+  ],
+  "geometry": {
+    "crop_size": [
+      224,
+      224
+    ],
+    "letterbox": false,
+    "letterbox_fill": null,
+    "processor_type": "PrismaticImageProcessor",
+    "resize_interpolation": 3,
+    "resize_size": [
+      224,
+      224
+    ],
+    "resize_strategy": "resize-naive"
+  },
+  "openvla_revision": "962318cec55ac10993ff0f5f43eda9a270b4c873",
+  "source": "recorded BG-streak policy_action; converted with validated OpenVLA gripper normalization/inversion",
+  "status": "smoke_passed"
+}

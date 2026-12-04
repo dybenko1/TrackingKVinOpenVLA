@@ -1,0 +1,10 @@
+{
+  "status": "complete",
+  "completed_cells": 6,
+  "total_cells": 6,
+  "steps_per_cell": 8,
+  "rolling_source_rows": 1224,
+  "hidden_state_rows": 1344,
+  "intervention_rows": 84,
+  "updated_unix": 1796380442.4684796
+}

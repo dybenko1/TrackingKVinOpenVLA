@@ -1,0 +1,15 @@
+intervention,layer_group,n_counterfactuals,exact_action_match_rate,restored_fresh_token_agreement_n,introduced_token_disagreement_n,mean_translation_error_reduction,mean_rotation_error_reduction,translation_improved_n,translation_unchanged_n,translation_worsened_n,translation_relative_reduction_mean_nonzero_baseline,rotation_improved_n,rotation_unchanged_n,rotation_worsened_n,rotation_relative_reduction_mean_nonzero_baseline
+B1_historical_fresh_source,all_32,6,0.8333333333333334,0,0,0.0,0.0,0,6,0,0.0,0,6,0,0.0
+B1_historical_fresh_source,early_0_7,6,0.8333333333333334,0,0,0.0,0.0,0,6,0,0.0,0,6,0,0.0
+B1_historical_fresh_source,early_16_equal_layer_count,6,0.8333333333333334,0,0,0.0,0.0,0,6,0,0.0,0,6,0,0.0
+B1_historical_fresh_source,final_24_31,6,0.8333333333333334,0,0,0.0,0.0,0,6,0,0.0,0,6,0,0.0
+B1_historical_fresh_source,late_16_23,6,0.8333333333333334,0,0,0.0,0.0,0,6,0,0.0,0,6,0,0.0
+B1_historical_fresh_source,late_16_equal_layer_count,6,0.8333333333333334,0,0,0.0,0.0,0,6,0,0.0,0,6,0,0.0
+B1_historical_fresh_source,middle_8_15,6,0.8333333333333334,0,0,0.0,0.0,0,6,0,0.0,0,6,0,0.0
+B2_current_fresh_reference,all_32,6,1.0,1,0,0.011812558335156745,0.00420634918288208,1,5,0,1.0,1,5,0,1.0
+B2_current_fresh_reference,early_0_7,6,0.8333333333333334,0,0,0.0,0.0,0,6,0,0.0,0,6,0,0.0
+B2_current_fresh_reference,early_16_equal_layer_count,6,1.0,1,0,0.011812558335156745,0.00420634918288208,1,5,0,1.0,1,5,0,1.0
+B2_current_fresh_reference,final_24_31,6,0.8333333333333334,0,0,0.0,0.0,0,6,0,0.0,0,6,0,0.0
+B2_current_fresh_reference,late_16_23,6,0.8333333333333334,0,0,0.0,0.0,0,6,0,0.0,0,6,0,0.0
+B2_current_fresh_reference,late_16_equal_layer_count,6,0.8333333333333334,0,0,0.0,0.0,0,6,0,0.0,0,6,0,0.0
+B2_current_fresh_reference,middle_8_15,6,0.8333333333333334,0,0,0.0,0.0,0,6,0,0.0,0,6,0,0.0

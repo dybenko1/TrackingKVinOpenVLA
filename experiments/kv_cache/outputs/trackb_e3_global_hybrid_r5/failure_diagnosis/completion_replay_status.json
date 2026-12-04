@@ -1,0 +1,11 @@
+{
+  "completed_cells": 12,
+  "cross_rows": 432,
+  "max_steps": 12,
+  "peak_cuda_allocated_bytes": 16489582592,
+  "stage": "cross_threshold_and_teacher_forced_replay",
+  "status": "complete",
+  "teacher_forced_rows": 108,
+  "total_cells": 12,
+  "updated_unix": 1796378116.2418551
+}

@@ -1,0 +1,33 @@
+{
+  "status": "complete_bounded",
+  "frames_completed": 216,
+  "expected_frames": 216,
+  "metric_rows": 3888,
+  "thresholds": [
+    0.409,
+    0.475,
+    0.5
+  ],
+  "source_trajectory_thresholds": [
+    0.409,
+    0.475,
+    0.5
+  ],
+  "oracle_roles_without_positive_pixels_excluded_per_frame": true,
+  "unlabeled_task_fixtures": {
+    "task4": [
+      "wooden cabinet",
+      "drawer"
+    ],
+    "task5": [
+      "ramekin"
+    ],
+    "task7": [
+      "stove"
+    ]
+  },
+  "actions_applied": false,
+  "trained_weights_modified": false,
+  "updated_unix": 1796381207.3744311,
+  "scope": "all 18 saved task/state/source-threshold folders x 12 observations"
+}

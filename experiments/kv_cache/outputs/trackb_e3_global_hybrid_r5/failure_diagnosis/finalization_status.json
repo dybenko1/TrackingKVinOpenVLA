@@ -1,0 +1,13 @@
+{
+  "stage": "report_generation_and_validation",
+  "status": "complete",
+  "details": {
+    "intervention_status": "complete",
+    "summary_exit": 0,
+    "plot_exit": 0,
+    "figures": 5,
+    "gallery_panels": 6,
+    "missing": []
+  },
+  "updated_unix": 1796365370.2511995
+}

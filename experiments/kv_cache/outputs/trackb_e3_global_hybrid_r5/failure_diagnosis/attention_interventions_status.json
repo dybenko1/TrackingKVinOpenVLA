@@ -1,0 +1,10 @@
+{
+  "stage": "C_single_decision_interventions",
+  "status": "complete",
+  "completed": 12,
+  "total": 12,
+  "active": null,
+  "error": null,
+  "log": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/logs/attention_interventions_20261204T061017Z.log",
+  "updated_unix": 1796365329.605804
+}

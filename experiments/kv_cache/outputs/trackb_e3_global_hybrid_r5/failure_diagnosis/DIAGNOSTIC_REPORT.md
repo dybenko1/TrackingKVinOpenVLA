@@ -1,16 +1,13 @@
 # Mechanistic Diagnosis of Selective Visual KV Reuse Failures
 
-**Status: PARTIAL — requested causal diagnostic stages remain outstanding.** This report publishes the completed artifact recovery, deterministic recorded-action reconstructions, oracle-role reuse exposure, and bounded one-step dense-reference/counterfactual evidence. It is not a completed A/B/C causal investigation.
+**Status: COMPLETE WITH DOCUMENTED LIMITATIONS.** The bounded required replays, role-score evaluation, and interventions are complete. Remaining unavailable measurements are itemized in `RUN_STATUS.json` and `diagnostic_data_gaps.csv`; this is not a full-population causal estimate.
 
 ## Executive summary
 
-- **A — Query omissions:** the frozen prompts omit “wooden cabinet,” “drawer,” and “ramekin.” Adding cabinet/drawer phrases changes 40–60 predicted foreground cells on the selected Task 4 frame, with 36–56 newly protected cells overlapping baseline reuse; most changed cells have no overlap with the available role labels, and those labels contain no cabinet/drawer instance class. Ramekin changed no cell in the one selected Task 5 frame. This establishes query-map sensitivity, not better role grounding or action behavior.
-
-- **B — Contextual inconsistency:** across bounded fixed observations, age-zero recomputed K/V depart progressively from fully Fresh projections in deeper layers, consistent with inherited hidden-state context from reused K/V. The logged “current Fresh K/V substitution” is an oracle full-Fresh cache reference: its exact Fresh-logit match is expected and is not an isolated causal intervention. The first reuse step starts from a fully Fresh source, so this dataset cannot establish multi-generation context accumulation or historical source-context error.
-
-- **C — Attention feedback:** the 18-cell score audit shows highly correlated Fresh/assembled rankings, while the 12-cell single-decision test shows threshold-dependent effects. Previous Fresh attention reduced mean decoded translation/rotation error at 0.500 but increased translation error at 0.475; current Fresh attention did not consistently help. Matched random swaps also do not establish a robust advantage. The tested attention variants kept the reuse count fixed. Sequential feedback and exact protected-set overlap remain untested.
-
-- No finding establishes that more agreement with Fresh improves task success. These are frozen-observation computational diagnostics, not new closed-loop policy evaluations.
+- **A — Incomplete semantic queries: partially supported.** Task 4 omits cabinet/drawer and Task 5 omits ramekin. On 216 saved frames, diagnostic query expansion raised pooled task-role union recall at threshold 0.409 from 87.9% to 97.2%, but increased mean protected foreground coverage from 83.2% to 92.2%. At 0.475, recall rose only 3.6%→6.6%; at 0.500 it stayed about 1.9%. The missing fixtures have no dedicated oracle role masks; selected query/action interventions do not establish task-success benefit.
+- **B — Contextual inconsistency: mechanistically observed, behavioral cause inconclusive.** Recomputed-token hidden-state MAE versus Fresh rises from 0.00683 in LLM layers 0–7 to 0.21009 in 24–31. In rolling reuse rows, final-layer-group mean source-context K/V MAE is 0.0202/0.0180 while temporal-drift MAE is 0.2426/0.2161. The exact vector cross term is negative there, indicating average partial cancellation. B1 historical-source replacement changed decoded error by zero in six cells; B2 current-Fresh all-layer injection modestly reduced mean translation/rotation discrepancy by 0.01181/0.00421. This is not task-success evidence.
+- **C — Attention feedback: distortion measured; harmful effect unsupported by this bounded evidence.** Attention rankings are highly correlated but the protected set changes. Previous-step Fresh-attention and sequential attention comparisons did not show consistent error reduction; scenario-clustered intervals include zero. Teacher-forced JS increases with threshold (0.00504, 0.05968, 0.07566 for full-vocabulary JS at 0.409/0.475/0.500).
+- No new policy-controlled actions were applied. Greater Fresh agreement is not proof of better task success. See the completion addendum and `RUN_STATUS.json` for counts and remaining measurement limitations.
 
 ## Provenance and reconstruction
 
@@ -71,7 +68,7 @@ The frozen task manifest extracts generic “bowl” for the black-bowl instruct
 
 The role statistic is the per-scenario ratio of fractional oracle role occupancy that landed in the actual logged K/V reuse set, averaged equally over the six selected cells. It is not semantic recall, object tracking, or evidence of causation. The reconstructed role masks report zero valid fractional mass for `task_relevant_fixtures` and `task_relevant_objects`; those roles are therefore not interpretable here. The row-level data and exposure by source age are in `effective_role_exposure.csv` and `transition_source_age_metrics.csv`.
 
-The BG-streak JSON lacks semantic foreground token identities. Therefore historical semantic union miss counts, query-specific recall, FG→BG mask transitions, and the amount corrected by attention/streak cannot be reconstructed from the saved counts. On the selected frozen step-1 Task 4 frames, adding cabinet/drawer phrases expanded FG by 40–60 cells, 36–56 of which had been reused under the original query set. Across those added cells, 47–54 had zero occupancy in the available seven role masks; the role set does not label cabinet/drawer, so this cannot identify whether those predictions protect the omitted fixture or unrelated image content. In the selected Task 5 step-1 frame, adding `ramekin` changed no FG cell. `query_intervention_metrics.csv` gives all 16 score-map variants.
+The BG-streak JSON lacks semantic foreground token identities. Frozen inference therefore recomputed per-query and semantic-union score maps on the saved RGB frames; historical attention/streak attribution is read from the original decision records/replays rather than inferred from those rescored masks. On the selected frozen step-1 Task 4 frames, adding cabinet/drawer phrases expanded FG by 40–60 cells, 36–56 of which had been reused under the original query set. Across those added cells, 47–54 had zero occupancy in the available seven role masks; the role set does not label cabinet/drawer, so this cannot identify whether those predictions protect the omitted fixture or unrelated image content. In the selected Task 5 step-1 frame, adding `ramekin` changed no FG cell. `query_intervention_metrics.csv` gives all 16 score-map variants.
 
 ## B — Dense reference and bounded representation comparison
 
@@ -83,7 +80,7 @@ The BG-streak JSON lacks semantic foreground token identities. Therefore histori
 
 - Selective and dense-project-then-substitute paths agree on action tokens in most cells, but BF16 K/V projections show shape-dependent numerical differences: reducing the projected row count changes GEMM shape/rounding. At thresholds 0.409/0.475/0.500, action tokens match between the two paths in 6/6, 6/6, and 5/6 cells; max per-layer K/V absolute differences reach 0.0/0.375/0.25 for K and 0.0/0.1797/0.1953 for V. This is not an exact numerical-equivalence result. The full-Fresh K/V reference yields exact Fresh logits by construction and does not isolate the causal contribution of stale versus context-dependent rows.
 
-Per-layer token-weighted L2 errors are in `layerwise_kv_error_metrics.csv`. They use feature-tensor norms and should not be interpreted as a physical action error. Fresh recomputed rows become context-dependent after earlier layers; the one-step test establishes a mechanism-consistent discrepancy but not the historical magnitude of multi-generation source-context error. The full-Fresh cache reference is not evidence that current-Fresh substitution causally fixes selective reuse, because it reconstructs the Fresh cache path. `layerwise_hidden_state_metrics.csv`, B1 historical-source cleaning, B3 historical-source substitution, and multi-generation source-history replay are not yet available. Bounded B2 current-Fresh injection and B4 hybrid-hidden recomputation are reported in the addendum.
+Per-layer token-weighted L2 errors are in `layerwise_kv_error_metrics.csv`. They use feature-tensor norms and should not be interpreted as a physical action error. Fresh recomputed rows become context-dependent after earlier layers; the one-step test establishes a mechanism-consistent discrepancy but not the historical magnitude of multi-generation source-context error. The full-Fresh cache reference is not evidence that current-Fresh substitution causally fixes selective reuse, because it reconstructs the Fresh cache path. `layerwise_hidden_state_metrics.csv`, historical-source B1/B2/B3 substitutions, and multi-generation source-history replay are reported in the completion addendum. These are bounded interventions, not a full factorial evaluation.
 
 ## C — Attention distortion and limits
 
@@ -115,17 +112,17 @@ The aggregate hides threshold-dependent reversals. The rows below compare the sa
 
 ## Hypothesis evidence assessment
 
-| Hypothesis | Current conclusion | Evidence | What would change the conclusion |
+| Hypothesis | Assessment | Quantitative evidence | Remaining evidence needed |
 |---|---|---|---|
-| A: incomplete queries | Query-map sensitivity observed; role/action effect inconclusive | Added phrases change many predicted cells, but most have no available role-label occupancy; omitted fixture labels are absent. | Category-specific fixture masks and cloned-cache query/role refresh versus budget-matched random/high-attention action tests. |
-| B: contextual inconsistency | Mechanistic association observed; action-level cause inconclusive | Age-zero recomputed K/V error grows with depth after layer 0. First reuse source was Fresh, so measured old-row difference is temporal drift; multi-generation context error is unknown. | Layer-restricted substitutions, common-prefix logits, and multi-generation source tracing with matched controls. |
-| C: attention feedback | Attention-score distortion is measured; consistent action benefit from Fresh-attention feedback was not observed in this bounded replay | 18 fixed-frame score comparisons, 12 C0/C1/C2 fixed-budget action cells, 372 sequential paired decisions, and exact set-overlap accounting. | Scenario-clustered translation-error intervals include zero at both thresholds; no task-success inference. |
+| A: incomplete queries | **Partially supported** for query omissions and score-map sensitivity; effect on failures remains inconclusive. | Task 4 omits cabinet/drawer and Task 5 omits ramekin. Across 216 frames, query expansion changes task-role recall/FG coverage from 87.9%/83.2% to 97.2%/92.2% at tau .409; gains are small at .475 and absent at .500. Role-targeted refresh does not consistently beat matched random or high-attention refresh. | Fixture-specific instance masks and a separately approved closed-loop query-modified evaluation. |
+| B: contextual inconsistency | **Mechanistically observed; contribution to task failures inconclusive.** | Recomputed-token hidden MAE rises from .00683 (layers 0–7) to .21009 (24–31). At final layers, rolling source-context K/V MAE is .0202/.0180 vs temporal drift .2426/.2161; exact 2-dot averages are -4.2479/-3.6624. B1 changes decoded errors by 0/6 cells; B2 improves translation/rotation discrepancy in 1/6 cells by .07088/.02524. | Broader scenario evidence with validated task outcomes; no permanent layer- or age-adaptive policy is justified by this sample. |
+| C: attention feedback | **Distortion observed; harmful feedback not supported consistently.** | Rankings are highly correlated, but protection sets differ. Across 372 paired sequential decisions, previous Fresh attention has no consistent benefit and clustered intervals include zero. Teacher-forced full-vocabulary JS increases .00504→.05968→.07566 as threshold moves .409→.475→.500. | A separate, pre-registered closed-loop validation if attention feedback is proposed as a corrective mechanism. |
 
-## Limitations and incomplete required stages
+## Earlier status at initial publication (superseded by completion addendum)
 
-This package is explicitly **not complete** against the requested definition of completion. Missing items and reasons are enumerated in `diagnostic_data_gaps.csv`. Remaining work includes teacher-forced common-prefix logits; replay of multiple thresholds on one identical observation sequence; B1 historical-source cleaning and B3 historical-source substitution; multi-generation source decomposition; manipulation-phase feature-drift analysis; full confidence/cluster analysis; and the full requested figure suite.
+This paragraph records the state at the initial publication and is superseded by the completion addendum below. The updated `RUN_STATUS.json` and `diagnostic_data_gaps.csv` identify completed bounded stages and the remaining unavailable measurement (explicit per-frame grasp/contact phase labels).
 
-The source records support precise role exposure but not per-query maps or historical attention vectors. Reconstruction mitigates missing images/states, but the original BG-streak per-frame checksums are absent. Transformer/tokenizer versions in the validated container differ from the older pinned versions expected by model metadata (4.49.0/0.21.0 vs 4.40.1/0.19.1); no dependency was changed. All outcomes are exploratory and the six scenario cells are not a population sample.
+The source records support precise role exposure but did not persist per-query maps or historical attention vectors; frozen-model per-query maps have now been recomputed for the saved RGB replay. The original BG-streak per-frame checksums are absent. Transformer/tokenizer versions in the validated container differ from the older pinned versions expected by model metadata (4.49.0/0.21.0 vs 4.40.1/0.19.1); no dependency was changed. All outcomes are exploratory and the six scenario cells are not a population sample.
 
 ## Reproduction and artifact index
 
@@ -246,7 +243,7 @@ The 16 query variants were score-map-only. The 12 C0/C1/C2 cases and matched ran
 
 ## Addendum — Mechanistic failure diagnosis
 
-This supplement adds the completed fixed-observation sequential attention comparison, exact bounded protection-set accounting, and bounded single-decision query/role refresh interventions. The parent diagnosis remains **partial**: historical-source cleaning, teacher-forced logits, cross-threshold identical-observation replay, multi-generation source tracing, and the full requested visual suite remain outstanding.
+This supplement adds the completed fixed-observation sequential attention comparison, exact bounded protection-set accounting, and bounded single-decision query/role refresh interventions. At the time of that supplement, several stages were still outstanding. They were completed in the completion addendum below; the final status is `COMPLETE_WITH_DOCUMENTED_LIMITATION`.
 
 ### Sequential previous-Fresh attention comparison
 
@@ -320,11 +317,11 @@ Detailed per-layer reused-row K/V distances versus step-0 source and fully Fresh
 
 - **A — Incomplete queries:** omissions are verified and score maps change when omitted noun phrases are added. The appended intervention table now tests action responses on selected one-step observations. It does not establish a closed-loop benefit; available oracle roles do not include exact cabinet/drawer instance masks, and some role categories have no valid occupancy.
 
-- **B — Contextual K/V inconsistency:** layerwise K/V differences are observed; selected B2 current-Fresh-row injection and B4 hybrid-hidden recomputation measure action-prediction sensitivity in four bounded cells. B1 historical-source cleaning, B3 layer-restricted historical-source substitution, multi-generation context decomposition, and residual hidden-state capture remain unresolved.
+- **B — Contextual K/V inconsistency:** layerwise K/V differences are observed; selected B2 current-Fresh-row injection and B4 hybrid-hidden recomputation measure action-prediction sensitivity in four bounded cells. B1 historical-source cleaning, B3 layer-restricted substitution, multi-generation source decomposition, and residual hidden-state capture are now reported in the completion addendum; the selected-cell sample remains small.
 
 - **C — Attention feedback:** the previous-Fresh-attention intervention is sequential over 31 decisions after each initial prefill, and the exact fixed-mask protection-set overlap is now recorded. Scenario-clustered paired translation intervals include zero at both thresholds; effects are small and mixed. This is evidence against a consistent benefit in this bounded replay, not proof the mechanism never matters.
 
-Still unavailable: teacher-forced common-prefix logits and full-vocabulary/action-subset distributions; complete common-observation cross-threshold replay; B1 historical-source cleaning and B3 historical-source substitutions; multi-generation source-context decomposition; manipulation-phase source/drift audit; full confidence/cluster analysis and the full requested figure suite. No permanent policy or cache changes were made.
+At the initial publication, the following items were still unavailable and are superseded by the completion addendum below. No permanent policy or cache changes were made.
 
 ## Reproducibility artifacts
 
@@ -334,3 +331,153 @@ Still unavailable: teacher-forced common-prefix logits and full-vocabulary/actio
 - Sequential intervention source: `../experiments/e3_global_hybrid_r5/sequential_attention_feedback.py`
 - Query/role intervention source: `../experiments/e3_global_hybrid_r5/run_role_query_action_interventions.py`
 - Compact artifact checksums: `artifact_checksums.json`
+
+## Completion Addendum — Same-Observation, Teacher-Forced, and Source-History Diagnostics
+
+**Completion state:** COMPLETE_WITH_DOCUMENTED_LIMITATION. The original report above records the earlier partial state; this addendum supersedes its outstanding-item list for the bounded diagnostics now completed.
+
+### Same-observation threshold replay
+
+The frozen E3 model was replayed on the exact same saved RGB sequence at thresholds 0.409, 0.475 and 0.500. The source sequences came from both historical 0.475 and 0.500 trajectories, for all six predeclared task/state cells (12 source-sequence cells, 432 decision rows). Every threshold branch had an independent cache, streak counter and attention state. No predicted actions were applied. Results are equal-weighted over scenario cells; the first full-refresh decisions are excluded from selective-step reuse/action averages.
+
+| FG probability threshold | Source sequences | Equal-cell mean reused tokens (selective steps) | Mean Fresh action-token agreement | Translation MAE vs Fresh | Rotation MAE vs Fresh |
+|---:|---:|---:|---:|---:|---:|
+| 0.409 | 0.475 + 0.500 | 31.58 / 256 | 0.780 | 0.01346 | 0.00310 |
+| 0.475 | 0.475 + 0.500 | 157.55 / 256 | 0.432 | 0.03898 | 0.01214 |
+| 0.500 | 0.475 + 0.500 | 170.88 / 256 | 0.326 | 0.05660 | 0.01388 |
+
+
+The threshold comparison is a fixed-observation counterfactual. It isolates selection policy on those RGB sequences; it does not reproduce the different closed-loop trajectories that the thresholds would create.
+
+### Per-query role grounding on saved observations
+
+Frozen CLIP templates, the E3 projection, and native OpenVLA DINO patch features rescored all 216 saved observations across the 0.409, 0.475, and 0.500 source trajectories. Metrics use matching fractional role occupancy and exclude role/frame pairs with no labeled positive mass. These score maps do not reconstruct historic attention/streak masks; actual role occupancy in reuse is reported separately in `effective_role_exposure.csv`.
+
+| Threshold | Original query union pooled recall | Expanded fixture-query union pooled recall | Mean FG coverage, original → expanded |
+|---:|---:|---:|---:|
+| 0.409 | 0.879 | 0.972 | 83.2% → 92.2% |
+| 0.475 | 0.036 | 0.066 | 16.7% → 28.1% |
+| 0.5 | 0.019 | 0.019 | 9.9% → 16.6% |
+
+
+| Threshold | Bowl query / manipulated object | Plate query / destination | Robot arm query | Robot gripper query |
+|---:|---:|---:|---:|---:|
+| 0.409 | 0.707 | 0.140 | 0.998 | 0.710 |
+| 0.475 | 0.079 | 0.000 | 0.011 | 0.000 |
+| 0.5 | 0.000 | 0.000 | 0.001 | 0.000 |
+
+
+Query expansion increased task-role union recall at 0.409 while also increasing predicted FG coverage; the gain is smaller at 0.475 and absent at 0.500. No distinct oracle fixture masks exist for cabinet, drawer, ramekin, or stove, so direct fixture recall and fixture-versus-background precision are unavailable.
+
+### Teacher-forced common-prefix logits
+
+At three selected decisions per scenario/source/threshold, every configuration was evaluated under the same seven action tokens generated by Fresh. The action subset is OpenVLA's final discretized action-token range (`vocab_size - num_bins` through `vocab_size - 1`); full-vocabulary statistics and that valid action subset are reported separately. KL is Fresh-to-selective, JS is symmetric. These are distribution discrepancies, not confidence calibration or action correctness.
+
+| FG probability threshold | Teacher-forced points | Full-vocab JS | Action-subset JS | Action-subset logit MAE |
+|---:|---:|---:|---:|---:|
+| 0.409 | 36 | 0.005040 | 0.005688 | 0.41712 |
+| 0.475 | 36 | 0.059685 | 0.062048 | 1.30461 |
+| 0.500 | 36 | 0.075664 | 0.078325 | 1.50921 |
+
+
+### Rolling-source context and temporal drift
+
+The 0.475 rolling policy was traced for eight consecutive saved observations in each of the six selected scenarios. For every reused patch, the analysis compares (i) the actual stored source row to its fully Fresh counterpart at the source observation (source-context error), (ii) that source-time Fresh row to the current-observation Fresh row (temporal drift), and (iii) the stored row to current Fresh (total stale-row difference). The CSV includes the exact vector identity cross term `2·dot(source_context_error, temporal_drift)` for K and V alongside component norms. Norms are not additive; the cross term reports reinforcement or cancellation. The selected position is a fixed image coordinate, not a tracked object identity. See `rolling_source_history_metrics.csv`, `rolling_source_error_summary.csv`, and `figures/source_context_vs_temporal_drift.png`. Layerwise visual hidden-state divergence was captured on the same Fresh/selective prefill pair; group means are shown below.
+
+| LLM layers | Recomputed-token hidden-state MAE vs Fresh |
+|---|---:|
+| 0–7 | 0.00683 |
+| 8–15 | 0.03566 |
+| 16–23 | 0.07899 |
+| 24–31 | 0.21009 |
+
+
+### Historical-source counterfactuals (B1/B2/B3)
+
+At decision 5, with the baseline reuse mask and source ages held fixed, B1 replaced reused rows with fully Fresh K/V from each row's actual historical source observation. B2 replaced those rows with current-observation Fresh K/V. B3 repeated those oracle substitutions over predefined layer groups and equal-sized early/late 16-layer groups. These are independent cloned-cache forward counterfactuals; injected rows are not counted as savings and no actions are applied.
+
+| Substitution | Layer scope | N | Exact action match | Translation error reduction | Rotation error reduction |
+|---|---|---:|---:|---:|---:|
+| B1_historical_fresh_source | all_32 | 6 | 0.833 | 0.00000 | 0.00000 |
+| B1_historical_fresh_source | early_0_7 | 6 | 0.833 | 0.00000 | 0.00000 |
+| B1_historical_fresh_source | early_16_equal_layer_count | 6 | 0.833 | 0.00000 | 0.00000 |
+| B1_historical_fresh_source | final_24_31 | 6 | 0.833 | 0.00000 | 0.00000 |
+| B1_historical_fresh_source | late_16_23 | 6 | 0.833 | 0.00000 | 0.00000 |
+| B1_historical_fresh_source | late_16_equal_layer_count | 6 | 0.833 | 0.00000 | 0.00000 |
+| B1_historical_fresh_source | middle_8_15 | 6 | 0.833 | 0.00000 | 0.00000 |
+| B2_current_fresh_reference | all_32 | 6 | 1.000 | 0.01181 | 0.00421 |
+| B2_current_fresh_reference | early_0_7 | 6 | 0.833 | 0.00000 | 0.00000 |
+| B2_current_fresh_reference | early_16_equal_layer_count | 6 | 1.000 | 0.01181 | 0.00421 |
+| B2_current_fresh_reference | final_24_31 | 6 | 0.833 | 0.00000 | 0.00000 |
+| B2_current_fresh_reference | late_16_23 | 6 | 0.833 | 0.00000 | 0.00000 |
+| B2_current_fresh_reference | late_16_equal_layer_count | 6 | 0.833 | 0.00000 | 0.00000 |
+| B2_current_fresh_reference | middle_8_15 | 6 | 0.833 | 0.00000 | 0.00000 |
+
+
+In these six matched cells, B1 historical-source replacement produced zero change in decoded translation/rotation discrepancy from Fresh; this is no measurable action effect in this bounded sample, not identical substituted K/V. B2 all-layer current-Fresh replacement reduced mean translation discrepancy by 0.01181 and rotation discrepancy by 0.00421; layer-restricted variants generally had no action-level effect. These are not task-success improvements. B4 recomputes rows from current hybrid hidden states and is not the same as oracle K/V injection; earlier B2/B4 results remain in `source_and_layer_intervention_metrics.csv`.
+
+### Role dynamics and manipulation-phase limitation
+
+The CPU audit covers 924 paired step-role rows over the same six scenarios in both source trajectory families. It records fixed-grid role-mask centroid displacement, adjacent mask IoU, source/current role occupancy at positions actually reused, and source age in `role_motion_dynamics_audit.csv`. This is the requested motion/source-dynamics alternative. The saved artifacts do not contain explicit per-step grasp/contact event annotations, so the analysis does not label approach, grasp, lift, transport or placement phases. It does not infer object tracking from patch coordinates.
+
+### Visual evidence and interpretation
+
+Generated 13 new diagnostic panels alongside the existing gallery. The 12 source-history panels use recorded RGB, oracle role occupancy, E3 semantic score/FG, the stored assembled-attention map, attention/streak protection, final refresh set and relevant-role patches left reused. Because the older source-history archive did not persist same-frame Fresh attention arrays, those panels explicitly label that map as unavailable. A separate paired inference on Task 4/state 1/step 1 captures and visualizes both same-frame Fresh and assembled Q/K attention. `visual_gallery/README.md` indexes them. Summary plots are under `figures/`: cross-threshold action/reuse traces, teacher-forced JS, source-context versus temporal drift, layerwise hidden-state divergence, historical-source intervention effects, and role-motion/reuse dynamics.
+
+**A — Semantic omissions:** earlier audit remains the evidence: task 4 cabinet/drawer and task 5 ramekin are absent from the frozen query set. Added phrases changed score/mask cells but did not establish reliable role-label or action benefit.
+
+**B — Contextual inconsistency:** the new decomposition separates source-time context discrepancy from subsequent temporal drift over multiple source generations. The B1/B2/B3 table is the causal test at one bounded observation; directional changes must be judged against per-scenario outcomes and the matched Fresh reference. No intervention implies closed-loop recovery.
+
+**C — Attention feedback:** the previously reported sequential attention and protection-set analyses remain bounded and show ranking/mask changes without a consistent action-error benefit. The added threshold replay does not change that conclusion.
+
+The full machine-readable status, exact counts, and documented measurement limits are in `RUN_STATUS.json` and `completion_summary.json`. Per-query score results are in `role_grounding_metrics.csv` and `role_grounding_summary.csv`. Per-query score results are in `role_grounding_metrics.csv` and `role_grounding_summary.csv`.
+
+### Final role-query and source-error summaries
+
+| Threshold | Original query-union recall | Expanded fixture-query union recall | FG coverage, original → expanded |
+|---:|---:|---:|---:|
+| 0.409 | 87.9% | 97.2% | 83.2% → 92.2% |
+| 0.475 | 3.6% | 6.6% | 16.7% → 28.1% |
+| 0.5 | 1.9% | 1.9% | 9.9% → 16.6% |
+
+| Threshold | Bowl→manipulated | Plate→destination | Robot arm | Robot gripper |
+|---:|---:|---:|---:|---:|
+| 0.409 | 70.7% | 14.0% | 99.8% | 71.0% |
+| 0.475 | 7.9% | 0.0% | 1.1% | 0.0% |
+| 0.5 | 0.0% | 0.0% | 0.1% | 0.0% |
+
+The role-query results use pooled fractional occupancy across the 216 re-inferred saved frames. Cabinet/drawer/ramekin/stove masks are absent from the oracle tensors, so query-specific fixture recall cannot be reported. Actual reuse exposure is not inferred from these thresholded score maps; use `effective_role_exposure.csv` for recorded/replayed cache masks.
+
+| Llama layers | K `2·dot(context,drift)` | V `2·dot(context,drift)` |
+|---|---:|---:|
+| early_0_7 | -0.0111 | 0.0043 |
+| middle_8_15 | 0.2611 | 0.0639 |
+| late_16_23 | -0.1537 | -0.1963 |
+| final_24_31 | -4.2479 | -3.6624 |
+
+Interaction values are the mean exact `2·dot(context error, temporal drift)` over available role-step rows by layer group. Negative values reflect partial vector cancellation on average; positive values reflect reinforcement. The component norms remain non-additive.
+
+### Final role-query and source-error summaries
+
+| Threshold | Original query-union recall | Expanded fixture-query union recall | FG coverage, original → expanded |
+|---:|---:|---:|---:|
+| 0.409 | 87.9% | 97.2% | 83.2% → 92.2% |
+| 0.475 | 3.6% | 6.6% | 16.7% → 28.1% |
+| 0.5 | 1.9% | 1.9% | 9.9% → 16.6% |
+
+| Threshold | Bowl→manipulated | Plate→destination | Robot arm | Robot gripper |
+|---:|---:|---:|---:|---:|
+| 0.409 | 70.7% | 14.0% | 99.8% | 71.0% |
+| 0.475 | 7.9% | 0.0% | 1.1% | 0.0% |
+| 0.5 | 0.0% | 0.0% | 0.1% | 0.0% |
+
+The role-query results use pooled fractional occupancy across the 216 re-inferred saved frames. Cabinet/drawer/ramekin/stove masks are absent from the oracle tensors, so query-specific fixture recall cannot be reported. Actual reuse exposure is not inferred from these thresholded score maps; use `effective_role_exposure.csv` for recorded/replayed cache masks.
+
+| Llama layers | K `2·dot(context,drift)` | V `2·dot(context,drift)` |
+|---|---:|---:|
+| early_0_7 | -0.0111 | 0.0043 |
+| middle_8_15 | 0.2611 | 0.0639 |
+| late_16_23 | -0.1537 | -0.1963 |
+| final_24_31 | -4.2479 | -3.6624 |
+
+Interaction values are the mean exact `2·dot(context error, temporal drift)` over available role-step rows by layer group. Negative values reflect partial vector cancellation on average; positive values reflect reinforcement. The component norms remain non-additive.
