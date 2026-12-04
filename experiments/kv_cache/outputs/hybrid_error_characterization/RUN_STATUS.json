@@ -1,0 +1,9 @@
+{
+  "completed_collection": [],
+  "completed_replay": [],
+  "configuration_sha256": "8d0a2393fd10296e60ada77d8bda3456fae7e5f31ec6dbca31818cbd6b663309",
+  "last_error": "Most recent logged attempt failed: RuntimeError: Contiguous live smoke validation did not produce a passed validation.json. Earlier attempt also failed with AssertionError: Smoke sequence did not exercise selective reuse.",
+  "phase": "smoke_validation",
+  "status": "incomplete",
+  "updated_unix": 1796359020.1974087
+}

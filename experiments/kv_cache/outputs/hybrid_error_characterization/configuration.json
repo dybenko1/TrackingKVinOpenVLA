@@ -1,0 +1,145 @@
+{
+  "R": 5,
+  "attention_background_fraction": 0.1,
+  "confidence": "mean over 7 greedy action steps of full-vocabulary softmax top1-top2 probability margin; prior decision < 0.65 triggers next full refresh",
+  "configs": {
+    "A0": {
+      "attention": "current diagnostic",
+      "kv": "fresh",
+      "refresh": "every decision",
+      "transition": false
+    },
+    "A1_B0": {
+      "attention": "independent anchor",
+      "kv": "immutable independent anchor",
+      "refresh": "R5",
+      "threshold": 0.2,
+      "transition": false
+    },
+    "A2": {
+      "attention": "independent anchor",
+      "kv": "immutable independent anchor",
+      "refresh": "R5",
+      "threshold": 0.15,
+      "transition": false
+    },
+    "A3": {
+      "attention": "independent anchor",
+      "kv": "immutable independent anchor",
+      "mask": "A1 final fresh OR A2 final fresh",
+      "refresh": "R5",
+      "transition": false
+    },
+    "B1": {
+      "attention": "independent anchor",
+      "kv": "immutable independent anchor",
+      "refresh": "R5",
+      "threshold": 0.2,
+      "transition": true
+    },
+    "B2": {
+      "attention": "independent anchor",
+      "kv": "rolling per-token latest computed",
+      "refresh": "R5",
+      "threshold": 0.2,
+      "transition": true
+    },
+    "B3": {
+      "attention": "previous decision assembled Q/K",
+      "kv": "immutable independent anchor",
+      "refresh": "R5",
+      "threshold": 0.2,
+      "transition": true
+    },
+    "B4": {
+      "attention": "previous decision assembled Q/K",
+      "kv": "rolling per-token latest computed",
+      "refresh": "R5",
+      "threshold": 0.2,
+      "transition": true
+    },
+    "B5": {
+      "attention": "independent anchor",
+      "kv": "immutable independent anchor",
+      "refresh": "confidence < 0.65",
+      "threshold": 0.2,
+      "transition": true
+    },
+    "B6": {
+      "attention": "previous decision assembled Q/K",
+      "kv": "rolling per-token latest computed",
+      "refresh": "confidence < 0.65",
+      "threshold": 0.2,
+      "transition": true
+    }
+  },
+  "configuration_sha256": "8d0a2393fd10296e60ada77d8bda3456fae7e5f31ec6dbca31818cbd6b663309",
+  "horizon": 220,
+  "layers": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31
+  ],
+  "mode": "pipeline",
+  "model_checkpoint": "openvla/openvla-7b-finetuned-libero-spatial",
+  "model_revision_expected": "962318cec55ac10993ff0f5f43eda9a270b4c873",
+  "observation_source": "one deterministic Fresh OpenVLA LIBERO Spatial rollout per task/state, policy RGB persisted after existing preprocessing",
+  "oracle": "post-hoc broad LIBERO rendered instance foreground from Stage 3A mask alignment; never used for policy selection",
+  "protocol": "fresh-reference trajectories + identical ordered image replay; replay predictions do not control LIBERO",
+  "seed": 7,
+  "states": [
+    0,
+    1,
+    2
+  ],
+  "tasks": [
+    4,
+    5,
+    7
+  ],
+  "thresholds": {
+    "A1_B0": 0.2,
+    "A2": 0.15,
+    "A3_union": [
+      0.2,
+      0.15
+    ],
+    "B1_B6": 0.2
+  },
+  "v2_checkpoint": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_talk2dino_siglip/training_v2_dense_20261118/best_projection.pt",
+  "v2_probability": "sigmoid(10 * (cosine - 0.20))",
+  "v2_sha256_expected": "8232ec8f657da47645d73741b16560a1140bfea89cce6826948b9457ce4854d4",
+  "visual_positions": [
+    1,
+    256
+  ]
+}

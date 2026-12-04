@@ -1,0 +1,16 @@
+{
+  "HDF5_demo_archives_present": true,
+  "new_fresh_reference_sequences": [
+    "task4_state0"
+  ],
+  "oracle_mask_source": "paired SegmentationRenderEnv observations, Stage 3A alignment",
+  "prior_complete_rgb_trajectories": false,
+  "scenario_audit": {
+    "frame_hashes_verified": true,
+    "frames": 140,
+    "fresh_success": true,
+    "mask_sha256": "8c4f456d1daddd80a1ddb56ed9be0bfa8ff6623d7606d25dff27ec4f37108fe5",
+    "scenario": "task4_state0",
+    "trajectory_sha256": "6a70e6504551c0d66fea87c20df39f93f80d72eee5f6ef5063e33f70b7801718"
+  }
+}
