@@ -1,0 +1,253 @@
+{
+  "limitations": "Same nine regression task/state cells, but each closed-loop arm follows its own actions and diverges after the initial state. Not an independent holdout or a controlled same-trajectory causal comparison.",
+  "new_configuration": {
+    "actual_k_projection_rows_skipped": 1122336,
+    "actual_reuse_coverage_all_decisions": 0.12937101628895184,
+    "actual_reused_visual_tokens": 35073,
+    "actual_v_projection_rows_skipped": 1122336,
+    "comparability": "same task/state/seed/horizon/checkpoints as E3 R5; closed-loop trajectories diverge; comparison is scenario-paired, not identical observations",
+    "interpretation_caveat": "Not an independent holdout; no inference speedup is implied by omitted projection rows.",
+    "max_token_age": 4,
+    "mean_attention_protected_per_decision": 4.476864966949953,
+    "mean_bg_streak_refreshes_per_decision": 6.632672332389046,
+    "mean_k_rows_skipped_per_decision": 1059.8073654390935,
+    "mean_policy_latency_ms": 1537.0473258651152,
+    "mean_reuse_tokens_on_selective_decisions": 33.402857142857144,
+    "mean_selective_policy_latency_ms": 1537.1927627306043,
+    "mean_semantic_fg_per_decision": 211.30311614730877,
+    "mean_steps": 117.66666666666667,
+    "mean_v_rows_skipped_per_decision": 1059.8073654390935,
+    "parent_r5_fingerprint": "fc18cd20705e9125ff86c305f836e7ff3d4ee348a64561b8cb359cd3529c5aed",
+    "policy_decisions": 1059,
+    "refresh_decisions": 9,
+    "run_fingerprint": "6a1b839b194430450e8158e014eeb1b2093eabd6660b0497528c894475e3285f",
+    "scenario_count": 9,
+    "scenario_results": [
+      {
+        "mean_latency_ms": 1549.0484025918413,
+        "refresh_decisions": 1,
+        "reuse_coverage_all_decisions": 0.097375,
+        "state_id": 0,
+        "steps": 125,
+        "success": true,
+        "task_id": 4
+      },
+      {
+        "mean_latency_ms": 1544.2897644186671,
+        "refresh_decisions": 1,
+        "reuse_coverage_all_decisions": 0.13812387589928057,
+        "state_id": 1,
+        "steps": 139,
+        "success": true,
+        "task_id": 4
+      },
+      {
+        "mean_latency_ms": 1538.8647714368296,
+        "refresh_decisions": 1,
+        "reuse_coverage_all_decisions": 0.12385292658730158,
+        "state_id": 2,
+        "steps": 126,
+        "success": true,
+        "task_id": 4
+      },
+      {
+        "mean_latency_ms": 1524.449698068601,
+        "refresh_decisions": 1,
+        "reuse_coverage_all_decisions": 0.1760876225490196,
+        "state_id": 0,
+        "steps": 102,
+        "success": true,
+        "task_id": 5
+      },
+      {
+        "mean_latency_ms": 1523.7905085723269,
+        "refresh_decisions": 1,
+        "reuse_coverage_all_decisions": 0.13710508241758243,
+        "state_id": 1,
+        "steps": 91,
+        "success": true,
+        "task_id": 5
+      },
+      {
+        "mean_latency_ms": 1524.5896780132493,
+        "refresh_decisions": 1,
+        "reuse_coverage_all_decisions": 0.10176028481012658,
+        "state_id": 2,
+        "steps": 79,
+        "success": true,
+        "task_id": 5
+      },
+      {
+        "mean_latency_ms": 1538.0497499403577,
+        "refresh_decisions": 1,
+        "reuse_coverage_all_decisions": 0.16744791666666667,
+        "state_id": 0,
+        "steps": 135,
+        "success": true,
+        "task_id": 7
+      },
+      {
+        "mean_latency_ms": 1532.138699668872,
+        "refresh_decisions": 1,
+        "reuse_coverage_all_decisions": 0.12496689618644068,
+        "state_id": 1,
+        "steps": 118,
+        "success": true,
+        "task_id": 7
+      },
+      {
+        "mean_latency_ms": 1545.2663643259762,
+        "refresh_decisions": 1,
+        "reuse_coverage_all_decisions": 0.0986056857638889,
+        "state_id": 2,
+        "steps": 144,
+        "success": true,
+        "task_id": 7
+      }
+    ],
+    "status": "complete",
+    "success_rate": 1.0,
+    "successes": 9
+  },
+  "paired_cells": [
+    {
+      "bg_streak5_reuse_coverage": 0.097375,
+      "bg_streak5_steps": 125,
+      "bg_streak5_success": 1,
+      "e2_r5_steps": 127,
+      "e2_r5_success": 1,
+      "e3_r5_steps": 119,
+      "e3_r5_success": 1,
+      "fresh_steps": 140,
+      "fresh_success": 1,
+      "state_id": 0,
+      "task_id": 4
+    },
+    {
+      "bg_streak5_reuse_coverage": 0.13812387589928057,
+      "bg_streak5_steps": 139,
+      "bg_streak5_success": 1,
+      "e2_r5_steps": 220,
+      "e2_r5_success": 0,
+      "e3_r5_steps": 141,
+      "e3_r5_success": 1,
+      "fresh_steps": 145,
+      "fresh_success": 1,
+      "state_id": 1,
+      "task_id": 4
+    },
+    {
+      "bg_streak5_reuse_coverage": 0.12385292658730158,
+      "bg_streak5_steps": 126,
+      "bg_streak5_success": 1,
+      "e2_r5_steps": 139,
+      "e2_r5_success": 1,
+      "e3_r5_steps": 132,
+      "e3_r5_success": 1,
+      "fresh_steps": 130,
+      "fresh_success": 1,
+      "state_id": 2,
+      "task_id": 4
+    },
+    {
+      "bg_streak5_reuse_coverage": 0.1760876225490196,
+      "bg_streak5_steps": 102,
+      "bg_streak5_success": 1,
+      "e2_r5_steps": 102,
+      "e2_r5_success": 1,
+      "e3_r5_steps": 96,
+      "e3_r5_success": 1,
+      "fresh_steps": 105,
+      "fresh_success": 1,
+      "state_id": 0,
+      "task_id": 5
+    },
+    {
+      "bg_streak5_reuse_coverage": 0.13710508241758243,
+      "bg_streak5_steps": 91,
+      "bg_streak5_success": 1,
+      "e2_r5_steps": 95,
+      "e2_r5_success": 1,
+      "e3_r5_steps": 96,
+      "e3_r5_success": 1,
+      "fresh_steps": 89,
+      "fresh_success": 1,
+      "state_id": 1,
+      "task_id": 5
+    },
+    {
+      "bg_streak5_reuse_coverage": 0.10176028481012658,
+      "bg_streak5_steps": 79,
+      "bg_streak5_success": 1,
+      "e2_r5_steps": 91,
+      "e2_r5_success": 1,
+      "e3_r5_steps": 220,
+      "e3_r5_success": 0,
+      "fresh_steps": 90,
+      "fresh_success": 1,
+      "state_id": 2,
+      "task_id": 5
+    },
+    {
+      "bg_streak5_reuse_coverage": 0.16744791666666667,
+      "bg_streak5_steps": 135,
+      "bg_streak5_success": 1,
+      "e2_r5_steps": 110,
+      "e2_r5_success": 1,
+      "e3_r5_steps": 99,
+      "e3_r5_success": 1,
+      "fresh_steps": 111,
+      "fresh_success": 1,
+      "state_id": 0,
+      "task_id": 7
+    },
+    {
+      "bg_streak5_reuse_coverage": 0.12496689618644068,
+      "bg_streak5_steps": 118,
+      "bg_streak5_success": 1,
+      "e2_r5_steps": 106,
+      "e2_r5_success": 1,
+      "e3_r5_steps": 124,
+      "e3_r5_success": 1,
+      "fresh_steps": 120,
+      "fresh_success": 1,
+      "state_id": 1,
+      "task_id": 7
+    },
+    {
+      "bg_streak5_reuse_coverage": 0.0986056857638889,
+      "bg_streak5_steps": 144,
+      "bg_streak5_success": 1,
+      "e2_r5_steps": 119,
+      "e2_r5_success": 1,
+      "e3_r5_steps": 220,
+      "e3_r5_success": 0,
+      "fresh_steps": 220,
+      "fresh_success": 0,
+      "state_id": 2,
+      "task_id": 7
+    }
+  ],
+  "previous_e2_r5": {
+    "episodes": 9,
+    "mean_latency_ms": 1514.85000103515,
+    "mean_steps": 123.22222222222223,
+    "reuse_coverage_all_decisions": 0.08917803201082056,
+    "successes": 8
+  },
+  "previous_e3_global_r5": {
+    "episodes": 9,
+    "mean_latency_ms": 1519.940041607783,
+    "mean_steps": 138.55555555555554,
+    "reuse_coverage_all_decisions": 0.12343060846030474,
+    "successes": 7
+  },
+  "previous_fresh": {
+    "episodes": 9,
+    "mean_latency_ms": 1408.419102301034,
+    "mean_steps": 127.77777777777777,
+    "reuse_coverage_all_decisions": 0.0,
+    "successes": 8
+  },
+  "status": "complete"
+}

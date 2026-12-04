@@ -58,3 +58,40 @@ Compare E2 and E3 on success overlap, per-cell steps, actual reused tokens, K/V 
 ## Reproduction
 
 Run `python run.py --mode preflight` followed by `python run.py --mode run` in the validated `trackb-v1-coco-object-20261126` container from the experiment worktree. The run entry point refuses to proceed unless a passing preflight matches the exact fingerprint. `analyze.py` aggregates saved episode artifacts without rerunning the policy. Large per-decision NPZ diagnostics remain in local ignored storage; only compact reports, metrics and selected figures are published.
+
+---
+
+## Addendum — E3 Global rolling cache with five-step background streak refresh
+
+This is an additional configuration; the original four-arm results above are retained unchanged. The run uses the same E3 epoch-26 block/MLP, CLIP prompt setup, threshold 0.409, OpenVLA revision, seed 7, 220-step horizon, and nine task/state cells. It begins with one independent full refresh. Thereafter it refreshes current semantic foreground every decision and refreshes a background token on its fifth consecutive BG classification since that token's latest recomputation; the streak resets for a refreshed token. Remaining K/V rows use rolling latest-computed provenance. The 10% task-relevance protection is retained, ranked from the previous decision's layer-15 scores computed from assembled Q/K; current attention scores affect only the next decision. This carries task relevance forward without an R5 full refresh, but is a temporal-attention difference from R5 and is disclosed as such.
+
+### Results
+
+| Configuration | Success | Mean steps | Reuse coverage (all decisions) | K rows skipped | V rows skipped | Mean latency (ms) |
+|---|---:|---:|---:|---:|---:|---:|
+| Fresh (previous run) | 8/9 | 127.8 | 0.0% | 0 | 0 | 1408.42 |
+| E2 R5 (previous run) | 8/9 | 123.2 | 8.9% | 810,176 | 810,176 | 1514.85 |
+| E3 Global R5 (previous run) | 7/9 | 138.6 | 12.3% | 1,260,896 | 1,260,896 | 1519.94 |
+| E3 Global BG-streak-5 (new run) | 9/9 | 117.7 | 12.9% | 1,122,336 | 1,122,336 | 1537.05 |
+
+The refresh rule produced **9 full refresh decisions** (one initial full refresh per episode) and **1059 policy decisions**. Per-token background streak refreshes averaged **6.63 tokens/decision**. K/V row omissions are projection work avoided, not proof of end-to-end speedup.
+
+### Per-cell comparison (scenario-paired, not same trajectories)
+
+| Task/state | BG-streak-5 | E3 R5 | E2 R5 | Fresh |
+|---|---:|---:|---:|---:|
+| 4/0 | success (125) | success (119) | success (127) | success (140) |
+| 4/1 | success (139) | success (141) | fail (220) | success (145) |
+| 4/2 | success (126) | success (132) | success (139) | success (130) |
+| 5/0 | success (102) | success (96) | success (102) | success (105) |
+| 5/1 | success (91) | success (96) | success (95) | success (89) |
+| 5/2 | success (79) | fail (220) | success (91) | success (90) |
+| 7/0 | success (135) | success (99) | success (110) | success (111) |
+| 7/1 | success (118) | success (124) | success (106) | success (120) |
+| 7/2 | success (144) | fail (220) | success (119) | fail (220) |
+
+### Interpretation and limitations
+
+The comparison reuses the established nine-cell regression benchmark and is not a blind holdout. Arms share task, initial state and seed, but their actions cause post-initial trajectories to diverge. Interpret success and step differences as scenario-level comparisons, not matched-frame causal effects. Timing also includes this implementation's rolling and attention work; compare only with caution. Full per-decision metrics and configuration are in `bg_streak5/`. No training or checkpoint changes were made.
+
+Configuration, smoke validation, per-scenario metrics, paired table, summary and durable run status are stored in `bg_streak5/`.

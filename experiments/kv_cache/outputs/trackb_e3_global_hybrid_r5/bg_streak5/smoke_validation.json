@@ -1,0 +1,29 @@
+{
+  "actual_reused_tokens": [
+    0,
+    38,
+    44,
+    41,
+    41,
+    5
+  ],
+  "bg_streak_refresh_counts": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    34
+  ],
+  "refresh_reasons": [
+    "initial_full_refresh",
+    "per_token_selective_rolling",
+    "per_token_selective_rolling",
+    "per_token_selective_rolling",
+    "per_token_selective_rolling",
+    "per_token_selective_rolling"
+  ],
+  "source_policy": "rolling per-token latest computed; current step outputs only affect next decision",
+  "status": "passed",
+  "steps": 6
+}

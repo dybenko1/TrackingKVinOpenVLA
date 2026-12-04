@@ -1,0 +1,109 @@
+{
+  "actual_k_projection_rows_skipped": 1122336,
+  "actual_reuse_coverage_all_decisions": 0.12937101628895184,
+  "actual_reused_visual_tokens": 35073,
+  "actual_v_projection_rows_skipped": 1122336,
+  "comparability": "same task/state/seed/horizon/checkpoints as E3 R5; closed-loop trajectories diverge; comparison is scenario-paired, not identical observations",
+  "interpretation_caveat": "Not an independent holdout; no inference speedup is implied by omitted projection rows.",
+  "max_token_age": 4,
+  "mean_attention_protected_per_decision": 4.476864966949953,
+  "mean_bg_streak_refreshes_per_decision": 6.632672332389046,
+  "mean_k_rows_skipped_per_decision": 1059.8073654390935,
+  "mean_policy_latency_ms": 1537.0473258651152,
+  "mean_reuse_tokens_on_selective_decisions": 33.402857142857144,
+  "mean_selective_policy_latency_ms": 1537.1927627306043,
+  "mean_semantic_fg_per_decision": 211.30311614730877,
+  "mean_steps": 117.66666666666667,
+  "mean_v_rows_skipped_per_decision": 1059.8073654390935,
+  "parent_r5_fingerprint": "fc18cd20705e9125ff86c305f836e7ff3d4ee348a64561b8cb359cd3529c5aed",
+  "policy_decisions": 1059,
+  "refresh_decisions": 9,
+  "run_fingerprint": "6a1b839b194430450e8158e014eeb1b2093eabd6660b0497528c894475e3285f",
+  "scenario_count": 9,
+  "scenario_results": [
+    {
+      "mean_latency_ms": 1549.0484025918413,
+      "refresh_decisions": 1,
+      "reuse_coverage_all_decisions": 0.097375,
+      "state_id": 0,
+      "steps": 125,
+      "success": true,
+      "task_id": 4
+    },
+    {
+      "mean_latency_ms": 1544.2897644186671,
+      "refresh_decisions": 1,
+      "reuse_coverage_all_decisions": 0.13812387589928057,
+      "state_id": 1,
+      "steps": 139,
+      "success": true,
+      "task_id": 4
+    },
+    {
+      "mean_latency_ms": 1538.8647714368296,
+      "refresh_decisions": 1,
+      "reuse_coverage_all_decisions": 0.12385292658730158,
+      "state_id": 2,
+      "steps": 126,
+      "success": true,
+      "task_id": 4
+    },
+    {
+      "mean_latency_ms": 1524.449698068601,
+      "refresh_decisions": 1,
+      "reuse_coverage_all_decisions": 0.1760876225490196,
+      "state_id": 0,
+      "steps": 102,
+      "success": true,
+      "task_id": 5
+    },
+    {
+      "mean_latency_ms": 1523.7905085723269,
+      "refresh_decisions": 1,
+      "reuse_coverage_all_decisions": 0.13710508241758243,
+      "state_id": 1,
+      "steps": 91,
+      "success": true,
+      "task_id": 5
+    },
+    {
+      "mean_latency_ms": 1524.5896780132493,
+      "refresh_decisions": 1,
+      "reuse_coverage_all_decisions": 0.10176028481012658,
+      "state_id": 2,
+      "steps": 79,
+      "success": true,
+      "task_id": 5
+    },
+    {
+      "mean_latency_ms": 1538.0497499403577,
+      "refresh_decisions": 1,
+      "reuse_coverage_all_decisions": 0.16744791666666667,
+      "state_id": 0,
+      "steps": 135,
+      "success": true,
+      "task_id": 7
+    },
+    {
+      "mean_latency_ms": 1532.138699668872,
+      "refresh_decisions": 1,
+      "reuse_coverage_all_decisions": 0.12496689618644068,
+      "state_id": 1,
+      "steps": 118,
+      "success": true,
+      "task_id": 7
+    },
+    {
+      "mean_latency_ms": 1545.2663643259762,
+      "refresh_decisions": 1,
+      "reuse_coverage_all_decisions": 0.0986056857638889,
+      "state_id": 2,
+      "steps": 144,
+      "success": true,
+      "task_id": 7
+    }
+  ],
+  "status": "complete",
+  "success_rate": 1.0,
+  "successes": 9
+}
