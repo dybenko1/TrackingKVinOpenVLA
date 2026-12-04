@@ -1,0 +1,35 @@
+{
+  "attention_budget": 0,
+  "bg_streak_limit": 5,
+  "cache": "existing rolling per-token K/V; latest computed source retained; identical mask for all 32 layers",
+  "caveat": "Nine regression scenarios per threshold; historical comparison runs are not contemporaneous controls.",
+  "experiment": "E3 Global BG-streak-5 pure semantic threshold sweep",
+  "gripper_protection": "disabled",
+  "horizon": 220,
+  "kv_projection": "full Q, actual K/V selected-row projection skipping; normal SDPA self-attention unchanged",
+  "mask": "fresh = FG OR BG streak due; BG streak increments on current BG, resets on FG or actual recomputation; reuse = complement",
+  "model": "E3 Expanded epoch-26 projection and adapted DINOv2 block 24; CLIP frozen; OpenVLA LIBERO Spatial policy frozen",
+  "parent_experiment_fingerprint": "fc18cd20705e9125ff86c305f836e7ff3d4ee348a64561b8cb359cd3529c5aed",
+  "preflight": "preflight_validation.json",
+  "scoring": "max over existing query maps; each query score is sigmoid(cosine); classify FG iff score >= threshold",
+  "seed": 7,
+  "semantic_query_manifest": "existing E3 instruction-derived query manifest; unchanged",
+  "settling_actions": 10,
+  "states": [
+    0,
+    1,
+    2
+  ],
+  "task_relevance": "disabled; no attention sidecar, ranking, or selection; protected-token count must remain zero",
+  "tasks": [
+    4,
+    5,
+    7
+  ],
+  "thresholds": [
+    0.43,
+    0.45,
+    0.475,
+    0.5
+  ]
+}

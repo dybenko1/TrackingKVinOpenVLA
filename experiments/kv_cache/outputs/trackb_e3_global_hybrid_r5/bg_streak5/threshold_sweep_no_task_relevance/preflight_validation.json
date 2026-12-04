@@ -1,0 +1,210 @@
+{
+  "clip_checkpoint_sha256": "5806e77cd80f8b59890b7e101eabd078d9fb84e6937f9e85e4ecb61988df416f",
+  "configuration_fingerprint_inputs": {
+    "instruction_phrase_provider_sha256": "d473344cd4c0021fd6d8535f336bafbc82dc46886c8a6146dd9a8a930d4ee2ba",
+    "query_provider_sha256": "32a86f60a6097583c1f7a262ba7f0526542051fb8a45170753cfb583effa5dd0",
+    "rolling_kv_skip_sha256": "4f616d4bed802d0cbd2e5101df208beb2fbf408f639137b7dd43766921811c01",
+    "runner_sha256": "371e2621313ed0f5c22d2eb48039dbc942396eaf8349fb43d5b530ceb4ef52d1"
+  },
+  "cpu_selection_checks": [
+    {
+      "attention_protection": "disabled; exact mask is FG OR streak_due",
+      "bg_streak_increment_reset": "passed",
+      "classification": "passed",
+      "threshold": 0.43
+    },
+    {
+      "attention_protection": "disabled; exact mask is FG OR streak_due",
+      "bg_streak_increment_reset": "passed",
+      "classification": "passed",
+      "threshold": 0.45
+    },
+    {
+      "attention_protection": "disabled; exact mask is FG OR streak_due",
+      "bg_streak_increment_reset": "passed",
+      "classification": "passed",
+      "threshold": 0.475
+    },
+    {
+      "attention_protection": "disabled; exact mask is FG OR streak_due",
+      "bg_streak_increment_reset": "passed",
+      "classification": "passed",
+      "threshold": 0.5
+    }
+  ],
+  "dense_reference": "existing rolling_dense_reference_validation.json and rolling_dense_equivalence_metrics.csv; projection/cache merge implementation unchanged",
+  "dense_reference_path": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/rolling_dense_reference_validation.json",
+  "dense_reference_sha256": "4ee08d38299bf194f01eb1b0b292382207053aed4dc34b6ef0ae0f21188480be",
+  "dense_reference_validation_status": "passed",
+  "e3_checkpoint_epoch": 26,
+  "e3_checkpoint_sha256": "7ee1fe84b9cec2220d5a7bd3d9c5e3eb2c3a05e9b54679d0e065e671ed8564b4",
+  "gripper_protection": false,
+  "historical_task_relevance_results_verified_from_published_csv": [
+    {
+      "matched_threshold_summary_json": true,
+      "mean_policy_latency_ms": 1530.3156618860255,
+      "reuse_coverage": 0.3510295542635659,
+      "successes": 7,
+      "threshold": 0.43
+    },
+    {
+      "matched_threshold_summary_json": true,
+      "mean_policy_latency_ms": 1529.1049052074263,
+      "reuse_coverage": 0.4969314759036145,
+      "successes": 7,
+      "threshold": 0.45
+    },
+    {
+      "matched_threshold_summary_json": true,
+      "mean_policy_latency_ms": 1544.4197176871116,
+      "reuse_coverage": 0.5499161877394636,
+      "successes": 6,
+      "threshold": 0.475
+    },
+    {
+      "matched_threshold_summary_json": true,
+      "mean_policy_latency_ms": 1534.5689091101167,
+      "reuse_coverage": 0.6222861188394276,
+      "successes": 8,
+      "threshold": 0.5
+    }
+  ],
+  "horizon": 220,
+  "initial_action_parity": {
+    "current_action_token_ids": [
+      31833,
+      31883,
+      31835,
+      31936,
+      31852,
+      31857,
+      31744
+    ],
+    "historical_action_token_ids": [
+      31833,
+      31883,
+      31835,
+      31936,
+      31852,
+      31857,
+      31744
+    ],
+    "historical_configuration": "threshold 0.430, task relevance enabled",
+    "scenario": "task4/state0",
+    "token_ids_exact": true
+  },
+  "openvla_revision": "962318cec55ac10993ff0f5f43eda9a270b4c873",
+  "scenarios": [
+    {
+      "state_id": 0,
+      "task_id": 4
+    },
+    {
+      "state_id": 1,
+      "task_id": 4
+    },
+    {
+      "state_id": 2,
+      "task_id": 4
+    },
+    {
+      "state_id": 0,
+      "task_id": 5
+    },
+    {
+      "state_id": 1,
+      "task_id": 5
+    },
+    {
+      "state_id": 2,
+      "task_id": 5
+    },
+    {
+      "state_id": 0,
+      "task_id": 7
+    },
+    {
+      "state_id": 1,
+      "task_id": 7
+    },
+    {
+      "state_id": 2,
+      "task_id": 7
+    }
+  ],
+  "seed": 7,
+  "semantic_query_source": "unchanged existing run.py query_manifest() and instruction_phrases(); no query additions",
+  "settling_actions": 10,
+  "smoke": {
+    "actual_reused_tokens": [
+      0,
+      114,
+      115,
+      118,
+      114,
+      1
+    ],
+    "attention_protected_counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "bg_streak_refresh_counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      107
+    ],
+    "initial_action_token_ids": [
+      31833,
+      31883,
+      31835,
+      31936,
+      31852,
+      31857,
+      31744
+    ],
+    "k_projection_rows_skipped": [
+      0,
+      3648,
+      3680,
+      3776,
+      3648,
+      32
+    ],
+    "refresh_reasons": [
+      "initial_full_refresh",
+      "per_token_selective_rolling",
+      "per_token_selective_rolling",
+      "per_token_selective_rolling",
+      "per_token_selective_rolling",
+      "per_token_selective_rolling"
+    ],
+    "source_policy": "rolling per-token latest computed; current step outputs only affect next decision",
+    "status": "passed",
+    "steps": 6,
+    "task_relevance_enabled": false,
+    "v_projection_rows_skipped": [
+      0,
+      3648,
+      3680,
+      3776,
+      3648,
+      32
+    ]
+  },
+  "smoke_result_path": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/bg_streak5/threshold_sweep_no_task_relevance/smoke_tau_0p430/smoke_validation.json",
+  "status": "passed",
+  "task_relevance_enabled": false,
+  "thresholds": [
+    0.43,
+    0.45,
+    0.475,
+    0.5
+  ]
+}

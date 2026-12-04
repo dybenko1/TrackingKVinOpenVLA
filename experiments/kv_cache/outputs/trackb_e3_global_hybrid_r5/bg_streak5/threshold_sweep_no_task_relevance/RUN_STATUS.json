@@ -1,0 +1,278 @@
+{
+  "active_threshold": 0.5,
+  "completed_episodes": 36,
+  "completed_scenarios": [
+    {
+      "state_id": 0,
+      "steps": 133,
+      "success": true,
+      "task_id": 4,
+      "threshold": 0.43
+    },
+    {
+      "state_id": 1,
+      "steps": 220,
+      "success": false,
+      "task_id": 4,
+      "threshold": 0.43
+    },
+    {
+      "state_id": 2,
+      "steps": 127,
+      "success": true,
+      "task_id": 4,
+      "threshold": 0.43
+    },
+    {
+      "state_id": 0,
+      "steps": 106,
+      "success": true,
+      "task_id": 5,
+      "threshold": 0.43
+    },
+    {
+      "state_id": 1,
+      "steps": 220,
+      "success": false,
+      "task_id": 5,
+      "threshold": 0.43
+    },
+    {
+      "state_id": 2,
+      "steps": 88,
+      "success": true,
+      "task_id": 5,
+      "threshold": 0.43
+    },
+    {
+      "state_id": 0,
+      "steps": 146,
+      "success": true,
+      "task_id": 7,
+      "threshold": 0.43
+    },
+    {
+      "state_id": 1,
+      "steps": 121,
+      "success": true,
+      "task_id": 7,
+      "threshold": 0.43
+    },
+    {
+      "state_id": 2,
+      "steps": 133,
+      "success": true,
+      "task_id": 7,
+      "threshold": 0.43
+    },
+    {
+      "state_id": 0,
+      "steps": 134,
+      "success": true,
+      "task_id": 4,
+      "threshold": 0.45
+    },
+    {
+      "state_id": 1,
+      "steps": 220,
+      "success": false,
+      "task_id": 4,
+      "threshold": 0.45
+    },
+    {
+      "state_id": 2,
+      "steps": 134,
+      "success": true,
+      "task_id": 4,
+      "threshold": 0.45
+    },
+    {
+      "state_id": 0,
+      "steps": 103,
+      "success": true,
+      "task_id": 5,
+      "threshold": 0.45
+    },
+    {
+      "state_id": 1,
+      "steps": 94,
+      "success": true,
+      "task_id": 5,
+      "threshold": 0.45
+    },
+    {
+      "state_id": 2,
+      "steps": 94,
+      "success": true,
+      "task_id": 5,
+      "threshold": 0.45
+    },
+    {
+      "state_id": 0,
+      "steps": 220,
+      "success": false,
+      "task_id": 7,
+      "threshold": 0.45
+    },
+    {
+      "state_id": 1,
+      "steps": 126,
+      "success": true,
+      "task_id": 7,
+      "threshold": 0.45
+    },
+    {
+      "state_id": 2,
+      "steps": 141,
+      "success": true,
+      "task_id": 7,
+      "threshold": 0.45
+    },
+    {
+      "state_id": 0,
+      "steps": 138,
+      "success": true,
+      "task_id": 4,
+      "threshold": 0.475
+    },
+    {
+      "state_id": 1,
+      "steps": 220,
+      "success": false,
+      "task_id": 4,
+      "threshold": 0.475
+    },
+    {
+      "state_id": 2,
+      "steps": 136,
+      "success": true,
+      "task_id": 4,
+      "threshold": 0.475
+    },
+    {
+      "state_id": 0,
+      "steps": 220,
+      "success": false,
+      "task_id": 5,
+      "threshold": 0.475
+    },
+    {
+      "state_id": 1,
+      "steps": 220,
+      "success": false,
+      "task_id": 5,
+      "threshold": 0.475
+    },
+    {
+      "state_id": 2,
+      "steps": 95,
+      "success": true,
+      "task_id": 5,
+      "threshold": 0.475
+    },
+    {
+      "state_id": 0,
+      "steps": 178,
+      "success": true,
+      "task_id": 7,
+      "threshold": 0.475
+    },
+    {
+      "state_id": 1,
+      "steps": 129,
+      "success": true,
+      "task_id": 7,
+      "threshold": 0.475
+    },
+    {
+      "state_id": 2,
+      "steps": 220,
+      "success": false,
+      "task_id": 7,
+      "threshold": 0.475
+    },
+    {
+      "state_id": 0,
+      "steps": 220,
+      "success": false,
+      "task_id": 4,
+      "threshold": 0.5
+    },
+    {
+      "state_id": 1,
+      "steps": 220,
+      "success": false,
+      "task_id": 4,
+      "threshold": 0.5
+    },
+    {
+      "state_id": 2,
+      "steps": 220,
+      "success": false,
+      "task_id": 4,
+      "threshold": 0.5
+    },
+    {
+      "state_id": 0,
+      "steps": 220,
+      "success": false,
+      "task_id": 5,
+      "threshold": 0.5
+    },
+    {
+      "state_id": 1,
+      "steps": 149,
+      "success": true,
+      "task_id": 5,
+      "threshold": 0.5
+    },
+    {
+      "state_id": 2,
+      "steps": 98,
+      "success": true,
+      "task_id": 5,
+      "threshold": 0.5
+    },
+    {
+      "state_id": 0,
+      "steps": 115,
+      "success": true,
+      "task_id": 7,
+      "threshold": 0.5
+    },
+    {
+      "state_id": 1,
+      "steps": 125,
+      "success": true,
+      "task_id": 7,
+      "threshold": 0.5
+    },
+    {
+      "state_id": 2,
+      "steps": 137,
+      "success": true,
+      "task_id": 7,
+      "threshold": 0.5
+    }
+  ],
+  "completed_thresholds": [
+    0.43,
+    0.45,
+    0.475,
+    0.5
+  ],
+  "latest_commit_pending": true,
+  "report": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/bg_streak5/threshold_sweep_no_task_relevance/EXPERIMENT_REPORT.md",
+  "resume_command": "python /opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/experiments/e3_global_hybrid_r5/pure_semantic_sweep.py",
+  "stage": "complete",
+  "status": "complete",
+  "thresholds": [
+    0.43,
+    0.45,
+    0.475,
+    0.5
+  ],
+  "total_episodes": 36,
+  "total_thresholds": 4,
+  "updated_unix": 1796409686.335971
+}

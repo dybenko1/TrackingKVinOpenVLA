@@ -1,0 +1,14 @@
+{
+  "historical_task_relevance_protocol": "latency_difference_scenario_mean_in_task_relevance_comparison.csv",
+  "interpretation": "Instrumentation timing from separate runs, not a perfectly contemporaneous benchmark; no latency-savings claim from projection row counts.",
+  "pure_semantic": {
+    "attention_sidecar_or_ranking_ms": 0.0,
+    "episode_inference_time_total_ms": 8668386.660693156,
+    "initial_full_refresh_mean_ms": 1477.2396883628162,
+    "mean_ms": 1542.4175552834797,
+    "median_ms": 1537.2183349973056,
+    "p95_ms": 1617.1445237996522,
+    "peak_gpu_memory_bytes": 16036763136,
+    "selective_decision_mean_ms": 1542.8377564312486
+  }
+}

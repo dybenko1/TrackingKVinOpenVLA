@@ -209,8 +209,9 @@ def attention_scores_from_assembled(module, q_rot, assembled_k, attention_mask, 
 
 class AdaptiveRollingKVSkip:
     """True full-layer selective K/V projection skipping over rolling cache rows."""
-    def __init__(self, model, rolling_cache, layout, on_attention=None):
+    def __init__(self, model, rolling_cache, layout, on_attention=None, capture_attention=True):
         self.model = model; self.source = rolling_cache; self.layout = dict(layout)
+        self.capture_attention = bool(capture_attention)
         self.length = int(layout["prefill_length"]); self.mask = None; self.scores = None
         self.capture_ms = None; self.row_sum_max_error = None; self.on_attention = on_attention
         self.original_forwards = {}; self.diag = {"layers": [], "rows_by_layer": [], "decode_rows_by_layer": [], "unexpected": []}
@@ -269,7 +270,7 @@ class AdaptiveRollingKVSkip:
                     raise AssertionError(f"Layer {module.layer_idx}: rolling K rows changed before attention")
                 if not torch.equal(value.index_select(2, reused_visual_idx), old_v.index_select(2, reused_visual_idx)):
                     raise AssertionError(f"Layer {module.layer_idx}: rolling V rows changed before attention")
-                if module.layer_idx == 15:
+                if module.layer_idx == 15 and self.capture_attention:
                     t0 = time.perf_counter(); torch.cuda.synchronize(device)
                     self.scores, self.row_sum_max_error = attention_scores_from_assembled(
                         module, query, key, attention_mask, n)
@@ -310,7 +311,10 @@ class AdaptiveRollingKVSkip:
                                   r["k_projected_rows"] != expected or
                                   r["v_projected_rows"] != expected for r in rows):
             raise AssertionError("Actual projection rows differ from selected mask")
-        if self.scores is None or self.scores.shape != (256,): raise AssertionError("Missing adaptive attention scores")
+        if self.capture_attention and (self.scores is None or self.scores.shape != (256,)):
+            raise AssertionError("Missing adaptive attention scores")
+        if not self.capture_attention and self.scores is not None:
+            raise AssertionError("Attention scores were captured while task relevance was disabled")
         new_layers, old_layers = cache_layers(cache), cache_layers(self.source)
         reused = torch.as_tensor(np.flatnonzero(~self.mask) + 1, dtype=torch.long, device=new_layers[0][0].device)
         fresh = torch.as_tensor(np.flatnonzero(self.mask) + 1, dtype=torch.long, device=new_layers[0][0].device)

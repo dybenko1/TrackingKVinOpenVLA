@@ -129,3 +129,8 @@ Per-threshold full metrics are under `bg_streak5/threshold_sweep/threshold_0pXXX
 ## Addendum — Mechanistic failure diagnosis
 
 The bounded mechanistic diagnosis is **complete with documented limitations**. See [`failure_diagnosis/DIAGNOSTIC_REPORT.md`](failure_diagnosis/DIAGNOSTIC_REPORT.md), [`failure_diagnosis/README.md`](failure_diagnosis/README.md), [`failure_diagnosis/RUN_STATUS.json`](failure_diagnosis/RUN_STATUS.json), and the cross-threshold, teacher-forced, role-grounding, and source-history metrics. The evaluation adds same-observation replays, per-query frozen-model scoring on 216 saved observations, historical-source K/V interventions, exact source/temporal drift cross terms, and visual comparisons. Query omissions affect semantic masks, but task-success effects remain inconclusive; source-time/temporal K/V discrepancies are measured, while attention-feedback corrections show no consistent action-error benefit. Fixture-specific oracle masks and per-frame manipulation-phase labels are unavailable. No training, new policy-controlled rollouts, or production cache changes were made.
+
+
+## Addendum — E3 Global BG-streak-5 pure-semantic threshold sweep
+
+The isolated pure-semantic BG-streak-5 sweep is complete: four thresholds (0.430/0.450/0.475/0.500), with task relevance and gripper protection disabled, across the same nine LIBERO Spatial task/state scenarios. See [`bg_streak5/threshold_sweep_no_task_relevance/EXPERIMENT_REPORT.md`](bg_streak5/threshold_sweep_no_task_relevance/EXPERIMENT_REPORT.md) and its paired comparison CSV. The historical task-relevance runs are not contemporaneous controls; latency differences are descriptive. No model training, policy-weight changes or oracle-mask-dependent selection was used.
