@@ -83,9 +83,12 @@
     }
   ],
   "publication_started_unix": 1796344219.7516787,
+  "publication_verified_unix": 1796344230.200685,
+  "published_artifact_commit": "5155774b72d20a19bac1f9fa632ac95785a4baf8",
+  "remote_branch_verified": true,
   "run_fingerprint": "6a1b839b194430450e8158e014eeb1b2093eabd6660b0497528c894475e3285f",
   "stage": "nine_scenario_run",
-  "status": "complete_pending_publication",
+  "status": "complete",
   "summary": "summary.json",
   "total_scenarios": 9,
   "updated_unix": 1796344216.2165205
