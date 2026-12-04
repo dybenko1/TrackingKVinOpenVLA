@@ -1,0 +1,80 @@
+{
+  "attention": "layer 15, original SDPA path; sidecar compares selective assembled Q/K against current-observation Fresh Q/K",
+  "bounded_counterfactual": "step-0 fresh prefill then step-1 selective mask from recorded episode; one cell per threshold/scenario",
+  "dense_reference": "all K/V projection rows computed, then exact recorded reused source rows substituted; same mask and current observation",
+  "known_missing": "A query and role-targeted interventions; B sequential layer-restricted/source interventions; C QK cross-combinations and attention C0-C3/sequential feedback; gallery and paired random controls",
+  "model_weights": "Frozen E3 epoch-26 block-24 + projection, OpenVLA revision 962318cec55ac10993ff0f5f43eda9a270b4c873",
+  "policy": "recorded-action reconstruction only; no new simulator policy actions/rollouts",
+  "published_parent_commits": {
+    "bg_streak5": "24b6582918c5736b5e0dd3c4a533314e2d187922",
+    "four_arm_r5": "ba7302e398621a9760facbbf09954d8f0901b478",
+    "threshold_sweep": "1e90fca5f88b4697a8851401a06e1e4e00929c7f"
+  },
+  "query_role_action_protocol": {
+    "all_variants_branch_from_same_step0_fresh_cache": true,
+    "random_control_seeds": [
+      1729,
+      2718,
+      31415,
+      57721,
+      65537
+    ],
+    "rows": 183,
+    "scenario_cells": 4,
+    "simulator_actions_applied": false
+  },
+  "reference_worktree_head": "5ed18e746185944b5c2b7da57fd50c9c31e62fbf",
+  "remaining_scientific_gaps": [
+    "teacher-forced action logits",
+    "B1 historical-source cleaning and B3 historical-source substitutions",
+    "multi-generation source-context decomposition",
+    "cross-threshold identical observation sequence",
+    "full visual suite"
+  ],
+  "sequential_attention_protocol": {
+    "cells": 12,
+    "conditions": [
+      "rolling_assembled_attention",
+      "rolling_previous_fresh_attention"
+    ],
+    "paired_selective_decisions": 372,
+    "same_observations_across_thresholds": false,
+    "same_observations_within_threshold": true,
+    "saved_frames_per_cell": 32,
+    "simulator_actions_applied": false
+  },
+  "software_runtime": "existing frozen container runtime; Transformers 4.49.0/tokenizers 0.21.0 was reported by runtime, while historical model metadata expected 4.40.1/0.19.1",
+  "status": "PARTIAL_DIAGNOSTIC",
+  "task_state_cells": [
+    [
+      4,
+      0
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      7,
+      2
+    ],
+    [
+      7,
+      0
+    ],
+    [
+      5,
+      2
+    ]
+  ],
+  "thresholds": [
+    0.409,
+    0.475,
+    0.5
+  ],
+  "thresholds/model/production policy unchanged": true
+}

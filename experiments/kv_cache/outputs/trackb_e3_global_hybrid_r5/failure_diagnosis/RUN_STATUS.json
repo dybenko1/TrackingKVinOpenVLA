@@ -1,0 +1,130 @@
+{
+  "attention_single_decision_intervention_rows": 144,
+  "completed_stages": [
+    "B2 current-Fresh K/V injection and B4 hybrid-hidden recomputation across four selected cells and four layer groups",
+    "artifact inventory",
+    "bounded one-step counterfactual matrix",
+    "bounded query-conditioned and oracle-role single-decision action interventions with matched random/high-attention controls",
+    "exact same-current-mask sequential attention protected-set and refresh-union overlap",
+    "oracle role exposure analysis",
+    "recorded-action replay reconstruction (18/18)",
+    "scenario-cell clustered exploratory bootstrap for sequential attention action differences",
+    "sequential fixed-observation attention replay (12 cells x 32 frames; 372 paired selective decisions)",
+    "single-scenario rolling selective-vs-dense equivalence smoke"
+  ],
+  "counterfactual_cases_completed": 18,
+  "counterfactual_cases_expected": 18,
+  "not_completed": [
+    "teacher-forced common-prefix logits and full-vocabulary/action-token-subset distributions",
+    "cross-threshold replay on one identical observation sequence",
+    "B1 historical-source cleaning, B3 historical-source substitution, and multi-generation historical-source context decomposition",
+    "full requested visual suite and manipulation-phase-specific source/dynamics audit"
+  ],
+  "query_score_map_variant_rows": 16,
+  "recorded_action_replay": {
+    "episodes": 18,
+    "rgb_exact": 15,
+    "sim_state_exact": 18,
+    "terminal_comparable": 18,
+    "terminal_match": 18
+  },
+  "role_query_action_interventions": {
+    "cells": 4,
+    "rows": 183,
+    "seed_controls": [
+      1729,
+      2718,
+      31415,
+      57721,
+      65537
+    ],
+    "stage": "complete",
+    "status": "complete",
+    "updated_unix": 1796368718.2696323
+  },
+  "role_query_action_rows": 183,
+  "rolling_case_worker": {
+    "active": null,
+    "completed": 18,
+    "error": null,
+    "log": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/logs/rolling_cases_20261204T054750Z.log",
+    "stage": "bounded_rolling_cases",
+    "status": "complete",
+    "total": 18,
+    "updated_unix": 1796364035.9527879
+  },
+  "sequential_attention_feedback": {
+    "completed": 12,
+    "completed_cells": [
+      [
+        4,
+        0,
+        "0.475"
+      ],
+      [
+        4,
+        1,
+        "0.475"
+      ],
+      [
+        4,
+        2,
+        "0.475"
+      ],
+      [
+        7,
+        2,
+        "0.475"
+      ],
+      [
+        7,
+        0,
+        "0.475"
+      ],
+      [
+        5,
+        2,
+        "0.475"
+      ],
+      [
+        4,
+        0,
+        "0.500"
+      ],
+      [
+        4,
+        1,
+        "0.500"
+      ],
+      [
+        4,
+        2,
+        "0.500"
+      ],
+      [
+        7,
+        2,
+        "0.500"
+      ],
+      [
+        7,
+        0,
+        "0.500"
+      ],
+      [
+        5,
+        2,
+        "0.500"
+      ]
+    ],
+    "max_steps": 32,
+    "peak_cuda_allocated_bytes": 16336791552,
+    "stage": "complete",
+    "status": "complete",
+    "total": 12,
+    "updated_unix": 1796371252.1667633
+  },
+  "sequential_frame_rows": 768,
+  "status": "PARTIAL_DIAGNOSTIC",
+  "updated_unix": 1796371680.3533707
+}

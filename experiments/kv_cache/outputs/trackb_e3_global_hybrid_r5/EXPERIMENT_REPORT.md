@@ -126,3 +126,6 @@ Each threshold uses the established tasks 4, 5, and 7 with initial states 0, 1, 
 
 Per-threshold full metrics are under `bg_streak5/threshold_sweep/threshold_0pXXX/`; aggregate machine-readable results are in `threshold_sweep/summary.json`, `threshold_summary.csv`, and `per_scenario_metrics.csv`.
 
+## Addendum — Mechanistic failure diagnosis
+
+The mechanistic diagnosis is published as a **partial bounded investigation** at [`failure_diagnosis/DIAGNOSTIC_REPORT.md`](failure_diagnosis/DIAGNOSTIC_REPORT.md). It adds fixed-observation sequential attention decisions, exact protected-set accounting, selected query-conditioned and role-targeted interventions, and B2/B4 layer-group K/V counterfactuals. Fresh-attention substitution showed no consistent translation-error benefit across thresholds (scenario-clustered intervals include zero). The report documents unresolved B1/B3 historical-source tests, multi-generation source decomposition, teacher-forced logits and the remaining visual suite. No training, rollouts or production cache changes were made.

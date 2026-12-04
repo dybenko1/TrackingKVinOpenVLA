@@ -1,0 +1,146 @@
+{
+  "assessment": {
+    "A": {
+      "conclusion": "partially supported for query sensitivity and selected role exposure; action effect remains inconclusive",
+      "finding": "11 selected query-conditioned actions and 183 total role/query/control actions were measured. Query/map changes can alter Fresh agreement, but sample-specific effects do not establish better task success.",
+      "limitations": "fixture instance identities are absent from role labels; only selected one-step cells; no closed-loop query intervention."
+    },
+    "B": {
+      "conclusion": "partially supported by bounded layer-group counterfactuals; historical source-generation mechanism remains inconclusive",
+      "finding": "age-zero recomputed K/V divergence grows with layer depth; selected B2/B4 interventions report group-specific action effects in source_and_layer_intervention_metrics.csv.",
+      "limitations": "small selected-cell count; no residual hidden-state capture, B1 historical-source cleaning, B3 historical-source substitution, or multi-generation source-context decomposition."
+    },
+    "C": {
+      "conclusion": "attention score distortion observed; sequential Fresh-attention substitution did not show consistent benefit in the bounded sample",
+      "finding": "372 paired decisions across six scenario cells per threshold; previous-Fresh-attention scenario-clustered translation-error intervals include zero at both thresholds.",
+      "limitations": "threshold sequences are not cross-threshold matched; only free-running seven-token actions, no teacher-forced logits; no rollout success inference."
+    }
+  },
+  "attention_intervention_rows": 144,
+  "bounded_query_action_summary": {
+    "query_add_cabinet_drawer": {
+      "cells": 2,
+      "exact_fresh_token_matches": 1,
+      "mean_added_refresh_tokens": 42.0,
+      "mean_rotation_mae": 0.00481512604975233,
+      "mean_translation_mae": 0.02296139708726232
+    },
+    "query_add_drawer": {
+      "cells": 2,
+      "exact_fresh_token_matches": 1,
+      "mean_added_refresh_tokens": 30.0,
+      "mean_rotation_mae": 0.00481512604975233,
+      "mean_translation_mae": 0.02296139708726232
+    },
+    "query_add_ramekin": {
+      "cells": 1,
+      "exact_fresh_token_matches": 1,
+      "mean_added_refresh_tokens": 0.0,
+      "mean_rotation_mae": 0.0,
+      "mean_translation_mae": 0.0
+    },
+    "query_add_wooden_cabinet": {
+      "cells": 2,
+      "exact_fresh_token_matches": 1,
+      "mean_added_refresh_tokens": 39.5,
+      "mean_rotation_mae": 0.00481512604975233,
+      "mean_translation_mae": 0.02296139708726232
+    },
+    "query_replace_bowl_black_bowl": {
+      "cells": 4,
+      "exact_fresh_token_matches": 2,
+      "mean_added_refresh_tokens": 1.25,
+      "mean_rotation_mae": 0.004417717076984105,
+      "mean_translation_mae": 0.026017454583270844
+    }
+  },
+  "bounded_role_target_vs_controls": {
+    "all_task_roles": {
+      "cells": 4,
+      "cells_target_better_than_high_attention": 0,
+      "cells_target_better_than_random": 1,
+      "equal_cell_translation_error_reduction_vs_high_attention": -0.014536756039639684,
+      "equal_cell_translation_error_reduction_vs_random": -0.004512669843123622
+    },
+    "destination_objects": {
+      "cells": 4,
+      "cells_target_better_than_high_attention": 1,
+      "cells_target_better_than_random": 1,
+      "equal_cell_translation_error_reduction_vs_high_attention": -0.015493995131620373,
+      "equal_cell_translation_error_reduction_vs_random": 0.0038103817222165165
+    },
+    "manipulated_objects": {
+      "cells": 4,
+      "cells_target_better_than_high_attention": 1,
+      "cells_target_better_than_random": 2,
+      "equal_cell_translation_error_reduction_vs_high_attention": 0.010523459451650471,
+      "equal_cell_translation_error_reduction_vs_random": 0.00899311101650879
+    },
+    "robot_arm": {
+      "cells": 4,
+      "cells_target_better_than_high_attention": 1,
+      "cells_target_better_than_random": 2,
+      "equal_cell_translation_error_reduction_vs_high_attention": -0.0030560574960085234,
+      "equal_cell_translation_error_reduction_vs_random": 0.008801663198112653
+    },
+    "robot_gripper": {
+      "cells": 4,
+      "cells_target_better_than_high_attention": 2,
+      "cells_target_better_than_random": 2,
+      "equal_cell_translation_error_reduction_vs_high_attention": 0.007467401955641948,
+      "equal_cell_translation_error_reduction_vs_random": 0.015291080265847676
+    },
+    "robot_mount": {
+      "cells": 4,
+      "cells_target_better_than_high_attention": 1,
+      "cells_target_better_than_random": 1,
+      "equal_cell_translation_error_reduction_vs_high_attention": -0.004013296587989212,
+      "equal_cell_translation_error_reduction_vs_random": 0.006106521430942749
+    }
+  },
+  "evidence": [
+    {
+      "conclusion": "partially supported observationally; intervention inconclusive",
+      "hypothesis": "A",
+      "intervention": "frozen score/mask query variants measured on 16 rows; no query-conditioned policy intervention",
+      "limitation": "semantic token masks and own-query score maps were not in source episode records; no query-addition or role-targeted randomized intervention",
+      "verified": "Task 4 omits cabinet/drawer; Task 5 omits ramekin; actual reused oracle role occupancy exists."
+    },
+    {
+      "conclusion": "mechanistic association observed; action-level cause inconclusive",
+      "hypothesis": "B",
+      "intervention": "the current-Fresh K/V reference returns Fresh logits, but this is expected from the full-Fresh source and is not an isolated causal intervention",
+      "limitation": "no layer-restricted B1/B3/B4 or multi-generation source-context decomposition; first reuse source came from Fresh prefill",
+      "verified": "age-zero recomputed K/V diverges from fully Fresh after layer 0 and the difference grows with depth, consistent with context inherited from selective earlier layers."
+    },
+    {
+      "conclusion": "attention distortion observed; harmful feedback unproven",
+      "hypothesis": "C",
+      "intervention": "C0/C1/C2 and matched random budgets measured on 12 fixed observation cells",
+      "limitation": "no previous-Fresh attention, Q/K cross-combinations, mask overlap, C0-C3 or sequential attention-feedback control",
+      "verified": "layer-15 assembled attention differs from current-observation Fresh attention; rankings remain highly correlated in bounded pair tests."
+    }
+  ],
+  "query_mask_intervention_rows": 16,
+  "query_role_action_rows": 183,
+  "recorded_action_replay_validation": {
+    "episodes": 18,
+    "rgb_exact": 15,
+    "sim_state_exact": 18,
+    "terminal_comparable": 18,
+    "terminal_match": 18
+  },
+  "rolling_case_worker": {
+    "active": null,
+    "completed": 18,
+    "error": null,
+    "log": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/logs/rolling_cases_20261204T054750Z.log",
+    "stage": "bounded_rolling_cases",
+    "status": "complete",
+    "total": 18,
+    "updated_unix": 1796364035.9527879
+  },
+  "sequential_attention_rows": 768,
+  "status": "PARTIAL_DIAGNOSTIC",
+  "updated_unix": 1796371680.3542511
+}

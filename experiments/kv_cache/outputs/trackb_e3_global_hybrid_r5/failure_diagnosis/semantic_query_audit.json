@@ -1,0 +1,117 @@
+{
+  "limitation": "BG-streak records preserve semantic foreground counts but not token indices, per-query score maps, or role-specific query predictions. The replayed oracle labels and actual reused token indices support realized role exposure, but own-query recall, semantic union misses, and semantic-mask transition rates need frozen-model re-inference.",
+  "source_manifest": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/task_query_manifest.json",
+  "status": "complete",
+  "tasks": [
+    {
+      "instruction": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+      "instruction_mentions_unqueried_terms": [
+        "wooden cabinet",
+        "drawer"
+      ],
+      "interpretation": "lexical query-manifest omission only; it does not establish semantic-mask failure or actual K/V exposure",
+      "queries": [
+        {
+          "phrase": "bowl",
+          "role": "manipulated_object",
+          "rule": "pick-object",
+          "source": "task_instruction"
+        },
+        {
+          "phrase": "plate",
+          "role": "destination_or_fixture",
+          "rule": "pronoun-target",
+          "source": "task_instruction"
+        },
+        {
+          "phrase": "robot arm",
+          "role": "robot_arm",
+          "rule": "always-include-robot-roles",
+          "source": "fixed_robot_role_prompt"
+        },
+        {
+          "phrase": "robot gripper",
+          "role": "robot_gripper",
+          "rule": "always-include-robot-roles",
+          "source": "fixed_robot_role_prompt"
+        }
+      ],
+      "task_id": 4,
+      "task_name": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate"
+    },
+    {
+      "instruction": "pick up the black bowl on the ramekin and place it on the plate",
+      "instruction_mentions_unqueried_terms": [
+        "ramekin"
+      ],
+      "interpretation": "lexical query-manifest omission only; it does not establish semantic-mask failure or actual K/V exposure",
+      "queries": [
+        {
+          "phrase": "bowl",
+          "role": "manipulated_object",
+          "rule": "pick-object",
+          "source": "task_instruction"
+        },
+        {
+          "phrase": "plate",
+          "role": "destination_or_fixture",
+          "rule": "pronoun-target",
+          "source": "task_instruction"
+        },
+        {
+          "phrase": "robot arm",
+          "role": "robot_arm",
+          "rule": "always-include-robot-roles",
+          "source": "fixed_robot_role_prompt"
+        },
+        {
+          "phrase": "robot gripper",
+          "role": "robot_gripper",
+          "rule": "always-include-robot-roles",
+          "source": "fixed_robot_role_prompt"
+        }
+      ],
+      "task_id": 5,
+      "task_name": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate"
+    },
+    {
+      "instruction": "pick up the black bowl on the stove and place it on the plate",
+      "instruction_mentions_unqueried_terms": [],
+      "interpretation": "lexical query-manifest omission only; it does not establish semantic-mask failure or actual K/V exposure",
+      "queries": [
+        {
+          "phrase": "bowl",
+          "role": "manipulated_object",
+          "rule": "pick-object",
+          "source": "task_instruction"
+        },
+        {
+          "phrase": "plate",
+          "role": "destination_or_fixture",
+          "rule": "pronoun-target",
+          "source": "task_instruction"
+        },
+        {
+          "phrase": "stove",
+          "role": "task_fixture",
+          "rule": "spatial-fixture",
+          "source": "task_instruction"
+        },
+        {
+          "phrase": "robot arm",
+          "role": "robot_arm",
+          "rule": "always-include-robot-roles",
+          "source": "fixed_robot_role_prompt"
+        },
+        {
+          "phrase": "robot gripper",
+          "role": "robot_gripper",
+          "rule": "always-include-robot-roles",
+          "source": "fixed_robot_role_prompt"
+        }
+      ],
+      "task_id": 7,
+      "task_name": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate"
+    }
+  ]
+}

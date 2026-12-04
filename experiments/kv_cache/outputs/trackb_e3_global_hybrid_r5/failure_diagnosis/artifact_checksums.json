@@ -1,0 +1,236 @@
+{
+  "created_unix": 1796371680.377152,
+  "files": [
+    {
+      "bytes": 13794,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/EXPERIMENT_REPORT.md",
+      "sha256": "bdf87195070d4b07706bd8d52a66a7bcc383474f08018295547a530ffc13840f"
+    },
+    {
+      "bytes": 34897,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/DIAGNOSTIC_REPORT.md",
+      "sha256": "e294a074dc073258b555336f2e06f98a47eb368236c067fdd8846fc146ad50f9"
+    },
+    {
+      "bytes": 1338,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/README.md",
+      "sha256": "2d9f959c395082390c8cdb98f8127ac5a03a87190eb24f0647c59610450f7c2b"
+    },
+    {
+      "bytes": 3272,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/RUN_STATUS.json",
+      "sha256": "4880a26b8fc5de702bda7bb678a94c9df831b30b0cae3810b4884971967ff4b3"
+    },
+    {
+      "bytes": 1452545,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/artifact_inventory.json",
+      "sha256": "a4da4e94e2ae913f9ecac7db4956fa7a871baea18c863fe2129ec2572a4456b9"
+    },
+    {
+      "bytes": 3398,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/attention_distortion_metrics.csv",
+      "sha256": "a15ddb31b6c9bfd31fb49fc8fe4332f59c4f642369672cd9ae62074a740e3812"
+    },
+    {
+      "bytes": 73306,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/attention_intervention_metrics.csv",
+      "sha256": "6a99eca019546f7fc9ee7ee0e9b9e45e966c427d842131b2ab3a6f80b293d623"
+    },
+    {
+      "bytes": 77030,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/attention_protection_overlap.csv",
+      "sha256": "420261a65f4e5e4c8b49201adf27183d8c5ae6850e7389c231258fef3ea694da"
+    },
+    {
+      "bytes": 12982,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/attention_qk_counterfactual_metrics.csv",
+      "sha256": "52773c1c711706f4629150054b2bd8e794ecae9bf96b10e8103c174827851cdf"
+    },
+    {
+      "bytes": 448211,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/common_sequence_replay_metrics.csv",
+      "sha256": "a4f5dc9c5067673102de90618697dfd50f7e3420b9551b7d87ef261783c08c2b"
+    },
+    {
+      "bytes": 2602,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/diagnostic_configuration.json",
+      "sha256": "369795c6eb0539cd8c618d376cbdc4d89fc9283ba6e86ae63d6adb4754d93e2d"
+    },
+    {
+      "bytes": 2724,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/diagnostic_data_gaps.csv",
+      "sha256": "90ffcc3fa2df5fdfa49de7b4c9e6fac846734c5d11966d8b4cfa7e59e2f56f96"
+    },
+    {
+      "bytes": 12652,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/diagnostic_frame_manifest.csv",
+      "sha256": "31dda15ce70f58020f7a4a8e5ce2b337fdf0de78ed4865337a144524475fcc36"
+    },
+    {
+      "bytes": 4334099,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/effective_role_exposure.csv",
+      "sha256": "58c70e294b7c1ccc1719a7c5394bd31cf82d5fb48e9e312f165a41fff9000734"
+    },
+    {
+      "bytes": 96646,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/figures/attention_intervention_action_error.png",
+      "sha256": "60a16e7e5244d353882c1bc6ea6817df7d45c71dbb47458173f19854cd71cc4c"
+    },
+    {
+      "bytes": 45174,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/figures/attention_js_by_case.png",
+      "sha256": "0e2fed8fc2318e0dbb37b40a8a2afd78c7399882d709dca6b38adff69c13f6ed"
+    },
+    {
+      "bytes": 237948,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/figures/recomputed_context_error.png",
+      "sha256": "6101e209fd30298a6252ded8c1c6ca980c61dfb0afe788b3a45fbd36a05a9d73"
+    },
+    {
+      "bytes": 284954,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/figures/reused_temporal_drift.png",
+      "sha256": "e5ca6ad61e81612922d75b794e31146f8c43b23fe78a1d479c0decfe7ff29047"
+    },
+    {
+      "bytes": 84757,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/figures/role_reuse_exposure_by_threshold.png",
+      "sha256": "f917d0bb136fff391464e00bd449cf8d7334b99e298bd5fac639615cddcf82e1"
+    },
+    {
+      "bytes": 170505,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/figures/sequential_attention_action_error.png",
+      "sha256": "de728b24fdea0970c9158ec0f65f089017bcfaa316ebc2b2746c1de7d8d2985b"
+    },
+    {
+      "bytes": 3912,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/first_divergence_summary.csv",
+      "sha256": "049adf02ebe872aa0d72c01d394aed4aa30495b730fb371c90a44fefc716b68e"
+    },
+    {
+      "bytes": 7188,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/hypothesis_evidence_summary.json",
+      "sha256": "6cfb5dbd3f80b0277f7ec9f352d9853357d8cf305bc8ac8c870cb997bbf4f053"
+    },
+    {
+      "bytes": 911513,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/layerwise_kv_error_metrics.csv",
+      "sha256": "b28851196220308ea3757c7d7a4d9f5052488ce8e8e4a1710f075c6ec1b03c88"
+    },
+    {
+      "bytes": 139518,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/oracle_role_refresh_interventions.csv",
+      "sha256": "1f41b74fc7cbc399b2a29d8d6816f3b4155df79064dd9c90d87ed7d09a42c986"
+    },
+    {
+      "bytes": 9967,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/query_intervention_metrics.csv",
+      "sha256": "857234d743f61d11abc8df3fed0150346bd5e2fd76c5163cbb56db58d65ab6b4"
+    },
+    {
+      "bytes": 124737,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/recomputed_token_context_error.csv",
+      "sha256": "be4f31b162ed61c81366e44dda456df29a368a83ad30a740ee22b1cfb907fa29"
+    },
+    {
+      "bytes": 11549,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/reconstruction_validation_corrected.json",
+      "sha256": "0da8a6dff2e1eb508106c04295ec6fc895e2e1f728afebea719420042a62baf1"
+    },
+    {
+      "bytes": 12617,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/replay_determinism_validation.json",
+      "sha256": "cb421ac64e3c80a8760578ea2a2715dec3094ba496f814359eaaa64dcd151a87"
+    },
+    {
+      "bytes": 1897,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/rolling_dense_equivalence_metrics.csv",
+      "sha256": "34de0d92321cc6ae1406ec9ea3f9b3c6595bc8730cca193dc20b90780d60e458"
+    },
+    {
+      "bytes": 149153,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/rolling_dense_reference_validation.json",
+      "sha256": "4ee08d38299bf194f01eb1b0b292382207053aed4dc34b6ef0ae0f21188480be"
+    },
+    {
+      "bytes": 6923,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/run_fingerprints.json",
+      "sha256": "f4dfe435ce574e7c75d8e1d90177e55fb2bbb9f2261473492ca51268819bf407"
+    },
+    {
+      "bytes": 20996,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/scenario_role_exposure_summary.csv",
+      "sha256": "33ebe84b5c7641dc12024b798a922857287e896679a4bf55867f57d3d3fe41f2"
+    },
+    {
+      "bytes": 448211,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/sequential_attention_feedback_metrics.csv",
+      "sha256": "a4f5dc9c5067673102de90618697dfd50f7e3420b9551b7d87ef261783c08c2b"
+    },
+    {
+      "bytes": 280605,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/sequential_attention_feedback_summary.json",
+      "sha256": "9fece620c41bb4d38542553171146a74e9f53c92401568f9fed5e66e73540e35"
+    },
+    {
+      "bytes": 53260,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/source_and_layer_intervention_metrics.csv",
+      "sha256": "2de2221060eaf57e3616b126ecb3b77a176a7cbe2911990876df9b7f097d2c93"
+    },
+    {
+      "bytes": 10808,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/summary.json",
+      "sha256": "e443a67db13a57c7632ab002a7004f4a9fe639bed66fc3573a0bf8cf08efd65c"
+    },
+    {
+      "bytes": 911513,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/temporal_context_error_decomposition.csv",
+      "sha256": "b28851196220308ea3757c7d7a4d9f5052488ce8e8e4a1710f075c6ec1b03c88"
+    },
+    {
+      "bytes": 307702,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/transition_source_age_metrics.csv",
+      "sha256": "792ef55182ade053df6939decad3b9034d4a41a7aebed3ca37d0934adbef3ab6"
+    },
+    {
+      "bytes": 1156,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/visual_gallery/README.md",
+      "sha256": "f6bbc9512250c979c07a8744c878f7fa5e3931a73c019a4efabbf816052edd05"
+    },
+    {
+      "bytes": 1412,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/visual_gallery/gallery_manifest.csv",
+      "sha256": "aab1a1e274ab5ffb685e60a1fc27884d548bee836758a82a762bd29c4ee1147d"
+    },
+    {
+      "bytes": 157098,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/visual_gallery/task4_state0_step1_tau0475.png",
+      "sha256": "8fbbac7796b7c9de739bbbc6300601ea474d5b21e8b3998a587056adbb141d8e"
+    },
+    {
+      "bytes": 159009,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/visual_gallery/task4_state1_step1_tau0475.png",
+      "sha256": "1853de314437e85c68952af3943052a0ac256861a3233a5cf7a1ebdba666c8ec"
+    },
+    {
+      "bytes": 155596,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/visual_gallery/task4_state2_step1_tau0475.png",
+      "sha256": "cf8b0451cd3310ca0e8a0f4d39d3d63bccc9ef344fecba31f48ecdcb61f732d7"
+    },
+    {
+      "bytes": 149821,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/visual_gallery/task5_state2_step1_tau0475.png",
+      "sha256": "f59bfc73fdf7bd4d39ba97785e073e7e36bdcbb34c919fd7a849576d13909f93"
+    },
+    {
+      "bytes": 149157,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/visual_gallery/task7_state0_step1_tau0475.png",
+      "sha256": "255e0009eac1f92ca004a5520abcf64e38303a6da67e19d0efbcced23463543b"
+    },
+    {
+      "bytes": 146509,
+      "path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/failure_diagnosis/visual_gallery/task7_state2_step1_tau0475.png",
+      "sha256": "6895d38c5a12feedae68b360b8e8b5e11d68f8ff3587e5c79e0f399861959480"
+    }
+  ],
+  "hash_algorithm": "sha256"
+}

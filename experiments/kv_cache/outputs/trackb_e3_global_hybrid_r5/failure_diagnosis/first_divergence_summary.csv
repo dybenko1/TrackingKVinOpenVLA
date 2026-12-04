@@ -1,0 +1,25 @@
+threshold,task_id,state_id,condition,first_action_token_divergence_step,first_differing_action_token_index,divergent_action_decisions,observations,observation_source_threshold,scope
+0.475,4,0,rolling_assembled_attention,1,0,12,32,0.475,same saved sequence for the two attention conditions at each threshold; not cross-threshold paired
+0.475,4,0,rolling_previous_fresh_attention,1,0,12,32,0.475,same saved sequence for the two attention conditions at each threshold; not cross-threshold paired
+0.475,4,1,rolling_assembled_attention,1,0,16,32,0.475,same saved sequence for the two attention conditions at each threshold; not cross-threshold paired
+0.475,4,1,rolling_previous_fresh_attention,1,0,19,32,0.475,same saved sequence for the two attention conditions at each threshold; not cross-threshold paired
+0.475,4,2,rolling_assembled_attention,1,1,9,32,0.475,same saved sequence for the two attention conditions at each threshold; not cross-threshold paired
+0.475,4,2,rolling_previous_fresh_attention,1,1,9,32,0.475,same saved sequence for the two attention conditions at each threshold; not cross-threshold paired
+0.475,5,2,rolling_assembled_attention,2,0,11,32,0.475,same saved sequence for the two attention conditions at each threshold; not cross-threshold paired
+0.475,5,2,rolling_previous_fresh_attention,2,0,12,32,0.475,same saved sequence for the two attention conditions at each threshold; not cross-threshold paired
+0.475,7,0,rolling_assembled_attention,2,1,27,32,0.475,same saved sequence for the two attention conditions at each threshold; not cross-threshold paired
+0.475,7,0,rolling_previous_fresh_attention,2,1,25,32,0.475,same saved sequence for the two attention conditions at each threshold; not cross-threshold paired
+0.475,7,2,rolling_assembled_attention,2,4,15,32,0.475,same saved sequence for the two attention conditions at each threshold; not cross-threshold paired
+0.475,7,2,rolling_previous_fresh_attention,2,0,15,32,0.475,same saved sequence for the two attention conditions at each threshold; not cross-threshold paired
+0.500,4,0,rolling_assembled_attention,1,0,24,32,0.500,same saved sequence for the two attention conditions at each threshold; not cross-threshold paired
+0.500,4,0,rolling_previous_fresh_attention,1,0,20,32,0.500,same saved sequence for the two attention conditions at each threshold; not cross-threshold paired
+0.500,4,1,rolling_assembled_attention,1,0,16,32,0.500,same saved sequence for the two attention conditions at each threshold; not cross-threshold paired
+0.500,4,1,rolling_previous_fresh_attention,1,0,15,32,0.500,same saved sequence for the two attention conditions at each threshold; not cross-threshold paired
+0.500,4,2,rolling_assembled_attention,1,1,14,32,0.500,same saved sequence for the two attention conditions at each threshold; not cross-threshold paired
+0.500,4,2,rolling_previous_fresh_attention,1,1,12,32,0.500,same saved sequence for the two attention conditions at each threshold; not cross-threshold paired
+0.500,5,2,rolling_assembled_attention,2,0,11,32,0.500,same saved sequence for the two attention conditions at each threshold; not cross-threshold paired
+0.500,5,2,rolling_previous_fresh_attention,2,0,14,32,0.500,same saved sequence for the two attention conditions at each threshold; not cross-threshold paired
+0.500,7,0,rolling_assembled_attention,1,1,24,32,0.500,same saved sequence for the two attention conditions at each threshold; not cross-threshold paired
+0.500,7,0,rolling_previous_fresh_attention,1,1,24,32,0.500,same saved sequence for the two attention conditions at each threshold; not cross-threshold paired
+0.500,7,2,rolling_assembled_attention,2,4,21,32,0.500,same saved sequence for the two attention conditions at each threshold; not cross-threshold paired
+0.500,7,2,rolling_previous_fresh_attention,2,4,22,32,0.500,same saved sequence for the two attention conditions at each threshold; not cross-threshold paired

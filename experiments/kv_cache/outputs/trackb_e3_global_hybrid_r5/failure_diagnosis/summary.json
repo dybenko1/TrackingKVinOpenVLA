@@ -1,0 +1,270 @@
+{
+  "attention_protection_overlap": [
+    {
+      "attention_protected_jaccard": 0.7792284489011932,
+      "attention_protected_replaced_count": 5.408602150537633,
+      "cells": 6,
+      "condition": "rolling_assembled_attention",
+      "fresh_attention_added_refresh_count": 2.075268817204301,
+      "fresh_attention_removed_refresh_count": 2.6182795698924735,
+      "refresh_mask_changed_count": 4.693548387096775,
+      "refresh_mask_fresh_attention_jaccard": 0.9419664493723658,
+      "threshold": "0.475"
+    },
+    {
+      "attention_protected_jaccard": 0.8570286257125903,
+      "attention_protected_replaced_count": 3.3655913978494625,
+      "cells": 6,
+      "condition": "rolling_previous_fresh_attention",
+      "fresh_attention_added_refresh_count": 1.467741935483871,
+      "fresh_attention_removed_refresh_count": 1.6182795698924732,
+      "refresh_mask_changed_count": 3.086021505376344,
+      "refresh_mask_fresh_attention_jaccard": 0.9609697151760184,
+      "threshold": "0.475"
+    },
+    {
+      "attention_protected_jaccard": 0.7589266575751091,
+      "attention_protected_replaced_count": 6.505376344086021,
+      "cells": 6,
+      "condition": "rolling_assembled_attention",
+      "fresh_attention_added_refresh_count": 2.5483870967741935,
+      "fresh_attention_removed_refresh_count": 3.1290322580645165,
+      "refresh_mask_changed_count": 5.677419354838711,
+      "refresh_mask_fresh_attention_jaccard": 0.9102254451178555,
+      "threshold": "0.500"
+    },
+    {
+      "attention_protected_jaccard": 0.8362266053090804,
+      "attention_protected_replaced_count": 4.236559139784946,
+      "cells": 6,
+      "condition": "rolling_previous_fresh_attention",
+      "fresh_attention_added_refresh_count": 1.8494623655913978,
+      "fresh_attention_removed_refresh_count": 2.0,
+      "refresh_mask_changed_count": 3.849462365591398,
+      "refresh_mask_fresh_attention_jaccard": 0.9374421354508585,
+      "threshold": "0.500"
+    }
+  ],
+  "hypothesis_assessment": {
+    "A": "query omissions and score-map changes verified; action benefit remains bounded/inconclusive",
+    "B": "age-zero and layerwise K/V context discrepancy observed; causal source/layer tests remain incomplete",
+    "C": "attention rankings are similar in single-frame audit; sequential previous-Fresh intervention has no consistent benefit in bounded samples"
+  },
+  "layer_group_interventions": {
+    "projection_skipping_used": false,
+    "rows": 32,
+    "summary": [
+      {
+        "cells": 4,
+        "fresh_token_match_rate": 0.5,
+        "layer_group": "early_0_7",
+        "mean_rotation_mae_vs_fresh": 0.004417717076984105,
+        "mean_translation_mae_vs_baseline": 0.010523459451650471,
+        "mean_translation_mae_vs_fresh": 0.026017454583270844,
+        "mode": "B2_current_fresh_reference_injection"
+      },
+      {
+        "cells": 4,
+        "fresh_token_match_rate": 0.5,
+        "layer_group": "final_24_31",
+        "mean_rotation_mae_vs_fresh": 0.00427976189290776,
+        "mean_translation_mae_vs_baseline": 0.0166343663038771,
+        "mean_translation_mae_vs_fresh": 0.02540646018662482,
+        "mode": "B2_current_fresh_reference_injection"
+      },
+      {
+        "cells": 4,
+        "fresh_token_match_rate": 1.0,
+        "layer_group": "late_16_23",
+        "mean_rotation_mae_vs_fresh": 0.0,
+        "mean_translation_mae_vs_baseline": 0.03654091403492132,
+        "mean_translation_mae_vs_fresh": 0.0,
+        "mode": "B2_current_fresh_reference_injection"
+      },
+      {
+        "cells": 4,
+        "fresh_token_match_rate": 0.5,
+        "layer_group": "middle_8_15",
+        "mean_rotation_mae_vs_fresh": 0.0027524509850670315,
+        "mean_translation_mae_vs_baseline": 0.014536756039639684,
+        "mean_translation_mae_vs_fresh": 0.02200415799528163,
+        "mode": "B2_current_fresh_reference_injection"
+      },
+      {
+        "cells": 4,
+        "fresh_token_match_rate": 0.5,
+        "layer_group": "early_0_7",
+        "mean_rotation_mae_vs_fresh": 0.004417717076984105,
+        "mean_translation_mae_vs_baseline": 0.010523459451650471,
+        "mean_translation_mae_vs_fresh": 0.026017454583270844,
+        "mode": "B4_hybrid_hidden_recompute"
+      },
+      {
+        "cells": 4,
+        "fresh_token_match_rate": 0.25,
+        "layer_group": "final_24_31",
+        "mean_rotation_mae_vs_fresh": 0.013869047588577457,
+        "mean_translation_mae_vs_baseline": 0.038075192786899255,
+        "mean_translation_mae_vs_fresh": 0.05689630643331924,
+        "mode": "B4_hybrid_hidden_recompute"
+      },
+      {
+        "cells": 4,
+        "fresh_token_match_rate": 0.5,
+        "layer_group": "late_16_23",
+        "mean_rotation_mae_vs_fresh": 0.011599439747777636,
+        "mean_translation_mae_vs_baseline": 0.043444984478303784,
+        "mean_translation_mae_vs_fresh": 0.04602660228633411,
+        "mode": "B4_hybrid_hidden_recompute"
+      },
+      {
+        "cells": 4,
+        "fresh_token_match_rate": 0.5,
+        "layer_group": "middle_8_15",
+        "mean_rotation_mae_vs_fresh": 0.0027524509850670315,
+        "mean_translation_mae_vs_baseline": 0.014536756039639684,
+        "mean_translation_mae_vs_fresh": 0.02200415799528163,
+        "mode": "B4_hybrid_hidden_recompute"
+      }
+    ]
+  },
+  "role_query_action_interventions": {
+    "query_variant_summary": {
+      "query_add_cabinet_drawer": {
+        "cells": 2,
+        "exact_fresh_token_matches": 1,
+        "mean_added_refresh_tokens": 42.0,
+        "mean_rotation_mae": 0.00481512604975233,
+        "mean_translation_mae": 0.02296139708726232
+      },
+      "query_add_drawer": {
+        "cells": 2,
+        "exact_fresh_token_matches": 1,
+        "mean_added_refresh_tokens": 30.0,
+        "mean_rotation_mae": 0.00481512604975233,
+        "mean_translation_mae": 0.02296139708726232
+      },
+      "query_add_ramekin": {
+        "cells": 1,
+        "exact_fresh_token_matches": 1,
+        "mean_added_refresh_tokens": 0.0,
+        "mean_rotation_mae": 0.0,
+        "mean_translation_mae": 0.0
+      },
+      "query_add_wooden_cabinet": {
+        "cells": 2,
+        "exact_fresh_token_matches": 1,
+        "mean_added_refresh_tokens": 39.5,
+        "mean_rotation_mae": 0.00481512604975233,
+        "mean_translation_mae": 0.02296139708726232
+      },
+      "query_replace_bowl_black_bowl": {
+        "cells": 4,
+        "exact_fresh_token_matches": 2,
+        "mean_added_refresh_tokens": 1.25,
+        "mean_rotation_mae": 0.004417717076984105,
+        "mean_translation_mae": 0.026017454583270844
+      }
+    },
+    "role_targeted_vs_controls": {
+      "all_task_roles": {
+        "cells": 4,
+        "cells_target_better_than_high_attention": 0,
+        "cells_target_better_than_random": 1,
+        "equal_cell_translation_error_reduction_vs_high_attention": -0.014536756039639684,
+        "equal_cell_translation_error_reduction_vs_random": -0.004512669843123622
+      },
+      "destination_objects": {
+        "cells": 4,
+        "cells_target_better_than_high_attention": 1,
+        "cells_target_better_than_random": 1,
+        "equal_cell_translation_error_reduction_vs_high_attention": -0.015493995131620373,
+        "equal_cell_translation_error_reduction_vs_random": 0.0038103817222165165
+      },
+      "manipulated_objects": {
+        "cells": 4,
+        "cells_target_better_than_high_attention": 1,
+        "cells_target_better_than_random": 2,
+        "equal_cell_translation_error_reduction_vs_high_attention": 0.010523459451650471,
+        "equal_cell_translation_error_reduction_vs_random": 0.00899311101650879
+      },
+      "robot_arm": {
+        "cells": 4,
+        "cells_target_better_than_high_attention": 1,
+        "cells_target_better_than_random": 2,
+        "equal_cell_translation_error_reduction_vs_high_attention": -0.0030560574960085234,
+        "equal_cell_translation_error_reduction_vs_random": 0.008801663198112653
+      },
+      "robot_gripper": {
+        "cells": 4,
+        "cells_target_better_than_high_attention": 2,
+        "cells_target_better_than_random": 2,
+        "equal_cell_translation_error_reduction_vs_high_attention": 0.007467401955641948,
+        "equal_cell_translation_error_reduction_vs_random": 0.015291080265847676
+      },
+      "robot_mount": {
+        "cells": 4,
+        "cells_target_better_than_high_attention": 1,
+        "cells_target_better_than_random": 1,
+        "equal_cell_translation_error_reduction_vs_high_attention": -0.004013296587989212,
+        "equal_cell_translation_error_reduction_vs_random": 0.006106521430942749
+      }
+    },
+    "rows": 183
+  },
+  "sequential_attention": {
+    "frame_condition_rows": 768,
+    "paired_selective_steps": 372,
+    "scenario_count_per_threshold": 6,
+    "thresholds": [
+      "0.475",
+      "0.500"
+    ],
+    "translation_error_reduction_cluster_bootstrap": {
+      "0.475:rotation_error_reduction_previous_fresh_minus_assembled": {
+        "cluster_bootstrap_95pct_percentile_interval": [
+          -0.0010443359864755902,
+          0.0015144197549494213
+        ],
+        "interpretation": "exploratory; resamples scenario cells, fixed observations, not population inference",
+        "scenario_count": 6,
+        "scenario_equal_weighted_mean": 0.00018074005010701213
+      },
+      "0.475:translation_error_reduction_previous_fresh_minus_assembled": {
+        "cluster_bootstrap_95pct_percentile_interval": [
+          -0.003810471917214862,
+          0.0018227653641953996
+        ],
+        "interpretation": "exploratory; resamples scenario cells, fixed observations, not population inference",
+        "scenario_count": 6,
+        "scenario_equal_weighted_mean": -0.0010429601380147928
+      },
+      "0.500:rotation_error_reduction_previous_fresh_minus_assembled": {
+        "cluster_bootstrap_95pct_percentile_interval": [
+          -0.002154054091881362,
+          0.0015997334142890433
+        ],
+        "interpretation": "exploratory; resamples scenario cells, fixed observations, not population inference",
+        "scenario_count": 6,
+        "scenario_equal_weighted_mean": -0.00021037771199305691
+      },
+      "0.500:translation_error_reduction_previous_fresh_minus_assembled": {
+        "cluster_bootstrap_95pct_percentile_interval": [
+          -0.007841008589468632,
+          0.00791096244385978
+        ],
+        "interpretation": "exploratory; resamples scenario cells, fixed observations, not population inference",
+        "scenario_count": 6,
+        "scenario_equal_weighted_mean": 3.49769271955743e-05
+      }
+    }
+  },
+  "status": "PARTIAL_DIAGNOSTIC",
+  "unresolved": [
+    "teacher-forced logits",
+    "B1 historical-source cleaning and B3 historical-source substitution",
+    "multi-generation source-context interventions",
+    "cross-threshold identical observation replay",
+    "complete requested visual suite"
+  ]
+}

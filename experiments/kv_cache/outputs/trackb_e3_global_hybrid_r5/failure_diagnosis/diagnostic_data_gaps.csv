@@ -1,0 +1,15 @@
+artifact,status,reason
+common_sequence_replay_metrics.csv,available_bounded,Paired C0/C1 attention conditions share saved RGB observation sequences within threshold; the two thresholds come from separate historical trajectories.
+first_divergence_summary.csv,available_bounded,First action-token divergence is measured per saved fixed sequence and condition against same-frame Fresh.
+role_grounding_metrics.csv,partial,Fractional role reuse exposure and query-conditioned action outcomes are available; own-query recall and source/query score maps across every decision are not.
+oracle_role_refresh_interventions.csv,available_bounded,Selected one-step role-targeted refreshes are compared to equal-budget random and initial-Fresh-attention controls; no simulator action is applied.
+layerwise_hidden_state_metrics.csv,unavailable,Full residual hidden-state sequence capture was not implemented.
+source_and_layer_intervention_metrics.csv,available_bounded,"B2 current-Fresh-row injection and B4 hybrid-hidden recomputation were tested across selected 8-layer groups; B1 historical-source cleaning, B3 historical-source substitution, and multi-generation source-context correction remain unrun."
+rolling_source_history_metrics.csv,unavailable,The available dense matrix starts from a Fresh source; the sequential run records outcomes but not source-generation K/V decomposition.
+attention_protection_overlap.csv,available_bounded,Same current FG and streak mask are ranked by each condition previous attention and same-frame Fresh attention; selected-set and final-mask overlap are recorded for all sequential decisions.
+attention_qk_counterfactual_metrics.csv,available_bounded,Four Q/K combinations are available for selected fixed observations only.
+sequential_attention_feedback_metrics.csv,available_bounded,Two independent rolling-attention conditions were replayed across 12 threshold/scenario cells and 32 saved frames per cell.
+teacher_forced_action_logits.csv,unavailable,The recorded action comparison is free-running; common-prefix per-token logits and valid action-token-subset distributions were not captured.
+cross_threshold_common_observation_replay.csv,unavailable,Each threshold condition used its corresponding saved trajectory; no one observation sequence was evaluated under all thresholds.
+matched_random_control_metrics.csv,available_bounded,Role refresh has five equal-count random draws and a high-attention control for selected cells; earlier attention matrix has three matched draws.
+visual_gallery/README.md,available_bounded,"Six RGB/role/reuse overlays are published; the complete requested query heatmaps, token-level layer-error maps, temporal and action-control visual suite is not available."
