@@ -1,0 +1,17 @@
+{
+  "experiment": "E3 Expanded mixed COCO+LIBERO joint final-block adaptation",
+  "seed": 123,
+  "openvla_revision": "962318cec55ac10993ff0f5f43eda9a270b4c873",
+  "dino": "vit_large_patch14_reg4_dinov2.lvd142m",
+  "dino_trainable": "block 24 only; FP32 sidecar initialized from exact OpenVLA BF16 values",
+  "projection_initialization": "E2 epoch 9 best_projection.pt",
+  "clip": "OpenAI CLIP ViT-B/16, frozen, 7-template category prompts",
+  "preprocessing": "OpenVLA resize-naive 224x224 RGB processor; preserve exact sequence entering block 24",
+  "coco": {"split": "train2014", "unique_images": 40000, "captions": "all valid captions associated with selected image IDs", "validation_split": "val2014, separate development and heldout image IDs"},
+  "libero": {"target_unique_training_images": 12000, "split_unit": "complete demonstration", "recorded_actions_applied": false, "source": "official LIBERO HDF5 replayed simulator states", "target_suites": ["libero_spatial", "libero_object", "libero_goal", "libero_90"]},
+  "optimizer": {"name": "AdamW", "block24_lr": 0.000001, "projection_lr": 0.00001, "weight_decay": 0.01, "batch_size_per_source": 32, "max_epochs": 100, "min_epochs": 20, "patience_evaluations": 10, "gradient_clip_norm": 1.0, "warmup_fraction": 0.02, "cosine_min_lr": 0.000001},
+  "objective": {"coco_info_nce_weight": 0.4, "coco_dense_weight": 0.2, "libero_task_fg_bg_weight": 0.4, "coco_info_nce_temperature": 0.07, "dense_positive_weight": 4.0, "dense_negative_weight": 1.0, "dense_dice_weight": 0.3, "libero_fg_probability_threshold_reference": 0.54},
+  "checkpoint_selection": "development LIBERO background coverage subject to >=98% foreground recall; COCO dense validation grounding is a secondary regression constraint",
+  "no_policy_rollouts": true,
+  "no_kv_cache_changes": true
+}
