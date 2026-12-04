@@ -1,0 +1,17 @@
+{
+  "annotation_url": "http://calvin.inf.ed.ac.uk/wp-content/uploads/data/cocostuffdataset/stuffthingmaps_trainval2017.zip",
+  "annotations": 5000,
+  "annotations_archive_bytes": 659008564,
+  "annotations_archive_sha256": "da7f213d6a581bd6912a957573d7b4e5061de0d41f733bb27249b0fa981239d7",
+  "archive_crc_verified": true,
+  "images": 5000,
+  "images_archive_bytes": 815585330,
+  "images_archive_sha256": "4f7e2ccb2866ec5041993c9cf2a952bbed69647b115d0f74da7ce8f4bef82f05",
+  "images_dir": "/opt/openvla/cache/datasets/coco_stuff164k/images/val2017",
+  "images_download_url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+  "images_object_etag": "\"d366be60d3dc737327160d62453e3973-98\"",
+  "images_object_last_modified": "2018-07-11T05:08:47Z",
+  "images_official_canonical_url": "http://images.cocodataset.org/zips/val2017.zip",
+  "only_val2017_extracted": true,
+  "raw_label_dir": "/opt/openvla/cache/datasets/coco_stuff164k/annotations_raw/val2017"
+}

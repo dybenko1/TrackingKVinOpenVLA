@@ -1,0 +1,84 @@
+{
+  "cleaned_no_pamr": {
+    "background_iou": 0.6953606303172541,
+    "classes_in_macro_miou": 23,
+    "classes_with_ground_truth": 17,
+    "dataset_miou_including_background": 0.24081853836208725,
+    "difference_from_published_reference": -0.13518146163791275,
+    "foreground_only_miou": 0.22015753418230694,
+    "foreground_precision_micro": 0.7705603940460667,
+    "foreground_recall_micro": 0.6841746892814666,
+    "pixel_accuracy": 0.7779251456050542,
+    "published_talk2dino_vitl_reference_miou": 0.376,
+    "valid_pixels": 1418220
+  },
+  "cleaned_plus_pamr": {
+    "background_iou": 0.7313354747784345,
+    "classes_in_macro_miou": 22,
+    "classes_with_ground_truth": 17,
+    "dataset_miou_including_background": 0.2779166881884225,
+    "difference_from_published_reference": -0.14508331181157746,
+    "foreground_only_miou": 0.25632531739842196,
+    "foreground_precision_micro": 0.818570467616431,
+    "foreground_recall_micro": 0.7136110240400984,
+    "pixel_accuracy": 0.8085988069551974,
+    "published_talk2dino_vitl_reference_miou": 0.423,
+    "valid_pixels": 1418220
+  },
+  "evaluated_images": 5,
+  "expected_images": 5000,
+  "latency_seconds_per_image": {
+    "count": 5,
+    "mean": 5.088731373194605,
+    "median": 4.565547657897696,
+    "p95": 6.645562358386814
+  },
+  "official_protocol": {
+    "background_cleaning": true,
+    "background_index": 0,
+    "background_threshold": 0.54,
+    "classes": 81,
+    "ignore_label": 255,
+    "lambda_bg": 0.2,
+    "miou": "dataset-level confusion matrix, classwise IoU, nanmean over classes with nonzero union; includes background",
+    "pamr": {
+      "dilations": [
+        1,
+        2,
+        4,
+        8,
+        12,
+        24
+      ],
+      "iterations": 10
+    },
+    "sliding_window": {
+      "crop": [
+        448,
+        448
+      ],
+      "flip": false,
+      "scale": [
+        2048,
+        448
+      ],
+      "stride": [
+        224,
+        224
+      ]
+    },
+    "templates": [
+      "itap of a {}.",
+      "a bad photo of a {}.",
+      "a origami {}.",
+      "a photo of the large {}.",
+      "a {} in a video game.",
+      "art of the {}.",
+      "a photo of the small {}."
+    ]
+  },
+  "published_talk2dino_vitl_reference": {
+    "cleaned_with_pamr_miou": 0.423,
+    "cleaned_without_pamr_miou": 0.376
+  }
+}

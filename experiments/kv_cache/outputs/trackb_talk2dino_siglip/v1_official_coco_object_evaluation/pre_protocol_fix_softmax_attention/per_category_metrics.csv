@@ -1,0 +1,163 @@
+condition,class_id,class_name,iou,precision,recall,class_accuracy,ground_truth_pixels,predicted_pixels,true_positive_pixels
+cleaned_no_pamr,0,background,0.6953606303172541,0.7832022928850846,0.861108856238331,0.861108856238331,751459,826208,647088
+cleaned_no_pamr,1,person,0.0,0.0,0.0,0.0,3279,0,0
+cleaned_no_pamr,2,bicycle,,0.0,0.0,,0,0,0
+cleaned_no_pamr,3,car,0.0,0.0,0.0,0.0,83,0,0
+cleaned_no_pamr,4,motorcycle,,0.0,0.0,,0,0,0
+cleaned_no_pamr,5,airplane,,0.0,0.0,,0,0,0
+cleaned_no_pamr,6,bus,0.0,0.0,0.0,,0,505,0
+cleaned_no_pamr,7,train,,0.0,0.0,,0,0,0
+cleaned_no_pamr,8,truck,0.0,0.0,0.0,0.0,420,55,0
+cleaned_no_pamr,9,boat,,0.0,0.0,,0,0,0
+cleaned_no_pamr,10,traffic light,,0.0,0.0,,0,0,0
+cleaned_no_pamr,11,fire hydrant,,0.0,0.0,,0,0,0
+cleaned_no_pamr,12,stop sign,0.8119388258510113,0.8245077901908722,0.9815709429235999,0.9815709429235999,16767,19961,16458
+cleaned_no_pamr,13,parking meter,0.0,0.0,0.0,,0,3210,0
+cleaned_no_pamr,14,bench,,0.0,0.0,,0,0,0
+cleaned_no_pamr,15,bird,,0.0,0.0,,0,0,0
+cleaned_no_pamr,16,cat,,0.0,0.0,,0,0,0
+cleaned_no_pamr,17,dog,0.0,0.0,0.0,,0,18302,0
+cleaned_no_pamr,18,horse,,0.0,0.0,,0,0,0
+cleaned_no_pamr,19,sheep,,0.0,0.0,,0,0,0
+cleaned_no_pamr,20,cow,,0.0,0.0,,0,0,0
+cleaned_no_pamr,21,elephant,,0.0,0.0,,0,0,0
+cleaned_no_pamr,22,bear,0.49978125973394183,0.9351674186809517,0.5177194400838206,0.5177194400838206,275827,152701,142801
+cleaned_no_pamr,23,zebra,,0.0,0.0,,0,0,0
+cleaned_no_pamr,24,giraffe,,0.0,0.0,,0,0,0
+cleaned_no_pamr,25,backpack,0.0,0.0,0.0,,0,779,0
+cleaned_no_pamr,26,umbrella,,0.0,0.0,,0,0,0
+cleaned_no_pamr,27,handbag,,0.0,0.0,,0,0,0
+cleaned_no_pamr,28,tie,,0.0,0.0,,0,0,0
+cleaned_no_pamr,29,suitcase,,0.0,0.0,,0,0,0
+cleaned_no_pamr,30,frisbee,,0.0,0.0,,0,0,0
+cleaned_no_pamr,31,skis,,0.0,0.0,,0,0,0
+cleaned_no_pamr,32,snowboard,,0.0,0.0,,0,0,0
+cleaned_no_pamr,33,sports ball,,0.0,0.0,,0,0,0
+cleaned_no_pamr,34,kite,,0.0,0.0,,0,0,0
+cleaned_no_pamr,35,baseball bat,,0.0,0.0,,0,0,0
+cleaned_no_pamr,36,baseball glove,,0.0,0.0,,0,0,0
+cleaned_no_pamr,37,skateboard,,0.0,0.0,,0,0,0
+cleaned_no_pamr,38,surfboard,,0.0,0.0,,0,0,0
+cleaned_no_pamr,39,tennis racket,,0.0,0.0,,0,0,0
+cleaned_no_pamr,40,bottle,,0.0,0.0,,0,0,0
+cleaned_no_pamr,41,wine glass,,0.0,0.0,,0,0,0
+cleaned_no_pamr,42,cup,,0.0,0.0,,0,0,0
+cleaned_no_pamr,43,fork,,0.0,0.0,,0,0,0
+cleaned_no_pamr,44,knife,,0.0,0.0,,0,0,0
+cleaned_no_pamr,45,spoon,,0.0,0.0,,0,0,0
+cleaned_no_pamr,46,bowl,,0.0,0.0,,0,0,0
+cleaned_no_pamr,47,banana,,0.0,0.0,,0,0,0
+cleaned_no_pamr,48,apple,,0.0,0.0,,0,0,0
+cleaned_no_pamr,49,sandwich,,0.0,0.0,,0,0,0
+cleaned_no_pamr,50,orange,,0.0,0.0,,0,0,0
+cleaned_no_pamr,51,broccoli,0.0,0.0,0.0,,0,355,0
+cleaned_no_pamr,52,carrot,,0.0,0.0,,0,0,0
+cleaned_no_pamr,53,hot dog,,0.0,0.0,,0,0,0
+cleaned_no_pamr,54,pizza,,0.0,0.0,,0,0,0
+cleaned_no_pamr,55,donut,,0.0,0.0,,0,0,0
+cleaned_no_pamr,56,cake,,0.0,0.0,,0,0,0
+cleaned_no_pamr,57,chair,0.3431577480490524,0.5675270799723439,0.4646664779696198,0.4646664779696198,10599,8678,4925
+cleaned_no_pamr,58,couch,,0.0,0.0,,0,0,0
+cleaned_no_pamr,59,potted plant,0.2326948513202371,0.31082319068184794,0.48072057484060315,0.48072057484060315,9881,15282,4750
+cleaned_no_pamr,60,bed,0.6187388347693917,0.8610081032825161,0.6873978881347383,0.6873978881347383,91199,72810,62690
+cleaned_no_pamr,61,dining table,0.08866732628053886,0.08880926970574783,0.9822934232715008,0.9822934232715008,2372,26236,2330
+cleaned_no_pamr,62,toilet,,0.0,0.0,,0,0,0
+cleaned_no_pamr,63,tv,0.41852628683423304,0.5492284089883585,0.6375111297334102,0.6375111297334102,19093,22162,12172
+cleaned_no_pamr,64,laptop,,0.0,0.0,,0,0,0
+cleaned_no_pamr,65,mouse,,0.0,0.0,,0,0,0
+cleaned_no_pamr,66,remote,,0.0,0.0,,0,0,0
+cleaned_no_pamr,67,keyboard,,0.0,0.0,,0,0,0
+cleaned_no_pamr,68,cell phone,,0.0,0.0,,0,0,0
+cleaned_no_pamr,69,microwave,0.0,0.0,0.0,0.0,220,0,0
+cleaned_no_pamr,70,oven,0.0,0.0,0.0,,0,10224,0
+cleaned_no_pamr,71,toaster,,0.0,0.0,,0,0,0
+cleaned_no_pamr,72,sink,,0.0,0.0,,0,0,0
+cleaned_no_pamr,73,refrigerator,0.13914246196403873,0.24441205053449952,0.2441747572815534,0.2441747572815534,2060,2058,503
+cleaned_no_pamr,74,book,0.09617421233783426,0.11067103358976312,0.42336829836829837,0.42336829836829837,3432,13129,1453
+cleaned_no_pamr,75,clock,0.37777777777777777,0.4622356495468278,0.6740088105726872,0.6740088105726872,227,331,153
+cleaned_no_pamr,76,vase,0.37508896797153024,0.8725165562913907,0.39683734939759036,0.39683734939759036,2656,1208,1054
+cleaned_no_pamr,77,scissors,,0.0,0.0,,0,0,0
+cleaned_no_pamr,78,teddy bear,0.8417771991211652,0.9235178059689501,0.9048572903090367,0.9048572903090367,228646,224026,206892
+cleaned_no_pamr,79,hair drier,,0.0,0.0,,0,0,0
+cleaned_no_pamr,80,toothbrush,,0.0,0.0,,0,0,0
+cleaned_plus_pamr,0,background,0.7313354747784345,0.8016734511973791,0.8928803833609019,0.8928803833609019,751459,836953,670963
+cleaned_plus_pamr,1,person,0.0,0.0,0.0,0.0,3279,0,0
+cleaned_plus_pamr,2,bicycle,,0.0,0.0,,0,0,0
+cleaned_plus_pamr,3,car,0.0,0.0,0.0,0.0,83,0,0
+cleaned_plus_pamr,4,motorcycle,,0.0,0.0,,0,0,0
+cleaned_plus_pamr,5,airplane,,0.0,0.0,,0,0,0
+cleaned_plus_pamr,6,bus,0.0,0.0,0.0,,0,8,0
+cleaned_plus_pamr,7,train,,0.0,0.0,,0,0,0
+cleaned_plus_pamr,8,truck,0.0,0.0,0.0,0.0,420,0,0
+cleaned_plus_pamr,9,boat,,0.0,0.0,,0,0,0
+cleaned_plus_pamr,10,traffic light,,0.0,0.0,,0,0,0
+cleaned_plus_pamr,11,fire hydrant,,0.0,0.0,,0,0,0
+cleaned_plus_pamr,12,stop sign,0.9108114108114108,0.929169969425886,0.9787678177372219,0.9787678177372219,16767,17662,16411
+cleaned_plus_pamr,13,parking meter,0.0,0.0,0.0,,0,5,0
+cleaned_plus_pamr,14,bench,,0.0,0.0,,0,0,0
+cleaned_plus_pamr,15,bird,,0.0,0.0,,0,0,0
+cleaned_plus_pamr,16,cat,,0.0,0.0,,0,0,0
+cleaned_plus_pamr,17,dog,0.0,0.0,0.0,,0,13823,0
+cleaned_plus_pamr,18,horse,,0.0,0.0,,0,0,0
+cleaned_plus_pamr,19,sheep,,0.0,0.0,,0,0,0
+cleaned_plus_pamr,20,cow,,0.0,0.0,,0,0,0
+cleaned_plus_pamr,21,elephant,,0.0,0.0,,0,0,0
+cleaned_plus_pamr,22,bear,0.5253702899261522,0.9396903372954954,0.5437031182589087,0.5437031182589087,275827,159593,149968
+cleaned_plus_pamr,23,zebra,,0.0,0.0,,0,0,0
+cleaned_plus_pamr,24,giraffe,,0.0,0.0,,0,0,0
+cleaned_plus_pamr,25,backpack,,0.0,0.0,,0,0,0
+cleaned_plus_pamr,26,umbrella,,0.0,0.0,,0,0,0
+cleaned_plus_pamr,27,handbag,,0.0,0.0,,0,0,0
+cleaned_plus_pamr,28,tie,,0.0,0.0,,0,0,0
+cleaned_plus_pamr,29,suitcase,,0.0,0.0,,0,0,0
+cleaned_plus_pamr,30,frisbee,,0.0,0.0,,0,0,0
+cleaned_plus_pamr,31,skis,,0.0,0.0,,0,0,0
+cleaned_plus_pamr,32,snowboard,,0.0,0.0,,0,0,0
+cleaned_plus_pamr,33,sports ball,,0.0,0.0,,0,0,0
+cleaned_plus_pamr,34,kite,,0.0,0.0,,0,0,0
+cleaned_plus_pamr,35,baseball bat,,0.0,0.0,,0,0,0
+cleaned_plus_pamr,36,baseball glove,,0.0,0.0,,0,0,0
+cleaned_plus_pamr,37,skateboard,,0.0,0.0,,0,0,0
+cleaned_plus_pamr,38,surfboard,,0.0,0.0,,0,0,0
+cleaned_plus_pamr,39,tennis racket,,0.0,0.0,,0,0,0
+cleaned_plus_pamr,40,bottle,,0.0,0.0,,0,0,0
+cleaned_plus_pamr,41,wine glass,,0.0,0.0,,0,0,0
+cleaned_plus_pamr,42,cup,,0.0,0.0,,0,0,0
+cleaned_plus_pamr,43,fork,,0.0,0.0,,0,0,0
+cleaned_plus_pamr,44,knife,,0.0,0.0,,0,0,0
+cleaned_plus_pamr,45,spoon,,0.0,0.0,,0,0,0
+cleaned_plus_pamr,46,bowl,,0.0,0.0,,0,0,0
+cleaned_plus_pamr,47,banana,,0.0,0.0,,0,0,0
+cleaned_plus_pamr,48,apple,,0.0,0.0,,0,0,0
+cleaned_plus_pamr,49,sandwich,,0.0,0.0,,0,0,0
+cleaned_plus_pamr,50,orange,,0.0,0.0,,0,0,0
+cleaned_plus_pamr,51,broccoli,0.0,0.0,0.0,,0,2,0
+cleaned_plus_pamr,52,carrot,,0.0,0.0,,0,0,0
+cleaned_plus_pamr,53,hot dog,,0.0,0.0,,0,0,0
+cleaned_plus_pamr,54,pizza,,0.0,0.0,,0,0,0
+cleaned_plus_pamr,55,donut,,0.0,0.0,,0,0,0
+cleaned_plus_pamr,56,cake,,0.0,0.0,,0,0,0
+cleaned_plus_pamr,57,chair,0.36940552820901174,0.6517904863709246,0.4602320973676762,0.4602320973676762,10599,7484,4878
+cleaned_plus_pamr,58,couch,,0.0,0.0,,0,0,0
+cleaned_plus_pamr,59,potted plant,0.03379366368805849,0.0677671589921807,0.06315150288432345,0.06315150288432345,9881,9208,624
+cleaned_plus_pamr,60,bed,0.6363434947682206,0.8863996633232798,0.6928475092928651,0.6928475092928651,91199,71285,63187
+cleaned_plus_pamr,61,dining table,0.08545768295552593,0.08610946453270105,0.9186340640809444,0.9186340640809444,2372,25305,2179
+cleaned_plus_pamr,62,toilet,,0.0,0.0,,0,0,0
+cleaned_plus_pamr,63,tv,0.5214649527043415,0.6956052844432462,0.675640287016184,0.675640287016184,19093,18545,12900
+cleaned_plus_pamr,64,laptop,,0.0,0.0,,0,0,0
+cleaned_plus_pamr,65,mouse,,0.0,0.0,,0,0,0
+cleaned_plus_pamr,66,remote,,0.0,0.0,,0,0,0
+cleaned_plus_pamr,67,keyboard,,0.0,0.0,,0,0,0
+cleaned_plus_pamr,68,cell phone,,0.0,0.0,,0,0,0
+cleaned_plus_pamr,69,microwave,0.0,0.0,0.0,0.0,220,0,0
+cleaned_plus_pamr,70,oven,0.0,0.0,0.0,,0,10439,0
+cleaned_plus_pamr,71,toaster,,0.0,0.0,,0,0,0
+cleaned_plus_pamr,72,sink,,0.0,0.0,,0,0,0
+cleaned_plus_pamr,73,refrigerator,0.12012987012987013,0.3186602870813397,0.1616504854368932,0.1616504854368932,2060,1045,333
+cleaned_plus_pamr,74,book,0.10535835405833145,0.14686416640403405,0.2715617715617716,0.2715617715617716,3432,6346,932
+cleaned_plus_pamr,75,clock,0.6607929515418502,1.0,0.6607929515418502,0.6607929515418502,227,150,150
+cleaned_plus_pamr,76,vase,0.5031942878617062,0.9962797619047619,0.5041415662650602,0.5041415662650602,2656,1344,1339
+cleaned_plus_pamr,77,scissors,,0.0,0.0,,0,0,0
+cleaned_plus_pamr,78,teddy bear,0.9107091787123818,0.9325755262045912,0.9749000638541676,0.9749000638541676,228646,239023,222907
+cleaned_plus_pamr,79,hair drier,,0.0,0.0,,0,0,0
+cleaned_plus_pamr,80,toothbrush,,0.0,0.0,,0,0,0

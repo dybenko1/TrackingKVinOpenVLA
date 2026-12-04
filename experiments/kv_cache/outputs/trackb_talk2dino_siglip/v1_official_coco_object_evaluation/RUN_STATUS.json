@@ -1,0 +1,6 @@
+{
+  "status": "failed",
+  "stage": "full_5000_image_evaluation (exit=143)",
+  "updated_unix": 1795685809.371382,
+  "container": "trackb-v1-coco-object-20261126"
+}
