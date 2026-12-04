@@ -95,3 +95,34 @@ The refresh rule produced **9 full refresh decisions** (one initial full refresh
 The comparison reuses the established nine-cell regression benchmark and is not a blind holdout. Arms share task, initial state and seed, but their actions cause post-initial trajectories to diverge. Interpret success and step differences as scenario-level comparisons, not matched-frame causal effects. Timing also includes this implementation's rolling and attention work; compare only with caution. Full per-decision metrics and configuration are in `bg_streak5/`. No training or checkpoint changes were made.
 
 Configuration, smoke validation, per-scenario metrics, paired table, summary and durable run status are stored in `bg_streak5/`.
+
+---
+
+---
+
+## Addendum — E3 BG-streak-5 foreground-threshold comparison
+
+This additive comparison tests the five requested external FG probability thresholds under the rolling BG-streak-5 policy. The table also includes Fresh, E2 R5, and E3 Global R5 from their prior run, plus the 0.409 BG-streak-5 baseline. The prior-run controls were not rerun. The E3 score remains `sigmoid(cosine)`; only the classification comparison changes. A patch is semantic FG when the maximum score across the task's queries is at least the listed threshold. Each threshold has its own independent nine-scenario run directory. FG/BG fractions are unavailable for Fresh because it has no semantic classifier; em dashes are used rather than inferred values.
+
+### Results
+
+| Configuration | FG threshold | Mean FG patches / 256 | FG classified | BG classified | Success | Mean steps | Actual reuse | K/V rows skipped | Mean latency (ms) |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Fresh, previous run | — | — | — | — | 8/9 | 127.8 | 0.00% | 0 / 0 | 1408.42 |
+| E2 R5, previous run | 0.417 | 224.1 | 87.5% | 12.5% | 8/9 | 123.2 | 8.92% | 810,176 / 810,176 | 1514.85 |
+| E3 Global R5, previous run | 0.409 | 211.8 | 82.7% | 17.3% | 7/9 | 138.6 | 12.34% | 1,260,896 / 1,260,896 | 1519.94 |
+| E3 Global BG-streak-5, original threshold run | 0.409 | 211.3 | 82.5% | 17.5% | 9/9 | 117.7 | 12.94% | 1,122,336 / 1,122,336 | 1537.05 |
+| E3 Global BG-streak-5 threshold 0.430 | 0.430 | 132.2 | 51.6% | 48.4% | 7/9 | 143.3 | 35.10% | 3,709,568 / 3,709,568 | 1530.32 |
+| E3 Global BG-streak-5 threshold 0.450 | 0.450 | 79.8 | 31.2% | 68.8% | 7/9 | 138.3 | 49.69% | 5,068,224 / 5,068,224 | 1529.10 |
+| E3 Global BG-streak-5 threshold 0.475 | 0.475 | 61.0 | 23.8% | 76.2% | 6/9 | 145.0 | 54.99% | 5,878,912 / 5,878,912 | 1544.42 |
+| E3 Global BG-streak-5 threshold 0.500 | 0.500 | 35.2 | 13.7% | 86.3% | 8/9 | 139.8 | 62.23% | 6,412,992 / 6,412,992 | 1534.57 |
+| E3 Global BG-streak-5 threshold 0.525 | 0.525 | 16.2 | 6.3% | 93.7% | 5/9 | 163.1 | 67.53% | 8,120,928 / 8,120,928 | 1538.80 |
+
+The predicted FG/BG columns are classification proportions averaged over each run's policy decisions. They are not segmentation accuracy. The actual reuse column includes the attention-protection and fifth-consecutive-BG refresh rules, so it is not equal to predicted BG percentage. K/V row omissions are projection work avoided and do not by themselves establish end-to-end acceleration.
+
+### Protocol and limitations
+
+Each threshold uses the established tasks 4, 5, and 7 with initial states 0, 1, and 2, seed 7, horizon 220, frozen checkpoints, task prompts, rolling cache semantics, top-10% attention protection, and BG streak limit 5. Closed-loop trajectories can diverge, so comparisons are scenario-paired, not identical-frame causal comparisons. This is the established regression benchmark, not a blind holdout. No training or model/checkpoint modification was performed.
+
+Per-threshold full metrics are under `bg_streak5/threshold_sweep/threshold_0pXXX/`; aggregate machine-readable results are in `threshold_sweep/summary.json`, `threshold_summary.csv`, and `per_scenario_metrics.csv`.
+

@@ -1,0 +1,29 @@
+{
+  "attention": "same 10% top task-relevance background protection; ranking uses previous decision's layer15 scores from assembled Q/K, current scores apply only to next decision",
+  "background": "refresh a BG token on its fifth consecutive BG classification since its latest recomputation; counter resets when refreshed",
+  "cache": "per-token rolling K/V; retained rows always come from their latest recomputation; no periodic full refresh",
+  "clip_checkpoint_sha256": "5806e77cd80f8b59890b7e101eabd078d9fb84e6937f9e85e4ecb61988df416f",
+  "configuration_sha256": "2deee063f55c73ebbee99f3f334764e74ff031581f68db2e3e299b60e4d203c0",
+  "e3_checkpoint_sha256": "7ee1fe84b9cec2220d5a7bd3d9c5e3eb2c3a05e9b54679d0e065e671ed8564b4",
+  "experiment": "E3 global rolling background-streak refresh",
+  "foreground": "refresh every decision where current E3 global score >= 0.525",
+  "horizon": 220,
+  "initial_step": "independent full K/V refresh",
+  "note": "The per-decision layer15 attention update is required to carry forward the existing task-relevance mechanism under rolling cache semantics; this differs from R5's frozen-within-window scores.",
+  "openvla_revision": "962318cec55ac10993ff0f5f43eda9a270b4c873",
+  "parent_run_fingerprint": "fc18cd20705e9125ff86c305f836e7ff3d4ee348a64561b8cb359cd3529c5aed",
+  "runner_sha256": "41f1df229634d5f1993dd529d89e1840592f2f2dca02b8bf2f9d1386e3de8738",
+  "scoring": "same E3 RAW sigmoid(cosine) provider and threshold as published E3 global R5",
+  "seed": 7,
+  "states": [
+    0,
+    1,
+    2
+  ],
+  "tasks": [
+    4,
+    5,
+    7
+  ],
+  "threshold": 0.525
+}

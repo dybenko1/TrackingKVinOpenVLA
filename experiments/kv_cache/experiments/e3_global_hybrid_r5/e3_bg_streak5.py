@@ -269,10 +269,19 @@ def run_episode(task_id, state_id, model, processor, dino, runtime, *, smoke_ste
 
 def main():
     import argparse
+    global THRESHOLD, OUT, RUN_FINGERPRINT
     parser = argparse.ArgumentParser()
     parser.add_argument("--smoke", action="store_true", help="Run one 6-decision integration cycle")
     parser.add_argument("--resume", action="store_true")
+    parser.add_argument("--threshold", type=float, default=THRESHOLD,
+                        help="External probability threshold; scoring remains sigmoid(cosine)")
+    parser.add_argument("--output-dir", type=Path, default=OUT,
+                        help="Separate output directory for this threshold run")
     args = parser.parse_args()
+    if not 0.0 < args.threshold < 1.0:
+        parser.error("--threshold must be between 0 and 1")
+    THRESHOLD = float(args.threshold)
+    OUT = args.output_dir.resolve()
     OUT.mkdir(parents=True, exist_ok=True)
     model, processor, dino, runtime = base.load_components()
     runtime["unnorm_key"] = base.resolve_unnorm_key(model, "libero_spatial")
@@ -283,12 +292,13 @@ def main():
            "seed":SEED, "horizon":HORIZON, "threshold":THRESHOLD,
            "scoring":"same E3 RAW sigmoid(cosine) provider and threshold as published E3 global R5",
            "initial_step":"independent full K/V refresh",
-           "foreground":"refresh every decision where current E3 global score >= 0.409",
+           "foreground":f"refresh every decision where current E3 global score >= {THRESHOLD:.3f}",
            "background":"refresh a BG token on its fifth consecutive BG classification since its latest recomputation; counter resets when refreshed",
            "attention":"same 10% top task-relevance background protection; ranking uses previous decision's layer15 scores from assembled Q/K, current scores apply only to next decision",
            "cache":"per-token rolling K/V; retained rows always come from their latest recomputation; no periodic full refresh",
            "note":"The per-decision layer15 attention update is required to carry forward the existing task-relevance mechanism under rolling cache semantics; this differs from R5's frozen-within-window scores."}
     config_sha = hashlib.sha256(json.dumps(cfg, sort_keys=True).encode()).hexdigest()
+    RUN_FINGERPRINT = config_sha
     cfg["configuration_sha256"] = config_sha
     atomic_json(OUT / "configuration.json", cfg)
     atomic_json(OUT / "RUN_STATUS.json", {"status":"running", "stage":"six_step_smoke" if args.smoke else "nine_scenario_run",
@@ -329,7 +339,7 @@ def main():
         flat=[r for e in episodes for r in e["records"]]
         k_skips=sum(r["k_projection_rows_skipped"] for r in flat)
         v_skips=sum(r["v_projection_rows_skipped"] for r in flat)
-        summary={"status":"complete", "run_fingerprint":config_sha, "parent_r5_fingerprint":BASE_FINGERPRINT,
+        summary={"status":"complete", "threshold":THRESHOLD, "run_fingerprint":config_sha, "parent_r5_fingerprint":BASE_FINGERPRINT,
             "scenario_count":9,"successes":sum(bool(e["success"]) for e in episodes),
             "success_rate":sum(bool(e["success"]) for e in episodes)/9,
             "mean_steps":float(np.mean([e["steps"] for e in episodes])),
