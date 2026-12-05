@@ -1,0 +1,23 @@
+{
+  "human_visual_review": {
+    "blocking_issues": 0,
+    "findings": "Reviewed all 12 task-level RGB/pixel-union/overlay panels and all 28 generated gripper-adjacency and smallest-visible-destination examples. Rendered RGB and masks appear spatially aligned; no obvious instance-ID, orientation, or foreground-union mismatch observed. Quantitative pixel-union and 18-task replay alignment gates also passed. This is visual QA, not a claim that semantic query annotations are perfect.",
+    "review_type": "engineer_visual_review",
+    "reviewed_additional_contact_and_destination_panels": 28,
+    "reviewed_all_new_tasks": true,
+    "reviewed_at_unix": 1796198313.3457372,
+    "reviewed_task_panels": 12
+  },
+  "pixel_union_audit_sha256": "a9b45c8bca9be923a9219d4140b9386ca8a1032e71e165003a867e613fff46e3",
+  "recorded_state_replay_alignment": {
+    "failed_tasks": 0,
+    "passed_tasks": 18,
+    "rgb_source": "official HDF5 obs/agentview_rgb, 128x128; direct same-state render compared at native 128px",
+    "state_observation_alignment": "observation_t_to_state_t_plus_1",
+    "state_source": "official HDF5 data/demo_0/states; state_index = observation_index + 1, per LIBERO create_dataset.py playback convention",
+    "status": "passed"
+  },
+  "scope_note": "Dataset, RGB geometry, masks, and labels were inherited unchanged for this prompt-only ablation.",
+  "status": "verified_inherited",
+  "training_data_geometry_changed": false
+}

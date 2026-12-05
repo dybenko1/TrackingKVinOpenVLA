@@ -1,0 +1,25 @@
+{
+  "array_sha256": "d221306aa36d04c358f1f105873619697bf7ac0c5af9c0be367fe699456fd060",
+  "clip_load": {
+    "missing": [],
+    "source": "/opt/openvla/cache/models/openai/clip/ViT-B-16.pt",
+    "text_keys": 149,
+    "unexpected": [],
+    "visual_tower_loaded": false
+  },
+  "clip_sha256": "5806e77cd80f8b59890b7e101eabd078d9fb84e6937f9e85e4ecb61988df416f",
+  "dataset_manifest_sha256": "61c2d6d2f83a07d1fab8f184a4a302731bc10e827463a7f16c81b363edde8c6a",
+  "dtype": "float16",
+  "fingerprint": "06027f51a7d44a7b2d1893c4d60344c569ea109a40e0b03fc59649980361c865",
+  "original_cache_modified": false,
+  "original_feature_manifest_sha256": "2b0267e639c877659b52e96bed5f6828ef8fbbe6004eea6095021b814a2cb789",
+  "query_order": "exact original records.json ordering",
+  "role_ids_preserved": true,
+  "rows": 18496,
+  "shape": [
+    18496,
+    12,
+    512
+  ],
+  "status": "complete"
+}

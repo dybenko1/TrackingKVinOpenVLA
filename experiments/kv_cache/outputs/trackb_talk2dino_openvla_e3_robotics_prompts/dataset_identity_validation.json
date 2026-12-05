@@ -1,0 +1,15 @@
+{
+  "dataset_geometry": "inherited unchanged from E3; no relabeling or geometry correction",
+  "dataset_manifest_sha256": "61c2d6d2f83a07d1fab8f184a4a302731bc10e827463a7f16c81b363edde8c6a",
+  "dataset_rows": 18496,
+  "labels_sha256": "8ca0b5a6f09fbd17cb56b2ae32b4dba4e43806dd566b91c67ac41f6ccf0485cf",
+  "record_order_sha256": "f223b30fd97744c7a4582a0f0eae2354f44a1c2fca09ec133e901f9e72782dca",
+  "split_counts": {
+    "demo_holdout": 768,
+    "development": 1152,
+    "task_disjoint_final": 576,
+    "train_new": 8000,
+    "train_old": 8000
+  },
+  "status": "verified"
+}

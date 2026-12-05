@@ -1,0 +1,33 @@
+{
+  "aggregation": "encode three prompts independently with frozen OpenAI CLIP ViT-B/16; arithmetic mean of raw 512-D embeddings; one embedding per query",
+  "general_templates": [
+    "a photo of the {}.",
+    "the {} in a robotic workspace.",
+    "the visible part of the {}."
+  ],
+  "normalization": "same as original E3 after projection; no pre-mean normalization",
+  "role_routing": {
+    "all_other_roles": "general",
+    "robot_arm": 4,
+    "robot_gripper": 5,
+    "robot_mount": 6
+  },
+  "role_templates": {
+    "robot_arm": [
+      "the robot arm.",
+      "the articulated robotic arm.",
+      "the robotic manipulator."
+    ],
+    "robot_gripper": [
+      "the robotic gripper.",
+      "the robotic end effector.",
+      "the parallel-jaw robotic gripper."
+    ],
+    "robot_mount": [
+      "the robot mount.",
+      "the mounting base of the robotic arm.",
+      "the robot arm base in a robotic workspace."
+    ]
+  },
+  "schema": "trackb-e3-robotics-prompts-v1"
+}

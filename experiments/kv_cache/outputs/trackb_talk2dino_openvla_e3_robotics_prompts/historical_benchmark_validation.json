@@ -1,0 +1,75 @@
+{
+  "decision": "Do not claim a new robotics-prompt result for this benchmark: exact compatible block-23 feature rows are absent, and regenerating visual features is outside the prompt-only ablation. Report legacy original-E3 results for context only; paired new-vs-original evaluation is unavailable for these 90 rows.",
+  "development_images": 30,
+  "evaluation_images": 60,
+  "exact_matching_stage1_feature_rows": 0,
+  "legacy_images": 90,
+  "legacy_manifest_sha256": "5d37bf6b7d05dfe8e863f85f45795d17590c38ae0db52bd5fdf2807b0718c60f",
+  "legacy_primary_results_path": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_talk2dino_openvla_e3_libero_expanded/historical_benchmark_metrics.csv",
+  "score_map_schema_examples": [
+    {
+      "contains_native_block23": false,
+      "contains_rgb": true,
+      "keys": [
+        "raw",
+        "clean",
+        "cosine",
+        "relevant_gt",
+        "role_gt",
+        "valid",
+        "rgb",
+        "selected_indices",
+        "queries_json",
+        "role_keys_json",
+        "task_id",
+        "split"
+      ],
+      "path": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_talk2dino_multicategory_libero/score_maps/libero_goal__open_the_middle_drawer_of_the_cabinet__demo_0.npz",
+      "sha256": "0193915a1de34ada395e98ad6d8c6955de2c98a44740ed265704240ec7d1d5f8"
+    },
+    {
+      "contains_native_block23": false,
+      "contains_rgb": true,
+      "keys": [
+        "raw",
+        "clean",
+        "cosine",
+        "relevant_gt",
+        "role_gt",
+        "valid",
+        "rgb",
+        "selected_indices",
+        "queries_json",
+        "role_keys_json",
+        "task_id",
+        "split"
+      ],
+      "path": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_talk2dino_multicategory_libero/score_maps/libero_goal__put_the_bowl_on_the_plate__demo_1.npz",
+      "sha256": "efafb5be39d5f129c1879ab7553240f74a46d19bb7eaac1587914a81c7fd9e69"
+    },
+    {
+      "contains_native_block23": false,
+      "contains_rgb": true,
+      "keys": [
+        "raw",
+        "clean",
+        "cosine",
+        "relevant_gt",
+        "role_gt",
+        "valid",
+        "rgb",
+        "selected_indices",
+        "queries_json",
+        "role_keys_json",
+        "task_id",
+        "split"
+      ],
+      "path": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_talk2dino_multicategory_libero/score_maps/libero_goal__put_the_wine_bottle_on_the_rack__demo_10.npz",
+      "sha256": "9a75e50a3c80c347f5738cef5e45986f02e36ad14cfae6e09d13ce92e9dd60d3"
+    }
+  ],
+  "score_map_source_count": 9,
+  "score_map_sources_exist": 9,
+  "stage1_feature_records_checked": 624,
+  "status": "audited"
+}

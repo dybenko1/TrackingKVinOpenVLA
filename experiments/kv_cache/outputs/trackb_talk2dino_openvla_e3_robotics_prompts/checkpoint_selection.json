@@ -1,0 +1,38 @@
+{
+  "best_checkpoint_path": "/opt/openvla/cache/datasets/trackb_talk2dino_openvla_e3_robotics_prompts/checkpoints/best_development.pt",
+  "best_checkpoint_sha256": "631836a645eccc5a6c7bb3b1913f0ba24384f87a83458871ee2cec06ca6b664a",
+  "development_operating_point": {
+    "bg_coverage": 0.64752197265625,
+    "bg_iou": 0.8450540341647119,
+    "bg_precision": 0.9978641424671391,
+    "bg_recall": 0.8465853193341014,
+    "complete_relevant_instance_misses": 1,
+    "context_object_recall": NaN,
+    "destination_object_recall": 0.9924243161972051,
+    "development_role_positive_patch_mass": {
+      "destination_object_recall": 5505.334266662598,
+      "manipulated_object_recall": 5866.8319091796875,
+      "task_fixture_recall": 16974.025871276855
+    },
+    "fg_iou": 0.665197286644803,
+    "fg_precision": 0.6678073149108152,
+    "fg_recall": 0.9941588367127514,
+    "manipulated_object_recall": 0.9804806437274025,
+    "measurable_role_floors": [
+      "destination_object_recall",
+      "manipulated_object_recall",
+      "task_fixture_recall"
+    ],
+    "robot_arm_recall": 0.9957722610993396,
+    "robot_gripper_recall": 0.9950635403861766,
+    "robot_mount_recall": 0.9882782173027455,
+    "secondary_role_recall": 0.9895456050601718,
+    "task_fixture_recall": 0.9957318552559078,
+    "threshold": 0.429,
+    "unmeasurable_role_floors": [],
+    "visible_relevant_instances": 2486
+  },
+  "selected_epoch": 26,
+  "selection_map": "raw",
+  "selection_rule": "authoritative original E3 development-only checkpoint selection; no held-out split used"
+}

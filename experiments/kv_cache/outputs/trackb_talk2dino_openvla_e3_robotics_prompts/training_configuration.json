@@ -1,0 +1,111 @@
+{
+  "additional_images": 8000,
+  "aggregate_floor_targets": {
+    "pooled_fractional_bg_precision": 0.995,
+    "pooled_fractional_fg_recall": 0.98
+  },
+  "alpha": 10.0,
+  "bias": 0.0,
+  "category_loss": {
+    "bce": 0.7,
+    "dice": 0.3,
+    "positive_weight": 4.0
+  },
+  "clean_lambda_bg": 0.2,
+  "clip_checkpoint_sha256": "5806e77cd80f8b59890b7e101eabd078d9fb84e6937f9e85e4ecb61988df416f",
+  "dino_model": "vit_large_patch14_reg4_dinov2.lvd142m",
+  "dino_policy_checkpoint": "openvla/openvla-7b-finetuned-libero-spatial",
+  "e2_projection_epoch": 9,
+  "e2_projection_sha256": "236f6ab9a3456e544fee8a37e20f0593be914f4d7527033f907656cf38819bb9",
+  "early_stopping_patience": 6,
+  "effective_batch_size": 64,
+  "evaluation_events": [
+    "epoch_zero",
+    "optimizer_step_50",
+    "optimizer_step_125",
+    "end_epoch_1",
+    "every_full_epoch_after"
+  ],
+  "existing_stage1_images": 8000,
+  "experiment": "E3 Expanded LIBERO-only joint adaptation",
+  "frozen": [
+    "DINO blocks 0-22",
+    "patch/position/register embeddings",
+    "final norm",
+    "CLIP ViT-B/16",
+    "OpenVLA projector",
+    "Llama"
+  ],
+  "gradient_clip_norm": 1.0,
+  "grid": [
+    16,
+    16
+  ],
+  "historical_benchmark": "preserve paired 30-development/60-evaluation frame protocol; never use it for checkpoint selection",
+  "image_size": [
+    224,
+    224
+  ],
+  "loss_weights": {
+    "category": 0.35,
+    "feature_preservation": 0.2,
+    "task": 0.45
+  },
+  "lr_block24": 1e-06,
+  "lr_projection": 1e-05,
+  "max_epochs": 30,
+  "minimum_epochs": 1,
+  "new_task_identity_target": 12,
+  "no_coco_or_bridgedata": true,
+  "no_kv_changes": true,
+  "no_policy_rollouts": true,
+  "openvla_revision": "962318cec55ac10993ff0f5f43eda9a270b4c873",
+  "optimizer": "AdamW",
+  "physical_batch_size": 4,
+  "precision": "fp32 trainable weights; autocast bfloat16 only if smoke gate passes",
+  "primary_evaluation": "development-only calibrated RAW selection with role floors; original CLEAN is independently calibrated secondary",
+  "projection": [
+    512,
+    1024,
+    1024
+  ],
+  "prompt_bank": "template_bank.json",
+  "role_floor_targets": {
+    "destination_object_recall": 0.95,
+    "manipulated_object_recall": 0.98,
+    "task_fixture_recall": 0.9
+  },
+  "seed": 123,
+  "selection_rule": "among candidates meeting aggregate and visible-role floors maximize background coverage, then minimize complete relevant-object misses, then prefer earlier checkpoint; if none qualify choose best aggregate-feasible diagnostic and report role deficits",
+  "source_training_code_sha256": "b24b4147402df4dab357c6e05c5a4d57a1cb566101c449211535a7ee459076ec",
+  "source_training_config_sha256": "5e95516c88e8813291315ff1ee63c8042ec888f653cf9a593dbb49710a8df195",
+  "task_loss": {
+    "bce": 0.7,
+    "dice": 0.3,
+    "positive_weight": 4.0
+  },
+  "template_bank_only_change": true,
+  "train_target_images": 16000,
+  "trainable": [
+    "DINOv2.blocks.23",
+    "Talk2DINO projection MLP"
+  ],
+  "training_tasks_total_target": 24,
+  "variant": "robotics_specific_clipped_templates",
+  "verified_actual_execution": {
+    "autocast": "not used by the authoritative train.py training loop; FP32 was actually executed",
+    "early_stopping_patience": 6,
+    "effective_batch_size": 64,
+    "max_epochs": 30,
+    "optimizer": "AdamW",
+    "physical_batch_size": 4,
+    "scheduler": "original one-epoch warmup plus cosine decay",
+    "seed": 123,
+    "selection": "original development-only role/aggregate floor mechanism",
+    "trainable_precision": "float32",
+    "warmup_epochs": 1
+  },
+  "warmup_epochs": 1,
+  "weight_decay_block24": 0.01,
+  "weight_decay_projection": 0.0
+}

@@ -1,0 +1,13 @@
+{
+  "base_openvla_revision": "962318cec55ac10993ff0f5f43eda9a270b4c873",
+  "best_checkpoint_path": "/opt/openvla/cache/datasets/trackb_talk2dino_openvla_e3_robotics_prompts/checkpoints/best_development.pt",
+  "checkpoint_sha256": "631836a645eccc5a6c7bb3b1913f0ba24384f87a83458871ee2cec06ca6b664a",
+  "e2_projection_sha256": "236f6ab9a3456e544fee8a37e20f0593be914f4d7527033f907656cf38819bb9",
+  "epoch_zero_checkpoint_path": "/opt/openvla/cache/datasets/trackb_talk2dino_openvla_e3_robotics_prompts/checkpoints/epoch_000.pt",
+  "epoch_zero_sha256": "b6998927f42b25918a691b2f03cb4e4e5bfb27f7de1994c4b1eb06ddcf282212",
+  "final_checkpoint_path": "/opt/openvla/cache/datasets/trackb_talk2dino_openvla_e3_robotics_prompts/checkpoints/final.pt",
+  "final_checkpoint_sha256": "d5ce5b95709660ee53e1987cfd06f4d96d262217945ccaf1cb4d110e641fcb76",
+  "large_checkpoints_local_only": true,
+  "prompt_bank_fingerprint": "06027f51a7d44a7b2d1893c4d60344c569ea109a40e0b03fc59649980361c865",
+  "prompt_variant": "robotics_specific_clipped_templates"
+}

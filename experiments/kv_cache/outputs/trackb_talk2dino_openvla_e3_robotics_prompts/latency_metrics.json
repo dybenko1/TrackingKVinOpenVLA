@@ -1,0 +1,319 @@
+{
+  "component_profile": [
+    {
+      "approx_clean_and_other_extra_ms_per_batch": 3.4629828500328586,
+      "block24_plus_attention_ms_per_batch": 26.246209599776193,
+      "projection_ms_per_batch": 0.90860589989461,
+      "raw_and_clean_scoring_ms_per_batch": 4.87566230003722,
+      "raw_patch_query_similarity_ms_per_batch": 0.5040735501097515,
+      "sample_batch": 4,
+      "timing": "CUDA synchronized; fixed dev sample; diagnostic only",
+      "variant": "original_e3"
+    },
+    {
+      "approx_clean_and_other_extra_ms_per_batch": 2.7868751014466397,
+      "block24_plus_attention_ms_per_batch": 11.527849797857925,
+      "projection_ms_per_batch": 0.6653569493209943,
+      "raw_and_clean_scoring_ms_per_batch": 3.8222561008296907,
+      "raw_patch_query_similarity_ms_per_batch": 0.37002405006205663,
+      "sample_batch": 4,
+      "timing": "CUDA synchronized; fixed dev sample; diagnostic only",
+      "variant": "robotics_prompts"
+    }
+  ],
+  "evaluation_passes": [
+    {
+      "images": 1152,
+      "ms_per_image": 6.336654641497969,
+      "seconds": 7.2998261470056605,
+      "split": "development_calibration",
+      "variant": "original_e3"
+    },
+    {
+      "images": 1152,
+      "ms_per_image": 6.142657145826686,
+      "seconds": 7.076341031992342,
+      "split": "development_calibration",
+      "variant": "robotics_prompts"
+    },
+    {
+      "images": 768,
+      "ms_per_image": 7.353260084641988,
+      "seconds": 5.647303745005047,
+      "split": "demo_holdout",
+      "variant": "original_e3"
+    },
+    {
+      "images": 768,
+      "ms_per_image": 6.57493907033313,
+      "seconds": 5.049553206015844,
+      "split": "demo_holdout",
+      "variant": "robotics_prompts"
+    },
+    {
+      "images": 576,
+      "ms_per_image": 7.732122512152273,
+      "seconds": 4.453702566999709,
+      "split": "task_disjoint_final",
+      "variant": "original_e3"
+    },
+    {
+      "images": 576,
+      "ms_per_image": 6.64352526908058,
+      "seconds": 3.8266705549904145,
+      "split": "task_disjoint_final",
+      "variant": "robotics_prompts"
+    }
+  ],
+  "gpu_peak_allocated_bytes": 607354880,
+  "gpu_peak_reserved_bytes": 721420288,
+  "text_cache_size_bytes": 227278976,
+  "text_preparation": {
+    "cache_wall_seconds": 65.06435632705688,
+    "device": "cuda:0",
+    "embedding_dim": 512,
+    "examples": {
+      "bowl": [
+        {
+          "cosine_original_vs_new": 0.9536855816841125,
+          "phrase": "akita black bowl",
+          "role": "manipulated_object",
+          "task_id": "libero_goal/open_the_top_drawer_and_put_the_bowl_inside"
+        },
+        {
+          "cosine_original_vs_new": 0.9688672423362732,
+          "phrase": "bowl",
+          "role": "manipulated_object",
+          "task_id": "libero_goal/put_the_bowl_on_the_plate"
+        },
+        {
+          "cosine_original_vs_new": 0.968867301940918,
+          "phrase": "bowl",
+          "role": "manipulated_object",
+          "task_id": "libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate"
+        },
+        {
+          "cosine_original_vs_new": 0.968867301940918,
+          "phrase": "bowl",
+          "role": "manipulated_object",
+          "task_id": "libero_spatial/pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate"
+        },
+        {
+          "cosine_original_vs_new": 0.9688672423362732,
+          "phrase": "bowl",
+          "role": "manipulated_object",
+          "task_id": "libero_spatial/pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate"
+        }
+      ],
+      "plate": [
+        {
+          "cosine_original_vs_new": 0.9611868858337402,
+          "phrase": "plate",
+          "role": "destination_or_fixture",
+          "task_id": "libero_goal/put_the_bowl_on_the_plate"
+        },
+        {
+          "cosine_original_vs_new": 0.9611868858337402,
+          "phrase": "plate",
+          "role": "destination_or_fixture",
+          "task_id": "libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate"
+        },
+        {
+          "cosine_original_vs_new": 0.9611868858337402,
+          "phrase": "plate",
+          "role": "mentioned_context_object",
+          "task_id": "libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate"
+        },
+        {
+          "cosine_original_vs_new": 0.9611868858337402,
+          "phrase": "plate",
+          "role": "destination_or_fixture",
+          "task_id": "libero_spatial/pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate"
+        },
+        {
+          "cosine_original_vs_new": 0.9611868858337402,
+          "phrase": "plate",
+          "role": "destination_or_fixture",
+          "task_id": "libero_spatial/pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate"
+        }
+      ],
+      "relevant fixtures": [
+        {
+          "cosine_original_vs_new": 0.9798303246498108,
+          "phrase": "middle drawer of the cabinet",
+          "role": "task_fixture",
+          "task_id": "libero_goal/open_the_middle_drawer_of_the_cabinet"
+        },
+        {
+          "cosine_original_vs_new": 0.9668377041816711,
+          "phrase": "top drawer",
+          "role": "task_fixture",
+          "task_id": "libero_goal/open_the_top_drawer_and_put_the_bowl_inside"
+        },
+        {
+          "cosine_original_vs_new": 0.969508171081543,
+          "phrase": "wooden cabinet",
+          "role": "task_fixture",
+          "task_id": "libero_goal/open_the_top_drawer_and_put_the_bowl_inside"
+        },
+        {
+          "cosine_original_vs_new": 0.9611868858337402,
+          "phrase": "plate",
+          "role": "destination_or_fixture",
+          "task_id": "libero_goal/put_the_bowl_on_the_plate"
+        },
+        {
+          "cosine_original_vs_new": 0.9665660262107849,
+          "phrase": "rack",
+          "role": "destination_or_fixture",
+          "task_id": "libero_goal/put_the_wine_bottle_on_the_rack"
+        }
+      ],
+      "robot arm": [
+        {
+          "cosine_original_vs_new": 0.9440390467643738,
+          "phrase": "robot arm",
+          "role": "robot_arm",
+          "task_id": "libero_goal/open_the_middle_drawer_of_the_cabinet"
+        },
+        {
+          "cosine_original_vs_new": 0.944038987159729,
+          "phrase": "robot arm",
+          "role": "robot_arm",
+          "task_id": "libero_goal/open_the_top_drawer_and_put_the_bowl_inside"
+        },
+        {
+          "cosine_original_vs_new": 0.944038987159729,
+          "phrase": "robot arm",
+          "role": "robot_arm",
+          "task_id": "libero_goal/put_the_bowl_on_the_plate"
+        },
+        {
+          "cosine_original_vs_new": 0.944038987159729,
+          "phrase": "robot arm",
+          "role": "robot_arm",
+          "task_id": "libero_goal/put_the_wine_bottle_on_the_rack"
+        },
+        {
+          "cosine_original_vs_new": 0.944038987159729,
+          "phrase": "robot arm",
+          "role": "robot_arm",
+          "task_id": "libero_object/pick_up_the_alphabet_soup_and_place_it_in_the_basket"
+        }
+      ],
+      "robot gripper": [
+        {
+          "cosine_original_vs_new": 0.9377727508544922,
+          "phrase": "robot gripper",
+          "role": "robot_gripper",
+          "task_id": "libero_goal/open_the_middle_drawer_of_the_cabinet"
+        },
+        {
+          "cosine_original_vs_new": 0.9377728700637817,
+          "phrase": "robot gripper",
+          "role": "robot_gripper",
+          "task_id": "libero_goal/open_the_top_drawer_and_put_the_bowl_inside"
+        },
+        {
+          "cosine_original_vs_new": 0.937772810459137,
+          "phrase": "robot gripper",
+          "role": "robot_gripper",
+          "task_id": "libero_goal/put_the_bowl_on_the_plate"
+        },
+        {
+          "cosine_original_vs_new": 0.9377728700637817,
+          "phrase": "robot gripper",
+          "role": "robot_gripper",
+          "task_id": "libero_goal/put_the_wine_bottle_on_the_rack"
+        },
+        {
+          "cosine_original_vs_new": 0.937772810459137,
+          "phrase": "robot gripper",
+          "role": "robot_gripper",
+          "task_id": "libero_object/pick_up_the_alphabet_soup_and_place_it_in_the_basket"
+        }
+      ],
+      "robot mount": [
+        {
+          "cosine_original_vs_new": 0.9385064840316772,
+          "phrase": "robot mount",
+          "role": "robot_mount",
+          "task_id": "libero_goal/open_the_middle_drawer_of_the_cabinet"
+        },
+        {
+          "cosine_original_vs_new": 0.9385063648223877,
+          "phrase": "robot mount",
+          "role": "robot_mount",
+          "task_id": "libero_goal/open_the_top_drawer_and_put_the_bowl_inside"
+        },
+        {
+          "cosine_original_vs_new": 0.9385063648223877,
+          "phrase": "robot mount",
+          "role": "robot_mount",
+          "task_id": "libero_goal/put_the_bowl_on_the_plate"
+        },
+        {
+          "cosine_original_vs_new": 0.9385063648223877,
+          "phrase": "robot mount",
+          "role": "robot_mount",
+          "task_id": "libero_goal/put_the_wine_bottle_on_the_rack"
+        },
+        {
+          "cosine_original_vs_new": 0.9385063648223877,
+          "phrase": "robot mount",
+          "role": "robot_mount",
+          "task_id": "libero_object/pick_up_the_alphabet_soup_and_place_it_in_the_basket"
+        }
+      ]
+    },
+    "mean_new_within_template_pairwise_cosine": 0.8813333464391304,
+    "mean_original_vs_new_cosine": 0.9528608361879984,
+    "new_encoded_strings": 495,
+    "original_encoded_strings": 1155,
+    "per_role": {
+      "": {
+        "mean_original_vs_new_cosine": 0.9704869091510773,
+        "query_count": 2
+      },
+      "destination_or_fixture": {
+        "mean_original_vs_new_cosine": 0.9672691481454032,
+        "query_count": 28
+      },
+      "instruction_fallback": {
+        "mean_original_vs_new_cosine": 0.9736108034849167,
+        "query_count": 4
+      },
+      "manipulated_object": {
+        "mean_original_vs_new_cosine": 0.9688695052574421,
+        "query_count": 29
+      },
+      "mentioned_context_object": {
+        "mean_original_vs_new_cosine": 0.9612392485141754,
+        "query_count": 2
+      },
+      "robot_arm": {
+        "mean_original_vs_new_cosine": 0.9440389851729075,
+        "query_count": 30
+      },
+      "robot_gripper": {
+        "mean_original_vs_new_cosine": 0.937772826353709,
+        "query_count": 30
+      },
+      "robot_mount": {
+        "mean_original_vs_new_cosine": 0.9385063846906027,
+        "query_count": 30
+      },
+      "task_fixture": {
+        "mean_original_vs_new_cosine": 0.9673844754695893,
+        "query_count": 10
+      }
+    },
+    "task_scoped_query_count_encoded": 165,
+    "templates_per_query": 3,
+    "text_encoding_seconds_new": 7.508716429991182,
+    "text_encoding_seconds_original_diagnostic": 3.223152559949085,
+    "unique_query_occurrences": 165,
+    "unique_semantic_phrase_role_pairs": 50,
+    "unique_task_query_sets": 30
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "authoritative_reference_config": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/experiments/trackb_talk2dino_openvla_adaptation/e3_libero_expanded/config.json",
+  "intended_change": [
+    "CLIP prompt strings and role routing: 7 templates/query -> 3 templates/query",
+    "separate text embedding cache fingerprint and output/checkpoint paths"
+  ],
+  "invariants": [
+    "dataset rows/order/splits/labels",
+    "visual feature and teacher arrays",
+    "OpenVLA/DINO and CLIP checkpoint",
+    "architecture and trainable parameters",
+    "objective/loss weights",
+    "optimizer/scheduler/batch/seed/early stopping",
+    "checkpoint selection",
+    "inference score and CLEAN implementations",
+    "query phrases, role IDs, validity, canonical IDs and ordering"
+  ],
+  "not_changed_files": [
+    "original source implementation",
+    "original E3 checkpoints",
+    "original dataset/cache arrays"
+  ],
+  "source_experiment_commits": [
+    "242104220d53006f66ee63b57a5f96aee918b064",
+    "fce37b0e93398cd84c8d429e7fff0ca3f6f31bd8"
+  ],
+  "verified_reference_execution_detail": "The authoritative config documents BF16 autocast conditionally, but the actual original train.py loop contains no autocast context; this run preserves actual FP32 training behavior."
+}

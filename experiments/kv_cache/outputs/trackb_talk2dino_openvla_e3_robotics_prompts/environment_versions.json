@@ -1,0 +1,18 @@
+{
+  "container": "trackb-v1-coco-object-20261126",
+  "dependency_changes_during_experiment": false,
+  "device": "NVIDIA Orin; CUDA was verified available in mandatory preflight",
+  "packages": {
+    "Pillow": "11.1.0",
+    "numpy": "2.5.2",
+    "open_clip_torch": "2.32.0",
+    "scipy": "1.15.2",
+    "timm": "0.9.16",
+    "tokenizers": "0.21.0",
+    "torch": "2.6.0",
+    "transformers": "4.49.0"
+  },
+  "platform": "Linux-5.15.148-tegra-aarch64-with-glibc2.39",
+  "python": "3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0]",
+  "runtime_note": "OpenVLA loader warns it expects transformers 4.40.1/tokenizers 0.19.1; this existing validated container reports newer versions. No package changes were made. The reference E3 trainer and this run both execute in this same container/runtime."
+}
