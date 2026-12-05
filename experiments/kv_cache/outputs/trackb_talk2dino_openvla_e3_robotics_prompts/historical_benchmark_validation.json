@@ -1,5 +1,5 @@
 {
-  "decision": "Do not claim a new robotics-prompt result for this benchmark: exact compatible block-23 feature rows are absent, and regenerating visual features is outside the prompt-only ablation. Report legacy original-E3 results for context only; paired new-vs-original evaluation is unavailable for these 90 rows.",
+  "decision": "Paired original-E3 versus robotics-prompt evaluation completed on the same 90 saved historical frames. The 30-image development split selected thresholds; the 60-image demonstration-held-out split is reported separately. An evaluation-only block-23 cache was generated identically for both frozen variants.",
   "development_images": 30,
   "evaluation_images": 60,
   "evaluation_only_visual_feature_extraction": true,

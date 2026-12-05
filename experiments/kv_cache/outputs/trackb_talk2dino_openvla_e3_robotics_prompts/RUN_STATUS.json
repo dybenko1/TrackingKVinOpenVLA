@@ -2,8 +2,8 @@
   "state": "complete",
   "stage": "published",
   "publication": {
-    "commit_sha": "d9fe0ffc736c84f536da2f076a37fde16f16a3be",
-    "remote_sha_verified": "d9fe0ffc736c84f536da2f076a37fde16f16a3be",
+    "commit_sha": "4c18d805e3443d10fb699af1289ff3667b5d5fb3",
+    "remote_sha_verified": "4c18d805e3443d10fb699af1289ff3667b5d5fb3",
     "branch": "thesis/trackb-dense-grounding-v2",
     "report_url": "https://github.com/dybenko1/TrackingKVinOpenVLA/blob/thesis/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_talk2dino_openvla_e3_robotics_prompts/EXPERIMENT_REPORT.md"
   }
