@@ -1,0 +1,26 @@
+{
+  "count": 90,
+  "deviation": "evaluation-only feature extraction for the historical 90-frame benchmark because no exact cached block-23 rows existed; main training cache and training protocol unchanged",
+  "dtype": "float16",
+  "openvla_revision": "962318cec55ac10993ff0f5f43eda9a270b4c873",
+  "preprocessing": "saved original E2 RGB passed through native.make_official_pixels and OpenVLA processor; no labels or source images regenerated",
+  "sha256": "c05f486d9cec67c682fe9614625597233cc888c64dc6afe6fbae5b9f7919f435",
+  "shape": [
+    90,
+    261,
+    1024
+  ],
+  "source_manifest_sha256": "5d37bf6b7d05dfe8e863f85f45795d17590c38ae0db52bd5fdf2807b0718c60f",
+  "source_score_map_sha256": {
+    "libero_goal__open_the_middle_drawer_of_the_cabinet__demo_0.npz": "0193915a1de34ada395e98ad6d8c6955de2c98a44740ed265704240ec7d1d5f8",
+    "libero_goal__put_the_bowl_on_the_plate__demo_1.npz": "efafb5be39d5f129c1879ab7553240f74a46d19bb7eaac1587914a81c7fd9e69",
+    "libero_goal__put_the_wine_bottle_on_the_rack__demo_10.npz": "9a75e50a3c80c347f5738cef5e45986f02e36ad14cfae6e09d13ce92e9dd60d3",
+    "libero_object__pick_up_the_alphabet_soup_and_place_it_in_the_basket__demo_0.npz": "0043056616494abf6d6897c7ebbca537287076933ca174e633b1886c54bfd037",
+    "libero_object__pick_up_the_butter_and_place_it_in_the_basket__demo_1.npz": "3eb26c91f3f096c1a05faa181d1edc1d57be98ebc49f6f84909b3686a0161ae0",
+    "libero_object__pick_up_the_tomato_sauce_and_place_it_in_the_basket__demo_10.npz": "b08c69fa3d333b8bc2321f7c90d19451d2ff1073b07090a77e0f34b7d581c733",
+    "libero_spatial__pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate__demo_0.npz": "e0963bbdb3c9c5deaad08cdafafbfca8eedaa9a7f49331702c6f6570ee824962",
+    "libero_spatial__pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate__demo_1.npz": "7d589fdd85d6ae8cac450bc67e279bea7191e27ad39fe96bef8d05b8627ca885",
+    "libero_spatial__pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate__demo_10.npz": "ae3044a6053ed7fa7ec27fb2beb608f6b5e679bcb8c5aad618183d24c2c18678"
+  },
+  "state": "complete"
+}

@@ -1,0 +1,325 @@
+{
+  "count": 90,
+  "development": 30,
+  "evaluation": 60,
+  "evaluation_protocol": "same saved RGB, oracle labels, DINO block-23 feature shard, query text/role/order, and DINO processor; model-specific thresholds selected only on 30 development images; 60 heldout images reported independently",
+  "feature_manifest": {
+    "count": 90,
+    "deviation": "evaluation-only feature extraction for the historical 90-frame benchmark because no exact cached block-23 rows existed; main training cache and training protocol unchanged",
+    "dtype": "float16",
+    "openvla_revision": "962318cec55ac10993ff0f5f43eda9a270b4c873",
+    "preprocessing": "saved original E2 RGB passed through native.make_official_pixels and OpenVLA processor; no labels or source images regenerated",
+    "sha256": "c05f486d9cec67c682fe9614625597233cc888c64dc6afe6fbae5b9f7919f435",
+    "shape": [
+      90,
+      261,
+      1024
+    ],
+    "source_manifest_sha256": "5d37bf6b7d05dfe8e863f85f45795d17590c38ae0db52bd5fdf2807b0718c60f",
+    "source_score_map_sha256": {
+      "libero_goal__open_the_middle_drawer_of_the_cabinet__demo_0.npz": "0193915a1de34ada395e98ad6d8c6955de2c98a44740ed265704240ec7d1d5f8",
+      "libero_goal__put_the_bowl_on_the_plate__demo_1.npz": "efafb5be39d5f129c1879ab7553240f74a46d19bb7eaac1587914a81c7fd9e69",
+      "libero_goal__put_the_wine_bottle_on_the_rack__demo_10.npz": "9a75e50a3c80c347f5738cef5e45986f02e36ad14cfae6e09d13ce92e9dd60d3",
+      "libero_object__pick_up_the_alphabet_soup_and_place_it_in_the_basket__demo_0.npz": "0043056616494abf6d6897c7ebbca537287076933ca174e633b1886c54bfd037",
+      "libero_object__pick_up_the_butter_and_place_it_in_the_basket__demo_1.npz": "3eb26c91f3f096c1a05faa181d1edc1d57be98ebc49f6f84909b3686a0161ae0",
+      "libero_object__pick_up_the_tomato_sauce_and_place_it_in_the_basket__demo_10.npz": "b08c69fa3d333b8bc2321f7c90d19451d2ff1073b07090a77e0f34b7d581c733",
+      "libero_spatial__pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate__demo_0.npz": "e0963bbdb3c9c5deaad08cdafafbfca8eedaa9a7f49331702c6f6570ee824962",
+      "libero_spatial__pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate__demo_1.npz": "7d589fdd85d6ae8cac450bc67e279bea7191e27ad39fe96bef8d05b8627ca885",
+      "libero_spatial__pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate__demo_10.npz": "ae3044a6053ed7fa7ec27fb2beb608f6b5e679bcb8c5aad618183d24c2c18678"
+    },
+    "state": "complete"
+  },
+  "labels_regenerated": false,
+  "manifest_sha256": "5d37bf6b7d05dfe8e863f85f45795d17590c38ae0db52bd5fdf2807b0718c60f",
+  "status": "complete",
+  "thresholds_fixed": [
+    0.409,
+    0.429,
+    0.43,
+    0.45,
+    0.475,
+    0.5
+  ],
+  "training_unchanged": true,
+  "variants": {
+    "original_e3": {
+      "checkpoint_sha256": "7ee1fe84b9cec2220d5a7bd3d9c5e3eb2c3a05e9b54679d0e065e671ed8564b4",
+      "development_selected_operating_points": {
+        "clean": {
+          "bg_coverage": 0.5561197916666667,
+          "bg_iou": 0.6671919974202019,
+          "bg_precision": 0.9991315950194055,
+          "bg_recall": 0.6675791241767476,
+          "complete_relevant_instance_misses": 0,
+          "context_object_recall": 0.9047656703921044,
+          "destination_object_recall": 0.9957588550636226,
+          "development_role_positive_patch_mass": {
+            "destination_object_recall": 170.04413604736328,
+            "manipulated_object_recall": 44.96807861328125,
+            "task_fixture_recall": 361.17462158203125
+          },
+          "fg_iou": 0.37627099006175213,
+          "fg_precision": 0.37668036910997316,
+          "fg_recall": 0.9971199548501519,
+          "manipulated_object_recall": 0.9800671511181557,
+          "measurable_role_floors": [
+            "destination_object_recall",
+            "manipulated_object_recall",
+            "task_fixture_recall"
+          ],
+          "robot_arm_recall": 0.9960968870495639,
+          "robot_gripper_recall": 0.9991759203340346,
+          "robot_mount_recall": 0.9924980512916685,
+          "secondary_role_recall": 0.9919420020605928,
+          "task_fixture_recall": 1.0,
+          "threshold": 0.39499999999999996,
+          "unmeasurable_role_floors": [],
+          "visible_relevant_instances": 0
+        },
+        "raw": {
+          "bg_coverage": 0.5770833333333333,
+          "bg_iou": 0.6921484181892131,
+          "bg_precision": 0.9989789565117351,
+          "bg_recall": 0.6926384155103644,
+          "complete_relevant_instance_misses": 0,
+          "context_object_recall": 0.8779214651634327,
+          "destination_object_recall": 0.995084602835354,
+          "development_role_positive_patch_mass": {
+            "destination_object_recall": 170.04413604736328,
+            "manipulated_object_recall": 44.96807861328125,
+            "task_fixture_recall": 361.17462158203125
+          },
+          "fg_iou": 0.39455099246726816,
+          "fg_precision": 0.39510069926971286,
+          "fg_recall": 0.9964860837145276,
+          "manipulated_object_recall": 0.9800671511181557,
+          "measurable_role_floors": [
+            "destination_object_recall",
+            "manipulated_object_recall",
+            "task_fixture_recall"
+          ],
+          "robot_arm_recall": 0.9950592222667657,
+          "robot_gripper_recall": 0.9991759203340346,
+          "robot_mount_recall": 0.9901654440261064,
+          "secondary_role_recall": 0.9917172513178366,
+          "task_fixture_recall": 1.0,
+          "threshold": 0.40399999999999997,
+          "unmeasurable_role_floors": [],
+          "visible_relevant_instances": 0
+        }
+      },
+      "evaluation_metrics": {
+        "clean": {
+          "development_threshold": 0.39499999999999996,
+          "mean_per_frame_fractional": {
+            "bg_coverage": 0.61328125,
+            "bg_iou": 0.7219691930367191,
+            "bg_precision": 0.9986116085647797,
+            "bg_recall": 0.7227510454291718,
+            "fg_iou": 0.4308735449428929,
+            "fg_precision": 0.4321572474569624,
+            "fg_recall": 0.994205351028718
+          },
+          "pooled_fractional": {
+            "bg_coverage": 0.61328125,
+            "bg_iou": 0.7225765512482454,
+            "bg_precision": 0.9985847424549662,
+            "bg_recall": 0.7233172869230134,
+            "fg_iou": 0.39335440461605525,
+            "fg_precision": 0.39423724858447756,
+            "fg_recall": 0.9943392125550697,
+            "fn_fractional": 13.33172607421875,
+            "fp_fractional": 3598.230743408203,
+            "threshold": 0.39499999999999996,
+            "tn_fractional": 9406.668273925781,
+            "tp_fractional": 2341.769256591797
+          },
+          "role_recall": {
+            "context_object_recall": 0.6639544367790222,
+            "destination_object_recall": 0.9854933023452759,
+            "manipulated_object_recall": 0.995254397392273,
+            "robot_arm_recall": 0.996468186378479,
+            "robot_gripper_recall": 0.9995397329330444,
+            "robot_mount_recall": 0.9858702421188354,
+            "task_fixture_recall": 1.0
+          }
+        },
+        "raw": {
+          "development_threshold": 0.40399999999999997,
+          "mean_per_frame_fractional": {
+            "bg_coverage": 0.6223958333333334,
+            "bg_iou": 0.7320811420214833,
+            "bg_precision": 0.9983458666995467,
+            "bg_recall": 0.7329842778148106,
+            "fg_iou": 0.4334570529223548,
+            "fg_precision": 0.43487982499282135,
+            "fg_recall": 0.9933309074114299
+          },
+          "pooled_fractional": {
+            "bg_coverage": 0.6223958333333334,
+            "bg_iou": 0.7330264466023194,
+            "bg_precision": 0.9983663977938217,
+            "bg_recall": 0.7339067185517864,
+            "fg_iou": 0.4022760869910941,
+            "fg_precision": 0.40335926647843984,
+            "fg_recall": 0.9933687611673511,
+            "fn_fractional": 15.617237091064453,
+            "fp_fractional": 3460.516254425049,
+            "threshold": 0.40399999999999997,
+            "tn_fractional": 9544.382762908936,
+            "tp_fractional": 2339.483745574951
+          },
+          "role_recall": {
+            "context_object_recall": 0.6480887532234192,
+            "destination_object_recall": 0.9825687408447266,
+            "manipulated_object_recall": 0.9962711334228516,
+            "robot_arm_recall": 0.9961673617362976,
+            "robot_gripper_recall": 0.999556839466095,
+            "robot_mount_recall": 0.9806690216064453,
+            "task_fixture_recall": 1.0
+          }
+        }
+      }
+    },
+    "robotics_prompts": {
+      "checkpoint_sha256": "631836a645eccc5a6c7bb3b1913f0ba24384f87a83458871ee2cec06ca6b664a",
+      "development_selected_operating_points": {
+        "clean": {
+          "bg_coverage": 0.55078125,
+          "bg_iou": 0.6607683880678681,
+          "bg_precision": 0.9991111151151905,
+          "bg_recall": 0.6611570621929272,
+          "complete_relevant_instance_misses": 0,
+          "context_object_recall": 0.9028574952089383,
+          "destination_object_recall": 0.9957588550636226,
+          "development_role_positive_patch_mass": {
+            "destination_object_recall": 170.04413604736328,
+            "manipulated_object_recall": 44.96807861328125,
+            "task_fixture_recall": 361.17462158203125
+          },
+          "fg_iou": 0.371783899055601,
+          "fg_precision": 0.37218908779862997,
+          "fg_recall": 0.9970803330906767,
+          "manipulated_object_recall": 0.9800671511181557,
+          "measurable_role_floors": [
+            "destination_object_recall",
+            "manipulated_object_recall",
+            "task_fixture_recall"
+          ],
+          "robot_arm_recall": 0.9959792238127234,
+          "robot_gripper_recall": 0.9991759203340346,
+          "robot_mount_recall": 0.9924980512916685,
+          "secondary_role_recall": 0.9919420020605928,
+          "task_fixture_recall": 1.0,
+          "threshold": 0.39499999999999996,
+          "unmeasurable_role_floors": [],
+          "visible_relevant_instances": 0
+        },
+        "raw": {
+          "bg_coverage": 0.5609375,
+          "bg_iou": 0.6729008927428989,
+          "bg_precision": 0.9990715489082017,
+          "bg_recall": 0.6733219453043578,
+          "complete_relevant_instance_misses": 0,
+          "context_object_recall": 0.8893380444586979,
+          "destination_object_recall": 0.9957588550636226,
+          "development_role_positive_patch_mass": {
+            "destination_object_recall": 170.04413604736328,
+            "manipulated_object_recall": 44.96807861328125,
+            "task_fixture_recall": 361.17462158203125
+          },
+          "fg_iou": 0.3802762610051891,
+          "fg_precision": 0.38072733353041244,
+          "fg_recall": 0.9968941380729512,
+          "manipulated_object_recall": 0.9800671511181557,
+          "measurable_role_floors": [
+            "destination_object_recall",
+            "manipulated_object_recall",
+            "task_fixture_recall"
+          ],
+          "robot_arm_recall": 0.995555243152846,
+          "robot_gripper_recall": 0.9991759203340346,
+          "robot_mount_recall": 0.9924980512916685,
+          "secondary_role_recall": 0.9919420020605928,
+          "task_fixture_recall": 1.0,
+          "threshold": 0.40299999999999997,
+          "unmeasurable_role_floors": [],
+          "visible_relevant_instances": 0
+        }
+      },
+      "evaluation_metrics": {
+        "clean": {
+          "development_threshold": 0.39499999999999996,
+          "mean_per_frame_fractional": {
+            "bg_coverage": 0.6151041666666667,
+            "bg_iou": 0.7240923693881336,
+            "bg_precision": 0.9986112915686768,
+            "bg_recall": 0.7248775548473385,
+            "fg_iou": 0.43234703679203007,
+            "fg_precision": 0.4336393592331522,
+            "fg_recall": 0.9941812837938263
+          },
+          "pooled_fractional": {
+            "bg_coverage": 0.6151041666666667,
+            "bg_iou": 0.7247226491791935,
+            "bg_precision": 0.9985851563204152,
+            "bg_recall": 0.7254675752837481,
+            "fg_iou": 0.39520478047555546,
+            "fg_precision": 0.39609836596436043,
+            "fg_recall": 0.994324046746571,
+            "fn_fractional": 13.367443084716797,
+            "fp_fractional": 3570.266460418701,
+            "threshold": 0.39499999999999996,
+            "tn_fractional": 9434.632556915283,
+            "tp_fractional": 2341.733539581299
+          },
+          "role_recall": {
+            "context_object_recall": 0.663832426071167,
+            "destination_object_recall": 0.9854933023452759,
+            "manipulated_object_recall": 0.995254397392273,
+            "robot_arm_recall": 0.996436357498169,
+            "robot_gripper_recall": 0.9995397329330444,
+            "robot_mount_recall": 0.9858702421188354,
+            "task_fixture_recall": 1.0
+          }
+        },
+        "raw": {
+          "development_threshold": 0.40299999999999997,
+          "mean_per_frame_fractional": {
+            "bg_coverage": 0.6180338541666667,
+            "bg_iou": 0.7271714624374013,
+            "bg_precision": 0.9984994810647992,
+            "bg_recall": 0.7279991623520744,
+            "fg_iou": 0.4299431218745119,
+            "fg_precision": 0.4312637475720779,
+            "fg_recall": 0.9938525049527285
+          },
+          "pooled_fractional": {
+            "bg_coverage": 0.6180338541666667,
+            "bg_iou": 0.7280608248891319,
+            "bg_precision": 0.9984978193931857,
+            "bg_recall": 0.7288591619869926,
+            "fg_iou": 0.39801687093632154,
+            "fg_precision": 0.39898428194401353,
+            "fg_recall": 0.9939449728035248,
+            "fn_fractional": 14.260200500488281,
+            "fp_fractional": 3526.1592178344727,
+            "threshold": 0.40299999999999997,
+            "tn_fractional": 9478.739799499512,
+            "tp_fractional": 2340.8407821655273
+          },
+          "role_recall": {
+            "context_object_recall": 0.6641527414321899,
+            "destination_object_recall": 0.9845876693725586,
+            "manipulated_object_recall": 0.9962711334228516,
+            "robot_arm_recall": 0.9962841272354126,
+            "robot_gripper_recall": 0.999556839466095,
+            "robot_mount_recall": 0.9832696318626404,
+            "task_fixture_recall": 1.0
+          }
+        }
+      }
+    }
+  },
+  "visual_feature_regeneration_exception": "90-frame evaluation-only OpenVLA block-23 feature shard generated after main training to enable the explicitly requested historical paired benchmark; neither training visual cache nor model weights changed"
+}

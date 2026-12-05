@@ -124,7 +124,8 @@ def main():
  models={}
  for name,ck in [('original_e3',oldck),('robotics_prompts',newck)]:
   b=__import__('copy').deepcopy(block0).eval();p=__import__('copy').deepcopy(proj0).eval();b.load_state_dict(ck['block']);p.load_state_dict(ck['projection']);models[name]=(b,p)
- predictions={n:{'raw':[],'clean':[]} for n in models}
+ qmax=12; imax=32
+ predictions={n:{'raw':[],'clean':[],'query_raw':[],'query_clean':[],'query_valid':[],'query_role_ids':[]} for n in models}
  for i,rec in enumerate(records):
   seq=torch.from_numpy(np.asarray(features[i]).copy())[None].to(device=device,dtype=torch.float32)
   for name,(block,proj) in models.items():
@@ -132,15 +133,27 @@ def main():
    with torch.inference_mode():
     y,att=tr.compute_attention(block,seq);patch=norm(y)[:,5:,:].float();qv=torch.ones((1,text.shape[1]),dtype=torch.bool,device=device)
     _,raw,clean=tr.scores(native,proj,patch,att,text,qv)
+   qraw=np.zeros((qmax,256),np.float32);qclean=np.zeros((qmax,256),np.float32);qv=np.zeros(qmax,bool);qr=np.full(qmax,-1,np.int64)
+   nq=len(rec['queries'])
+   if nq>qmax: raise RuntimeError(f'Historical task has {nq} queries, exceeds original E3 limit {qmax}')
+   qraw[:nq]=raw[0].cpu().numpy();qclean[:nq]=clean[0].cpu().numpy();qv[:nq]=True
+   for qi,qspec in enumerate(rec['queries']):
+    role=qspec['role']
+    # The historical benchmark used one intentionally coarser
+    # destination_or_fixture prompt. Keep the query in the global union, but
+    # do not assign it to either finer role in role-specific diagnostics.
+    qr[qi]=tr.ROLE_NAMES.index(role) if role in tr.ROLE_NAMES else -1
+   predictions[name]['query_raw'].append(qraw);predictions[name]['query_clean'].append(qclean)
+   predictions[name]['query_valid'].append(qv);predictions[name]['query_role_ids'].append(qr)
    predictions[name]['raw'].append(raw.max(1).values[0].cpu().numpy())
    predictions[name]['clean'].append(clean.max(1).values[0].cpu().numpy())
  # Development-only operating-point selection, then paired holdout evaluation.
  dev=np.asarray([i for i,r in enumerate(records) if r['manifest']['split']=='development'],dtype=np.int64)
  evl=np.asarray([i for i,r in enumerate(records) if r['manifest']['split']=='evaluation'],dtype=np.int64)
  task=np.stack([r['task'] for r in records]);valid=np.stack([r['valid'] for r in records]);roles=np.stack([r['roles'] for r in records])
- fixed=(.409,.429,.430,.450,.475,.500);selected={};results=[]
+ fixed=[.409,.429,.430,.450,.475,.500];selected={};results=[]
  for name in models:
-  devpred={'raw':np.stack(predictions[name]['raw'])[dev],'clean':np.stack(predictions[name]['clean'])[dev],'task':task[dev],'valid':valid[dev],'roles':roles[dev]}
+  devpred={'raw':np.stack(predictions[name]['raw'])[dev],'clean':np.stack(predictions[name]['clean'])[dev],'query_raw':np.stack(predictions[name]['query_raw'])[dev],'query_clean':np.stack(predictions[name]['query_clean'])[dev],'query_valid':np.stack(predictions[name]['query_valid'])[dev],'query_role_ids':np.stack(predictions[name]['query_role_ids'])[dev],'instances':np.zeros((len(dev),imax,256),np.float32),'instance_valid':np.zeros((len(dev),imax),bool),'instance_roles':np.full((len(dev),imax),-1,np.int64),'instance_query_ids':np.full((len(dev),imax),-1,np.int64),'task':task[dev],'valid':valid[dev],'roles':roles[dev]}
   selected[name]=tr.select_operating(devpred)
   for split,idx in [('development',dev),('evaluation',evl)]:
    for post in ('raw','clean'):
