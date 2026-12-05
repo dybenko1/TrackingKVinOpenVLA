@@ -1,0 +1,18 @@
+{
+  "completion_flags_all_set": true,
+  "device": "Orin",
+  "dtype": "float16",
+  "e3_checkpoint_sha256": "7ee1fe84b9cec2220d5a7bd3d9c5e3eb2c3a05e9b54679d0e065e671ed8564b4",
+  "features_sha256": "c15fce2ba2bd56eae28e7d49add09923cc7ad950b26a8fbb1e01f6866dd0ddd5",
+  "hook": "dino.blocks[23] output, frozen dino.norm, spatial positions [:,5:,:]",
+  "model": "OpenVLA DINOv2 ViT-L/14-reg4 with frozen E3 epoch-26 block24",
+  "openvla_revision": "962318cec55ac10993ff0f5f43eda9a270b4c873",
+  "peak_gpu_memory_bytes": 15455414784,
+  "preprocessing": "exact stored policy RGB passed to OpenVLA Prismatic image processor; DINO first three channels",
+  "shape": [
+    6920,
+    256,
+    1024
+  ],
+  "status": "passed"
+}

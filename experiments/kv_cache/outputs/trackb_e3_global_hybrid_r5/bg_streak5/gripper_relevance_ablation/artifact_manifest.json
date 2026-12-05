@@ -1,0 +1,51 @@
+{
+  "status": "complete",
+  "episodes": 36,
+  "arms": [
+    "baseline",
+    "gripper",
+    "relevance20",
+    "combined"
+  ],
+  "run_fingerprint": "6f3d169ef8fc023301563dee052a60953dcebc99d98c1441f14e3c26118e96fe",
+  "checkpoint_sha256": "7ee1fe84b9cec2220d5a7bd3d9c5e3eb2c3a05e9b54679d0e065e671ed8564b4",
+  "detector_checkpoint_sha256": "89c1cda35d59f4bed720c63b76100c969df3650fee22c630a384c0cf07fb255f",
+  "local_large_artifacts": [
+    {
+      "path": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/bg_streak5/gripper_relevance_ablation/per_decision_metrics.csv",
+      "size_bytes": 36936512,
+      "sha256": "078da156a43150894622e34519d2503da2f9ca7af6286e7a3245bfc784c4188b",
+      "published": false
+    },
+    {
+      "path": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/bg_streak5/gripper_relevance_ablation/role_protection_metrics.csv",
+      "size_bytes": 3802421,
+      "sha256": "61cdde06596376cc4a3485a883a15160c63c6e50353fa76205bc7caa901e3947",
+      "published": false
+    },
+    {
+      "path": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/bg_streak5/gripper_relevance_ablation/source_age_distribution.csv",
+      "size_bytes": 519457,
+      "sha256": "ce5874b769acef3392e49ebb98c965de3b1e3251357a8ba143238267d1eb3fff",
+      "published": false
+    },
+    {
+      "path": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/bg_streak5/gripper_relevance_ablation/per_decision_metrics.csv.gz",
+      "size_bytes": 4845105,
+      "sha256": "e085ecfb047830e1df6868d77bf1205b981804dfc0fa5c1c682c7081ad4996a9",
+      "published": true
+    },
+    {
+      "path": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/bg_streak5/gripper_relevance_ablation/role_protection_metrics.csv.gz",
+      "size_bytes": 970211,
+      "sha256": "15c83eb2f608e3a94b5330d4e35c815b39fe6cdc1bedfd6c986f4f3a9984edea",
+      "published": true
+    },
+    {
+      "path": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/bg_streak5/gripper_relevance_ablation/source_age_distribution.csv.gz",
+      "size_bytes": 81578,
+      "sha256": "501a7f5209151c30858a0d487ac351747a524c246a6cc7ff34e7bb0daf866235",
+      "published": true
+    }
+  ]
+}

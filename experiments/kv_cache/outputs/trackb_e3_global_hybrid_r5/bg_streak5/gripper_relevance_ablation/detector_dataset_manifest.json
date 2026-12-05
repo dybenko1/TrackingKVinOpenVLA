@@ -1,0 +1,55 @@
+{
+  "all_split_demo_disjoint": true,
+  "coordinate_cache": "/opt/openvla/cache/datasets/trackb_talk2dino_openvla_e3_libero_expanded/gripper_keypoint_v1/policy_xy_f32.npy",
+  "development_rows": 1152,
+  "development_valid_keypoints": 1126,
+  "feature_cache": "/opt/openvla/cache/datasets/trackb_talk2dino_openvla_e3_libero_expanded/gripper_keypoint_v1/policy_rgb_u8.npy",
+  "heldout_rows": 768,
+  "heldout_valid_keypoints": 752,
+  "offscreen_or_invalid_keypoint_rows": 151,
+  "rows": 6920,
+  "signature": {
+    "dev_count": 1152,
+    "e3_epoch26_checkpoint_sha256": "7ee1fe84b9cec2220d5a7bd3d9c5e3eb2c3a05e9b54679d0e065e671ed8564b4",
+    "heldout_count": 768,
+    "image_transform": "HDF5 agentview RGB; OpenVLA 180-degree rotation, Lanczos resize 224, center crop 0.9 area",
+    "label_source": "MuJoCo site gripper0_grip_site projected into recorded agentview; never policy input",
+    "manifest_sha256": "29c639269401581283dbfbf90a11dad2ce38d7f242a01fc6335f65bcf2305852",
+    "records_sha256": "3134611b5671e33130a5f5ff73f6e8d9e9d56ec04ba74f48e777a73e35b7680c",
+    "schema": 1,
+    "train_count": 5000
+  },
+  "source_hdf5_sha256": {
+    "/opt/openvla/cache/datasets/trackb_talk2dino_openvla_e3_libero_expanded/hdf5/libero_10/KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_demo.hdf5": "703950f48a3c49dfde61be489ade91527f16e1449b4f29a85f2e51153cef3638",
+    "/opt/openvla/cache/datasets/trackb_talk2dino_openvla_e3_libero_expanded/hdf5/libero_10/KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_demo.hdf5": "1cef1974f76176214dfd1d983a1961507c2b23d54be9dbf9abb2f243f3efacef",
+    "/opt/openvla/cache/datasets/trackb_talk2dino_openvla_e3_libero_expanded/hdf5/libero_10/LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_demo.hdf5": "09fdc7cc0f546ab4b5232907c424670d08791476c69c1ee453b9ea4b70111cff",
+    "/opt/openvla/cache/datasets/trackb_talk2dino_openvla_e3_libero_expanded/hdf5/libero_10/STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_demo.hdf5": "2e0127d0cf73afceacc2c0854e505d5743b6d3d5aaf5572c842f84c6a1c8173b",
+    "/opt/openvla/cache/datasets/trackb_talk2dino_openvla_e3_libero_expanded/hdf5/libero_90/KITCHEN_SCENE3_put_the_moka_pot_on_the_stove_demo.hdf5": "db4135e756e5a0324e10afbe6106f36c8e54a1fc4d9a171702e0b212773c74cb",
+    "/opt/openvla/cache/datasets/trackb_talk2dino_openvla_e3_libero_expanded/hdf5/libero_90/KITCHEN_SCENE4_put_the_wine_bottle_on_the_wine_rack_demo.hdf5": "b665ff76c7444d66a2221062edf0d2f7e86c0a106512552c6f939d69b7be89ab",
+    "/opt/openvla/cache/datasets/trackb_talk2dino_openvla_e3_libero_expanded/hdf5/libero_90/KITCHEN_SCENE7_put_the_white_bowl_on_the_plate_demo.hdf5": "945a464c86a50c245316df2592b87e3fbf30a2054517e2bb346462da5899250a",
+    "/opt/openvla/cache/datasets/trackb_talk2dino_openvla_e3_libero_expanded/hdf5/libero_90/KITCHEN_SCENE9_turn_on_the_stove_and_put_the_frying_pan_on_it_demo.hdf5": "313800f44448efb1e9cd6917781fe5f48681a5ade173abc5a73622f9f3cf1e46",
+    "/opt/openvla/cache/datasets/trackb_talk2dino_openvla_e3_libero_expanded/hdf5/libero_90/LIVING_ROOM_SCENE1_pick_up_the_tomato_sauce_and_put_it_in_the_basket_demo.hdf5": "bac9044f5584ebe8f6493dd8ef5235537660131c4c4c66a12abe7bae2a945076",
+    "/opt/openvla/cache/datasets/trackb_talk2dino_openvla_e3_libero_expanded/hdf5/libero_90/LIVING_ROOM_SCENE4_stack_the_left_bowl_on_the_right_bowl_and_place_them_in_the_tray_demo.hdf5": "6e5dd6cb435e94cd90886e2ae3a5f7145d3034710d7c1605bad1c97d56acb2b3",
+    "/opt/openvla/cache/datasets/trackb_talk2dino_openvla_e3_libero_expanded/hdf5/libero_90/LIVING_ROOM_SCENE6_put_the_chocolate_pudding_to_the_left_of_the_plate_demo.hdf5": "7bd19c1d5f24da0ce81a2fbb2ff2914842ab033e7e15a7d1f1a44afbe94a374d",
+    "/opt/openvla/cache/datasets/trackb_talk2dino_openvla_e3_libero_expanded/hdf5/libero_90/STUDY_SCENE4_pick_up_the_book_on_the_right_and_place_it_under_the_cabinet_shelf_demo.hdf5": "7980c84e18335a4875878b44d0e9db9908908799329018563f199c61d569409c"
+  },
+  "split_indices": {
+    "development": [
+      5000,
+      6152
+    ],
+    "heldout": [
+      6152,
+      6920
+    ],
+    "train": [
+      0,
+      5000
+    ]
+  },
+  "status": "complete",
+  "train_rows": 5000,
+  "train_task_count": 12,
+  "train_valid_keypoints": 4891,
+  "unique_train_demonstrations": 192
+}

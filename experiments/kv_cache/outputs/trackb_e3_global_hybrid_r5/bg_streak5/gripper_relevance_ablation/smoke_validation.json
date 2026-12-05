@@ -1,0 +1,51 @@
+{
+  "episodes": [
+    {
+      "arm": "baseline",
+      "mean_latency_ms": 1504.522159831443,
+      "mean_reuse_coverage": 0.5104166666666666,
+      "run_fingerprint": "6b672031ce7c7426d8a55284cc8e298c6999c3dca2a993b0a3e982c4d441f59e",
+      "state_id": 0,
+      "steps": 6,
+      "success": false,
+      "task_id": 4,
+      "termination": "horizon"
+    },
+    {
+      "arm": "gripper",
+      "mean_latency_ms": 1509.9159873304113,
+      "mean_reuse_coverage": 0.5078125,
+      "run_fingerprint": "3f47322d2ee98dbaca10aa41d38b51693fd5c495363a49a0d8330057f61e0029",
+      "state_id": 0,
+      "steps": 6,
+      "success": false,
+      "task_id": 4,
+      "termination": "horizon"
+    },
+    {
+      "arm": "relevance20",
+      "mean_latency_ms": 1499.9651588392833,
+      "mean_reuse_coverage": 0.45703125,
+      "run_fingerprint": "08cf4f2d00c1b4f761ad5f6abfe690d2acaabb448fbbb7ad0176b80b4c1767c8",
+      "state_id": 0,
+      "steps": 6,
+      "success": false,
+      "task_id": 4,
+      "termination": "horizon"
+    },
+    {
+      "arm": "combined",
+      "mean_latency_ms": 1502.2356033344597,
+      "mean_reuse_coverage": 0.4544270833333333,
+      "run_fingerprint": "0021ea329037c2dba630040b1d267ab835616d48777e78254225c45c3ccacca4",
+      "state_id": 0,
+      "steps": 6,
+      "success": false,
+      "task_id": 4,
+      "termination": "horizon"
+    }
+  ],
+  "mechanism": "six-decision CUDA integration smoke for all four arms plus per-arm independent dense-project-then-source-substitution validation",
+  "note": "Smoke execution is not closed-loop policy evaluation.",
+  "status": "passed"
+}

@@ -1,0 +1,119 @@
+[
+  {
+    "arms": [
+      "baseline",
+      "gripper",
+      "relevance20",
+      "combined"
+    ],
+    "path": "visual_gallery/task4_state0_step0000.png",
+    "selection": "paired same scenario initial observation",
+    "state_id": 0,
+    "step": 0,
+    "task_id": 4
+  },
+  {
+    "arms": [
+      "baseline",
+      "gripper",
+      "relevance20",
+      "combined"
+    ],
+    "path": "visual_gallery/task4_state1_step0000.png",
+    "selection": "paired same scenario initial observation",
+    "state_id": 1,
+    "step": 0,
+    "task_id": 4
+  },
+  {
+    "arms": [
+      "baseline",
+      "gripper",
+      "relevance20",
+      "combined"
+    ],
+    "path": "visual_gallery/task4_state2_step0000.png",
+    "selection": "paired same scenario initial observation",
+    "state_id": 2,
+    "step": 0,
+    "task_id": 4
+  },
+  {
+    "arms": [
+      "baseline",
+      "gripper",
+      "relevance20",
+      "combined"
+    ],
+    "path": "visual_gallery/task5_state0_step0000.png",
+    "selection": "paired same scenario initial observation",
+    "state_id": 0,
+    "step": 0,
+    "task_id": 5
+  },
+  {
+    "arms": [
+      "baseline",
+      "gripper",
+      "relevance20",
+      "combined"
+    ],
+    "path": "visual_gallery/task5_state1_step0000.png",
+    "selection": "paired same scenario initial observation",
+    "state_id": 1,
+    "step": 0,
+    "task_id": 5
+  },
+  {
+    "arms": [
+      "baseline",
+      "gripper",
+      "relevance20",
+      "combined"
+    ],
+    "path": "visual_gallery/task5_state2_step0000.png",
+    "selection": "paired same scenario initial observation",
+    "state_id": 2,
+    "step": 0,
+    "task_id": 5
+  },
+  {
+    "arms": [
+      "baseline",
+      "gripper",
+      "relevance20",
+      "combined"
+    ],
+    "path": "visual_gallery/task7_state0_step0000.png",
+    "selection": "paired same scenario initial observation",
+    "state_id": 0,
+    "step": 0,
+    "task_id": 7
+  },
+  {
+    "arms": [
+      "baseline",
+      "gripper",
+      "relevance20",
+      "combined"
+    ],
+    "path": "visual_gallery/task7_state1_step0000.png",
+    "selection": "paired same scenario initial observation",
+    "state_id": 1,
+    "step": 0,
+    "task_id": 7
+  },
+  {
+    "arms": [
+      "baseline",
+      "gripper",
+      "relevance20",
+      "combined"
+    ],
+    "path": "visual_gallery/task7_state2_step0000.png",
+    "selection": "paired same scenario initial observation",
+    "state_id": 2,
+    "step": 0,
+    "task_id": 7
+  }
+]

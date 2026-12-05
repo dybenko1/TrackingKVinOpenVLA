@@ -1,0 +1,19 @@
+{
+  "action_token_ids_exact": true,
+  "attention_row_sum_max_error": 3.5762786865234375e-07,
+  "dino_forward_calls": 1,
+  "layer15_attention_shape": [
+    256
+  ],
+  "native_dino_feature_shape": [
+    1,
+    256,
+    1024
+  ],
+  "policy_action_bitwise_equal": true,
+  "prefill_logits_bitwise_equal": true,
+  "preflight_selector_baseline_equivalence": "passed",
+  "state_id": 0,
+  "status": "passed",
+  "task_id": 4
+}

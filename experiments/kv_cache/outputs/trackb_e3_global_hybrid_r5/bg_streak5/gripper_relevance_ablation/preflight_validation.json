@@ -1,0 +1,19 @@
+{
+  "attention_fraction": 0.1,
+  "baseline_mask_selection_equivalence": {
+    "attention": true,
+    "fresh": true,
+    "reused": true,
+    "semantic_foreground": true,
+    "streak_after": true,
+    "streak_due": true
+  },
+  "candidate_domain": "semantic background only",
+  "detector_checkpoint_sha256": "89c1cda35d59f4bed720c63b76100c969df3650fee22c630a384c0cf07fb255f",
+  "e3_checkpoint_sha256": "7ee1fe84b9cec2220d5a7bd3d9c5e3eb2c3a05e9b54679d0e065e671ed8564b4",
+  "gripper_center_token_test": {
+    "edge_count": 4,
+    "interior_count": 9
+  },
+  "threshold": 0.475
+}

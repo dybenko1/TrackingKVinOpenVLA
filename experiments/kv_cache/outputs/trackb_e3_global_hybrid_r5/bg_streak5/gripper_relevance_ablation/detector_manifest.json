@@ -1,0 +1,17 @@
+{
+  "bytes": 3192703,
+  "checkpoint_path": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/bg_streak5/gripper_relevance_ablation/detector_checkpoints/best_dev.pt",
+  "confidence_threshold": 0.10108617693185806,
+  "confidence_threshold_rule": "maximum detector coverage subject to >= 95% within-one-patch accuracy",
+  "development_examples": 1126,
+  "head": "LayerNorm(1024)->Linear(1024,256)->GELU->Linear(256,1)",
+  "heldout_demos_disjoint": true,
+  "heldout_examples": 752,
+  "learned_backbone": "none; OpenVLA DINO features frozen and reused from live visual forward",
+  "model": "RGB-derived frozen E3/OpenVLA DINO patch features + lightweight keypoint heatmap head",
+  "output": "softmax over 256 patch logits, soft-argmax center and peak probability confidence",
+  "parameters": 264705,
+  "sha256": "89c1cda35d59f4bed720c63b76100c969df3650fee22c630a384c0cf07fb255f",
+  "target": "MuJoCo gripper0_grip_site projected between gripper fingers",
+  "training_examples": 4891
+}

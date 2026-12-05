@@ -134,3 +134,17 @@ The bounded mechanistic diagnosis is **complete with documented limitations**. S
 ## Addendum — E3 Global BG-streak-5 pure-semantic threshold sweep
 
 The isolated pure-semantic BG-streak-5 sweep is complete: four thresholds (0.430/0.450/0.475/0.500), with task relevance and gripper protection disabled, across the same nine LIBERO Spatial task/state scenarios. See [`bg_streak5/threshold_sweep_no_task_relevance/EXPERIMENT_REPORT.md`](bg_streak5/threshold_sweep_no_task_relevance/EXPERIMENT_REPORT.md) and its paired comparison CSV. The historical task-relevance runs are not contemporaneous controls; latency differences are descriptive. No model training, policy-weight changes or oracle-mask-dependent selection was used.
+
+
+## Addendum — E3 @0.475 gripper-protection and task-relevance ablation
+
+The four-arm regression experiment completed all 36 episodes (nine task/state scenarios per arm). Full report: [`bg_streak5/gripper_relevance_ablation/EXPERIMENT_REPORT.md`](bg_streak5/gripper_relevance_ablation/EXPERIMENT_REPORT.md); compact metrics and configuration are in that directory. The current rerun baseline was 7/9, differing from the historical 6/9 because task 7/state 2 succeeded this time.
+
+| Arm | Success | Mean steps | Actual reuse, all decisions | Mean latency |
+|---|---:|---:|---:|---:|
+| Baseline: 10% relevance | 7/9 | 137.2 | 55.61% | 1547.7 ms |
+| Gripper 3×3 + 10% relevance | 8/9 | 129.4 | 54.83% | 1538.8 ms |
+| 20% relevance | 7/9 | 140.7 | 48.78% | 1537.4 ms |
+| Combined gripper + 20% relevance | 9/9 | 115.7 | 49.37% | 1544.0 ms |
+
+Detector fallback caused 6 full-refresh decisions in the gripper arm and 5 in combined. Complete selection overhead was 4.85 ms and 5.40 ms respectively. The combined arm had the highest observed success but sacrificed 6.24 percentage points of reuse versus contemporaneous baseline. Since the benchmark is small and trajectories diverged, this is not causal evidence; none of the arms demonstrated net inference acceleration. All prior results remain preserved.

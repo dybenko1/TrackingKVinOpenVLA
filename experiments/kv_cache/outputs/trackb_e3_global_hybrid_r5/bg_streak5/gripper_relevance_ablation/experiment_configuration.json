@@ -1,0 +1,48 @@
+{
+  "arms": {
+    "baseline": {
+      "attention_fraction": 0.1,
+      "detector": false
+    },
+    "combined": {
+      "attention_fraction": 0.2,
+      "detector": true
+    },
+    "gripper": {
+      "attention_fraction": 0.1,
+      "detector": true
+    },
+    "relevance20": {
+      "attention_fraction": 0.2,
+      "detector": false
+    }
+  },
+  "cache": "existing rolling per-token BG-streak-5; independent rolling K/V source; full Q and true K/V skip all 32 layers",
+  "detector_confidence_threshold": 0.10108617693185806,
+  "detector_grid": "3x3 centered at soft-argmax gripper0_grip_site coordinate",
+  "detector_sha256": "89c1cda35d59f4bed720c63b76100c969df3650fee22c630a384c0cf07fb255f",
+  "e3_epoch26_checkpoint_sha256": "7ee1fe84b9cec2220d5a7bd3d9c5e3eb2c3a05e9b54679d0e065e671ed8564b4",
+  "e3_threshold": 0.475,
+  "experiment": "E3 Global @0.475 gripper protection and task relevance ablation",
+  "horizon": 220,
+  "note": "Detector is absent from OpenVLA policy features; it consumes frozen RGB-derived DINO tokens already captured by one native visual forward. No extra DINO pass.",
+  "runner_sha256": "17d73765f0690fd2db803e505f2706ce71549e7c3a661acd0e2a497794701a84",
+  "scoring": "unchanged E3 RAW sigmoid cosine",
+  "seed": 7,
+  "settling_steps": 10,
+  "smoke_only": false,
+  "source_commit": "",
+  "states": [
+    0,
+    1,
+    2
+  ],
+  "streak_limit": 5,
+  "task_relevance_layer_index": 15,
+  "task_relevance_source": "previous decision assembled Q/K; same existing RefreshAttentionSidecar and ranking",
+  "tasks": [
+    4,
+    5,
+    7
+  ]
+}

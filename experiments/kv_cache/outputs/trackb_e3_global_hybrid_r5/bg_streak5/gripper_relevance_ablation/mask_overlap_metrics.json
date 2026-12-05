@@ -1,0 +1,25 @@
+{
+  "arms": {
+    "baseline": {
+      "mean_attention_gripper_overlap": 0.0,
+      "mean_attention_streak_overlap": 0.11821862348178137,
+      "mean_gripper_semantic_overlap": 0.0
+    },
+    "combined": {
+      "mean_attention_gripper_overlap": 0.0,
+      "mean_attention_streak_overlap": 0.17002881844380405,
+      "mean_gripper_semantic_overlap": 7.656099903938521
+    },
+    "gripper": {
+      "mean_attention_gripper_overlap": 0.0,
+      "mean_attention_streak_overlap": 0.12618025751072962,
+      "mean_gripper_semantic_overlap": 7.578540772532189
+    },
+    "relevance20": {
+      "mean_attention_gripper_overlap": 0.0,
+      "mean_attention_streak_overlap": 0.1524486571879937,
+      "mean_gripper_semantic_overlap": 0.0
+    }
+  },
+  "definition": "mean per-decision token counts of component intersections/unions; selection masks from saved episodes"
+}
