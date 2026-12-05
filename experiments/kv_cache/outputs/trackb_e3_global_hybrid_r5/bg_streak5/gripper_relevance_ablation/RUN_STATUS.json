@@ -1,9 +1,10 @@
 {
   "status": "complete",
   "stage": "publication_prepared",
-  "updated_unix": 1796430807.3041725,
+  "updated_unix": 1796431023.8394423,
   "resume_command": "bash /opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/experiments/e3_global_hybrid_r5/run_gripper_ablation_pipeline.sh",
   "episode_count": 36,
   "configuration_count": 4,
-  "publication": "ready_for_commit_and_remote_verification"
+  "publication": "published_and_remote_verified",
+  "published_commit": "e6dfe809bdb592745b1dcbeb3eac1f1e741a21d7"
 }
