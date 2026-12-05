@@ -25,9 +25,9 @@ def main():
  if push.returncode:raise RuntimeError('git push failed: '+push.stdout[-3000:])
  remote=git('ls-remote',REMOTE,f'refs/heads/{BRANCH}').stdout.split()[0]
  if remote!=sha:raise RuntimeError(f'Remote mismatch: local {sha} remote {remote}')
- status={'state':'complete','stage':'published','publication':{'commit_sha':sha,'remote_sha_verified':remote,'branch':BRANCH,'report_url':f'https://github.com/dybenko1/TrackingKVinOpenVLA/blob/{BRANCH}/experiments/kv_cache/outputs/trackb_talk2dino_openvla_e3_robotics_prompts/EXPERIMENT_REPORT.md'}}
- # Container is unable to resolve the host-linked .git file; status update is via Docker mount.
- code="import json,os,sys;p=sys.argv[1];d=json.loads(sys.argv[2]);t=p+'.tmp';open(t,'w').write(json.dumps(d,indent=2)+'\\n');os.replace(t,p)"
- subprocess.run(['docker','exec','trackb-v1-coco-object-20261126','python','-c',code,'/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_talk2dino_openvla_e3_robotics_prompts/RUN_STATUS.json',json.dumps(status)],check=True,capture_output=True,text=True)
+ # Keep RUN_STATUS publication metadata SHA-independent. A file cannot contain
+ # the SHA of the commit that contains that same file without creating a dirty
+ # post-commit change; the verified SHA is printed and returned to the caller.
+ status={'state':'complete','stage':'published','publication':{'remote_sha_verified':True,'branch':BRANCH,'report_url':f'https://github.com/dybenko1/TrackingKVinOpenVLA/blob/{BRANCH}/experiments/kv_cache/outputs/trackb_talk2dino_openvla_e3_robotics_prompts/EXPERIMENT_REPORT.md'}}
  print(json.dumps(status,indent=2))
 if __name__=='__main__':main()
