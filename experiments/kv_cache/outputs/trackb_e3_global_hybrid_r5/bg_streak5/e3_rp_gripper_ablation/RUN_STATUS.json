@@ -1,10 +1,16 @@
 {
   "completed_scenarios": 27,
+  "publication": {
+    "branch": "thesis/trackb-dense-grounding-v2",
+    "report_path": "experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/bg_streak5/e3_rp_gripper_ablation/EXPERIMENT_REPORT.md",
+    "verified_remote_sha": "0578232f3c45519115f635f052d1162e31063a52",
+    "verified_unix": 1796530658.396146
+  },
   "report_path": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/bg_streak5/e3_rp_gripper_ablation/EXPERIMENT_REPORT.md",
   "resume_command": "python /opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/experiments/e3_global_hybrid_r5/run_e3rp_gripper_ablation.py --resume",
   "source_commit": "6f0efdc36f258efa21fe000c5f9749aa506d159e",
   "stage": "report_generation",
-  "status": "complete_pending_publication",
+  "status": "published",
   "total_scenarios": 27,
   "updated_unix": 1796530477.9319372
 }
