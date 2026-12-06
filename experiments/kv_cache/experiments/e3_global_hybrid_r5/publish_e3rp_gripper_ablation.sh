@@ -5,6 +5,8 @@ OUT="$WT/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/bg_streak5/e3_r
 PARENT="$WT/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/EXPERIMENT_REPORT.md"
 BRANCH=thesis/trackb-dense-grounding-v2
 REMOTE=git@github.com:dybenko1/TrackingKVinOpenVLA.git
+CONTAINER=trackb-v1-coco-object-20261126
+COUT=/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/bg_streak5/e3_rp_gripper_ablation
 export GIT_TERMINAL_PROMPT=0 GIT_SSH_COMMAND='ssh -o BatchMode=yes -o ConnectTimeout=15'
 [[ "$(git -C "$WT" branch --show-current)" == "$BRANCH" ]] || { echo "wrong branch"; exit 2; }
 python - "$OUT/RUN_STATUS.json" <<'PY'
@@ -48,9 +50,21 @@ TARGET=$(git -C "$WT" rev-parse HEAD)
 git -C "$WT" push "$REMOTE" "$BRANCH"
 REMOTE_SHA=$(git -C "$WT" ls-remote --heads "$REMOTE" "refs/heads/$BRANCH" | awk 'NR==1 {print $1}')
 [[ "$REMOTE_SHA" == "$TARGET" ]] || { echo "remote verification mismatch: expected $TARGET got $REMOTE_SHA"; exit 4; }
-python - "$OUT/RUN_STATUS.json" "$TARGET" <<'PY'
+docker exec -i -u 0 "$CONTAINER" python - "$COUT/RUN_STATUS.json" "$TARGET" <<'PY'
 import json,os,sys,time
 p,sha=sys.argv[1:];x=json.load(open(p));x.update({'status':'published','publication':{'branch':'thesis/trackb-dense-grounding-v2','verified_remote_sha':sha,'report_path':'experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/bg_streak5/e3_rp_gripper_ablation/EXPERIMENT_REPORT.md','verified_unix':time.time()}})
 t=p+'.tmp';open(t,'w').write(json.dumps(x,indent=2,sort_keys=True)+'\n');os.replace(t,p)
 PY
-echo "PUBLISHED_SHA=$REMOTE_SHA"
+# Publish the post-push status as a small follow-up commit. Its embedded SHA
+# identifies the already verified experiment commit; the follow-up itself is
+# independently verified below.
+git -C "$WT" add -f -- "$OUT/RUN_STATUS.json"
+if ! git -C "$WT" diff --cached --quiet; then
+ git -C "$WT" -c user.name='Codex' -c user.email='codex@users.noreply.github.com' commit -m 'Record verified E3-RP ablation publication'
+fi
+FINAL=$(git -C "$WT" rev-parse HEAD)
+git -C "$WT" push "$REMOTE" "$BRANCH"
+FINAL_REMOTE=$(git -C "$WT" ls-remote --heads "$REMOTE" "refs/heads/$BRANCH" | awk 'NR==1 {print $1}')
+[[ "$FINAL_REMOTE" == "$FINAL" ]] || { echo "final remote verification mismatch: expected $FINAL got $FINAL_REMOTE"; exit 5; }
+echo "EXPERIMENT_COMMIT=$TARGET"
+echo "FINAL_PUBLISHED_SHA=$FINAL_REMOTE"
