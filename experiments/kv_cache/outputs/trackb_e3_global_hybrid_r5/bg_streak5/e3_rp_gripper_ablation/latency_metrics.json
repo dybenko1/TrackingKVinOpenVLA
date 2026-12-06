@@ -1,0 +1,44 @@
+{
+  "configs": [
+    {
+      "configuration": "A_original_e3_gripper_tr0",
+      "mean_attention_capture_ms": 0.0,
+      "mean_attention_ranking_ms": 0.0,
+      "mean_detector_feature_block_ms": 1.4223039596162503,
+      "mean_detector_inference_ms": 1.557608207451782,
+      "mean_end_to_end_latency_ms": 1553.6371191478027,
+      "mean_full_refresh_latency_ms": 1440.4932519990123,
+      "mean_selection_overhead_ms": 1.073089936895271,
+      "mean_selective_latency_ms": 1554.4010312290773,
+      "median_end_to_end_latency_ms": 1551.464815507643,
+      "p95_end_to_end_latency_ms": 1615.0211239553755
+    },
+    {
+      "configuration": "B_robotics_prompts_gripper_tr0",
+      "mean_attention_capture_ms": 0.0,
+      "mean_attention_ranking_ms": 0.0,
+      "mean_detector_feature_block_ms": 1.3603013385425915,
+      "mean_detector_inference_ms": 1.545518757126548,
+      "mean_end_to_end_latency_ms": 1553.4206021373075,
+      "mean_full_refresh_latency_ms": 1439.5416483360652,
+      "mean_selection_overhead_ms": 1.0681819985996592,
+      "mean_selective_latency_ms": 1554.1709027114007,
+      "median_end_to_end_latency_ms": 1552.0553239621222,
+      "p95_end_to_end_latency_ms": 1607.4739687144756
+    },
+    {
+      "configuration": "C_robotics_prompts_gripper_tr20",
+      "mean_attention_capture_ms": 2.12548731399161,
+      "mean_attention_ranking_ms": 0.09885890005548678,
+      "mean_detector_feature_block_ms": 1.503052650302078,
+      "mean_detector_inference_ms": 1.5394197947322357,
+      "mean_end_to_end_latency_ms": 1556.8931464712182,
+      "mean_full_refresh_latency_ms": 1483.278553680672,
+      "mean_selection_overhead_ms": 1.1747781412239806,
+      "mean_selective_latency_ms": 1557.3842742214886,
+      "median_end_to_end_latency_ms": 1548.184408515226,
+      "p95_end_to_end_latency_ms": 1638.3854492712996
+    }
+  ],
+  "timing_note": "Policy-call latency includes detector callback on DINO features and model prefill. Standalone detector head validation latency is reported in detector_validation.json. No end-to-end speedup is inferred from row skipping."
+}

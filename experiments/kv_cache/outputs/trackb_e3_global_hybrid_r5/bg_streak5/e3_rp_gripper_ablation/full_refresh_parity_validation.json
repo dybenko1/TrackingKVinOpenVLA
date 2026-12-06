@@ -1,0 +1,28 @@
+{
+  "action_token_ids_exact": true,
+  "attention_row_sum_max_error": 3.5762786865234375e-07,
+  "detector_features_identical_across_variants": true,
+  "dino_forward_calls": 1,
+  "extra_operation": "one frozen original-E3 block24 per observation to preserve the detector training feature space",
+  "fresh_openvla_action_logit_parity_original_e3_and_e3rp": true,
+  "full_dino_passes_for_detector": 0,
+  "layer15_attention_shape": [
+    256
+  ],
+  "native_dino_feature_shape": [
+    1,
+    256,
+    1024
+  ],
+  "policy_action_bitwise_equal": true,
+  "prefill_logits_bitwise_equal": true,
+  "preflight_selector_baseline_equivalence": "passed",
+  "shared_capture_sequence_shape": [
+    1,
+    261,
+    1024
+  ],
+  "state_id": 0,
+  "status": "passed",
+  "task_id": 4
+}

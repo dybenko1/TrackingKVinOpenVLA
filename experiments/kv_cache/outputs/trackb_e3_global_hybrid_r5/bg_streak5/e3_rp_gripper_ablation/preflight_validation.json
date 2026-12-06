@@ -1,0 +1,29 @@
+{
+  "attention_disabled_exactly_in_a_b": true,
+  "attention_ranking_fraction_config_c": 0.2,
+  "candidate_domain": "semantic and gripper background only",
+  "common_observation_comparison": "passed",
+  "configuration_c_uses_existing_20pct_ranker": "passed",
+  "detector_checkpoint_sha256": "89c1cda35d59f4bed720c63b76100c969df3650fee22c630a384c0cf07fb255f",
+  "detector_compatibility": "passed",
+  "e3_checkpoint_sha256": "7ee1fe84b9cec2220d5a7bd3d9c5e3eb2c3a05e9b54679d0e065e671ed8564b4",
+  "e3_rp_checkpoint_sha256": "631836a645eccc5a6c7bb3b1913f0ba24384f87a83458871ee2cec06ca6b664a",
+  "fresh_action_logit_parity_across_original_and_rp": "passed",
+  "gripper_center_token_test": {
+    "edge_count": 4,
+    "interior_count": 9
+  },
+  "gripper_protection_forces_recomputation": true,
+  "historical_10pct_selection_equivalence": {
+    "attention": true,
+    "fresh": true,
+    "reused": true,
+    "semantic_foreground": true,
+    "streak_after": true,
+    "streak_due": true
+  },
+  "streak_limit": 5,
+  "task_relevance_20pct_matches_existing_ranker": true,
+  "task_relevance_disabled_exactly": true,
+  "threshold": 0.475
+}

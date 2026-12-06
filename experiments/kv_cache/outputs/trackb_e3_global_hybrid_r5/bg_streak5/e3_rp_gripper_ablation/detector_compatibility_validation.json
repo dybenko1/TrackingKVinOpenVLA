@@ -1,0 +1,22 @@
+{
+  "additional_full_dinov2_forward": false,
+  "detector_checkpoint_sha256": "89c1cda35d59f4bed720c63b76100c969df3650fee22c630a384c0cf07fb255f",
+  "detector_confidence_threshold": 0.10108617693185806,
+  "detector_logits_and_decoded_output_bitwise_equal": true,
+  "detector_training_feature_source": "original E3 block24 output, frozen dino.norm, spatial positions [:,5:,:]",
+  "extra_frozen_block24_operation_per_decision": true,
+  "feature_shape": [
+    1,
+    256,
+    1024
+  ],
+  "feature_space_same_for_original_e3_and_e3rp": true,
+  "heldout_detection_rate": 1.0,
+  "heldout_ground_truth_center_inside_3x3": 1.0,
+  "heldout_mean_center_error_px": 2.0921874046325684,
+  "heldout_median_center_error_px": 1.4863873720169067,
+  "heldout_p95_center_error_px": 6.097703456878662,
+  "heldout_within_one_patch": 1.0,
+  "live_detector_feature_source": "same original E3 block24 applied to captured 261-token block24 input",
+  "status": "passed"
+}

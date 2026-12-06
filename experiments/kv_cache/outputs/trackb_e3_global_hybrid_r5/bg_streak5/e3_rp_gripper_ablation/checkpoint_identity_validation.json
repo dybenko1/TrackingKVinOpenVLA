@@ -1,0 +1,22 @@
+{
+  "clip_sha256": "5806e77cd80f8b59890b7e101eabd078d9fb84e6937f9e85e4ecb61988df416f",
+  "detector_confidence_threshold": 0.10108617693185806,
+  "detector_sha256": "89c1cda35d59f4bed720c63b76100c969df3650fee22c630a384c0cf07fb255f",
+  "openvla_revision": "962318cec55ac10993ff0f5f43eda9a270b4c873",
+  "original_e3": {
+    "epoch": 26,
+    "path": "/opt/openvla/cache/datasets/trackb_talk2dino_openvla_e3_libero_expanded/checkpoints/best_development.pt",
+    "sha256": "7ee1fe84b9cec2220d5a7bd3d9c5e3eb2c3a05e9b54679d0e065e671ed8564b4",
+    "templates_per_query": 7
+  },
+  "robotics_prompts": {
+    "epoch": 26,
+    "path": "/opt/openvla/cache/datasets/trackb_talk2dino_openvla_e3_robotics_prompts/checkpoints/best_development.pt",
+    "prompt_bank_fingerprint": "06027f51a7d44a7b2d1893c4d60344c569ea109a40e0b03fc59649980361c865",
+    "prompt_variant": "robotics_specific_clipped_templates",
+    "sha256": "631836a645eccc5a6c7bb3b1913f0ba24384f87a83458871ee2cec06ca6b664a",
+    "templates_per_query": 3
+  },
+  "status": "verified",
+  "threshold_fixed": 0.475
+}

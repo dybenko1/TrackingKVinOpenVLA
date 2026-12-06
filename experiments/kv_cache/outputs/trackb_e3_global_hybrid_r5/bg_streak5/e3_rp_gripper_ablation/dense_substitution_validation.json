@@ -1,0 +1,555 @@
+{
+  "status": "passed",
+  "scope": "one fixed consecutive smoke observation per configuration; validation only; no actions are stepped in the environment",
+  "results": [
+    {
+      "configuration": "A_original_e3_gripper_tr0",
+      "status": "passed",
+      "mask_fresh_tokens": 41,
+      "mask_reused_tokens": 215,
+      "visual_layout": [
+        1,
+        256
+      ],
+      "layers_checked": 32,
+      "selective_q_rows_per_layer": 292,
+      "selective_k_rows_per_layer": 77,
+      "selective_v_rows_per_layer": 77,
+      "dense_reference": "independent full K/V projection on the same forward hidden states, then Stage3B overwrite of reuse indices with source K/V",
+      "reused_rows_bitwise_equal_dense_substitution": true,
+      "fresh_row_kv_max_abs_difference_by_layer": [
+        {
+          "layer": 0,
+          "k_fresh_max_abs": 0.015625,
+          "v_fresh_max_abs": 0.001953125
+        },
+        {
+          "layer": 1,
+          "k_fresh_max_abs": 0.03125,
+          "v_fresh_max_abs": 0.0078125
+        },
+        {
+          "layer": 2,
+          "k_fresh_max_abs": 0.0625,
+          "v_fresh_max_abs": 0.0078125
+        },
+        {
+          "layer": 3,
+          "k_fresh_max_abs": 0.125,
+          "v_fresh_max_abs": 0.0078125
+        },
+        {
+          "layer": 4,
+          "k_fresh_max_abs": 0.125,
+          "v_fresh_max_abs": 0.015625
+        },
+        {
+          "layer": 5,
+          "k_fresh_max_abs": 0.125,
+          "v_fresh_max_abs": 0.015625
+        },
+        {
+          "layer": 6,
+          "k_fresh_max_abs": 0.125,
+          "v_fresh_max_abs": 0.01953125
+        },
+        {
+          "layer": 7,
+          "k_fresh_max_abs": 0.125,
+          "v_fresh_max_abs": 0.0234375
+        },
+        {
+          "layer": 8,
+          "k_fresh_max_abs": 0.125,
+          "v_fresh_max_abs": 0.015625
+        },
+        {
+          "layer": 9,
+          "k_fresh_max_abs": 0.125,
+          "v_fresh_max_abs": 0.0234375
+        },
+        {
+          "layer": 10,
+          "k_fresh_max_abs": 0.125,
+          "v_fresh_max_abs": 0.015625
+        },
+        {
+          "layer": 11,
+          "k_fresh_max_abs": 0.125,
+          "v_fresh_max_abs": 0.0234375
+        },
+        {
+          "layer": 12,
+          "k_fresh_max_abs": 0.125,
+          "v_fresh_max_abs": 0.03125
+        },
+        {
+          "layer": 13,
+          "k_fresh_max_abs": 0.125,
+          "v_fresh_max_abs": 0.0234375
+        },
+        {
+          "layer": 14,
+          "k_fresh_max_abs": 0.125,
+          "v_fresh_max_abs": 0.03125
+        },
+        {
+          "layer": 15,
+          "k_fresh_max_abs": 0.125,
+          "v_fresh_max_abs": 0.0390625
+        },
+        {
+          "layer": 16,
+          "k_fresh_max_abs": 0.125,
+          "v_fresh_max_abs": 0.03125
+        },
+        {
+          "layer": 17,
+          "k_fresh_max_abs": 0.25,
+          "v_fresh_max_abs": 0.03515625
+        },
+        {
+          "layer": 18,
+          "k_fresh_max_abs": 0.125,
+          "v_fresh_max_abs": 0.03515625
+        },
+        {
+          "layer": 19,
+          "k_fresh_max_abs": 0.25,
+          "v_fresh_max_abs": 0.046875
+        },
+        {
+          "layer": 20,
+          "k_fresh_max_abs": 0.125,
+          "v_fresh_max_abs": 0.0390625
+        },
+        {
+          "layer": 21,
+          "k_fresh_max_abs": 0.25,
+          "v_fresh_max_abs": 0.048828125
+        },
+        {
+          "layer": 22,
+          "k_fresh_max_abs": 0.25,
+          "v_fresh_max_abs": 0.05078125
+        },
+        {
+          "layer": 23,
+          "k_fresh_max_abs": 0.25,
+          "v_fresh_max_abs": 0.0625
+        },
+        {
+          "layer": 24,
+          "k_fresh_max_abs": 0.25,
+          "v_fresh_max_abs": 0.07421875
+        },
+        {
+          "layer": 25,
+          "k_fresh_max_abs": 0.25,
+          "v_fresh_max_abs": 0.07421875
+        },
+        {
+          "layer": 26,
+          "k_fresh_max_abs": 0.25,
+          "v_fresh_max_abs": 0.08203125
+        },
+        {
+          "layer": 27,
+          "k_fresh_max_abs": 0.25,
+          "v_fresh_max_abs": 0.10546875
+        },
+        {
+          "layer": 28,
+          "k_fresh_max_abs": 0.25,
+          "v_fresh_max_abs": 0.125
+        },
+        {
+          "layer": 29,
+          "k_fresh_max_abs": 0.25,
+          "v_fresh_max_abs": 0.115234375
+        },
+        {
+          "layer": 30,
+          "k_fresh_max_abs": 0.25,
+          "v_fresh_max_abs": 0.13671875
+        },
+        {
+          "layer": 31,
+          "k_fresh_max_abs": 0.1875,
+          "v_fresh_max_abs": 0.09765625
+        }
+      ],
+      "fresh_row_kv_max_abs_difference": 0.25,
+      "selective_vs_dense_max_logit_abs_difference": 0.5859375,
+      "selective_vs_dense_action_token_ids_equal": false,
+      "dense_reference_k_rows_projected_per_layer": "all prefill positions",
+      "bf16_roundoff_note": "Fresh K/V rows are separately reported because dense and selected GEMM row counts can cause BF16 rounding differences; reused rows must remain exact."
+    },
+    {
+      "configuration": "B_robotics_prompts_gripper_tr0",
+      "status": "passed",
+      "mask_fresh_tokens": 41,
+      "mask_reused_tokens": 215,
+      "visual_layout": [
+        1,
+        256
+      ],
+      "layers_checked": 32,
+      "selective_q_rows_per_layer": 292,
+      "selective_k_rows_per_layer": 77,
+      "selective_v_rows_per_layer": 77,
+      "dense_reference": "independent full K/V projection on the same forward hidden states, then Stage3B overwrite of reuse indices with source K/V",
+      "reused_rows_bitwise_equal_dense_substitution": true,
+      "fresh_row_kv_max_abs_difference_by_layer": [
+        {
+          "layer": 0,
+          "k_fresh_max_abs": 0.015625,
+          "v_fresh_max_abs": 0.001953125
+        },
+        {
+          "layer": 1,
+          "k_fresh_max_abs": 0.03125,
+          "v_fresh_max_abs": 0.0078125
+        },
+        {
+          "layer": 2,
+          "k_fresh_max_abs": 0.0625,
+          "v_fresh_max_abs": 0.0078125
+        },
+        {
+          "layer": 3,
+          "k_fresh_max_abs": 0.125,
+          "v_fresh_max_abs": 0.0078125
+        },
+        {
+          "layer": 4,
+          "k_fresh_max_abs": 0.125,
+          "v_fresh_max_abs": 0.015625
+        },
+        {
+          "layer": 5,
+          "k_fresh_max_abs": 0.125,
+          "v_fresh_max_abs": 0.015625
+        },
+        {
+          "layer": 6,
+          "k_fresh_max_abs": 0.125,
+          "v_fresh_max_abs": 0.01953125
+        },
+        {
+          "layer": 7,
+          "k_fresh_max_abs": 0.125,
+          "v_fresh_max_abs": 0.0234375
+        },
+        {
+          "layer": 8,
+          "k_fresh_max_abs": 0.125,
+          "v_fresh_max_abs": 0.015625
+        },
+        {
+          "layer": 9,
+          "k_fresh_max_abs": 0.125,
+          "v_fresh_max_abs": 0.0234375
+        },
+        {
+          "layer": 10,
+          "k_fresh_max_abs": 0.125,
+          "v_fresh_max_abs": 0.015625
+        },
+        {
+          "layer": 11,
+          "k_fresh_max_abs": 0.125,
+          "v_fresh_max_abs": 0.0234375
+        },
+        {
+          "layer": 12,
+          "k_fresh_max_abs": 0.125,
+          "v_fresh_max_abs": 0.03125
+        },
+        {
+          "layer": 13,
+          "k_fresh_max_abs": 0.125,
+          "v_fresh_max_abs": 0.0234375
+        },
+        {
+          "layer": 14,
+          "k_fresh_max_abs": 0.125,
+          "v_fresh_max_abs": 0.03125
+        },
+        {
+          "layer": 15,
+          "k_fresh_max_abs": 0.125,
+          "v_fresh_max_abs": 0.0390625
+        },
+        {
+          "layer": 16,
+          "k_fresh_max_abs": 0.125,
+          "v_fresh_max_abs": 0.03125
+        },
+        {
+          "layer": 17,
+          "k_fresh_max_abs": 0.25,
+          "v_fresh_max_abs": 0.03515625
+        },
+        {
+          "layer": 18,
+          "k_fresh_max_abs": 0.125,
+          "v_fresh_max_abs": 0.03515625
+        },
+        {
+          "layer": 19,
+          "k_fresh_max_abs": 0.25,
+          "v_fresh_max_abs": 0.046875
+        },
+        {
+          "layer": 20,
+          "k_fresh_max_abs": 0.125,
+          "v_fresh_max_abs": 0.0390625
+        },
+        {
+          "layer": 21,
+          "k_fresh_max_abs": 0.25,
+          "v_fresh_max_abs": 0.048828125
+        },
+        {
+          "layer": 22,
+          "k_fresh_max_abs": 0.25,
+          "v_fresh_max_abs": 0.05078125
+        },
+        {
+          "layer": 23,
+          "k_fresh_max_abs": 0.25,
+          "v_fresh_max_abs": 0.0625
+        },
+        {
+          "layer": 24,
+          "k_fresh_max_abs": 0.25,
+          "v_fresh_max_abs": 0.07421875
+        },
+        {
+          "layer": 25,
+          "k_fresh_max_abs": 0.25,
+          "v_fresh_max_abs": 0.07421875
+        },
+        {
+          "layer": 26,
+          "k_fresh_max_abs": 0.25,
+          "v_fresh_max_abs": 0.08203125
+        },
+        {
+          "layer": 27,
+          "k_fresh_max_abs": 0.25,
+          "v_fresh_max_abs": 0.10546875
+        },
+        {
+          "layer": 28,
+          "k_fresh_max_abs": 0.25,
+          "v_fresh_max_abs": 0.125
+        },
+        {
+          "layer": 29,
+          "k_fresh_max_abs": 0.25,
+          "v_fresh_max_abs": 0.115234375
+        },
+        {
+          "layer": 30,
+          "k_fresh_max_abs": 0.25,
+          "v_fresh_max_abs": 0.13671875
+        },
+        {
+          "layer": 31,
+          "k_fresh_max_abs": 0.1875,
+          "v_fresh_max_abs": 0.09765625
+        }
+      ],
+      "fresh_row_kv_max_abs_difference": 0.25,
+      "selective_vs_dense_max_logit_abs_difference": 0.5859375,
+      "selective_vs_dense_action_token_ids_equal": false,
+      "dense_reference_k_rows_projected_per_layer": "all prefill positions",
+      "bf16_roundoff_note": "Fresh K/V rows are separately reported because dense and selected GEMM row counts can cause BF16 rounding differences; reused rows must remain exact."
+    },
+    {
+      "configuration": "C_robotics_prompts_gripper_tr20",
+      "status": "passed",
+      "mask_fresh_tokens": 84,
+      "mask_reused_tokens": 172,
+      "visual_layout": [
+        1,
+        256
+      ],
+      "layers_checked": 32,
+      "selective_q_rows_per_layer": 292,
+      "selective_k_rows_per_layer": 120,
+      "selective_v_rows_per_layer": 120,
+      "dense_reference": "independent full K/V projection on the same forward hidden states, then Stage3B overwrite of reuse indices with source K/V",
+      "reused_rows_bitwise_equal_dense_substitution": true,
+      "fresh_row_kv_max_abs_difference_by_layer": [
+        {
+          "layer": 0,
+          "k_fresh_max_abs": 0.01171875,
+          "v_fresh_max_abs": 0.001953125
+        },
+        {
+          "layer": 1,
+          "k_fresh_max_abs": 0.03125,
+          "v_fresh_max_abs": 0.0078125
+        },
+        {
+          "layer": 2,
+          "k_fresh_max_abs": 0.0625,
+          "v_fresh_max_abs": 0.015625
+        },
+        {
+          "layer": 3,
+          "k_fresh_max_abs": 0.125,
+          "v_fresh_max_abs": 0.0078125
+        },
+        {
+          "layer": 4,
+          "k_fresh_max_abs": 0.125,
+          "v_fresh_max_abs": 0.015625
+        },
+        {
+          "layer": 5,
+          "k_fresh_max_abs": 0.125,
+          "v_fresh_max_abs": 0.015625
+        },
+        {
+          "layer": 6,
+          "k_fresh_max_abs": 0.125,
+          "v_fresh_max_abs": 0.015625
+        },
+        {
+          "layer": 7,
+          "k_fresh_max_abs": 0.125,
+          "v_fresh_max_abs": 0.015625
+        },
+        {
+          "layer": 8,
+          "k_fresh_max_abs": 0.125,
+          "v_fresh_max_abs": 0.015625
+        },
+        {
+          "layer": 9,
+          "k_fresh_max_abs": 0.125,
+          "v_fresh_max_abs": 0.015625
+        },
+        {
+          "layer": 10,
+          "k_fresh_max_abs": 0.125,
+          "v_fresh_max_abs": 0.015625
+        },
+        {
+          "layer": 11,
+          "k_fresh_max_abs": 0.125,
+          "v_fresh_max_abs": 0.0234375
+        },
+        {
+          "layer": 12,
+          "k_fresh_max_abs": 0.125,
+          "v_fresh_max_abs": 0.0234375
+        },
+        {
+          "layer": 13,
+          "k_fresh_max_abs": 0.125,
+          "v_fresh_max_abs": 0.0234375
+        },
+        {
+          "layer": 14,
+          "k_fresh_max_abs": 0.125,
+          "v_fresh_max_abs": 0.02734375
+        },
+        {
+          "layer": 15,
+          "k_fresh_max_abs": 0.125,
+          "v_fresh_max_abs": 0.02734375
+        },
+        {
+          "layer": 16,
+          "k_fresh_max_abs": 0.125,
+          "v_fresh_max_abs": 0.0322265625
+        },
+        {
+          "layer": 17,
+          "k_fresh_max_abs": 0.125,
+          "v_fresh_max_abs": 0.03515625
+        },
+        {
+          "layer": 18,
+          "k_fresh_max_abs": 0.1875,
+          "v_fresh_max_abs": 0.04052734375
+        },
+        {
+          "layer": 19,
+          "k_fresh_max_abs": 0.25,
+          "v_fresh_max_abs": 0.0439453125
+        },
+        {
+          "layer": 20,
+          "k_fresh_max_abs": 0.25,
+          "v_fresh_max_abs": 0.046875
+        },
+        {
+          "layer": 21,
+          "k_fresh_max_abs": 0.25,
+          "v_fresh_max_abs": 0.0546875
+        },
+        {
+          "layer": 22,
+          "k_fresh_max_abs": 0.1875,
+          "v_fresh_max_abs": 0.0625
+        },
+        {
+          "layer": 23,
+          "k_fresh_max_abs": 0.25,
+          "v_fresh_max_abs": 0.0703125
+        },
+        {
+          "layer": 24,
+          "k_fresh_max_abs": 0.25,
+          "v_fresh_max_abs": 0.078125
+        },
+        {
+          "layer": 25,
+          "k_fresh_max_abs": 0.25,
+          "v_fresh_max_abs": 0.0888671875
+        },
+        {
+          "layer": 26,
+          "k_fresh_max_abs": 0.25,
+          "v_fresh_max_abs": 0.109375
+        },
+        {
+          "layer": 27,
+          "k_fresh_max_abs": 0.25,
+          "v_fresh_max_abs": 0.103515625
+        },
+        {
+          "layer": 28,
+          "k_fresh_max_abs": 0.25,
+          "v_fresh_max_abs": 0.125
+        },
+        {
+          "layer": 29,
+          "k_fresh_max_abs": 0.25,
+          "v_fresh_max_abs": 0.12890625
+        },
+        {
+          "layer": 30,
+          "k_fresh_max_abs": 0.25,
+          "v_fresh_max_abs": 0.140625
+        },
+        {
+          "layer": 31,
+          "k_fresh_max_abs": 0.25,
+          "v_fresh_max_abs": 0.125
+        }
+      ],
+      "fresh_row_kv_max_abs_difference": 0.25,
+      "selective_vs_dense_max_logit_abs_difference": 0.5625,
+      "selective_vs_dense_action_token_ids_equal": true,
+      "dense_reference_k_rows_projected_per_layer": "all prefill positions",
+      "bf16_roundoff_note": "Fresh K/V rows are separately reported because dense and selected GEMM row counts can cause BF16 rounding differences; reused rows must remain exact."
+    }
+  ]
+}

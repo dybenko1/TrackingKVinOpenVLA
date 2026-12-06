@@ -1,0 +1,40 @@
+{
+  "episodes": [
+    {
+      "arm": "A_original_e3_gripper_tr0",
+      "mean_latency_ms": 1508.9785724897713,
+      "mean_reuse_coverage": 0.5625,
+      "run_fingerprint": "6882b441e5037ac462744bd332c25b59ab32e2ed3ca570d5c88087411c1d0654",
+      "state_id": 0,
+      "steps": 6,
+      "success": false,
+      "task_id": 4,
+      "termination": "horizon"
+    },
+    {
+      "arm": "B_robotics_prompts_gripper_tr0",
+      "mean_latency_ms": 1511.2565746627904,
+      "mean_reuse_coverage": 0.5625,
+      "run_fingerprint": "d3ec17d0e86fd6ae2394d8bc6cc02fb84318b9b90991345d677ac2c04351e05f",
+      "state_id": 0,
+      "steps": 6,
+      "success": false,
+      "task_id": 4,
+      "termination": "horizon"
+    },
+    {
+      "arm": "C_robotics_prompts_gripper_tr20",
+      "mean_latency_ms": 1501.7235760072556,
+      "mean_reuse_coverage": 0.4537760416666667,
+      "run_fingerprint": "c1df69880a3e063e49329e5c3aef2f0398d90e7b2c51aaa3a249de55e7eaacb5",
+      "state_id": 0,
+      "steps": 6,
+      "success": false,
+      "task_id": 4,
+      "termination": "horizon"
+    }
+  ],
+  "mechanism": "six-decision CUDA integration smoke for each of the three arms; smoke is not policy evaluation",
+  "note": "Smoke execution is not closed-loop policy evaluation.",
+  "status": "passed"
+}

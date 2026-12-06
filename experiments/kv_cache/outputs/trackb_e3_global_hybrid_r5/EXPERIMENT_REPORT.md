@@ -148,3 +148,20 @@ The four-arm regression experiment completed all 36 episodes (nine task/state sc
 | Combined gripper + 20% relevance | 9/9 | 115.7 | 49.37% | 1544.0 ms |
 
 Detector fallback caused 6 full-refresh decisions in the gripper arm and 5 in combined. Complete selection overhead was 4.85 ms and 5.40 ms respectively. The combined arm had the highest observed success but sacrificed 6.24 percentage points of reuse versus contemporaneous baseline. Since the benchmark is small and trajectories diverged, this is not causal evidence; none of the arms demonstrated net inference acceleration. All prior results remain preserved.
+
+<!-- E3-RP-GRIPPER-ABLATION:START -->
+
+## E3-RP gripper / task-relevance ablation
+
+Three new 9-scenario regression arms were evaluated with the frozen threshold 0.475, the existing gripper head, and BG-streak-5 rolling K/V. The historical original-E3 + gripper + TR20% reference was not rerun.
+
+| Configuration | Success | Mean steps | Semantic FG | Actual reuse | Mean latency |
+|---|---:|---:|---:|---:|---:|
+| Historical original E3 + gripper + TR20% | 9/9 | 115.7 | 22.3% | 49.4% | 1544.0 |
+| A_original_e3_gripper_tr0 | 7/9 | 149.1 | 23.8% | 60.4% | 1553.6 |
+| B_robotics_prompts_gripper_tr0 | 7/9 | 152.8 | 23.0% | 61.2% | 1553.4 |
+| C_robotics_prompts_gripper_tr20 | 6/9 | 150.9 | 25.2% | 47.7% | 1556.9 |
+
+This is a scenario-paired regression comparison, not a blind holdout; historical trajectories were collected earlier and are not contemporaneous. See `bg_streak5/e3_rp_gripper_ablation/EXPERIMENT_REPORT.md` for checkpoint provenance, preflight, per-scenario outcomes, actual K/V projection skipping, latency and limitations.
+
+<!-- E3-RP-GRIPPER-ABLATION:END -->

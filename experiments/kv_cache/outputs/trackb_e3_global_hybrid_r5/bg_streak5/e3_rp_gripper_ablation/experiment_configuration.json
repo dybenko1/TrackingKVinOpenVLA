@@ -1,0 +1,58 @@
+{
+  "arms": {
+    "A_original_e3_gripper_tr0": {
+      "attention_fraction": 0.0,
+      "detector": true,
+      "semantic_model": "original_e3"
+    },
+    "B_robotics_prompts_gripper_tr0": {
+      "attention_fraction": 0.0,
+      "detector": true,
+      "semantic_model": "robotics_prompts"
+    },
+    "C_robotics_prompts_gripper_tr20": {
+      "attention_fraction": 0.2,
+      "detector": true,
+      "semantic_model": "robotics_prompts"
+    }
+  },
+  "cache": "existing rolling per-token BG-streak-5; independent rolling K/V source; full Q and true K/V skip all 32 layers",
+  "container_git_metadata_available": false,
+  "detector_confidence_threshold": 0.10108617693185806,
+  "detector_feature_source": "original E3 block24 applied to the captured block23 input; this reproduces the exact frozen feature space used for detector training in every semantic arm; one extra block24 operation, never a second DINO backbone/full pass",
+  "detector_grid": "3x3 centered at soft-argmax gripper0_grip_site coordinate",
+  "detector_sha256": "89c1cda35d59f4bed720c63b76100c969df3650fee22c630a384c0cf07fb255f",
+  "e3_epoch26_checkpoint_sha256": "7ee1fe84b9cec2220d5a7bd3d9c5e3eb2c3a05e9b54679d0e065e671ed8564b4",
+  "e3_rp_epoch26_checkpoint_sha256": "631836a645eccc5a6c7bb3b1913f0ba24384f87a83458871ee2cec06ca6b664a",
+  "e3_rp_prompt_bank_fingerprint": "06027f51a7d44a7b2d1893c4d60344c569ea109a40e0b03fc59649980361c865",
+  "e3_threshold": 0.475,
+  "experiment": "E3-RP + Gripper Protection \u2014 Closed-Loop Task-Relevance Ablation",
+  "horizon": 220,
+  "note": "The policy DINO pass is single-pass. Detector features are reproduced using the frozen original E3 block24 on the captured pre-block sequence so detector outputs do not vary when the semantic checkpoint changes.",
+  "runner_sha256": "56e1436fa43fc514ad827de543db71374fca078fca04b3d6437c2cbb36b5d3fd",
+  "scoring": "unchanged E3 RAW sigmoid cosine",
+  "seed": 7,
+  "settling_steps": 10,
+  "smoke_only": false,
+  "software_versions": {
+    "cuda_runtime": "12.8",
+    "gpu": "Orin",
+    "openvla_revision": "962318cec55ac10993ff0f5f43eda9a270b4c873",
+    "python": "3.12.3",
+    "torch": "2.6.0"
+  },
+  "source_commit": "6f0efdc36f258efa21fe000c5f9749aa506d159e",
+  "states": [
+    0,
+    1,
+    2
+  ],
+  "streak_limit": 5,
+  "task_relevance_layer_index": 15,
+  "task_relevance_source": "previous decision assembled Q/K; same existing RefreshAttentionSidecar and ranking; absent from A/B",
+  "tasks": [
+    4,
+    5,
+    7
+  ]
+}

@@ -225,8 +225,16 @@ def run_episode(task_id, state_id, model, processor, dino, runtime, *, smoke_ste
                 manager = AdaptiveRollingKVSkip(model, rolling, layout, capture_attention=TASK_RELEVANCE_ENABLED)
                 def select(features):
                     scores, choice = choose_mask(features, projected, last_attention, bg_streak)
-                    if not TASK_RELEVANCE_ENABLED and (choice["attention_protected"].any() or not np.array_equal(choice["fresh"], choice["foreground"] | choice["bg_streak_refresh"])):
-                        raise RuntimeError("Pure-semantic selection mask differs from FG OR BG-streak refresh")
+                    if not TASK_RELEVANCE_ENABLED:
+                        if choice.get("detector_fallback", False):
+                            # The declared detector fail-safe forces an independent
+                            # full refresh; it supersedes selective-mask composition.
+                            expected_fresh = np.ones(256, dtype=bool)
+                        else:
+                            expected_fresh = (choice["foreground"] | choice["bg_streak_refresh"] |
+                                              choice.get("gripper_protected", np.zeros(256, dtype=bool)))
+                        if choice["attention_protected"].any() or not np.array_equal(choice["fresh"], expected_fresh):
+                            raise RuntimeError("No-attention selection mask differs from declared semantic/gripper/streak selection or detector full-refresh fallback")
                     score_box["scores"] = scores; choice_box["choice"] = choice
                     manager.set_mask(choice["fresh"])
                 tap = E3Block24Tap(dino, select)

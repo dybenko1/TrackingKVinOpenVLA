@@ -1,0 +1,12 @@
+{
+  "actual_reuse_all_decisions": 0.4937034702209414,
+  "configuration": "combined original E3 + gripper + task relevance 20%",
+  "episodes": 9,
+  "mean_end_to_end_latency_ms": 1543.9604085669464,
+  "mean_semantic_fg_coverage": 0.22308402377521613,
+  "mean_steps": 115.66666666666667,
+  "not_rerun": true,
+  "source_summary_sha256": "fee9b4c49f4a60ae74e3e2ee2c4720b438440ebf4368cbbf706f99602ac536c5",
+  "status": "verified_from_previous_published_artifacts",
+  "successes": 9
+}
