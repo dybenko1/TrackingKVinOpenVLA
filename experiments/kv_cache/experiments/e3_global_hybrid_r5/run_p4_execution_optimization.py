@@ -1,0 +1,498 @@
+#!/usr/bin/env python3
+"""Paired fixed-observation P4 benchmark for opt-in selective K/V optimizations.
+
+The benchmark is an offline inference replay, not a policy rollout. Each sample
+uses an authentic saved policy RGB and the mask selected by the completed P2/P3
+episode. Dense fresh cache values are used as the immutable source snapshot so
+this phase isolates execution cost; it does not claim to reproduce aged hybrid
+K/V contents or validate temporal policy behavior.
+"""
+from __future__ import annotations
+
+import argparse
+import csv
+import hashlib
+import json
+import os
+import statistics
+import time
+from pathlib import Path
+
+import numpy as np
+import torch
+
+HERE = Path(__file__).resolve()
+ROOT = HERE.parents[4]
+OUT = ROOT / "experiments/kv_cache/outputs/semantic_temporal_kv_optimization/P4_execution_optimization"
+P2 = ROOT / "experiments/kv_cache/outputs/semantic_temporal_kv_optimization/P2_semantic_temporal_reuse"
+P2M = P2 / "policy_matrix"
+P3 = ROOT / "experiments/kv_cache/outputs/semantic_temporal_kv_optimization/P3_block23_gripper_detector"
+SAMPLE_MANIFEST = OUT / "common_observation_manifest.json"
+CONFIG_PATH = OUT / "configuration.json"
+VARIANTS = {
+    "selective_reference": {},
+    "O1_persistent_buffers": {"buffer_pool": True},
+    "O2_cached_indices": {"optimized_indices": True},
+    "O3_fast_validated_merge": {"fast_merge": True, "strict_row_checks": False},
+    "O1_O2_O3_combined": {"buffer_pool": True, "optimized_indices": True,
+                           "fast_merge": True, "strict_row_checks": False},
+}
+REPEATS = 3
+SEED = 7
+
+
+def sha(path: Path) -> str:
+    h = hashlib.sha256()
+    with Path(path).open("rb") as f:
+        for block in iter(lambda: f.read(1 << 20), b""):
+            h.update(block)
+    return h.hexdigest()
+
+
+def atomic_json(path: Path, data):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_suffix(path.suffix + ".tmp")
+    with tmp.open("w") as f:
+        json.dump(data, f, indent=2, sort_keys=True, default=str)
+        f.write("\n"); f.flush(); os.fsync(f.fileno())
+    os.replace(tmp, path)
+
+
+def atomic_csv(path: Path, rows):
+    rows = list(rows)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    if not rows:
+        raise RuntimeError(f"Refusing to write empty CSV: {path}")
+    tmp = path.with_suffix(path.suffix + ".tmp")
+    with tmp.open("w", newline="") as f:
+        writer = csv.DictWriter(f, fieldnames=list(dict.fromkeys(k for row in rows for k in row)))
+        writer.writeheader(); writer.writerows(rows); f.flush(); os.fsync(f.fileno())
+    os.replace(tmp, path)
+
+
+def _load(path):
+    return json.loads(Path(path).read_text())
+
+
+def _ensure_p3_report():
+    summary_path = P3 / "detector_comparison.json"
+    if not summary_path.is_file():
+        return
+    summary = _load(summary_path)
+    status = _load(P3 / "RUN_STATUS.json") if (P3 / "RUN_STATUS.json").is_file() else {}
+    old = summary.get("original_detector_heldout", {})
+    new = summary.get("block23_detector_heldout", {})
+    lines = ["# P3 — Native block-23 gripper detector", "",
+        f"**Status:** `{status.get('status', 'unknown')}`; predeclared closed-loop acceptance gate: **{'passed' if summary.get('passed_closed_loop_gate') else 'not passed'}**.", "",
+        "The detector head uses native frozen OpenVLA block-23 features captured from the ordinary visual pass. It does not add a second DINO forward or modify policy weights.", "",
+        "## Demonstration-disjoint held-out comparison", "",
+        "| Metric | Original E3 block-24 detector | Native block-23 detector |", "|---|---:|---:|"]
+    for key, label in (("mean_error_px", "Mean center error (px)"), ("median_error_px", "Median center error (px)"),
+                        ("p95_error_px", "P95 center error (px)"), ("exact_patch_accuracy", "Exact-patch accuracy"),
+                        ("within_one_patch_accuracy", "Within-one-patch accuracy"), ("detection_rate", "Accepted detection rate")):
+        lines.append(f"| {label} | {old.get(key, 'unavailable')} | {new.get(key, 'unavailable')} |")
+    lines += ["", f"- New detector: {summary.get('parameter_count', 'unknown')} parameters, {summary.get('new_checkpoint_size_bytes', 'unknown')} bytes.",
+        f"- P3 held-out row count: {summary.get('heldout_rows_valid', 'unknown')}; demo-disjoint split: {summary.get('train_dev_heldout_demo_disjoint', 'unknown')}.",
+        f"- Closed-loop gate: `{summary.get('predeclared_closed_loop_comparability_gate', {})}`.",
+        "- If the gate passed, the matched nine-scenario detector-swap report is in `policy_swap/BLOCK23_DETECTOR_SWAP_REPORT.md`.",
+        "- If the gate failed, no unnecessary detector-swap policy matrix was run.",
+        "- The dataset provides point centers rather than pixel masks; area coverage is unavailable.",
+        "- Results assess this detector split only and do not establish task-disjoint generalization.", ""]
+    (P3 / "BLOCK23_GRIPPER_DETECTOR_REPORT.md").write_text("\n".join(lines))
+
+
+def _choose_arm():
+    summary = _load(P2M / "configuration_summary.json")
+    if summary.get("status") != "complete":
+        raise RuntimeError("P2 selective matrix is not complete")
+    configs = summary.get("configs", [])
+    if len(configs) != 4:
+        raise RuntimeError(f"Expected four completed P2 arms, found {len(configs)}")
+    chosen = max(configs, key=lambda x: (int(x["successes"]), float(x["actual_reuse_all_decisions"]),
+                                          -float(x["mean_end_to_end_latency_ms"]), str(x["configuration"])))
+    p3_status_path = P3 / "RUN_STATUS.json"
+    p3_json = P3 / "detector_comparison.json"
+    use_p3 = False
+    detector_sha = None
+    if p3_status_path.is_file() and p3_json.is_file():
+        p3_status = _load(p3_status_path); p3_summary = _load(p3_json)
+        if p3_status.get("status") == "complete" and p3_summary.get("passed_closed_loop_gate"):
+            swap_status = P3 / "policy_swap/RUN_STATUS.json"
+            swap_report = P3 / "policy_swap/BLOCK23_DETECTOR_SWAP_REPORT.md"
+            if swap_status.is_file() and swap_report.is_file() and _load(swap_status).get("status") == "complete":
+                use_p3 = True; detector_sha = p3_summary.get("new_checkpoint_sha256")
+                chosen_name = _load(swap_status).get("matched_reference_arm")
+                chosen = next((x for x in configs if x["configuration"] == chosen_name), chosen)
+    arm = chosen["configuration"]
+    source = (P3 / "policy_swap" / arm) if use_p3 else (P2M / arm)
+    summary_file = source / "summary.json"
+    if not summary_file.is_file():
+        raise FileNotFoundError(f"Chosen policy summary missing: {summary_file}")
+    return {"arm": arm, "arm_summary": _load(summary_file), "policy_source": str(source),
+            "detector_variant": "native_block23" if use_p3 else "original_e3_block24",
+            "p3_detector_sha256": detector_sha, "p3_detector_swap_used": use_p3}
+
+
+def _select_samples(selection, target=36):
+    source = Path(selection["policy_source"])
+    episodes_dir = source / "episodes"
+    episodes = sorted(episodes_dir.glob("task*_state*.json"))
+    picked = []
+    for ep_path in episodes:
+        ep = _load(ep_path)
+        if ep.get("status") != "complete":
+            continue
+        records = [r for r in ep.get("records", []) if r.get("diagnostic_artifact") and int(r.get("step", 0)) > 0]
+        records = [r for r in records if Path(r["diagnostic_artifact"]).is_file() and int(r.get("actual_reused_tokens", 0)) > 0]
+        if not records:
+            continue
+        # Select across observed reuse coverage, not visually attractive frames.
+        records.sort(key=lambda r: (float(r.get("actual_reuse_coverage", 0.0)), int(r["step"])))
+        n = min(4, len(records))
+        ix = np.linspace(0, len(records) - 1, n).round().astype(int)
+        seen = set()
+        for j in ix:
+            rec = records[int(j)]
+            key = (int(rec["task_id"]), int(rec["state_id"]), int(rec["step"]))
+            if key in seen:
+                continue
+            seen.add(key)
+            path = Path(rec["diagnostic_artifact"])
+            with np.load(path, allow_pickle=False) as z:
+                rgb_key = "policy_input_rgb"
+                mask_key = "fresh_mask" if "fresh_mask" in z.files else "fresh_mask"
+                if rgb_key not in z.files or mask_key not in z.files:
+                    raise RuntimeError(f"Diagnostic NPZ lacks policy RGB/fresh mask: {path}")
+                if np.asarray(z[rgb_key]).shape != (224, 224, 3) or np.asarray(z[mask_key]).shape != (256,):
+                    raise RuntimeError(f"Unexpected RGB/mask geometry in {path}")
+            picked.append({"task_id": key[0], "state_id": key[1], "step": key[2],
+                           "reuse_coverage": float(rec["actual_reuse_coverage"]),
+                           "npz_path": str(path), "npz_sha256": sha(path),
+                           "policy_rgb_sha256": rec.get("policy_rgb_sha256"),
+                           "run_fingerprint": rec.get("run_fingerprint")})
+    if len(picked) < 30:
+        raise RuntimeError(f"P4 needs >=30 common observations; found {len(picked)}")
+    # Keep task/state coverage, then cap to 36 deterministic observations.
+    picked.sort(key=lambda x: (x["task_id"], x["state_id"], x["step"]))
+    return picked[:target]
+
+
+def preflight():
+    p2_matrix = _load(P2M / "RUN_STATUS.json")
+    p2_root = _load(P2 / "RUN_STATUS.json")
+    if p2_matrix.get("status") != "complete" or p2_root.get("closed_loop_status") != "complete":
+        raise RuntimeError("P2 must be fully finalized before P4 preflight")
+    if p2_matrix.get("episodes") != 45:
+        raise RuntimeError("P2 finalizer did not validate all 45 episodes")
+    p3_status = _load(P3 / "RUN_STATUS.json")
+    if p3_status.get("status") not in ("complete", "failed"):
+        raise RuntimeError(f"P3 is not terminal yet: {p3_status}")
+    _ensure_p3_report()
+    selection = _choose_arm()
+    samples = _select_samples(selection)
+    OUT.mkdir(parents=True, exist_ok=True)
+    manifest = {"status": "frozen", "target_samples": len(samples), "selection_rule":
+        "four per completed task/state episode, sampled at evenly spaced observed reuse-coverage ranks; deterministic order",
+        "source_configuration": selection, "samples": samples}
+    atomic_json(SAMPLE_MANIFEST, manifest)
+    config = {"experiment": "P4 isolated runtime execution optimization",
+        "policy_matrix_source": selection["policy_source"], "selected_arm": selection["arm"],
+        "detector_variant": selection["detector_variant"], "P3_detector_sha256": selection["p3_detector_sha256"],
+        "p2_policy_summary": selection["arm_summary"], "samples": len(samples), "repeats": REPEATS,
+        "variants": VARIANTS,
+        "timing_scope": "paired fixed-observation OpenVLA inference; uninstrumented ProjectionRowMonitor; P2's measured selection-component costs reported separately",
+        "source_cache_limitation": "Per-sample source K/V is a Fresh snapshot of the same observation; isolates execution mechanics, not aged rolling-cache numerical effects.",
+        "source_commit": os.popen(f"git -C {ROOT} rev-parse HEAD").read().strip(),
+        "run_fingerprint": hashlib.sha256((SAMPLE_MANIFEST.read_text() + json.dumps(VARIANTS, sort_keys=True)).encode()).hexdigest()}
+    atomic_json(CONFIG_PATH, config)
+    atomic_json(OUT / "RUN_STATUS.json", {"status": "preflight_passed", "stage": "p4_preflight",
+        "samples": len(samples), "selected_arm": selection["arm"], "selected_detector": selection["detector_variant"],
+        "updated_unix": time.time(), "resume_command": f"python {HERE} benchmark --resume"})
+    print(json.dumps({"status": "preflight_passed", "samples": len(samples), "arm": selection["arm"],
+                      "detector": selection["detector_variant"]}, indent=2))
+
+
+def benchmark(resume=False):
+    manifest = _load(SAMPLE_MANIFEST); config = _load(CONFIG_PATH)
+    if manifest.get("status") != "frozen":
+        raise RuntimeError("P4 sample manifest is not frozen")
+    sys_path = str(ROOT)
+    import sys
+    sys.path.insert(0, sys_path)
+    from experiments.kv_cache.experiments.e3_global_hybrid_r5 import e3_bg_streak5 as core
+    from experiments.kv_cache.experiments.adaptive_hybrid_kv_runner import AdaptiveRollingKVSkip
+    from experiments.kv_cache.experiments.e3_global_hybrid_r5.p4_execution_optimization import PersistentRollingBufferPool
+    from experiments.kv_cache.experiments.stage4a_oracle_free_attention import _policy_call
+    from experiments.kv_cache.experiments.closed_loop_language_kv_reuse import seed_everything
+    from experiments.kv_cache.experiments.static_reuse_experiment import clone_prefill_cache
+
+    model, processor, dino, runtime = core.base.load_components()
+    device = torch.device("cuda:0")
+    key = core.base.resolve_unnorm_key(model, "libero_spatial")
+    model.eval()
+    first_attn = model.language_model.model.layers[0].self_attn
+    lm_cfg = model.language_model.config
+    architecture = {"layers": len(model.language_model.model.layers),
+        "hidden_size": int(first_attn.q_proj.in_features), "query_heads": int(first_attn.q_proj.out_features // first_attn.head_dim),
+        "kv_heads": int(first_attn.k_proj.out_features // first_attn.head_dim), "head_dim": int(first_attn.head_dim),
+        "intermediate_size": int(model.language_model.model.layers[0].mlp.gate_proj.out_features),
+        "vocab_size": int(getattr(lm_cfg, "vocab_size", 0)),
+        "attention_backend": getattr(lm_cfg, "_attn_implementation", None),
+        "projection_shapes": {"q": list(first_attn.q_proj.weight.shape), "k": list(first_attn.k_proj.weight.shape),
+                              "v": list(first_attn.v_proj.weight.shape), "o": list(first_attn.o_proj.weight.shape)}}
+    atomic_json(OUT / "model_architecture.json", architecture)
+    attention_enabled = str(config["selected_arm"]).endswith("tr20")
+    results_path = OUT / "paired_latency_benchmark.csv"
+    done_path = OUT / "completed_sample_ids.json"
+    completed = set(_load(done_path).get("sample_ids", [])) if resume and done_path.is_file() else set()
+    rows = []
+    if resume and results_path.is_file():
+        with results_path.open(newline="") as f:
+            rows = list(csv.DictReader(f))
+    total = len(manifest["samples"])
+    buffer_pools = {}
+    buffer_pool_task = None
+    smoke_sample_id = None
+    smoke_reference_actions = None
+    atomic_json(OUT / "RUN_STATUS.json", {"status": "running", "stage": "paired_inference_benchmark",
+        "completed_samples": len(completed), "total_samples": total, "selected_arm": config["selected_arm"],
+        "updated_unix": time.time(), "resume_command": f"python {HERE} benchmark --resume"})
+
+    # Resolve task-language prompts without resetting or stepping the simulator.
+    descriptions = {}
+    for task_id in sorted({int(x["task_id"]) for x in manifest["samples"]}):
+        task, states, env = core.make_env_and_task(task_id)
+        descriptions[task_id] = task.language
+        env.close()
+
+    variants = {name: opts for name, opts in VARIANTS.items()}
+    for si, sample in enumerate(manifest["samples"]):
+        sample_id = f"task{sample['task_id']}_state{sample['state_id']}_step{sample['step']}"
+        if smoke_sample_id is None: smoke_sample_id = sample_id
+        if sample_id in completed:
+            continue
+        if buffer_pool_task != int(sample["task_id"]):
+            buffer_pools.clear()
+            buffer_pool_task = int(sample["task_id"])
+            if device.type == "cuda": torch.cuda.empty_cache()
+        path = Path(sample["npz_path"])
+        if sha(path) != sample["npz_sha256"]:
+            raise RuntimeError(f"P2/P3 sample changed after manifest freeze: {path}")
+        with np.load(path, allow_pickle=False) as z:
+            image = np.asarray(z["policy_input_rgb"], dtype=np.uint8).copy()
+            refresh_mask = np.asarray(z["fresh_mask"], dtype=bool).copy()
+        prompt = f"In: What action should the robot take to {descriptions[int(sample['task_id'])].lower()}?\nOut:"
+        query = core.base.cached_task_queries(descriptions[int(sample["task_id"])], runtime)
+        projected = query["projected"]["e3_global_r5"]
+
+        def call_fresh():
+            dino.blocks[23].load_state_dict(runtime["original_block"], strict=True)
+            seed_everything(SEED)
+            return _policy_call(model, processor, image, prompt, device, key, None, monitor=False)
+
+        torch.cuda.reset_peak_memory_stats(device)
+        fresh_pred, fresh_ms, _ = call_fresh()
+        source_cache = clone_prefill_cache(fresh_pred["cache"])
+        fresh_runs = [(fresh_pred, fresh_ms, float(torch.cuda.max_memory_allocated(device)))]
+        for _ in range(1, REPEATS):
+            torch.cuda.reset_peak_memory_stats(device)
+            fresh_runs.append((*call_fresh()[:2], float(torch.cuda.max_memory_allocated(device))))
+        sample_rows = []
+        for ri, (fresh_i, fresh_latency, fresh_peak) in enumerate(fresh_runs):
+            sample_rows.append({"sample_id": sample_id, "task_id": sample["task_id"], "state_id": sample["state_id"],
+                        "step": sample["step"], "reuse_coverage": sample["reuse_coverage"],
+                        "variant": "Fresh_OpenVLA", "repeat": ri, "latency_ms": float(fresh_latency),
+                        "peak_gpu_memory_bytes": int(fresh_peak),
+                        "persistent_buffer_pool_bytes": 0,
+                        "actual_k_rows_projected": fresh_pred["prefill_length"] * 32,
+                        "actual_v_rows_projected": fresh_pred["prefill_length"] * 32,
+                        "action_token_ids": json.dumps(fresh_i["action_token_ids"]),
+                        "source_mode": "not_applicable"})
+        fresh_tokens = fresh_pred["action_token_ids"]
+        dino.blocks[23].load_state_dict(runtime["e3_payload"]["block"], strict=True)
+
+        for name, options in variants.items():
+            pool = None
+            if options.get("buffer_pool"):
+                pool = buffer_pools.setdefault((name, int(sample["task_id"])), PersistentRollingBufferPool())
+            for repeat in range(REPEATS):
+                source = clone_prefill_cache(source_cache)
+                manager = AdaptiveRollingKVSkip(model, source, dict(fresh_pred["layout"]),
+                    capture_attention=attention_enabled, optimized_indices=options.get("optimized_indices", False),
+                    strict_row_checks=options.get("strict_row_checks", True),
+                    fast_merge=options.get("fast_merge", False),
+                    buffer_pool=pool)
+                manager.set_mask(refresh_mask)
+                # Selection is frozen to the actual episode mask. This tap
+                # includes E3 patch scoring overhead without changing the mask.
+                def score_callback(features):
+                    _ = core.current_e3_probabilities(features, projected)
+                tap = core.E3Block24Tap(dino, score_callback)
+                seed_everything(SEED)
+                torch.cuda.reset_peak_memory_stats(device)
+                with tap:
+                    pred, elapsed, _ = _policy_call(model, processor, image, prompt, device, key,
+                                                    manager, monitor=False)
+                peak_memory = int(torch.cuda.max_memory_allocated(device))
+                if repeat == 0 and sample_id == f"task{manifest['samples'][0]['task_id']}_state{manifest['samples'][0]['state_id']}_step{manifest['samples'][0]['step']}":
+                    # The first pass is a warmup and is not retained.
+                    continue
+                manager.validate(pred["cache"])
+                if tap.calls != 1 or tuple(tap.features.shape) != (1, 256, 1024):
+                    raise RuntimeError("P4 semantic feature hook did not capture exactly one native DINO pass")
+                if sample_id == smoke_sample_id and repeat == 0:
+                    if name == "selective_reference":
+                        smoke_reference_actions = pred["action_token_ids"]
+                    elif smoke_reference_actions is None or pred["action_token_ids"] != smoke_reference_actions:
+                        raise RuntimeError(f"P4 bounded integration smoke failed: {name} action tokens differ from selective reference")
+                expected = int(refresh_mask.sum()) + 1 + (fresh_pred["layout"]["language"][1] - fresh_pred["layout"]["language"][0] + 1)
+                if any(r["k_projected_rows"] != expected or r["v_projected_rows"] != expected
+                       for r in manager.diag["rows_by_layer"]):
+                    raise RuntimeError("P4 measured K/V projection rows disagree with frozen mask")
+                sample_rows.append({"sample_id": sample_id, "task_id": sample["task_id"], "state_id": sample["state_id"],
+                    "step": sample["step"], "reuse_coverage": sample["reuse_coverage"], "variant": name,
+                    "repeat": repeat, "latency_ms": float(elapsed), "actual_k_rows_projected": expected * 32,
+                    "actual_v_rows_projected": expected * 32,
+                    "peak_gpu_memory_bytes": peak_memory,
+                    "persistent_buffer_pool_bytes": int(pool.allocated_bytes) if pool is not None else 0,
+                    "actual_k_rows_skipped": (fresh_pred["prefill_length"] - expected) * 32,
+                    "actual_v_rows_skipped": (fresh_pred["prefill_length"] - expected) * 32,
+                    "action_token_ids": json.dumps(pred["action_token_ids"]),
+                    "exact_action_agreement_fresh": pred["action_token_ids"] == fresh_tokens,
+                    "source_mode": "same-observation Fresh cache snapshot"})
+        rows.extend(sample_rows)
+        atomic_csv(results_path, rows)
+        completed.add(sample_id)
+        atomic_json(done_path, {"sample_ids": sorted(completed), "count": len(completed)})
+        atomic_json(OUT / "RUN_STATUS.json", {"status": "running", "stage": "paired_inference_benchmark",
+            "completed_samples": len(completed), "total_samples": total, "active_sample": sample_id,
+            "updated_unix": time.time(), "resume_command": f"python {HERE} benchmark --resume"})
+        print(f"[P4] completed {len(completed)}/{total} {sample_id}", flush=True)
+    atomic_json(OUT / "RUN_STATUS.json", {"status": "benchmark_complete_pending_report", "stage": "paired_inference_benchmark",
+        "completed_samples": len(completed), "total_samples": total, "updated_unix": time.time(),
+        "resume_command": f"python {HERE} finalize"})
+
+
+def finalize():
+    import pandas as pd
+    config = _load(CONFIG_PATH)
+    rows = pd.read_csv(OUT / "paired_latency_benchmark.csv")
+    if rows.sample_id.nunique() < 30:
+        raise RuntimeError("Fewer than 30 paired observations reached the P4 benchmark")
+    summary = []
+    fresh = rows[rows.variant == "Fresh_OpenVLA"]
+    summary.append({"variant": "Fresh_OpenVLA", "observations": int(fresh.sample_id.nunique()),
+                    "mean_latency_ms": float(fresh.latency_ms.mean()), "median_latency_ms": float(fresh.latency_ms.median()),
+                    "p95_latency_ms": float(fresh.latency_ms.quantile(.95)), "mean_k_rows_skipped": 0, "mean_v_rows_skipped": 0})
+    ref = rows[rows.variant == "selective_reference"].groupby("sample_id").latency_ms.mean()
+    ref_action_rows = rows[rows.variant == "selective_reference"].drop_duplicates("sample_id", keep="first")
+    ref_actions = dict(zip(ref_action_rows.sample_id, ref_action_rows.action_token_ids))
+    acceptance = {}
+    for name in VARIANTS:
+        if name == "selective_reference":
+            subset = rows[rows.variant == name]
+        else:
+            subset = rows[rows.variant == name]
+        per_sample = subset.groupby("sample_id").latency_ms.mean()
+        aligned = per_sample.index.intersection(ref.index)
+        delta = per_sample.loc[aligned] - ref.loc[aligned]
+        actions_match = None
+        if name != "selective_reference":
+            candidate_actions = subset.drop_duplicates("sample_id", keep="first")
+            matched = [json.loads(a) == json.loads(ref_actions[sid]) for sid, a in zip(candidate_actions.sample_id, candidate_actions.action_token_ids)
+                       if sid in ref_actions]
+            actions_match = float(np.mean(matched)) if matched else None
+        # Equal-scenario paired bootstrap; scenarios, not frames, are resampled.
+        grouped_delta = pd.DataFrame({"delta": delta, "scenario": [s.rsplit("_step", 1)[0] for s in delta.index]})
+        scenario_delta = grouped_delta.groupby("scenario").delta.mean().to_numpy()
+        rng = np.random.default_rng(123)
+        if scenario_delta.size:
+            boot = np.asarray([rng.choice(scenario_delta, size=len(scenario_delta), replace=True).mean() for _ in range(5000)])
+            ci_low, ci_high = np.quantile(boot, [.025, .975]).tolist()
+        else:
+            ci_low = ci_high = None
+        accepted = bool(name == "selective_reference" or
+                        (actions_match == 1.0 and ci_high is not None and ci_high < 0.0))
+        acceptance[name] = {"exact_actions_match_selective_reference": actions_match,
+                            "paired_delta_mean_ms": float(delta.mean()) if len(delta) else None,
+                            "scenario_bootstrap_95ci_ms": [ci_low, ci_high],
+                            "accepted_for_integration": accepted}
+        summary.append({"variant": name, "observations": int(per_sample.size),
+            "mean_latency_ms": float(per_sample.mean()), "median_latency_ms": float(per_sample.median()),
+            "p95_latency_ms": float(per_sample.quantile(.95)), "paired_delta_vs_selective_reference_ms":
+            (0.0 if name == "selective_reference" else float(delta.mean())),
+            "mean_k_rows_skipped": float(subset.actual_k_rows_skipped.mean()) if "actual_k_rows_skipped" in subset else None,
+            "mean_v_rows_skipped": float(subset.actual_v_rows_skipped.mean()) if "actual_v_rows_skipped" in subset else None,
+            "accepted_for_integration": accepted,
+            "exact_action_agreement_fresh_fraction": float(subset.groupby("sample_id").exact_action_agreement_fresh.first().mean())
+                if "exact_action_agreement_fresh" in subset else None})
+    atomic_csv(OUT / "optimization_ablation.csv", summary)
+    architecture = _load(OUT / "model_architecture.json")
+    H = architecture["hidden_size"]; I = architecture["intermediate_size"]
+    QH = architecture["query_heads"]; KVH = architecture["kv_heads"]; HD = architecture["head_dim"]
+    layers = architecture["layers"]
+    seq_len = int(rows[rows.variant == "Fresh_OpenVLA"].actual_k_rows_projected.mean() / layers)
+    reused = float(rows[rows.variant == "selective_reference"].reuse_coverage.mean())
+    saved_kv_flops = 4.0 * (reused * 256.0) * H * KVH * HD * layers
+    qkv_attn_mlp_flops = layers * (2.0 * seq_len * H * H + 4.0 * seq_len * H * KVH * HD +
+        2.0 * seq_len * H * H + 6.0 * seq_len * H * I + 4.0 * QH * seq_len * seq_len * HD)
+    atomic_json(OUT / "theoretical_flop_savings.json", {"formula": "FLOPs for omitted K+V linear rows = 4 * reused_visual_tokens * hidden_size * kv_heads * head_dim * layers",
+        "model_architecture": architecture, "mean_prefill_sequence_length": seq_len,
+        "mean_reused_visual_tokens": reused * 256.0, "estimated_omitted_prefill_kv_projection_flops": saved_kv_flops,
+        "estimated_full_llama_prefill_flops_per_decision": qkv_attn_mlp_flops,
+        "upper_bound_fraction_of_llama_prefill_flops": saved_kv_flops / qkv_attn_mlp_flops if qkv_attn_mlp_flops else None,
+        "scope_limitation": "This upper bound excludes unchanged DINO/SigLIP, autoregressive action decoding, selection and cache assembly. It is not a total-inference speedup."})
+    atomic_json(OUT / "numerical_validation.json", {"variants": acceptance,
+        "comparison_reference": "selective_reference uses the same saved selection mask and same-observation Fresh source cache.",
+        "acceptance_rule": "exact action tokens vs selective reference and 95% equal-scenario bootstrap CI for latency delta entirely below zero."})
+    atomic_json(OUT / "kernel_and_memory_profile.json", {"paired_observation_count": int(rows.sample_id.nunique()),
+        "mean_peak_gpu_memory_bytes_by_variant": {name: int(rows[rows.variant == name].groupby("sample_id").peak_gpu_memory_bytes.max().mean())
+            for name in rows.variant.unique()},
+        "persistent_buffer_pool_bytes_by_variant": {name: int(rows[rows.variant == name].persistent_buffer_pool_bytes.max())
+            if "persistent_buffer_pool_bytes" in rows.columns else 0 for name in rows.variant.unique()},
+        "actual_rows_projected_by_variant": {name: {"k_mean": float(g.actual_k_rows_projected.mean()),
+            "v_mean": float(g.actual_v_rows_projected.mean()),
+            "k_skipped_mean": float(g.actual_k_rows_skipped.mean()) if "actual_k_rows_skipped" in g else 0,
+            "v_skipped_mean": float(g.actual_v_rows_skipped.mean()) if "actual_v_rows_skipped" in g else 0}
+            for name, g in rows.groupby("variant")},
+        "note": "Memory values are max allocated during each synchronized policy call. They exclude host-side artifacts and reflect this Jetson/container runtime."})
+    fresh_component_file = P2M / "per_decision_metrics.csv"
+    if fresh_component_file.is_file():
+        with fresh_component_file.open(newline="") as f: component_rows = list(csv.DictReader(f))
+        chosen_arm = config["selected_arm"]
+        component_rows = [r for r in component_rows if r.get("arm") == chosen_arm]
+        columns = [c for c in ("selection_overhead_ms", "detector_inference_ms", "detector_feature_block_ms",
+            "attention_ranking_ms", "attention_capture_ms", "cache_assembly_cpu_ms", "temporal_gate_ms") if c in (component_rows[0] if component_rows else {})]
+        component_summary = {c: {"mean_ms": float(np.mean([float(r[c]) for r in component_rows])) if component_rows else None,
+                                  "median_ms": float(np.median([float(r[c]) for r in component_rows])) if component_rows else None,
+                                  "source": str(fresh_component_file)} for c in columns}
+        atomic_json(OUT / "runtime_component_profile.json", {"selected_arm": chosen_arm, "components": component_summary,
+            "note": "These components are imported from the contemporaneous P2 measurements and are not added to paired core inference latency."})
+    atomic_json(OUT / "RUN_STATUS.json", {"status": "complete", "stage": "paired_inference_benchmark_and_report",
+        "observations": int(rows.sample_id.nunique()), "selected_arm": config["selected_arm"], "updated_unix": time.time()})
+    lines = ["# P4 — K/V execution optimization", "",
+        "**Evaluation type:** fixed-observation offline replay; no actions were applied to LIBERO. The common RGB inputs and masks are from the completed selected P2/P3 arm. For each observation the source snapshot is a Fresh cache from that same observation; this isolates execution behavior and is not a replay of aged rolling cache values.", "",
+        f"Selected policy: `{config['selected_arm']}` with detector `{config['detector_variant']}`. Observations: {rows.sample_id.nunique()}.", "",
+        "## Paired runtime results", "", "| Variant | N | Mean ms | Median ms | P95 ms | Δ vs selective reference | Accepted |", "|---|---:|---:|---:|---:|---:|---|"]
+    for r in summary:
+        lines.append(f"| {r['variant']} | {r['observations']} | {r['mean_latency_ms']:.2f} | {r['median_latency_ms']:.2f} | {r['p95_latency_ms']:.2f} | {r.get('paired_delta_vs_selective_reference_ms', '—')} | {r.get('accepted_for_integration', 'baseline')} |")
+    lines += ["", "## Interpretation limits", "",
+        "The benchmark retains the same OpenVLA model, image processor, generation routine, semantic mask and attention-capture setting across selective variants. It disables the intrusive projection-row monitor during primary timing and validates projection rows and source preservation after each timed forward. P2's saved detector, temporal-gate and selection timings remain separate; this replay does not rerun detector or temporal selection.",
+        "Only an optimization that preserves exact action-token output relative to the selective reference and demonstrates a robust paired latency reduction should be retained. The machine-readable decision is in `numerical_validation.json`. Persistent buffers consume additional memory; the measured implementation is not a KV-storage redesign.", "",
+        "See `paired_latency_benchmark.csv`, `optimization_ablation.csv`, `configuration.json`, and `common_observation_manifest.json` for the exact comparison and provenance.", ""]
+    (OUT / "KV_EXECUTION_OPTIMIZATION_REPORT.md").write_text("\n".join(lines))
+    print(json.dumps({"status": "complete", "summary": summary}, indent=2))
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("stage", choices=("preflight", "benchmark", "finalize"))
+    parser.add_argument("--resume", action="store_true")
+    args = parser.parse_args()
+    if args.stage == "preflight": preflight()
+    elif args.stage == "benchmark": benchmark(resume=args.resume)
+    else: finalize()
+
+
+if __name__ == "__main__":
+    main()
