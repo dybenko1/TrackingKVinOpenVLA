@@ -107,7 +107,13 @@ publish_paths "Publish P4 runtime execution optimization" \
   experiments/kv_cache/outputs/semantic_temporal_kv_optimization/P4_execution_optimization/paired_latency_benchmark.csv \
   experiments/kv_cache/outputs/semantic_temporal_kv_optimization/P4_execution_optimization/optimization_ablation.csv \
   experiments/kv_cache/outputs/semantic_temporal_kv_optimization/P4_execution_optimization/numerical_validation.json \
+  experiments/kv_cache/outputs/semantic_temporal_kv_optimization/P4_execution_optimization/o5_attention_layout_feasibility.json \
   experiments/kv_cache/outputs/semantic_temporal_kv_optimization/P4_execution_optimization/theoretical_flop_savings.json \
   experiments/kv_cache/outputs/semantic_temporal_kv_optimization/P4_execution_optimization/kernel_and_memory_profile.json \
-  experiments/kv_cache/outputs/semantic_temporal_kv_optimization/P4_execution_optimization/runtime_component_profile.json || exit 8
+  experiments/kv_cache/outputs/semantic_temporal_kv_optimization/P4_execution_optimization/runtime_component_profile.json \
+  experiments/kv_cache/outputs/semantic_temporal_kv_optimization/P4_execution_optimization/runtime_component_profile.csv \
+  experiments/kv_cache/outputs/semantic_temporal_kv_optimization/MASTER_EXPERIMENT_REPORT.md \
+  experiments/kv_cache/outputs/semantic_temporal_kv_optimization/phase_completion_summary.json \
+  experiments/kv_cache/outputs/semantic_temporal_kv_optimization/RUN_STATUS.json \
+  experiments/kv_cache/outputs/semantic_temporal_kv_optimization/RESEARCH_DECISIONS.md || exit 8
 log "P4 benchmark and compact artifact publication finished"

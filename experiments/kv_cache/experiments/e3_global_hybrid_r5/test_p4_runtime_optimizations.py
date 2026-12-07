@@ -57,6 +57,20 @@ class P4RuntimeOptimizationTests(unittest.TestCase):
         self.assertEqual(pool.merge_calls, 2)
         self.assertEqual(pool.allocated_bytes, 2 * source0.numel() * source0.element_size())
 
+    def test_fused_selected_kv_projection_matches_separate_fp32_projections(self):
+        torch.manual_seed(123)
+        hidden = torch.randn(2, 7, 16, dtype=torch.float32)
+        k = torch.nn.Linear(16, 8, bias=True)
+        v = torch.nn.Linear(16, 8, bias=True)
+        separate_k = k(hidden)
+        separate_v = v(hidden)
+        fused_weight = torch.cat((k.weight, v.weight), dim=0)
+        fused_bias = torch.cat((k.bias, v.bias), dim=0)
+        fused = torch.nn.functional.linear(hidden, fused_weight, fused_bias)
+        fused_k, fused_v = fused.split(k.out_features, dim=-1)
+        self.assertTrue(torch.allclose(separate_k, fused_k, atol=1e-6, rtol=1e-6))
+        self.assertTrue(torch.allclose(separate_v, fused_v, atol=1e-6, rtol=1e-6))
+
 
 if __name__ == "__main__":
     unittest.main()

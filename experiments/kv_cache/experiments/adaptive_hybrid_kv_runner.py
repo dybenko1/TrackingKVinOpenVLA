@@ -211,7 +211,7 @@ class AdaptiveRollingKVSkip:
     """True full-layer selective K/V projection skipping over rolling cache rows."""
     def __init__(self, model, rolling_cache, layout, on_attention=None, capture_attention=True,
                  *, optimized_indices=False, strict_row_checks=True, fast_merge=False,
-                 buffer_pool=None):
+                 buffer_pool=None, fused_kv_projection=False):
         self.model = model; self.source = rolling_cache; self.layout = dict(layout)
         self.capture_attention = bool(capture_attention)
         # Defaults retain the validated P2 execution path. P4 may enable these
@@ -220,6 +220,7 @@ class AdaptiveRollingKVSkip:
         self.strict_row_checks = bool(strict_row_checks)
         self.fast_merge = bool(fast_merge)
         self.buffer_pool = buffer_pool
+        self.fused_kv_projection = bool(fused_kv_projection)
         self._prepared_indices = None
         self.length = int(layout["prefill_length"]); self.mask = None; self.scores = None
         self.capture_ms = None; self.row_sum_max_error = None; self.on_attention = on_attention
@@ -296,8 +297,27 @@ class AdaptiveRollingKVSkip:
                 kv_heads = module.k_proj.out_features // module.head_dim
                 query_raw = module.q_proj(hidden_states).view(b, n, q_heads, module.head_dim).transpose(1, 2)
                 fresh_hidden = hidden_states.index_select(1, fresh_idx)
-                fresh_k_raw = module.k_proj(fresh_hidden).view(b, fresh_idx.numel(), kv_heads, module.head_dim).transpose(1, 2)
-                fresh_v = module.v_proj(fresh_hidden).view(b, fresh_idx.numel(), kv_heads, module.head_dim).transpose(1, 2)
+                if self.fused_kv_projection:
+                    # O4 experiment: concatenate the existing frozen K/V
+                    # weights for this layer and use one selected-row GEMM.
+                    # This deliberately includes weight-concatenation cost in
+                    # the measured forward; no persistent duplicate weights
+                    # are retained and the checkpoint is never modified.
+                    kv_weight = torch.cat((module.k_proj.weight, module.v_proj.weight), dim=0)
+                    if module.k_proj.bias is None and module.v_proj.bias is None:
+                        kv_bias = None
+                    elif module.k_proj.bias is not None and module.v_proj.bias is not None:
+                        kv_bias = torch.cat((module.k_proj.bias, module.v_proj.bias), dim=0)
+                    else:
+                        raise RuntimeError("Cannot fuse K/V projections with asymmetric bias configuration")
+                    kv = torch.nn.functional.linear(fresh_hidden, kv_weight, kv_bias)
+                    k_width = module.k_proj.out_features
+                    fresh_k_raw, fresh_v_raw = kv.split(k_width, dim=-1)
+                else:
+                    fresh_k_raw = module.k_proj(fresh_hidden)
+                    fresh_v_raw = module.v_proj(fresh_hidden)
+                fresh_k_raw = fresh_k_raw.view(b, fresh_idx.numel(), kv_heads, module.head_dim).transpose(1, 2)
+                fresh_v = fresh_v_raw.view(b, fresh_idx.numel(), kv_heads, module.head_dim).transpose(1, 2)
                 cos, sin = position_embeddings
                 query, _ = apply_rotary_pos_emb(query_raw, query_raw, cos, sin)
                 _, fresh_k = apply_rotary_pos_emb(fresh_k_raw, fresh_k_raw,
