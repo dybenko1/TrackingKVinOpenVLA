@@ -232,7 +232,8 @@ def run_episode(task_id, state_id, model, processor, dino, runtime, *, smoke_ste
                             expected_fresh = np.ones(256, dtype=bool)
                         else:
                             expected_fresh = (choice["foreground"] | choice["bg_streak_refresh"] |
-                                              choice.get("gripper_protected", np.zeros(256, dtype=bool)))
+                                              choice.get("gripper_protected", np.zeros(256, dtype=bool)) |
+                                              choice.get("temporally_unsafe", np.zeros(256, dtype=bool)))
                         if choice["attention_protected"].any() or not np.array_equal(choice["fresh"], expected_fresh):
                             raise RuntimeError("No-attention selection mask differs from declared semantic/gripper/streak selection or detector full-refresh fallback")
                     score_box["scores"] = scores; choice_box["choice"] = choice
