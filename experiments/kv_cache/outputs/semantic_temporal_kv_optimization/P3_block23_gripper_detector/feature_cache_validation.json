@@ -1,0 +1,19 @@
+{
+  "block23_index": 22,
+  "cache_reused": false,
+  "dtype": "float16",
+  "feature_sha256": "3be898a521049c7d5c4bcbe1828e5a479d99e8113046d8d6a998d4d828520451",
+  "feature_shape": [
+    6920,
+    256,
+    1024
+  ],
+  "legacy_cache_incompatibility": "legacy cache inputs are 128x128 source images without final policy RGB 180-degree rotation and center crop; sample RGB pixel MAE after exact policy transform was 0.615/255, so cached spatial features were regenerated",
+  "legacy_cache_reused": false,
+  "one_dino_forward_per_batch": true,
+  "openvla_revision": "962318cec55ac10993ff0f5f43eda9a270b4c873",
+  "patch_slice": "[:,5:261]",
+  "policy_rgb_geometry": "exact stored 224x224 policy RGB, processed by same OpenVLA processor as inference",
+  "source_row_map_sha256": "4a5b52d9b0b9f1210b607716c312b56a29a55007e889ef4d02ac95fd61375db2",
+  "status": "passed"
+}
