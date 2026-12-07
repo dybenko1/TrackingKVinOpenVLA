@@ -125,7 +125,8 @@ def confidence_requires_refresh(previous_margin: float | None, threshold: float 
     return previous_margin is None or not np.isfinite(previous_margin) or previous_margin < threshold
 
 
-def rolling_merge_rows(source: torch.Tensor, fresh_rows: torch.Tensor, positions: torch.Tensor, *, axis: int = 2) -> torch.Tensor:
+def rolling_merge_rows(source: torch.Tensor, fresh_rows: torch.Tensor, positions: torch.Tensor, *, axis: int = 2,
+                       validate_bounds: bool = True) -> torch.Tensor:
     """Create a new rolling tensor by replacing only this step's fresh rows.
 
     The source is never mutated. ``fresh_rows`` follows ``positions`` in the
@@ -136,7 +137,10 @@ def rolling_merge_rows(source: torch.Tensor, fresh_rows: torch.Tensor, positions
     idx = torch.as_tensor(positions, dtype=torch.long, device=source.device)
     if idx.ndim != 1 or fresh_rows.shape[axis] != idx.numel():
         raise ValueError("positions must match the fresh row count")
-    if idx.numel() and (int(idx.min()) < 0 or int(idx.max()) >= source.shape[axis]):
+    # The optional fast path is only for callers that validate fixed token
+    # positions once before entering a multi-layer inference. In that case,
+    # repeating int(idx.min/max()) would synchronize the GPU for every layer.
+    if validate_bounds and idx.numel() and (int(idx.min()) < 0 or int(idx.max()) >= source.shape[axis]):
         raise ValueError("rolling update position is out of bounds")
     result = source.clone()
     result.index_copy_(axis, idx, fresh_rows.to(device=source.device, dtype=source.dtype))

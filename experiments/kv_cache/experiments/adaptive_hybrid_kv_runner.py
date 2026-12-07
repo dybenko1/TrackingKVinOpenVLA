@@ -209,9 +209,16 @@ def attention_scores_from_assembled(module, q_rot, assembled_k, attention_mask, 
 
 class AdaptiveRollingKVSkip:
     """True full-layer selective K/V projection skipping over rolling cache rows."""
-    def __init__(self, model, rolling_cache, layout, on_attention=None, capture_attention=True):
+    def __init__(self, model, rolling_cache, layout, on_attention=None, capture_attention=True,
+                 *, optimized_indices=False, strict_row_checks=True, fast_merge=False):
         self.model = model; self.source = rolling_cache; self.layout = dict(layout)
         self.capture_attention = bool(capture_attention)
+        # Defaults retain the validated P2 execution path. P4 may enable these
+        # switches one at a time after independent numerical validation.
+        self.optimized_indices = bool(optimized_indices)
+        self.strict_row_checks = bool(strict_row_checks)
+        self.fast_merge = bool(fast_merge)
+        self._prepared_indices = None
         self.length = int(layout["prefill_length"]); self.mask = None; self.scores = None
         self.capture_ms = None; self.row_sum_max_error = None; self.on_attention = on_attention
         self.original_forwards = {}; self.diag = {"layers": [], "rows_by_layer": [], "decode_rows_by_layer": [], "unexpected": []}
@@ -220,6 +227,34 @@ class AdaptiveRollingKVSkip:
         m = np.asarray(mask, dtype=bool)
         if m.shape != (256,): raise ValueError(f"Need 256 refresh decisions, got {m.shape}")
         self.mask = m.copy()
+        if self.optimized_indices:
+            # The indices are invariant across all 32 decoder layers for this
+            # decision. Construct host-side positions once, validate the
+            # layout once, and upload a single set for reuse by every layer.
+            vs, ve = self.layout["visual"]
+            if (vs, ve) != LAYOUT_VISUAL:
+                raise RuntimeError(f"Unsupported visual layout {vs, ve}")
+            source_layers = cache_layers(self.source)
+            if len(source_layers) != 32:
+                raise RuntimeError("Rolling cache must contain exactly 32 layers")
+            device = source_layers[0][0].device
+            fresh_np = np.flatnonzero(m).astype(np.int64) + int(vs)
+            reused_np = np.flatnonzero(~m).astype(np.int64) + int(vs)
+            lang_start, lang_end = self.layout["language"]
+            if int(lang_start) < 0 or int(lang_end) >= self.length or int(lang_end) < int(lang_start):
+                raise RuntimeError("Language token span is outside the cached prefill sequence")
+            visual_fresh = torch.as_tensor(fresh_np, dtype=torch.long, device=device)
+            visual_reused = torch.as_tensor(reused_np, dtype=torch.long, device=device)
+            language = torch.arange(int(lang_start), int(lang_end) + 1, dtype=torch.long, device=device)
+            fresh = torch.cat((torch.zeros(1, dtype=torch.long, device=device), visual_fresh, language))
+            if fresh.numel() != 1 + int(m.sum()) + (int(lang_end) - int(lang_start) + 1):
+                raise RuntimeError("Prepared fresh positions do not match the selection mask")
+            self._prepared_indices = {
+                "visual_fresh": visual_fresh,
+                "visual_reused": visual_reused,
+                "language": language,
+                "fresh": fresh,
+            }
 
     def __enter__(self):
         if self.source is None: raise RuntimeError("Rolling cache is absent")
@@ -243,9 +278,18 @@ class AdaptiveRollingKVSkip:
                 if self.mask is None: raise RuntimeError("V2 mask callback did not run before Llama prefill")
                 b, n, _ = hidden_states.shape; device = hidden_states.device
                 vs, ve = self.layout["visual"]; ls, le = self.layout["language"]
-                visual_fresh_idx = torch.as_tensor(np.flatnonzero(self.mask) + vs, dtype=torch.long, device=device)
-                language_idx = torch.arange(ls, le + 1, dtype=torch.long, device=device)
-                fresh_idx = torch.cat((torch.zeros(1, dtype=torch.long, device=device), visual_fresh_idx, language_idx))
+                if self.optimized_indices:
+                    if self._prepared_indices is None:
+                        raise RuntimeError("Optimized position indices were not prepared before the forward")
+                    visual_fresh_idx = self._prepared_indices["visual_fresh"]
+                    reused_visual_idx = self._prepared_indices["visual_reused"]
+                    fresh_idx = self._prepared_indices["fresh"]
+                else:
+                    visual_fresh_idx = torch.as_tensor(np.flatnonzero(self.mask) + vs, dtype=torch.long, device=device)
+                    fresh_idx = torch.cat((torch.zeros(1, dtype=torch.long, device=device), visual_fresh_idx,
+                                           torch.arange(ls, le + 1, dtype=torch.long, device=device)))
+                    reused_visual_idx = torch.as_tensor(np.flatnonzero(~self.mask) + vs,
+                        dtype=torch.long, device=device)
                 q_heads = module.q_proj.out_features // module.head_dim
                 kv_heads = module.k_proj.out_features // module.head_dim
                 query_raw = module.q_proj(hidden_states).view(b, n, q_heads, module.head_dim).transpose(1, 2)
@@ -257,19 +301,20 @@ class AdaptiveRollingKVSkip:
                 _, fresh_k = apply_rotary_pos_emb(fresh_k_raw, fresh_k_raw,
                     cos.index_select(1, fresh_idx), sin.index_select(1, fresh_idx))
                 old_k, old_v = source_layers[module.layer_idx]
-                key = rolling_merge_rows(old_k, fresh_k, fresh_idx, axis=2)
-                value = rolling_merge_rows(old_v, fresh_v, fresh_idx, axis=2)
+                key = rolling_merge_rows(old_k, fresh_k, fresh_idx, axis=2,
+                                         validate_bounds=not self.fast_merge)
+                value = rolling_merge_rows(old_v, fresh_v, fresh_idx, axis=2,
+                                           validate_bounds=not self.fast_merge)
                 projected_rows = int(fresh_idx.numel())
-                reused_visual_idx = torch.as_tensor(np.flatnonzero(~self.mask) + vs,
-                    dtype=torch.long, device=device)
-                if not torch.equal(key.index_select(2, fresh_idx), fresh_k):
-                    raise AssertionError(f"Layer {module.layer_idx}: freshly projected K rows mismatch")
-                if not torch.equal(value.index_select(2, fresh_idx), fresh_v):
-                    raise AssertionError(f"Layer {module.layer_idx}: freshly projected V rows mismatch")
-                if not torch.equal(key.index_select(2, reused_visual_idx), old_k.index_select(2, reused_visual_idx)):
-                    raise AssertionError(f"Layer {module.layer_idx}: rolling K rows changed before attention")
-                if not torch.equal(value.index_select(2, reused_visual_idx), old_v.index_select(2, reused_visual_idx)):
-                    raise AssertionError(f"Layer {module.layer_idx}: rolling V rows changed before attention")
+                if self.strict_row_checks:
+                    if not torch.equal(key.index_select(2, fresh_idx), fresh_k):
+                        raise AssertionError(f"Layer {module.layer_idx}: freshly projected K rows mismatch")
+                    if not torch.equal(value.index_select(2, fresh_idx), fresh_v):
+                        raise AssertionError(f"Layer {module.layer_idx}: freshly projected V rows mismatch")
+                    if not torch.equal(key.index_select(2, reused_visual_idx), old_k.index_select(2, reused_visual_idx)):
+                        raise AssertionError(f"Layer {module.layer_idx}: rolling K rows changed before attention")
+                    if not torch.equal(value.index_select(2, reused_visual_idx), old_v.index_select(2, reused_visual_idx)):
+                        raise AssertionError(f"Layer {module.layer_idx}: rolling V rows changed before attention")
                 if module.layer_idx == 15 and self.capture_attention:
                     t0 = time.perf_counter(); torch.cuda.synchronize(device)
                     self.scores, self.row_sum_max_error = attention_scores_from_assembled(
