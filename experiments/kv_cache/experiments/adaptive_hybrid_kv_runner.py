@@ -210,7 +210,8 @@ def attention_scores_from_assembled(module, q_rot, assembled_k, attention_mask, 
 class AdaptiveRollingKVSkip:
     """True full-layer selective K/V projection skipping over rolling cache rows."""
     def __init__(self, model, rolling_cache, layout, on_attention=None, capture_attention=True,
-                 *, optimized_indices=False, strict_row_checks=True, fast_merge=False):
+                 *, optimized_indices=False, strict_row_checks=True, fast_merge=False,
+                 buffer_pool=None):
         self.model = model; self.source = rolling_cache; self.layout = dict(layout)
         self.capture_attention = bool(capture_attention)
         # Defaults retain the validated P2 execution path. P4 may enable these
@@ -218,6 +219,7 @@ class AdaptiveRollingKVSkip:
         self.optimized_indices = bool(optimized_indices)
         self.strict_row_checks = bool(strict_row_checks)
         self.fast_merge = bool(fast_merge)
+        self.buffer_pool = buffer_pool
         self._prepared_indices = None
         self.length = int(layout["prefill_length"]); self.mask = None; self.scores = None
         self.capture_ms = None; self.row_sum_max_error = None; self.on_attention = on_attention
@@ -301,10 +303,16 @@ class AdaptiveRollingKVSkip:
                 _, fresh_k = apply_rotary_pos_emb(fresh_k_raw, fresh_k_raw,
                     cos.index_select(1, fresh_idx), sin.index_select(1, fresh_idx))
                 old_k, old_v = source_layers[module.layer_idx]
-                key = rolling_merge_rows(old_k, fresh_k, fresh_idx, axis=2,
-                                         validate_bounds=not self.fast_merge)
-                value = rolling_merge_rows(old_v, fresh_v, fresh_idx, axis=2,
-                                           validate_bounds=not self.fast_merge)
+                if self.buffer_pool is None:
+                    key = rolling_merge_rows(old_k, fresh_k, fresh_idx, axis=2,
+                                             validate_bounds=not self.fast_merge)
+                    value = rolling_merge_rows(old_v, fresh_v, fresh_idx, axis=2,
+                                               validate_bounds=not self.fast_merge)
+                else:
+                    key = self.buffer_pool.merge(module.layer_idx, "key", old_k, fresh_k, fresh_idx, axis=2,
+                                                 validate_bounds=not self.fast_merge)
+                    value = self.buffer_pool.merge(module.layer_idx, "value", old_v, fresh_v, fresh_idx, axis=2,
+                                                   validate_bounds=not self.fast_merge)
                 projected_rows = int(fresh_idx.numel())
                 if self.strict_row_checks:
                     if not torch.equal(key.index_select(2, fresh_idx), fresh_k):

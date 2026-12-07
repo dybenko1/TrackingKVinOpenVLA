@@ -6,6 +6,7 @@ from transformers.cache_utils import DynamicCache
 
 from experiments.kv_cache.experiments.adaptive_hybrid_kv_policy import rolling_merge_rows
 from experiments.kv_cache.experiments.adaptive_hybrid_kv_runner import AdaptiveRollingKVSkip
+from experiments.kv_cache.experiments.e3_global_hybrid_r5.p4_execution_optimization import PersistentRollingBufferPool
 
 
 class P4RuntimeOptimizationTests(unittest.TestCase):
@@ -36,6 +37,25 @@ class P4RuntimeOptimizationTests(unittest.TestCase):
         self.assertTrue(torch.equal(optimized._prepared_indices["fresh"], ref_fresh))
         self.assertTrue(torch.equal(optimized._prepared_indices["visual_reused"], ref_reused))
         self.assertEqual(optimized._prepared_indices["fresh"].numel(), 1 + int(mask.sum()) + 14)
+
+    def test_persistent_buffers_alternate_without_mutating_current_source(self):
+        pool = PersistentRollingBufferPool()
+        source0 = torch.arange(1 * 2 * 8 * 3, dtype=torch.float32).reshape(1, 2, 8, 3)
+        source0_before = source0.clone()
+        positions = torch.tensor([1, 5], dtype=torch.long)
+        fresh0 = torch.full((1, 2, 2, 3), 91.0)
+        source1 = pool.merge(0, "key", source0, fresh0, positions)
+        self.assertNotEqual(source1.data_ptr(), source0.data_ptr())
+        self.assertTrue(torch.equal(source0, source0_before))
+        self.assertTrue(torch.equal(source1.index_select(2, positions), fresh0))
+        source1_before = source1.clone()
+        fresh1 = torch.full_like(fresh0, -12.0)
+        source2 = pool.merge(0, "key", source1, fresh1, positions)
+        self.assertNotEqual(source2.data_ptr(), source1.data_ptr())
+        self.assertTrue(torch.equal(source1, source1_before))
+        self.assertTrue(torch.equal(source2, rolling_merge_rows(source1, fresh1, positions)))
+        self.assertEqual(pool.merge_calls, 2)
+        self.assertEqual(pool.allocated_bytes, 2 * source0.numel() * source0.element_size())
 
 
 if __name__ == "__main__":
