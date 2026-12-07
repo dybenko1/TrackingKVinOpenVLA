@@ -1,0 +1,69 @@
+{
+  "acceptance_rule": "exact action tokens vs selective reference and 95% equal-scenario bootstrap CI for latency delta entirely below zero.",
+  "comparison_reference": "selective_reference uses the same saved selection mask and same-observation Fresh source cache.",
+  "variants": {
+    "O1_O2_O3_O4_combined": {
+      "accepted_for_integration": false,
+      "exact_actions_match_selective_reference": 0.8888888888888888,
+      "paired_delta_mean_ms": -37.7327246667981,
+      "scenario_bootstrap_95ci_ms": [
+        -38.946012745428675,
+        -36.55411747764714
+      ]
+    },
+    "O1_O2_O3_combined": {
+      "accepted_for_integration": true,
+      "exact_actions_match_selective_reference": 1.0,
+      "paired_delta_mean_ms": -88.16666735273662,
+      "scenario_bootstrap_95ci_ms": [
+        -89.0983112981943,
+        -87.28479227231418
+      ]
+    },
+    "O1_persistent_buffers": {
+      "accepted_for_integration": true,
+      "exact_actions_match_selective_reference": 1.0,
+      "paired_delta_mean_ms": -2.448604749925241,
+      "scenario_bootstrap_95ci_ms": [
+        -3.8200262573539945,
+        -1.146229539382908
+      ]
+    },
+    "O2_cached_indices": {
+      "accepted_for_integration": true,
+      "exact_actions_match_selective_reference": 1.0,
+      "paired_delta_mean_ms": -21.043637197484113,
+      "scenario_bootstrap_95ci_ms": [
+        -22.253831110127212,
+        -19.787276874039563
+      ]
+    },
+    "O3_fast_validated_merge": {
+      "accepted_for_integration": true,
+      "exact_actions_match_selective_reference": 1.0,
+      "paired_delta_mean_ms": -40.49167700873955,
+      "scenario_bootstrap_95ci_ms": [
+        -42.004747436914364,
+        -39.06156586292327
+      ]
+    },
+    "O4_fused_kv_projection": {
+      "accepted_for_integration": false,
+      "exact_actions_match_selective_reference": 0.8888888888888888,
+      "paired_delta_mean_ms": 68.45160931320774,
+      "scenario_bootstrap_95ci_ms": [
+        67.0041259609139,
+        69.63536240373624
+      ]
+    },
+    "selective_reference": {
+      "accepted_for_integration": true,
+      "exact_actions_match_selective_reference": null,
+      "paired_delta_mean_ms": 0.0,
+      "scenario_bootstrap_95ci_ms": [
+        0.0,
+        0.0
+      ]
+    }
+  }
+}

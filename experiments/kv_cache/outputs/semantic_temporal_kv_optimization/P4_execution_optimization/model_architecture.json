@@ -1,0 +1,28 @@
+{
+  "attention_backend": "sdpa",
+  "head_dim": 128,
+  "hidden_size": 4096,
+  "intermediate_size": 11008,
+  "kv_heads": 32,
+  "layers": 32,
+  "projection_shapes": {
+    "k": [
+      4096,
+      4096
+    ],
+    "o": [
+      4096,
+      4096
+    ],
+    "q": [
+      4096,
+      4096
+    ],
+    "v": [
+      4096,
+      4096
+    ]
+  },
+  "query_heads": 32,
+  "vocab_size": 32064
+}

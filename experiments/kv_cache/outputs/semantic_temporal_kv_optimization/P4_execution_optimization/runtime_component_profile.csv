@@ -1,0 +1,7 @@
+component,mean_ms,median_ms,source
+selection_overhead_ms,3.0954298127968647,3.0196330547332764,/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/semantic_temporal_kv_optimization/P2_semantic_temporal_reuse/policy_matrix/per_decision_metrics.csv
+detector_inference_ms,1.632654818059388,1.5650019645690918,/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/semantic_temporal_kv_optimization/P2_semantic_temporal_reuse/policy_matrix/per_decision_metrics.csv
+detector_feature_block_ms,1.5457672567807288,1.170670986175537,/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/semantic_temporal_kv_optimization/P2_semantic_temporal_reuse/policy_matrix/per_decision_metrics.csv
+attention_ranking_ms,0.10920486601354065,0.10905897617340088,/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/semantic_temporal_kv_optimization/P2_semantic_temporal_reuse/policy_matrix/per_decision_metrics.csv
+attention_capture_ms,2.1949711258077635,2.082968014292419,/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/semantic_temporal_kv_optimization/P2_semantic_temporal_reuse/policy_matrix/per_decision_metrics.csv
+cache_assembly_cpu_ms,0.0,0.0,/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/semantic_temporal_kv_optimization/P2_semantic_temporal_reuse/policy_matrix/per_decision_metrics.csv

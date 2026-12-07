@@ -1,0 +1,8 @@
+{
+  "figures": [
+    "paired_latency_by_variant.png",
+    "selection_component_costs.png",
+    "theoretical_flop_upper_bound.png"
+  ],
+  "status": "complete"
+}

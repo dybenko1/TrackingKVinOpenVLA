@@ -1,0 +1,74 @@
+{
+  "actual_rows_projected_by_variant": {
+    "Fresh_OpenVLA": {
+      "k_mean": 9248.0,
+      "k_skipped_mean": 0,
+      "v_mean": 9248.0,
+      "v_skipped_mean": 0
+    },
+    "O1_O2_O3_O4_combined": {
+      "k_mean": 5484.859813084112,
+      "k_skipped_mean": 3762.2429906542056,
+      "v_mean": 5484.859813084112,
+      "v_skipped_mean": 3762.2429906542056
+    },
+    "O1_O2_O3_combined": {
+      "k_mean": 5484.859813084112,
+      "k_skipped_mean": 3762.2429906542056,
+      "v_mean": 5484.859813084112,
+      "v_skipped_mean": 3762.2429906542056
+    },
+    "O1_persistent_buffers": {
+      "k_mean": 5484.859813084112,
+      "k_skipped_mean": 3762.2429906542056,
+      "v_mean": 5484.859813084112,
+      "v_skipped_mean": 3762.2429906542056
+    },
+    "O2_cached_indices": {
+      "k_mean": 5484.859813084112,
+      "k_skipped_mean": 3762.2429906542056,
+      "v_mean": 5484.859813084112,
+      "v_skipped_mean": 3762.2429906542056
+    },
+    "O3_fast_validated_merge": {
+      "k_mean": 5484.859813084112,
+      "k_skipped_mean": 3762.2429906542056,
+      "v_mean": 5484.859813084112,
+      "v_skipped_mean": 3762.2429906542056
+    },
+    "O4_fused_kv_projection": {
+      "k_mean": 5484.859813084112,
+      "k_skipped_mean": 3762.2429906542056,
+      "v_mean": 5484.859813084112,
+      "v_skipped_mean": 3762.2429906542056
+    },
+    "selective_reference": {
+      "k_mean": 5484.859813084112,
+      "k_skipped_mean": 3762.2429906542056,
+      "v_mean": 5484.859813084112,
+      "v_skipped_mean": 3762.2429906542056
+    }
+  },
+  "mean_peak_gpu_memory_bytes_by_variant": {
+    "Fresh_OpenVLA": 17480307598,
+    "O1_O2_O3_O4_combined": 17536477482,
+    "O1_O2_O3_combined": 17511253176,
+    "O1_persistent_buffers": 17485960533,
+    "O2_cached_indices": 17501179619,
+    "O3_fast_validated_merge": 17501173987,
+    "O4_fused_kv_projection": 17501168455,
+    "selective_reference": 17475931676
+  },
+  "note": "Memory values are max allocated during each synchronized policy call. They exclude host-side artifacts and reflect this Jetson/container runtime.",
+  "paired_observation_count": 36,
+  "persistent_buffer_pool_bytes_by_variant": {
+    "Fresh_OpenVLA": 0,
+    "O1_O2_O3_O4_combined": 306184192,
+    "O1_O2_O3_combined": 306184192,
+    "O1_persistent_buffers": 306184192,
+    "O2_cached_indices": 0,
+    "O3_fast_validated_merge": 0,
+    "O4_fused_kv_projection": 0,
+    "selective_reference": 0
+  }
+}

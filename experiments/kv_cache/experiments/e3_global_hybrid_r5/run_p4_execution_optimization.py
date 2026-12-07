@@ -452,41 +452,62 @@ def benchmark(resume=False):
 
 
 def finalize():
-    import pandas as pd
     config = _load(CONFIG_PATH)
-    rows = pd.read_csv(OUT / "paired_latency_benchmark.csv")
-    if rows.sample_id.nunique() < 30:
+    with (OUT / "paired_latency_benchmark.csv").open(newline="") as f:
+        rows = list(csv.DictReader(f))
+    sample_ids = sorted({r["sample_id"] for r in rows})
+    if len(sample_ids) < 30:
         raise RuntimeError("Fewer than 30 paired observations reached the P4 benchmark")
+    def value(row, key, default=0.0):
+        raw = row.get(key, "")
+        return default if raw in (None, "") else float(raw)
+    def variant_rows(name):
+        return [r for r in rows if r["variant"] == name]
+    def per_sample_mean(subset, key):
+        grouped = {}
+        for row in subset:
+            grouped.setdefault(row["sample_id"], []).append(value(row, key))
+        return {sid: float(np.mean(vals)) for sid, vals in grouped.items()}
+    def per_sample_first(subset, key):
+        out = {}
+        for row in subset:
+            out.setdefault(row["sample_id"], row.get(key))
+        return out
+    def mean_of(mapping):
+        return float(np.mean(list(mapping.values()))) if mapping else None
+    def quantile_of(mapping, q):
+        return float(np.quantile(list(mapping.values()), q)) if mapping else None
     summary = []
-    fresh = rows[rows.variant == "Fresh_OpenVLA"]
-    fresh_by_sample = fresh.groupby("sample_id").latency_ms.mean()
-    summary.append({"variant": "Fresh_OpenVLA", "observations": int(fresh.sample_id.nunique()),
-                    "mean_latency_ms": float(fresh.latency_ms.mean()), "median_latency_ms": float(fresh.latency_ms.median()),
-                    "p95_latency_ms": float(fresh.latency_ms.quantile(.95)), "mean_k_rows_skipped": 0,
+    fresh = variant_rows("Fresh_OpenVLA")
+    fresh_by_sample = per_sample_mean(fresh, "latency_ms")
+    fresh_values = [value(r, "latency_ms") for r in fresh]
+    summary.append({"variant": "Fresh_OpenVLA", "observations": len(fresh_by_sample),
+                    "mean_latency_ms": float(np.mean(fresh_values)), "median_latency_ms": float(np.median(fresh_values)),
+                    "p95_latency_ms": float(np.quantile(fresh_values, .95)), "mean_k_rows_skipped": 0,
                     "mean_v_rows_skipped": 0, "speedup_vs_fresh_fraction": 0.0})
-    ref = rows[rows.variant == "selective_reference"].groupby("sample_id").latency_ms.mean()
-    ref_action_rows = rows[rows.variant == "selective_reference"].drop_duplicates("sample_id", keep="first")
-    ref_actions = dict(zip(ref_action_rows.sample_id, ref_action_rows.action_token_ids))
+    reference_rows = variant_rows("selective_reference")
+    ref = per_sample_mean(reference_rows, "latency_ms")
+    ref_actions = per_sample_first(reference_rows, "action_token_ids")
     acceptance = {}
     for name in VARIANTS:
-        if name == "selective_reference":
-            subset = rows[rows.variant == name]
-        else:
-            subset = rows[rows.variant == name]
-        per_sample = subset.groupby("sample_id").latency_ms.mean()
-        aligned = per_sample.index.intersection(ref.index)
-        delta = per_sample.loc[aligned] - ref.loc[aligned]
-        fresh_aligned = per_sample.index.intersection(fresh_by_sample.index)
-        fresh_delta = per_sample.loc[fresh_aligned] - fresh_by_sample.loc[fresh_aligned]
+        subset = variant_rows(name)
+        per_sample = per_sample_mean(subset, "latency_ms")
+        aligned = sorted(set(per_sample) & set(ref))
+        delta_by_sample = {sid: per_sample[sid] - ref[sid] for sid in aligned}
+        delta = list(delta_by_sample.values())
+        fresh_aligned = sorted(set(per_sample) & set(fresh_by_sample))
+        fresh_delta = [per_sample[sid] - fresh_by_sample[sid] for sid in fresh_aligned]
         actions_match = None
         if name != "selective_reference":
-            candidate_actions = subset.drop_duplicates("sample_id", keep="first")
-            matched = [json.loads(a) == json.loads(ref_actions[sid]) for sid, a in zip(candidate_actions.sample_id, candidate_actions.action_token_ids)
-                       if sid in ref_actions]
+            candidate_actions = per_sample_first(subset, "action_token_ids")
+            matched = [json.loads(candidate_actions[sid]) == json.loads(ref_actions[sid])
+                       for sid in candidate_actions if sid in ref_actions]
             actions_match = float(np.mean(matched)) if matched else None
         # Equal-scenario paired bootstrap; scenarios, not frames, are resampled.
-        grouped_delta = pd.DataFrame({"delta": delta, "scenario": [s.rsplit("_step", 1)[0] for s in delta.index]})
-        scenario_delta = grouped_delta.groupby("scenario").delta.mean().to_numpy()
+        by_scenario = {}
+        for sid, dlt in delta_by_sample.items():
+            by_scenario.setdefault(sid.rsplit("_step", 1)[0], []).append(dlt)
+        scenario_delta = np.asarray([np.mean(v) for v in by_scenario.values()], dtype=np.float64)
         rng = np.random.default_rng(123)
         if scenario_delta.size:
             boot = np.asarray([rng.choice(scenario_delta, size=len(scenario_delta), replace=True).mean() for _ in range(5000)])
@@ -496,27 +517,29 @@ def finalize():
         accepted = bool(name == "selective_reference" or
                         (actions_match == 1.0 and ci_high is not None and ci_high < 0.0))
         acceptance[name] = {"exact_actions_match_selective_reference": actions_match,
-                            "paired_delta_mean_ms": float(delta.mean()) if len(delta) else None,
+                            "paired_delta_mean_ms": float(np.mean(delta)) if delta else None,
                             "scenario_bootstrap_95ci_ms": [ci_low, ci_high],
                             "accepted_for_integration": accepted}
-        summary.append({"variant": name, "observations": int(per_sample.size),
-            "mean_latency_ms": float(per_sample.mean()), "median_latency_ms": float(per_sample.median()),
-            "p95_latency_ms": float(per_sample.quantile(.95)), "paired_delta_vs_selective_reference_ms":
-            (0.0 if name == "selective_reference" else float(delta.mean())),
-            "paired_delta_vs_fresh_ms": float(fresh_delta.mean()) if len(fresh_delta) else None,
-            "speedup_vs_fresh_fraction": float(-fresh_delta.mean() / fresh_by_sample.loc[fresh_aligned].mean()) if len(fresh_delta) else None,
-            "mean_k_rows_skipped": float(subset.actual_k_rows_skipped.mean()) if "actual_k_rows_skipped" in subset else None,
-            "mean_v_rows_skipped": float(subset.actual_v_rows_skipped.mean()) if "actual_v_rows_skipped" in subset else None,
+        sample_latencies = list(per_sample.values())
+        action_fresh = per_sample_first(subset, "exact_action_agreement_fresh")
+        summary.append({"variant": name, "observations": len(per_sample),
+            "mean_latency_ms": float(np.mean(sample_latencies)), "median_latency_ms": float(np.median(sample_latencies)),
+            "p95_latency_ms": float(np.quantile(sample_latencies, .95)), "paired_delta_vs_selective_reference_ms":
+            (0.0 if name == "selective_reference" else (float(np.mean(delta)) if delta else None)),
+            "paired_delta_vs_fresh_ms": float(np.mean(fresh_delta)) if fresh_delta else None,
+            "speedup_vs_fresh_fraction": float(-np.mean(fresh_delta) / np.mean([fresh_by_sample[sid] for sid in fresh_aligned])) if fresh_delta else None,
+            "mean_k_rows_skipped": float(np.mean([value(r, "actual_k_rows_skipped") for r in subset])) if subset and subset[0].get("actual_k_rows_skipped") else None,
+            "mean_v_rows_skipped": float(np.mean([value(r, "actual_v_rows_skipped") for r in subset])) if subset and subset[0].get("actual_v_rows_skipped") else None,
             "accepted_for_integration": accepted,
-            "exact_action_agreement_fresh_fraction": float(subset.groupby("sample_id").exact_action_agreement_fresh.first().mean())
-                if "exact_action_agreement_fresh" in subset else None})
+            "exact_action_agreement_fresh_fraction": float(np.mean([str(v).lower() == "true" for v in action_fresh.values()]))
+                if action_fresh and action_fresh.get(next(iter(action_fresh)), "") not in (None, "") else None})
     atomic_csv(OUT / "optimization_ablation.csv", summary)
     architecture = _load(OUT / "model_architecture.json")
     H = architecture["hidden_size"]; I = architecture["intermediate_size"]
     QH = architecture["query_heads"]; KVH = architecture["kv_heads"]; HD = architecture["head_dim"]
     layers = architecture["layers"]
-    seq_len = int(rows[rows.variant == "Fresh_OpenVLA"].actual_k_rows_projected.mean() / layers)
-    reused = float(rows[rows.variant == "selective_reference"].reuse_coverage.mean())
+    seq_len = int(np.mean([value(r, "actual_k_rows_projected") for r in fresh]) / layers)
+    reused = float(np.mean([value(r, "reuse_coverage") for r in reference_rows]))
     saved_kv_flops = 4.0 * (reused * 256.0) * H * KVH * HD * layers
     qkv_attn_mlp_flops = layers * (2.0 * seq_len * H * H + 4.0 * seq_len * H * KVH * HD +
         2.0 * seq_len * H * H + 6.0 * seq_len * H * I + 4.0 * QH * seq_len * seq_len * HD)
@@ -529,16 +552,25 @@ def finalize():
     atomic_json(OUT / "numerical_validation.json", {"variants": acceptance,
         "comparison_reference": "selective_reference uses the same saved selection mask and same-observation Fresh source cache.",
         "acceptance_rule": "exact action tokens vs selective reference and 95% equal-scenario bootstrap CI for latency delta entirely below zero."})
-    atomic_json(OUT / "kernel_and_memory_profile.json", {"paired_observation_count": int(rows.sample_id.nunique()),
-        "mean_peak_gpu_memory_bytes_by_variant": {name: int(rows[rows.variant == name].groupby("sample_id").peak_gpu_memory_bytes.max().mean())
-            for name in rows.variant.unique()},
-        "persistent_buffer_pool_bytes_by_variant": {name: int(rows[rows.variant == name].persistent_buffer_pool_bytes.max())
-            if "persistent_buffer_pool_bytes" in rows.columns else 0 for name in rows.variant.unique()},
-        "actual_rows_projected_by_variant": {name: {"k_mean": float(g.actual_k_rows_projected.mean()),
-            "v_mean": float(g.actual_v_rows_projected.mean()),
-            "k_skipped_mean": float(g.actual_k_rows_skipped.mean()) if "actual_k_rows_skipped" in g else 0,
-            "v_skipped_mean": float(g.actual_v_rows_skipped.mean()) if "actual_v_rows_skipped" in g else 0}
-            for name, g in rows.groupby("variant")},
+    variant_names = sorted({r["variant"] for r in rows})
+    memory_by_variant = {}
+    pool_bytes_by_variant = {}
+    projection_by_variant = {}
+    for name in variant_names:
+        subset = variant_rows(name)
+        peak_by_sample = {}
+        for r in subset:
+            peak_by_sample[r["sample_id"]] = max(peak_by_sample.get(r["sample_id"], 0), int(value(r, "peak_gpu_memory_bytes")))
+        memory_by_variant[name] = int(np.mean(list(peak_by_sample.values()))) if peak_by_sample else 0
+        pool_bytes_by_variant[name] = max([int(value(r, "persistent_buffer_pool_bytes")) for r in subset] or [0])
+        projection_by_variant[name] = {"k_mean": float(np.mean([value(r, "actual_k_rows_projected") for r in subset])),
+            "v_mean": float(np.mean([value(r, "actual_v_rows_projected") for r in subset])),
+            "k_skipped_mean": float(np.mean([value(r, "actual_k_rows_skipped") for r in subset])) if subset and subset[0].get("actual_k_rows_skipped") else 0,
+            "v_skipped_mean": float(np.mean([value(r, "actual_v_rows_skipped") for r in subset])) if subset and subset[0].get("actual_v_rows_skipped") else 0}
+    atomic_json(OUT / "kernel_and_memory_profile.json", {"paired_observation_count": len(sample_ids),
+        "mean_peak_gpu_memory_bytes_by_variant": memory_by_variant,
+        "persistent_buffer_pool_bytes_by_variant": pool_bytes_by_variant,
+        "actual_rows_projected_by_variant": projection_by_variant,
         "note": "Memory values are max allocated during each synchronized policy call. They exclude host-side artifacts and reflect this Jetson/container runtime."})
     fresh_component_file = P2M / "per_decision_metrics.csv"
     if fresh_component_file.is_file():
@@ -566,8 +598,9 @@ def finalize():
         matplotlib.use("Agg")
         import matplotlib.pyplot as plt
         names = ["Fresh_OpenVLA", *VARIANTS.keys()]
-        means = [float(rows[rows.variant == name].groupby("sample_id").latency_ms.mean().mean()) for name in names]
-        stds = [float(rows[rows.variant == name].groupby("sample_id").latency_ms.mean().std(ddof=0)) for name in names]
+        latency_by_variant = [list(per_sample_mean(variant_rows(name), "latency_ms").values()) for name in names]
+        means = [float(np.mean(v)) for v in latency_by_variant]
+        stds = [float(np.std(v)) for v in latency_by_variant]
         fig, ax = plt.subplots(figsize=(11, 5.8))
         y = np.arange(len(names))
         ax.barh(y, means, xerr=stds, color=["#555555"] + ["#3b82f6"] * len(VARIANTS), alpha=.85, capsize=3)
@@ -578,10 +611,11 @@ def finalize():
         fig.savefig(figure_dir / "paired_latency_by_variant.png", dpi=160); plt.close(fig)
         comp_file = OUT / "runtime_component_profile.csv"
         if comp_file.is_file():
-            comp = pd.read_csv(comp_file).dropna(subset=["mean_ms"])
-            if not comp.empty:
+            with comp_file.open(newline="") as f:
+                comp = [r for r in csv.DictReader(f) if r.get("mean_ms", "") not in ("", "nan", "NaN")]
+            if comp:
                 fig, ax = plt.subplots(figsize=(10, 5.5))
-                ax.barh(comp.component, comp.mean_ms, color="#d97706", alpha=.88)
+                ax.barh([r["component"] for r in comp], [float(r["mean_ms"]) for r in comp], color="#d97706", alpha=.88)
                 ax.set_xlabel("Mean measured component time (ms)")
                 ax.set_title("Selection and sidecar costs imported from contemporaneous P2 measurements")
                 ax.grid(axis="x", alpha=.25); fig.tight_layout()
@@ -597,10 +631,24 @@ def finalize():
     except Exception as exc:
         atomic_json(OUT / "figure_generation.json", {"status": "failed", "error": repr(exc)})
     atomic_json(OUT / "RUN_STATUS.json", {"status": "complete", "stage": "paired_inference_benchmark_and_report",
-        "observations": int(rows.sample_id.nunique()), "selected_arm": config["selected_arm"], "updated_unix": time.time()})
+        "observations": len(sample_ids), "selected_arm": config["selected_arm"], "updated_unix": time.time()})
+    atomic_json(OUT / "summary.json", {
+        "status": "complete",
+        "evaluation_type": "paired fixed-observation offline replay; no LIBERO actions applied",
+        "observations": len(sample_ids),
+        "selected_arm": config["selected_arm"],
+        "detector_variant": config["detector_variant"],
+        "variants": summary,
+        "acceptance": acceptance,
+        "limitations": [
+            "Does not replay aged rolling-cache values.",
+            "Does not demonstrate closed-loop task success or deployment latency.",
+            "P2 selection and detector timing are reported separately, not rerun in this benchmark."
+        ]
+    })
     lines = ["# P4 — K/V execution optimization", "",
         "**Evaluation type:** fixed-observation offline replay; no actions were applied to LIBERO. The common RGB inputs and masks are from the completed selected P2/P3 arm. For each observation the source snapshot is a Fresh cache from that same observation; this isolates execution behavior and is not a replay of aged rolling cache values.", "",
-        f"Selected policy: `{config['selected_arm']}` with detector `{config['detector_variant']}`. Observations: {rows.sample_id.nunique()}.", "",
+        f"Selected policy: `{config['selected_arm']}` with detector `{config['detector_variant']}`. Observations: {len(sample_ids)}.", "",
         "## Paired runtime results", "", "| Variant | N | Mean ms | Median ms | P95 ms | Δ vs selective | Δ vs Fresh | Speedup vs Fresh | Accepted |", "|---|---:|---:|---:|---:|---:|---:|---:|---|"]
     for r in summary:
         lines.append(f"| {r['variant']} | {r['observations']} | {r['mean_latency_ms']:.2f} | {r['median_latency_ms']:.2f} | {r['p95_latency_ms']:.2f} | {r.get('paired_delta_vs_selective_reference_ms', '—')} | {r.get('paired_delta_vs_fresh_ms', '—')} | {r.get('speedup_vs_fresh_fraction', '—')} | {r.get('accepted_for_integration', 'baseline')} |")
@@ -633,7 +681,7 @@ def finalize():
         "P3": {"status": p3_status.get("status"), "report": "P3_block23_gripper_detector/BLOCK23_GRIPPER_DETECTOR_REPORT.md",
                "passed_closed_loop_gate": bool(p3_status.get("passed_closed_loop_gate", False))},
         "P4": {"status": "complete", "report": "P4_execution_optimization/KV_EXECUTION_OPTIMIZATION_REPORT.md",
-               "observations": int(rows.sample_id.nunique()), "variants": list(VARIANTS)},
+               "observations": len(sample_ids), "variants": list(VARIANTS)},
     })
     atomic_json(phase_summary_path, phase_summary)
     root_status_path = ROOT / "experiments/kv_cache/outputs/semantic_temporal_kv_optimization/RUN_STATUS.json"
@@ -658,8 +706,11 @@ def finalize():
         master_text += "\n## P4 — Runtime optimization\n\n" + "\n".join(lines[1:])
     master.write_text(master_text)
     decisions = ROOT / "experiments/kv_cache/outputs/semantic_temporal_kv_optimization/RESEARCH_DECISIONS.md"
-    with decisions.open("a") as f:
-        f.write("\n- P4 execution optimization completed: see `P4_execution_optimization/KV_EXECUTION_OPTIMIZATION_REPORT.md`; retain only variants passing both action-token parity and paired latency criteria. O5 was audited against the active dense Transformers/SDPA path and no unsupported attention rewrite was added.\n")
+    decision_note = "- P4 execution optimization completed: see `P4_execution_optimization/KV_EXECUTION_OPTIMIZATION_REPORT.md`; retain only variants passing both action-token parity and paired latency criteria. O5 was audited against the active dense Transformers/SDPA path and no unsupported attention rewrite was added."
+    prior_decisions = decisions.read_text() if decisions.is_file() else ""
+    if decision_note not in prior_decisions:
+        with decisions.open("a") as f:
+            f.write("\n" + decision_note + "\n")
     print(json.dumps({"status": "complete", "summary": summary}, indent=2))
 
 

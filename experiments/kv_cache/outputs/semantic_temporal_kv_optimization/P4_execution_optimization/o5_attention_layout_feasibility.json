@@ -1,0 +1,17 @@
+{
+  "active_backend": "sdpa",
+  "available_attention_backends": [
+    "flash_attention_2",
+    "flex_attention",
+    "sdpa"
+  ],
+  "decision": "O5 audited; no unsupported attention rewrite attempted. Persistent buffer reuse (O1) is the supported cache-layout optimization measured here.",
+  "dynamic_cache_update_source_excerpt": "    def update(\n        self,\n        key_states: torch.Tensor,\n        value_states: torch.Tensor,\n        layer_idx: int,\n        cache_kwargs: Optional[Dict[str, Any]] = None,\n    ) -> Tuple[torch.Tensor, torch.Tensor]:\n        \"\"\"\n        Updates the cache with the new `key_states` and `value_states` for the layer `layer_idx`.\n\n        Parameters:\n            key_states (`torch.Tensor`):\n                The new key states to cache.\n            value_states (`torch.Tensor`):\n                The new value states to cache.\n            layer_idx (`int`):\n                The index of the layer to cache the states for.\n            cache_kwargs (`Dict[str, Any]`, `optional`):\n                Additional arguments for the cache subclass. No additional arguments are used in `DynamicCache`.\n\n        Return:\n            A tuple containing the updated key and value states.\n        \"\"\"\n        # Update the number of seen tokens\n        if layer_idx == 0:\n            self._seen_tokens += key_states.shape[-2]\n\n        # Update the cache\n        if key_states is not None:\n            if len(self.key_cache) <= layer_idx:\n                # There may be skipped layers, fill them with empty lists\n                for _ in range(len(self.key_cache), layer_idx):\n                    self.key_cache.append([])\n                    self.value_cache.append([])\n                self.key_cache.append(key_states)\n                self.value_cache.append(value_states)\n            elif (\n                len(self.key_cache[layer_idx]) == 0\n            ):  # fills previously skipped layers; checking for tensor causes errors\n                self.key_cache[layer_idx] = key_states\n                self.value_cache[layer_idx] = value_states\n            else:\n                self.key_cache[layer_idx] = torch.cat([self.key_cache[layer_idx], key_states], dim=-2)\n                self.value_cache[layer_idx] = torch.cat([self.value_cache[layer_idx], value_states], dim=-2)\n\n        return self.key_cache[layer_idx], self.value_cache[layer_idx]\n",
+  "finding": "The active Transformers attention interface consumes dense K/V tensors and DynamicCache stores dense per-layer tensors. No installed paged/segmented K/V attention backend is exposed by this policy path. Avoiding full assembled K/V materialization would require a separate attention-kernel implementation, outside this bounded optimization experiment.",
+  "pytorch_sdpa_signature": [
+    "scaled_dot_product_attention(query, key, value, attn_mask=None, dropout_p=0.0,"
+  ],
+  "supports_paged_or_segmented_kv_input": false,
+  "torch_version": "2.6.0",
+  "transformers_version": "4.49.0"
+}

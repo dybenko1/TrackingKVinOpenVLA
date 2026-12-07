@@ -1,0 +1,7 @@
+{
+  "observations": 36,
+  "selected_arm": "S1_semantic_gripper_tr20",
+  "stage": "paired_inference_benchmark_and_report",
+  "status": "complete",
+  "updated_unix": 1796635448.0530276
+}

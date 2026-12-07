@@ -2,7 +2,7 @@
 
 ## Current state
 
-P0 and P1 are complete and published. P2 source-aligned offline replay and exploratory gate calibration are complete. The persistent, contemporaneous P2 policy matrix is running; it contains nine Fresh and 36 selective episodes. P3 dataset/provenance preflight has passed and will begin only after P2 finishes. P4 remains pending. No end-to-end result is available yet.
+P0–P4 pipeline reached terminal status; P3 status is `complete`. See the linked phase reports for methods, numerical caveats, episode results, detector gate and paired runtime measurements. The experiment does not establish deployment safety or generalization beyond its evaluated regression data.
 
 ## P0 — Numerical parity
 
@@ -16,12 +16,12 @@ Both frozen models were measured on identical RGB frames through one shared DINO
 
 Nine historical regression trajectories provided 54 target observations and 8,923 reused source-target token pairs. Source maps were exact on all replayed frames; replayed action-token sequences matched on all 1,342 frames. The preregistered exploratory rule selected normalized block23 feature similarity with cosine threshold 0.97: it rejected 95.30% of upper-decile high-error pairs while retaining 79.26% of historical reuse candidates. These are offline regression-calibrated diagnostics, not independent validation, safety evidence or action outcomes. See [offline P2 report](P2_semantic_temporal_reuse/SEMANTIC_TEMPORAL_REUSE_REPORT.md).
 
-The Fresh control is running first, followed by the four selective arms. Results will be appended to [P2 policy report](P2_semantic_temporal_reuse/policy_matrix/SEMANTIC_TEMPORAL_POLICY_REPORT.md) after all 45 episodes complete.
+The 45-episode policy matrix is complete: Fresh OpenVLA 8/9; the four selective arms scored 7/9, 9/9, 8/9 and 7/9, respectively. The best observed regression cell was S1 (semantic + gripper, 20% attention), with 9/9 success and 49.37% actual reuse, at 1623 ms mean latency. These are previously used regression scenarios, not blind evaluation. See the [P2 policy report](P2_semantic_temporal_reuse/policy_matrix/SEMANTIC_TEMPORAL_POLICY_REPORT.md).
 
 ## P3 — Block23 gripper detector
 
-Dataset preflight passed: one-to-one identity joins for 6,920 rows, unchanged demonstration-disjoint 5,000/1,152/768 splits, and 4,891/1,126/752 valid keypoints. The old block23 cache is not reused for feature values because it came from 128px source images without the final policy rotation/crop. P3 will extract features from the saved exact 224px policy RGB. Training/evaluation has not started. See `P3_block23_gripper_detector/dataset_identity_validation.json`.
+The block23 detector passed the declared localization gate, but its matched policy swap scored 5/9 versus 9/9 for the original block24 detector. Reuse was similar (49.08% versus 49.48%), while mean latency was about 299 ms/decision higher. P4 therefore retained the original block24 detector; the new detector was not selected. See the [P3 report](P3_block23_gripper_detector/BLOCK23_GRIPPER_DETECTOR_REPORT.md) and `P3_block23_gripper_detector/policy_swap/BLOCK23_DETECTOR_SWAP_REPORT.md`.
 
 ## P4 — Runtime optimization
 
-Pending P2 and profiling. No latency gain is claimed from projection-row skips.
+Completed on 36 fixed observations from the selected P2 arm. The O1+O2+O3 combination preserved action tokens exactly against the selective reference and reduced its mean latency by 88.17 ms (95% scenario-bootstrap CI: −89.10 to −87.28 ms). Its mean was 1413.23 ms versus 1416.24 ms for Fresh in this replay, so this does not establish a meaningful end-to-end advantage over Fresh or closed-loop benefit. O4 was rejected because it was slower and failed exact action parity on 4/36 observations. See the [P4 report](P4_execution_optimization/KV_EXECUTION_OPTIMIZATION_REPORT.md) and `P4_execution_optimization/numerical_validation.json`.

@@ -1,0 +1,37 @@
+{
+  "estimated_full_llama_prefill_flops_per_decision": 3786920165376.0,
+  "estimated_omitted_prefill_kv_projection_flops": 252479853194.76636,
+  "formula": "FLOPs for omitted K+V linear rows = 4 * reused_visual_tokens * hidden_size * kv_heads * head_dim * layers",
+  "mean_prefill_sequence_length": 289,
+  "mean_reused_visual_tokens": 117.57009345794393,
+  "model_architecture": {
+    "attention_backend": "sdpa",
+    "head_dim": 128,
+    "hidden_size": 4096,
+    "intermediate_size": 11008,
+    "kv_heads": 32,
+    "layers": 32,
+    "projection_shapes": {
+      "k": [
+        4096,
+        4096
+      ],
+      "o": [
+        4096,
+        4096
+      ],
+      "q": [
+        4096,
+        4096
+      ],
+      "v": [
+        4096,
+        4096
+      ]
+    },
+    "query_heads": 32,
+    "vocab_size": 32064
+  },
+  "scope_limitation": "This upper bound excludes unchanged DINO/SigLIP, autoregressive action decoding, selection and cache assembly. It is not a total-inference speedup.",
+  "upper_bound_fraction_of_llama_prefill_flops": 0.06667155423639565
+}

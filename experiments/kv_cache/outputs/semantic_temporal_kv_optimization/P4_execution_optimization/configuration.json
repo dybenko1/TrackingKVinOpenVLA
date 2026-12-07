@@ -1,0 +1,195 @@
+{
+  "P3_detector_sha256": null,
+  "detector_variant": "original_e3_block24",
+  "experiment": "P4 isolated runtime execution optimization",
+  "o5_attention_layout_finding": "O5 audited; no unsupported attention rewrite attempted. Persistent buffer reuse (O1) is the supported cache-layout optimization measured here.",
+  "p2_policy_summary": {
+    "actual_k_projection_rows_skipped": 4210240,
+    "actual_reuse_all_decisions": 0.4937034702209414,
+    "actual_reuse_selective_decisions": 0.4980090237403101,
+    "actual_v_projection_rows_skipped": 4210240,
+    "attention_fraction_of_eligible_bg": 0.2,
+    "configuration": "S1_semantic_gripper_tr20",
+    "detector_enabled": true,
+    "detector_fallback_decisions": 5,
+    "detector_fallback_fraction": 0.004803073967339097,
+    "episodes": 9,
+    "max_token_age": 4,
+    "mean_additional_gripper_tokens": 1.3006724303554276,
+    "mean_attention_capture_ms": 2.1949711258077635,
+    "mean_attention_protected_tokens": 38.94812680115274,
+    "mean_attention_ranking_ms": 0.10920486601354065,
+    "mean_detector_feature_block_ms": 1.5457672567807288,
+    "mean_detector_inference_ms": 1.632654818059388,
+    "mean_end_to_end_latency_ms": 1623.4259840468812,
+    "mean_full_refresh_latency_ms": 1571.419083332229,
+    "mean_gripper_protected_tokens": 8.956772334293948,
+    "mean_mandatory_fg_coverage": 0.22816477545629202,
+    "mean_selection_overhead_ms": 3.0954298127968647,
+    "mean_selective_latency_ms": 1623.8795325996255,
+    "mean_semantic_fg_coverage": 0.22308402377521613,
+    "mean_steps": 115.66666666666667,
+    "mean_streak_refreshed_tokens": 29.557156580211334,
+    "mean_temporal_source_age": 1.2147649495677233,
+    "mean_temporal_source_similarity": 0.9708891205210507,
+    "mean_temporally_unsafe_tokens": 0.0,
+    "mean_token_age": 1.2147649495677233,
+    "median_end_to_end_latency_ms": 1551.374701957684,
+    "p95_end_to_end_latency_ms": 1923.6941609997302,
+    "scenario_results": [
+      {
+        "arm": "S1_semantic_gripper_tr20",
+        "mean_latency_ms": 1570.2225875861586,
+        "mean_reuse_coverage": 0.510986328125,
+        "run_fingerprint": "8908de1d88abca59118c526b110c036c14e2e2238c226299603d36e662be84fc",
+        "state_id": 0,
+        "steps": 128,
+        "success": true,
+        "task_id": 4,
+        "termination": "success"
+      },
+      {
+        "arm": "S1_semantic_gripper_tr20",
+        "mean_latency_ms": 1548.1971056995399,
+        "mean_reuse_coverage": 0.5047413793103448,
+        "run_fingerprint": "8908de1d88abca59118c526b110c036c14e2e2238c226299603d36e662be84fc",
+        "state_id": 1,
+        "steps": 145,
+        "success": true,
+        "task_id": 4,
+        "termination": "success"
+      },
+      {
+        "arm": "S1_semantic_gripper_tr20",
+        "mean_latency_ms": 1542.0652136022,
+        "mean_reuse_coverage": 0.493621826171875,
+        "run_fingerprint": "8908de1d88abca59118c526b110c036c14e2e2238c226299603d36e662be84fc",
+        "state_id": 2,
+        "steps": 128,
+        "success": true,
+        "task_id": 4,
+        "termination": "success"
+      },
+      {
+        "arm": "S1_semantic_gripper_tr20",
+        "mean_latency_ms": 1531.9348900848127,
+        "mean_reuse_coverage": 0.5189208984375,
+        "run_fingerprint": "8908de1d88abca59118c526b110c036c14e2e2238c226299603d36e662be84fc",
+        "state_id": 0,
+        "steps": 96,
+        "success": true,
+        "task_id": 5,
+        "termination": "success"
+      },
+      {
+        "arm": "S1_semantic_gripper_tr20",
+        "mean_latency_ms": 1529.7957027281977,
+        "mean_reuse_coverage": 0.5196957236842106,
+        "run_fingerprint": "8908de1d88abca59118c526b110c036c14e2e2238c226299603d36e662be84fc",
+        "state_id": 1,
+        "steps": 95,
+        "success": true,
+        "task_id": 5,
+        "termination": "success"
+      },
+      {
+        "arm": "S1_semantic_gripper_tr20",
+        "mean_latency_ms": 1593.4187285335825,
+        "mean_reuse_coverage": 0.5130069813829787,
+        "run_fingerprint": "8908de1d88abca59118c526b110c036c14e2e2238c226299603d36e662be84fc",
+        "state_id": 2,
+        "steps": 94,
+        "success": true,
+        "task_id": 5,
+        "termination": "success"
+      },
+      {
+        "arm": "S1_semantic_gripper_tr20",
+        "mean_latency_ms": 1809.4347891632594,
+        "mean_reuse_coverage": 0.4656784188034188,
+        "run_fingerprint": "8908de1d88abca59118c526b110c036c14e2e2238c226299603d36e662be84fc",
+        "state_id": 0,
+        "steps": 117,
+        "success": true,
+        "task_id": 7,
+        "termination": "success"
+      },
+      {
+        "arm": "S1_semantic_gripper_tr20",
+        "mean_latency_ms": 1919.7276290628947,
+        "mean_reuse_coverage": 0.462478497706422,
+        "run_fingerprint": "8908de1d88abca59118c526b110c036c14e2e2238c226299603d36e662be84fc",
+        "state_id": 1,
+        "steps": 109,
+        "success": true,
+        "task_id": 7,
+        "termination": "success"
+      },
+      {
+        "arm": "S1_semantic_gripper_tr20",
+        "mean_latency_ms": 1581.3422242234562,
+        "mean_reuse_coverage": 0.4640564437984496,
+        "run_fingerprint": "8908de1d88abca59118c526b110c036c14e2e2238c226299603d36e662be84fc",
+        "state_id": 2,
+        "steps": 129,
+        "success": true,
+        "task_id": 7,
+        "termination": "success"
+      }
+    ],
+    "successes": 9,
+    "temporal_gate_enabled": false,
+    "temporal_gate_feature_space": "block23",
+    "temporal_gate_similarity_threshold": 0.97
+  },
+  "p3_policy_candidate": {
+    "block23_mean_latency_ms": 1924.4889969610103,
+    "block23_mean_scenario_reuse": 0.4908146376638683,
+    "block23_successes": 5,
+    "considered": true,
+    "matched_reference_arm": "S1_semantic_gripper_tr20",
+    "p2_mean_latency_ms": 1625.1265411871225,
+    "p2_mean_scenario_reuse": 0.4947984997133555,
+    "p2_successes": 9,
+    "reason": "rejected for P4: matched closed-loop success regressed; P4 retains the P2 detector/policy",
+    "selected": false
+  },
+  "policy_matrix_source": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/semantic_temporal_kv_optimization/P2_semantic_temporal_reuse/policy_matrix/S1_semantic_gripper_tr20",
+  "repeats": 3,
+  "run_fingerprint": "99c7f130ad4a9eeebcd495fd1a73696188779e542cd1eeba073f007d58f05ff1",
+  "samples": 36,
+  "selected_arm": "S1_semantic_gripper_tr20",
+  "source_cache_limitation": "Per-sample source K/V is a Fresh snapshot of the same observation; isolates execution mechanics, not aged rolling-cache numerical effects.",
+  "source_commit": "42423189d80a1ab09dcf2d793034c468979b72ef",
+  "source_commit_provenance": "Captured from host worktree HEAD at P4 preflight; the container cannot resolve the host-only .git common-directory path. P4 was running with the code contained in this commit.",
+  "timing_scope": "paired fixed-observation OpenVLA inference; uninstrumented ProjectionRowMonitor; P2's measured selection-component costs reported separately",
+  "variants": {
+    "O1_O2_O3_O4_combined": {
+      "buffer_pool": true,
+      "fast_merge": true,
+      "fused_kv_projection": true,
+      "optimized_indices": true,
+      "strict_row_checks": false
+    },
+    "O1_O2_O3_combined": {
+      "buffer_pool": true,
+      "fast_merge": true,
+      "optimized_indices": true,
+      "strict_row_checks": false
+    },
+    "O1_persistent_buffers": {
+      "buffer_pool": true
+    },
+    "O2_cached_indices": {
+      "optimized_indices": true
+    },
+    "O3_fast_validated_merge": {
+      "fast_merge": true,
+      "strict_row_checks": false
+    },
+    "O4_fused_kv_projection": {
+      "fused_kv_projection": true
+    },
+    "selective_reference": {}
+  }
+}
