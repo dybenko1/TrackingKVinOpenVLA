@@ -107,11 +107,15 @@ publish_paths "Publish P4 runtime execution optimization" \
   experiments/kv_cache/outputs/semantic_temporal_kv_optimization/P4_execution_optimization/paired_latency_benchmark.csv \
   experiments/kv_cache/outputs/semantic_temporal_kv_optimization/P4_execution_optimization/optimization_ablation.csv \
   experiments/kv_cache/outputs/semantic_temporal_kv_optimization/P4_execution_optimization/numerical_validation.json \
+  experiments/kv_cache/outputs/semantic_temporal_kv_optimization/P4_execution_optimization/figure_generation.json \
   experiments/kv_cache/outputs/semantic_temporal_kv_optimization/P4_execution_optimization/o5_attention_layout_feasibility.json \
   experiments/kv_cache/outputs/semantic_temporal_kv_optimization/P4_execution_optimization/theoretical_flop_savings.json \
   experiments/kv_cache/outputs/semantic_temporal_kv_optimization/P4_execution_optimization/kernel_and_memory_profile.json \
   experiments/kv_cache/outputs/semantic_temporal_kv_optimization/P4_execution_optimization/runtime_component_profile.json \
   experiments/kv_cache/outputs/semantic_temporal_kv_optimization/P4_execution_optimization/runtime_component_profile.csv \
+  experiments/kv_cache/outputs/semantic_temporal_kv_optimization/P4_execution_optimization/figures/paired_latency_by_variant.png \
+  experiments/kv_cache/outputs/semantic_temporal_kv_optimization/P4_execution_optimization/figures/selection_component_costs.png \
+  experiments/kv_cache/outputs/semantic_temporal_kv_optimization/P4_execution_optimization/figures/theoretical_flop_upper_bound.png \
   experiments/kv_cache/outputs/semantic_temporal_kv_optimization/MASTER_EXPERIMENT_REPORT.md \
   experiments/kv_cache/outputs/semantic_temporal_kv_optimization/phase_completion_summary.json \
   experiments/kv_cache/outputs/semantic_temporal_kv_optimization/RUN_STATUS.json \

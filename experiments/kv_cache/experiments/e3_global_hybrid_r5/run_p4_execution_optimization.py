@@ -520,6 +520,43 @@ def finalize():
                                "median_ms": None, "source": str(fresh_component_file)}]
         atomic_csv(OUT / "runtime_component_profile.csv", component_rows)
     o5_audit = _o5_backend_audit()
+    figure_dir = OUT / "figures"
+    figure_dir.mkdir(parents=True, exist_ok=True)
+    try:
+        import matplotlib
+        matplotlib.use("Agg")
+        import matplotlib.pyplot as plt
+        names = ["Fresh_OpenVLA", *VARIANTS.keys()]
+        means = [float(rows[rows.variant == name].groupby("sample_id").latency_ms.mean().mean()) for name in names]
+        stds = [float(rows[rows.variant == name].groupby("sample_id").latency_ms.mean().std(ddof=0)) for name in names]
+        fig, ax = plt.subplots(figsize=(11, 5.8))
+        y = np.arange(len(names))
+        ax.barh(y, means, xerr=stds, color=["#555555"] + ["#3b82f6"] * len(VARIANTS), alpha=.85, capsize=3)
+        ax.set_yticks(y, labels=[n.replace("_", " ") for n in names]); ax.invert_yaxis()
+        ax.set_xlabel("Synchronized end-to-end policy-call latency (ms; across-sample SD)")
+        ax.set_title("P4 paired fixed-observation runtime comparison")
+        ax.grid(axis="x", alpha=.25); fig.tight_layout()
+        fig.savefig(figure_dir / "paired_latency_by_variant.png", dpi=160); plt.close(fig)
+        comp_file = OUT / "runtime_component_profile.csv"
+        if comp_file.is_file():
+            comp = pd.read_csv(comp_file).dropna(subset=["mean_ms"])
+            if not comp.empty:
+                fig, ax = plt.subplots(figsize=(10, 5.5))
+                ax.barh(comp.component, comp.mean_ms, color="#d97706", alpha=.88)
+                ax.set_xlabel("Mean measured component time (ms)")
+                ax.set_title("Selection and sidecar costs imported from contemporaneous P2 measurements")
+                ax.grid(axis="x", alpha=.25); fig.tight_layout()
+                fig.savefig(figure_dir / "selection_component_costs.png", dpi=160); plt.close(fig)
+        flop = _load(OUT / "theoretical_flop_savings.json")
+        fig, ax = plt.subplots(figsize=(6.8, 4.5))
+        ax.bar(["Omitted K/V linear\nupper bound"], [100 * flop["upper_bound_fraction_of_llama_prefill_flops"]], color="#7c3aed")
+        ax.set_ylabel("Estimated fraction of Llama prefill FLOPs (%)")
+        ax.set_title("Projection-row savings are not end-to-end speedup")
+        ax.grid(axis="y", alpha=.25); fig.tight_layout()
+        fig.savefig(figure_dir / "theoretical_flop_upper_bound.png", dpi=160); plt.close(fig)
+        atomic_json(OUT / "figure_generation.json", {"status": "complete", "figures": [p.name for p in sorted(figure_dir.glob("*.png"))]})
+    except Exception as exc:
+        atomic_json(OUT / "figure_generation.json", {"status": "failed", "error": repr(exc)})
     atomic_json(OUT / "RUN_STATUS.json", {"status": "complete", "stage": "paired_inference_benchmark_and_report",
         "observations": int(rows.sample_id.nunique()), "selected_arm": config["selected_arm"], "updated_unix": time.time()})
     lines = ["# P4 — K/V execution optimization", "",
@@ -535,7 +572,9 @@ def finalize():
         "", "## Interpretation limits", "",
         "The benchmark retains the same OpenVLA model, image processor, generation routine, semantic mask and attention-capture setting across selective variants. It disables the intrusive projection-row monitor during primary timing and validates projection rows and source preservation after each timed forward. P2's saved detector, temporal-gate and selection timings remain separate; this replay does not rerun detector or temporal selection.",
         "Only an optimization that preserves exact action-token output relative to the selective reference and demonstrates a robust paired latency reduction should be retained. The machine-readable decision is in `numerical_validation.json`. Persistent buffers consume additional memory; the measured implementation is not a KV-storage redesign.", "",
-        "See `paired_latency_benchmark.csv`, `optimization_ablation.csv`, `configuration.json`, and `common_observation_manifest.json` for the exact comparison and provenance.", ""]
+        "See `paired_latency_benchmark.csv`, `optimization_ablation.csv`, `runtime_component_profile.csv`, `o5_attention_layout_feasibility.json`, `configuration.json`, and `common_observation_manifest.json` for the exact comparison and provenance.",
+        "Figures: `figures/paired_latency_by_variant.png`, `figures/selection_component_costs.png` (when available), and `figures/theoretical_flop_upper_bound.png`.",
+        "The runtime breakdown combines end-to-end paired timing with selection/sidecar component measurements imported from P2. It does not claim an additive full per-kernel decomposition; GPU/CPU substage profiling remains a limitation where instrumentation was not collected.", ""]
     (OUT / "KV_EXECUTION_OPTIMIZATION_REPORT.md").write_text("\n".join(lines))
     # Synchronize the experiment-level status only after P4 has genuinely
     # completed; the live P2 matrix status remains the source during execution.
@@ -543,10 +582,11 @@ def finalize():
     p2_summary = _load(P2M / "configuration_summary.json")
     p3_status_path = P3 / "RUN_STATUS.json"
     p3_status = _load(p3_status_path) if p3_status_path.is_file() else {"status": "missing"}
+    overall = "complete" if p3_status.get("status") == "complete" else "complete_with_documented_P3_failure"
     phase_summary_path = ROOT / "experiments/kv_cache/outputs/semantic_temporal_kv_optimization/phase_completion_summary.json"
     phase_summary = _load(phase_summary_path) if phase_summary_path.is_file() else {"phases": {}}
     phase_summary["last_updated"] = time.strftime("%Y-%m-%d", time.gmtime())
-    phase_summary["overall_status"] = "complete"
+    phase_summary["overall_status"] = overall
     phase_summary.setdefault("phases", {}).update({
         "P2": {"status": "complete", "report": "P2_semantic_temporal_reuse/policy_matrix/SEMANTIC_TEMPORAL_POLICY_REPORT.md",
                "episodes": p2_status.get("episodes", 45), "selective_episodes": p2_status.get("total_scenarios", 36),
@@ -559,14 +599,15 @@ def finalize():
     atomic_json(phase_summary_path, phase_summary)
     root_status_path = ROOT / "experiments/kv_cache/outputs/semantic_temporal_kv_optimization/RUN_STATUS.json"
     root_status = _load(root_status_path) if root_status_path.is_file() else {}
-    root_status.update({"status": "complete", "current_phase": "P4_complete", "stage": "all phases finalized",
+    root_status.update({"status": overall, "current_phase": "P4_complete", "stage": "all runnable phases finalized; see P3 report for terminal state",
         "phases": phase_summary["phases"], "updated_unix": time.time(),
         "persistent_worker": {"status": "complete", "container": "trackb-v1-coco-object-20261126",
             "result": "P0-P4 reports finalized; P2/P3/P4 validity and caveats are in phase reports."}})
     atomic_json(root_status_path, root_status)
     master = ROOT / "experiments/kv_cache/outputs/semantic_temporal_kv_optimization/MASTER_EXPERIMENT_REPORT.md"
     master_text = master.read_text() if master.is_file() else "# Master report — Semantic-temporal OpenVLA K/V reuse\n"
-    current = "## Current state\n\nP0–P4 are complete. See the linked phase reports for methods, numerical caveats, episode results, detector gate and paired runtime measurements. The experiment does not establish deployment safety or generalization beyond its evaluated regression data.\n"
+    current = ("## Current state\n\nP0–P4 pipeline reached terminal status; P3 status is `" + str(p3_status.get("status")) +
+        "`. See the linked phase reports for methods, numerical caveats, episode results, detector gate and paired runtime measurements. The experiment does not establish deployment safety or generalization beyond its evaluated regression data.\n")
     if "## Current state" in master_text:
         before, rest = master_text.split("## Current state", 1)
         rest = rest.split("\n## ", 1)
