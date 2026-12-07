@@ -1,0 +1,57 @@
+{
+  "configs": [
+    {
+      "configuration": "S0_semantic_gripper_tr0",
+      "mean_attention_capture_ms": 0.0,
+      "mean_attention_ranking_ms": 0.0,
+      "mean_detector_feature_block_ms": 1.3533236464338403,
+      "mean_detector_inference_ms": 1.5737762062986633,
+      "mean_end_to_end_latency_ms": 1553.9924661886023,
+      "mean_full_refresh_latency_ms": 1439.9737685453147,
+      "mean_selection_overhead_ms": 2.863809386415382,
+      "mean_selective_latency_ms": 1554.7622848523604,
+      "median_end_to_end_latency_ms": 1552.7737459924538,
+      "p95_end_to_end_latency_ms": 1608.4890778322006
+    },
+    {
+      "configuration": "S1_semantic_gripper_tr20",
+      "mean_attention_capture_ms": 2.1949711258077635,
+      "mean_attention_ranking_ms": 0.10920486601354065,
+      "mean_detector_feature_block_ms": 1.5457672567807288,
+      "mean_detector_inference_ms": 1.632654818059388,
+      "mean_end_to_end_latency_ms": 1623.4259840468812,
+      "mean_full_refresh_latency_ms": 1571.419083332229,
+      "mean_selection_overhead_ms": 3.0954298127968647,
+      "mean_selective_latency_ms": 1623.8795325996255,
+      "median_end_to_end_latency_ms": 1551.374701957684,
+      "p95_end_to_end_latency_ms": 1923.6941609997302
+    },
+    {
+      "configuration": "T0_semantic_temporal_gripper_tr0",
+      "mean_attention_capture_ms": 0.0,
+      "mean_attention_ranking_ms": 0.0,
+      "mean_detector_feature_block_ms": 1.5988201149781414,
+      "mean_detector_inference_ms": 1.7947343198020829,
+      "mean_end_to_end_latency_ms": 1906.6132372741176,
+      "mean_full_refresh_latency_ms": 1771.714820235502,
+      "mean_selection_overhead_ms": 3.2444703580908043,
+      "mean_selective_latency_ms": 1907.6182751494055,
+      "median_end_to_end_latency_ms": 1916.2734230048954,
+      "p95_end_to_end_latency_ms": 1937.7075641881675
+    },
+    {
+      "configuration": "T1_semantic_temporal_gripper_tr20",
+      "mean_attention_capture_ms": 2.763589712176312,
+      "mean_attention_ranking_ms": 0.11430520212404076,
+      "mean_detector_feature_block_ms": 1.8757717992213212,
+      "mean_detector_inference_ms": 1.8347394191373259,
+      "mean_end_to_end_latency_ms": 1923.8298820440668,
+      "mean_full_refresh_latency_ms": 1804.1812092285707,
+      "mean_selection_overhead_ms": 3.450294344107434,
+      "mean_selective_latency_ms": 1924.6751238457462,
+      "median_end_to_end_latency_ms": 1923.8287010230124,
+      "p95_end_to_end_latency_ms": 1951.2361590692308
+    }
+  ],
+  "timing_note": "Policy-call latency includes detector callback on DINO features and model prefill. Standalone detector head validation latency is reported in detector_validation.json. No end-to-end speedup is inferred from row skipping."
+}
