@@ -240,22 +240,35 @@ def train():
  finally:
   np.random.set_state(np_state);torch.set_rng_state(torch_state);torch.cuda.set_rng_state_all(cuda_state)
  torch.manual_seed(SEED);np.random.seed(SEED);random.seed(SEED);torch.cuda.manual_seed_all(SEED)
- history=[];start_epoch=0;best=float('inf');best_epoch=0;stale=0
+ history=[];start_epoch=0;best=float('inf');best_epoch=0;stale=0;best_state=None
  if latest.exists():
   old=torch.load(latest,map_location=device,weights_only=False)
   if old.get('fingerprint')!=meta['feature_sha256'] or old.get('train_indices_sha256')!=train_sha:raise RuntimeError('P3 resumable checkpoint fingerprint/split mismatch')
   model.load_state_dict(old['state_dict']);opt.load_state_dict(old['optimizer']);start_epoch=int(old['epoch']);history=old['history'];best=float(old['best']);best_epoch=int(old['best_epoch']);stale=int(old['stale'])
-  if not all(k in old for k in ('epoch_rng_state','numpy_rng_state','torch_rng_state','cuda_rng_state_all','python_rng_state')):
+  if not all(k in old for k in ('epoch_rng_state','numpy_rng_state','torch_rng_state','cuda_rng_state_all','python_rng_state','best_state_dict')):
    raise RuntimeError('Existing P3 checkpoint lacks exact RNG states; refusing scientifically ambiguous resume')
   rng=np.random.default_rng();rng.bit_generator.state=old['epoch_rng_state']
   np.random.set_state(old['numpy_rng_state']);torch.set_rng_state(old['torch_rng_state'])
   torch.cuda.set_rng_state_all(old['cuda_rng_state_all']);random.setstate(old['python_rng_state'])
+  best_state=old['best_state_dict']
  else:rng=np.random.default_rng(SEED)
- if bestpath.exists():
+ if latest.exists():
+  if best_state is None:raise RuntimeError('P3 latest checkpoint is missing selected-best weights')
+  if bestpath.exists():
+   prior_best=torch.load(bestpath,map_location='cpu',weights_only=False)
+   if prior_best.get('fingerprint')!=meta['feature_sha256'] or prior_best.get('train_indices_sha256')!=train_sha:
+    raise RuntimeError('Existing P3 best checkpoint fingerprint/split mismatch')
+   if int(prior_best.get('epoch',-1))!=best_epoch:
+    atomic_torch_save(bestpath,{'state_dict':best_state,'epoch':best_epoch,'best_dev_mean_error_px':best,'history':history,
+     'fingerprint':meta['feature_sha256'],'train_indices_sha256':train_sha,'architecture':'same original GripperKeypointHead, input native block23'})
+  else:
+   atomic_torch_save(bestpath,{'state_dict':best_state,'epoch':best_epoch,'best_dev_mean_error_px':best,'history':history,
+    'fingerprint':meta['feature_sha256'],'train_indices_sha256':train_sha,'architecture':'same original GripperKeypointHead, input native block23'})
+ elif bestpath.exists():
   prior_best=torch.load(bestpath,map_location='cpu',weights_only=False)
   if prior_best.get('fingerprint')!=meta['feature_sha256'] or prior_best.get('train_indices_sha256')!=train_sha:
    raise RuntimeError('Existing P3 best checkpoint fingerprint/split mismatch')
-  if not latest.exists():raise RuntimeError('P3 best checkpoint exists without resumable latest state; refusing to restart or overwrite')
+  raise RuntimeError('P3 best checkpoint exists without resumable latest state; refusing to restart or overwrite')
  def batch(ix,feature):
   # Both P3 feature tensors and detector targets are in the frozen detector
   # manifest order. row_map is provenance only; it joined each row to the
@@ -308,12 +321,14 @@ def train():
   ev=evaluate(model,p3,dev);row={'epoch':epoch+1,'train_soft_ce':float(np.mean(losses)),'dev_mean_error_px':ev['mean_error_px'],
    'dev_median_error_px':ev['median_error_px'],'dev_p95_error_px':ev['p95_error_px'],'dev_exact_patch_accuracy':ev['exact_patch_accuracy'],
    'dev_within_one_patch_accuracy':ev['within_one_patch_accuracy']};history.append(row)
-  if row['dev_mean_error_px']<best:
+  improved=row['dev_mean_error_px']<best
+  if improved:
    best=row['dev_mean_error_px'];best_epoch=epoch+1;stale=0
-   atomic_torch_save(bestpath,{'state_dict':model.state_dict(),'epoch':best_epoch,'best_dev_mean_error_px':best,'history':history,'fingerprint':meta['feature_sha256'],'train_indices_sha256':train_sha,'architecture':'same original GripperKeypointHead, input native block23'})
+   best_state={k:v.detach().cpu().clone() for k,v in model.state_dict().items()}
   else:stale+=1
   atomic_torch_save(latest,{'state_dict':model.state_dict(),'optimizer':opt.state_dict(),'epoch':epoch+1,'best':best,'best_epoch':best_epoch,'stale':stale,'history':history,'fingerprint':meta['feature_sha256'],'train_indices_sha256':train_sha,
-   'epoch_rng_state':rng.bit_generator.state,'numpy_rng_state':np.random.get_state(),'torch_rng_state':torch.get_rng_state(),'cuda_rng_state_all':torch.cuda.get_rng_state_all(),'python_rng_state':random.getstate()})
+   'epoch_rng_state':rng.bit_generator.state,'numpy_rng_state':np.random.get_state(),'torch_rng_state':torch.get_rng_state(),'cuda_rng_state_all':torch.cuda.get_rng_state_all(),'python_rng_state':random.getstate(),'best_state_dict':best_state})
+  if improved:atomic_torch_save(bestpath,{'state_dict':best_state,'epoch':best_epoch,'best_dev_mean_error_px':best,'history':history,'fingerprint':meta['feature_sha256'],'train_indices_sha256':train_sha,'architecture':'same original GripperKeypointHead, input native block23'})
   atomic_json(OUT/'RUN_STATUS.json',{'status':'running','stage':'block23_detector_training','epoch':epoch+1,'max_epochs':EPOCHS,'best_epoch':best_epoch,'best_dev_mean_error_px':best,'stale_epochs':stale,'updated_unix':time.time()})
   print('[P3_TRAIN]',json.dumps(row),flush=True)
   if epoch+1>=12 and stale>=PATIENCE:break
