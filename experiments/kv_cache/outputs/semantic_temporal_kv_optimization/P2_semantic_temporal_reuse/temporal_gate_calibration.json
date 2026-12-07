@@ -1,0 +1,98 @@
+{
+  "action_token_exact_frames": 1342,
+  "action_token_total_frames": 1342,
+  "development_independence": "Only the nine historical regression trajectories were available for source-aligned replay/calibration. This is exploratory calibration, not independent development or held-out evidence; any closed-loop matrix on the same nine scenarios is a regression comparison.",
+  "feature_spaces": [
+    {
+      "auc_drift_top_decile_total_kv_error": 0.9746120720311151,
+      "feature_space": "block23",
+      "high_error_definition": "max(K_total_rel_l2_mean,V_total_rel_l2_mean) >= pooled 90th percentile",
+      "n_reused_source_target_pairs": 8923,
+      "source_cosine_mean": 0.9695171852154918,
+      "source_cosine_p05": 0.8801121771335602,
+      "spearman_drift_temporal_kv_error": 0.866189696726922,
+      "spearman_drift_total_kv_error": 0.8577466327844029,
+      "top_decile_total_error_boundary": 0.4890223296359182
+    },
+    {
+      "auc_drift_top_decile_total_kv_error": 0.9726373942062172,
+      "feature_space": "e3_block24",
+      "high_error_definition": "max(K_total_rel_l2_mean,V_total_rel_l2_mean) >= pooled 90th percentile",
+      "n_reused_source_target_pairs": 8923,
+      "source_cosine_mean": 0.9777422654936696,
+      "source_cosine_p05": 0.9206418395042419,
+      "spearman_drift_temporal_kv_error": 0.8644357975769333,
+      "spearman_drift_total_kv_error": 0.8563153209651624,
+      "top_decile_total_error_boundary": 0.4890223296359182
+    },
+    {
+      "auc_drift_top_decile_total_kv_error": 0.8286410562852907,
+      "feature_space": "siglip",
+      "high_error_definition": "max(K_total_rel_l2_mean,V_total_rel_l2_mean) >= pooled 90th percentile",
+      "n_reused_source_target_pairs": 8923,
+      "source_cosine_mean": 0.9867496941270789,
+      "source_cosine_p05": 0.9448053717613221,
+      "spearman_drift_temporal_kv_error": 0.5343262540966337,
+      "spearman_drift_total_kv_error": 0.5435843900218179,
+      "top_decile_total_error_boundary": 0.4890223296359182
+    },
+    {
+      "auc_drift_top_decile_total_kv_error": 0.975336538930857,
+      "feature_space": "fused",
+      "high_error_definition": "max(K_total_rel_l2_mean,V_total_rel_l2_mean) >= pooled 90th percentile",
+      "n_reused_source_target_pairs": 8923,
+      "source_cosine_mean": 0.9721770912231812,
+      "source_cosine_p05": 0.8904413998126983,
+      "spearman_drift_temporal_kv_error": 0.865351856961205,
+      "spearman_drift_total_kv_error": 0.8575496408496315,
+      "top_decile_total_error_boundary": 0.4890223296359182
+    },
+    {
+      "auc_drift_top_decile_total_kv_error": 0.9771828487516717,
+      "feature_space": "projected",
+      "high_error_definition": "max(K_total_rel_l2_mean,V_total_rel_l2_mean) >= pooled 90th percentile",
+      "n_reused_source_target_pairs": 8923,
+      "source_cosine_mean": 0.9661847792111172,
+      "source_cosine_p05": 0.861013388633728,
+      "spearman_drift_temporal_kv_error": 0.8660316517102249,
+      "spearman_drift_total_kv_error": 0.8561229924094751,
+      "top_decile_total_error_boundary": 0.4890223296359182
+    }
+  ],
+  "high_error_label_definition": "max(K/V total per-layer mean relative-L2 error) >= pooled 90th percentile across reused source-target pairs",
+  "limitations": [
+    "K/V replay uses exact saved RGB and saved fresh masks, not original runtime K/V snapshots.",
+    "Feature drift correlations predict offline K/V error only; they do not establish action safety or closed-loop benefit.",
+    "Action-token replay fidelity is reported separately and is not available as a counterfactual for each candidate gate.",
+    "P0 selective-vs-dense numerical residual remains a comparison limitation."
+  ],
+  "reused_source_target_pairs": 8923,
+  "selected_offline_candidate": {
+    "candidate_reuse_retention": 0.7925585565392805,
+    "feature_space": "block23",
+    "high_error_rejected_count": 851,
+    "high_error_rejection_recall": 0.9529675251959686,
+    "high_error_retained_count": 42,
+    "low_error_false_refresh_fraction": 0.12453300124533001,
+    "mean_total_kv_error_rejected": 0.516802554401312,
+    "mean_total_kv_error_retained": 0.2214394974396626,
+    "rejected_pair_count": 1851,
+    "retained_pair_count": 7072,
+    "similarity_threshold": 0.97
+  },
+  "selection_rule": "Maximum retained candidate reuse subject to >=95% rejection recall for top-decile total K/V error; ties prefer earlier feature-space order then lower refresh threshold.",
+  "source_map_exact_frames": 1342,
+  "source_map_total_frames": 1342,
+  "status": "complete",
+  "target_observations": 54,
+  "temporal_gate_candidate_grid": [
+    0.9,
+    0.95,
+    0.97,
+    0.98,
+    0.99,
+    0.995
+  ],
+  "total_kv_error_p90_boundary": 0.4890223296359182,
+  "trajectory_count": 9
+}

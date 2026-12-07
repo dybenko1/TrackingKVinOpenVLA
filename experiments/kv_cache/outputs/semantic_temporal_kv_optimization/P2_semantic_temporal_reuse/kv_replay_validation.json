@@ -1,0 +1,20 @@
+{
+  "action_token_exact_total": 1342,
+  "action_token_frames_total": 1342,
+  "feature_cache_manifest_sha256": "739bf238f3c367b907dccd86916f9ac5566936fe57aaf8fc69939b2551e22d48",
+  "feature_cache_path": "/opt/openvla/cache/datasets/semantic_temporal_kv_optimization/p2_native_features",
+  "large_feature_cache_sha256": {
+    "block23": "65faee334192c137978507ce4f42a6937747e5cecb3210e8b09922b0f4a05c50",
+    "e3_block24": "3b0602e4729144b03917786afe0862239033b1bdf2f6ca693ec2581739050f32",
+    "fused": "a35af2ba1cfec8b8fb2722fabb8473047b93aaec1c6865994a68ef1f3c79ee10",
+    "projected": "3e4b655f165e386e285c8444e2cbbfaa62ae1ac67a6919b56f134834526e91b8",
+    "siglip": "84dc0937191bc6aaa31e34a13690797edf7312a36db038fe401d430ff631a50c"
+  },
+  "limitations": "Replay is from exact saved RGB and exact logged fresh masks, not the original runtime K/V tensors. Exact source-step equality verifies the temporal source map; action outputs are recorded as a separate replay-fidelity diagnostic.",
+  "source_map_exact_total": 1342,
+  "source_map_frames_total": 1342,
+  "status": "complete",
+  "target_observations": 54,
+  "token_source_pairs": 8923,
+  "trajectories": 9
+}

@@ -1,0 +1,6 @@
+feature_space,n_reused_source_target_pairs,source_cosine_mean,source_cosine_p05,spearman_drift_total_kv_error,spearman_drift_temporal_kv_error,auc_drift_top_decile_total_kv_error,top_decile_total_error_boundary,high_error_definition
+block23,8923,0.9695171852154918,0.8801121771335602,0.8577466327844029,0.866189696726922,0.9746120720311151,0.4890223296359182,"max(K_total_rel_l2_mean,V_total_rel_l2_mean) >= pooled 90th percentile"
+e3_block24,8923,0.9777422654936696,0.9206418395042419,0.8563153209651624,0.8644357975769333,0.9726373942062172,0.4890223296359182,"max(K_total_rel_l2_mean,V_total_rel_l2_mean) >= pooled 90th percentile"
+siglip,8923,0.9867496941270789,0.9448053717613221,0.5435843900218179,0.5343262540966337,0.8286410562852907,0.4890223296359182,"max(K_total_rel_l2_mean,V_total_rel_l2_mean) >= pooled 90th percentile"
+fused,8923,0.9721770912231812,0.8904413998126983,0.8575496408496315,0.865351856961205,0.975336538930857,0.4890223296359182,"max(K_total_rel_l2_mean,V_total_rel_l2_mean) >= pooled 90th percentile"
+projected,8923,0.9661847792111172,0.861013388633728,0.8561229924094751,0.8660316517102249,0.9771828487516717,0.4890223296359182,"max(K_total_rel_l2_mean,V_total_rel_l2_mean) >= pooled 90th percentile"

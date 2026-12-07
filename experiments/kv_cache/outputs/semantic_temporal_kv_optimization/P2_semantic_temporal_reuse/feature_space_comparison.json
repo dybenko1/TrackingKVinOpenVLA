@@ -1,0 +1,22 @@
+{
+  "candidate_spaces": [
+    "block23",
+    "e3_block24",
+    "siglip",
+    "fused",
+    "projected"
+  ],
+  "feature_cache": "/opt/openvla/cache/datasets/semantic_temporal_kv_optimization/p2_native_features",
+  "feature_cache_manifest_sha256": "739bf238f3c367b907dccd86916f9ac5566936fe57aaf8fc69939b2551e22d48",
+  "limitation": "Gate threshold selection is not valid until source-aligned K/V error is collected. One-step diagnostic does not update source histories and is not reported as actual policy reuse.",
+  "source": "all source_steps from saved original-E3 A arm; same 256 positions",
+  "status": "feature_drift_measured_kv_error_unmeasured",
+  "threshold_grid": [
+    0.9,
+    0.95,
+    0.97,
+    0.98,
+    0.99,
+    0.995
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "model": "original E3 epoch-26, original checkpoint and OpenVLA native pipeline",
+  "no_actions_applied_to_simulator": true,
+  "num_target_per_trajectory": 6,
+  "selection": "6 deterministic evenly-spaced current observations per each of nine original-E3 trajectories; replay all preceding saved frames",
+  "source_rows": "only reuse-candidate visual tokens with recorded source_step < target_step",
+  "target_frames_total": 54,
+  "threshold_grid": [
+    0.9,
+    0.95,
+    0.97,
+    0.98,
+    0.99,
+    0.995
+  ],
+  "uses_saved_fresh_masks": true,
+  "uses_saved_policy_rgb": true
+}

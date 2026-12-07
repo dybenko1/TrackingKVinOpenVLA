@@ -1,0 +1,17 @@
+{
+  "comparability_gate": "heldout block23 within-one-patch accuracy >= original minus 3pp; detection rate >= original minus 5pp; median error <= original +2px; P95 <= original +5px; detector confidence calibrated on development only",
+  "early_stopping": "same original selection by development mean center error, patience 6 after epoch 12",
+  "feature": "native OpenVLA DINO block23 output, raw 256x1024 patch vectors; no final norm, blocks frozen",
+  "gradient_clip_norm": 1.0,
+  "head": "existing GripperKeypointHead: LayerNorm(1024)->Linear(1024,256)->GELU->Linear(256,1)",
+  "learning_rate": 0.0003,
+  "max_epochs": 30,
+  "minimum_epochs": 12,
+  "optimizer": "AdamW",
+  "patience": 6,
+  "physical_batch_size": 32,
+  "seed": 7,
+  "split": "same saved 5000/1152/768 detector rows, demo-disjoint; 4891/1126/752 valid labels",
+  "target": "the exact previous MuJoCo gripper0_grip_site 2D coordinates and soft spatial target",
+  "weight_decay": 0.01
+}

@@ -1,0 +1,43 @@
+{
+  "checkpoint_and_policy_weights_frozen": true,
+  "demo_disjoint": true,
+  "detector_rows": 6920,
+  "identity_fields": [
+    "task_id",
+    "demo",
+    "frame_index",
+    "simulator_state_index",
+    "hdf5_sha256"
+  ],
+  "legacy_block23_cache_definition": "openvla-revision-962318cec55ac10993ff0f5f43eda9a270b4c873-block23-raw-261x1024-fp16",
+  "legacy_block23_cache_reused_for_values": false,
+  "legacy_cache_geometry_issue": "existing block23 cache was extracted from 128x128 source images; it does not carry the final policy rotation/crop and is not spatially compatible with the detector target grid",
+  "one_to_one_source_feature_identity_join": true,
+  "openvla_revision": "962318cec55ac10993ff0f5f43eda9a270b4c873",
+  "original_detector_checkpoint_sha256": "89c1cda35d59f4bed720c63b76100c969df3650fee22c630a384c0cf07fb255f",
+  "original_e3_block24_feature_cache_sha256": "c15fce2ba2bd56eae28e7d49add09923cc7ad950b26a8fbb1e01f6866dd0ddd5",
+  "policy_rgb_preprocessing": "saved policy-input RGB, 180-degree LIBERO orientation, resize and 0.9-area center crop; passed through the exact OpenVLA image processor",
+  "policy_rgb_shape": [
+    224,
+    224,
+    3
+  ],
+  "row_map_sha256": "18fa9530680d217aa82558c82f7cb487189a3bf7e414971e91e0401a0acbd454",
+  "source_feature_rows": 18496,
+  "split_rows": {
+    "development": 1152,
+    "heldout": 768,
+    "train": 5000
+  },
+  "status": "passed",
+  "trainable_components": [
+    "gripper keypoint head only"
+  ],
+  "training_head_parameters": 264705,
+  "unique_joined_source_rows": 6920,
+  "valid_keypoints": {
+    "development": 1126,
+    "heldout": 752,
+    "train": 4891
+  }
+}

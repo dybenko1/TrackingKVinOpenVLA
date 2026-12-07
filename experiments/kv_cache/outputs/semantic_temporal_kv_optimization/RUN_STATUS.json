@@ -1,7 +1,7 @@
 {
   "status": "running",
-  "current_phase": "P1_temporal_model_comparison",
-  "stage": "FP32 score cache and analysis complete",
+  "current_phase": "P2_contemporaneous_policy_matrix",
+  "stage": "offline source-aligned replay and calibration complete; Fresh control in progress",
   "phases": {
     "P0": {
       "status": "complete_with_documented_numerical_residual",
@@ -15,28 +15,42 @@
       "artifact": "P1_temporal_model_comparison/TEMPORAL_COMPARISON_REPORT.md"
     },
     "P2": {
-      "status": "pending",
-      "blocked_by": "P0 and P1"
+      "offline_status": "offline_gate_calibrated_regression_only",
+      "offline_trajectories": 9,
+      "sampled_target_observations": 54,
+      "reused_source_target_token_pairs": 8923,
+      "selected_candidate": {
+        "feature_space": "block23",
+        "similarity_threshold": 0.97,
+        "high_error_rejection_recall": 0.9529675251959686,
+        "candidate_reuse_retention": 0.7925585565392805
+      },
+      "closed_loop_status": "running",
+      "completed_episodes": 3,
+      "target_episodes": 45,
+      "policy_matrix_report": "P2_semantic_temporal_reuse/policy_matrix/SEMANTIC_TEMPORAL_POLICY_REPORT.md"
     },
     "P3": {
-      "status": "pending",
-      "independent_of_P2_after_training_data_and_provenance_audit": true
+      "status": "preflight_passed_pending_P2_completion",
+      "independent_of_P2_after_training_data_and_provenance_audit": true,
+      "preflight_artifact": "P3_block23_gripper_detector/dataset_identity_validation.json"
     },
     "P4": {
       "status": "pending",
       "blocked_by": "runtime profiling and validated implementation"
     }
   },
-  "updated_unix": 1796608249.8272552,
-  "worktree_commit": "1c5b69bc53e49ae23d268c6486544421989057cb",
-  "remote_publication": "not yet attempted",
-  "resume_instructions": "Continue P0; phases are individually resumable and gated.",
+  "updated_unix": 1796614957.1356514,
+  "worktree_commit": "0301e2ae348c1d5789f375be8b7fc7663d015db6",
+  "remote_publication": "P2 runner and smoke-tested integration pushed; compact offline P2 results being published",
+  "resume_instructions": "P2 continues under host tmux session semantic-temporal-p2-policy; inspect RUN_STATUS and the log path below.",
   "persistent_worker": {
-    "tmux_session": "semantic-temporal-p1-fp32",
+    "tmux_session": "semantic-temporal-p2-policy",
     "container": "trackb-v1-coco-object-20261126",
-    "log_path": "experiments/kv_cache/outputs/semantic_temporal_kv_optimization/P1_temporal_model_comparison/logs/p1_temporal_comparison_fp32.log",
-    "completed_frames": 0,
-    "target_frames": 2717,
-    "resume_command": "tmux attach -t semantic-temporal-p1-fp32"
+    "log_path": "experiments/kv_cache/experiments/e3_global_hybrid_r5/worker_logs/p2_policy_supervisor.log",
+    "completed_episodes": 3,
+    "target_episodes": 45,
+    "status_path": "experiments/kv_cache/outputs/semantic_temporal_kv_optimization/P2_semantic_temporal_reuse/policy_matrix/RUN_STATUS.json",
+    "resume_command": "tmux attach -t semantic-temporal-p2-policy"
   }
 }
