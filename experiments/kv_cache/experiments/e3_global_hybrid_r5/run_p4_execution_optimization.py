@@ -14,6 +14,7 @@ import csv
 import hashlib
 import json
 import os
+import subprocess
 import statistics
 import time
 from pathlib import Path
@@ -76,6 +77,18 @@ def atomic_csv(path: Path, rows):
 
 def _load(path):
     return json.loads(Path(path).read_text())
+
+
+def _source_commit():
+    # The container's worktree .git file may point to a host-only common Git
+    # directory. The persistent host supervisor therefore supplies the exact
+    # host HEAD. A local Git lookup is only a fallback for interactive runs.
+    supplied = os.environ.get("TRACKB_SOURCE_COMMIT", "").strip()
+    if supplied:
+        return supplied
+    result = subprocess.run(["git", "-C", str(ROOT), "rev-parse", "HEAD"],
+                            capture_output=True, text=True, check=False)
+    return result.stdout.strip() if result.returncode == 0 else "unavailable_in_container"
 
 
 def _o5_backend_audit():
@@ -264,7 +277,7 @@ def preflight():
         "o5_attention_layout_finding": o5_audit["decision"],
         "timing_scope": "paired fixed-observation OpenVLA inference; uninstrumented ProjectionRowMonitor; P2's measured selection-component costs reported separately",
         "source_cache_limitation": "Per-sample source K/V is a Fresh snapshot of the same observation; isolates execution mechanics, not aged rolling-cache numerical effects.",
-        "source_commit": os.popen(f"git -C {ROOT} rev-parse HEAD").read().strip(),
+        "source_commit": _source_commit(),
         "run_fingerprint": hashlib.sha256((SAMPLE_MANIFEST.read_text() + json.dumps(VARIANTS, sort_keys=True)).encode()).hexdigest()}
     atomic_json(CONFIG_PATH, config)
     atomic_json(OUT / "RUN_STATUS.json", {"status": "preflight_passed", "stage": "p4_preflight",

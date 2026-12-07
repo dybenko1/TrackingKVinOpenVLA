@@ -18,14 +18,15 @@ log(){ printf '%s | %s\n' "$(date -Is)" "$*" | tee -a "$LOG"; }
 ctr_status(){ docker exec "$CONTAINER" python -c "import json;print(json.load(open('$1')).get('$2','missing'))" 2>/dev/null || echo unavailable; }
 ctr_bool(){ docker exec "$CONTAINER" python -c "import json;print(json.load(open('$1')).get('$2',False))" 2>/dev/null || echo False; }
 run_retry(){
-  local label="$1" command="$2" attempt rc
+  local label="$1" command="$2" attempt rc source_commit
+  source_commit="$(git -C "$HOST_WT" rev-parse HEAD 2>/dev/null || true)"
   for attempt in 1 2 3; do
     if [[ "$(docker inspect -f '{{.State.Running}}' "$CONTAINER" 2>/dev/null || true)" != true ]]; then
       log "$label waiting: validated container is unavailable; will not restart it"
       sleep 60; attempt=$((attempt-1)); continue
     fi
     log "starting $label attempt $attempt/3"
-    docker exec "$CONTAINER" bash -lc "cd '$CTR_WT' && export PYTHONPATH='$CTR_WT:/opt/openvla' && $command" >>"$LOG" 2>&1
+    docker exec "$CONTAINER" bash -lc "cd '$CTR_WT' && export PYTHONPATH='$CTR_WT:/opt/openvla' && export TRACKB_SOURCE_COMMIT='$source_commit' && $command" >>"$LOG" 2>&1
     rc=$?
     if (( rc == 0 )); then log "$label completed"; return 0; fi
     log "$label failed exit=$rc; resuming after 30s"
