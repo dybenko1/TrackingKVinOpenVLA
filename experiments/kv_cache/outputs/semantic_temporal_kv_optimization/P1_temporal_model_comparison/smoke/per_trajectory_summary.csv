@@ -1,0 +1,17 @@
+source_arm,model,threshold,frames,pairs,mean_fg_coverage,mean_simulated_reuse,mean_flip_rate,mean_expected_random_flip_rate,mean_fg_retention,mean_bg_retention,mean_temporal_fg_iou
+A_original_e3_gripper_tr0,original_e3,0.43,2,1,0.5234375,0.22265625,0.0625,0.5008544921875,1.0,0.8769230769230769,0.8873239436619719
+A_original_e3_gripper_tr0,original_e3,0.45,2,1,0.27734375,0.35546875,0.03125,0.401123046875,0.9852941176470589,0.9627659574468085,0.8933333333333333
+A_original_e3_gripper_tr0,original_e3,0.475,2,1,0.154296875,0.419921875,0.00390625,0.260986328125,1.0,0.9953917050691244,0.975
+A_original_e3_gripper_tr0,original_e3,0.5,2,1,0.109375,0.44140625,0.015625,0.194854736328125,0.9629629629629629,0.9868995633187773,0.8666666666666667
+A_original_e3_gripper_tr0,e3_robotics_prompts,0.43,2,1,0.546875,0.212890625,0.0546875,0.497100830078125,1.0,0.8861788617886179,0.9047619047619048
+A_original_e3_gripper_tr0,e3_robotics_prompts,0.45,2,1,0.287109375,0.349609375,0.03515625,0.40972900390625,0.9857142857142858,0.956989247311828,0.8846153846153846
+A_original_e3_gripper_tr0,e3_robotics_prompts,0.475,2,1,0.15625,0.41796875,0.0078125,0.263702392578125,1.0,0.9907834101382489,0.9512195121951219
+A_original_e3_gripper_tr0,e3_robotics_prompts,0.5,2,1,0.109375,0.44140625,0.015625,0.194854736328125,0.9629629629629629,0.9868995633187773,0.8666666666666667
+B_robotics_prompts_gripper_tr0,original_e3,0.43,0,0,nan,nan,nan,nan,nan,nan,nan
+B_robotics_prompts_gripper_tr0,original_e3,0.45,0,0,nan,nan,nan,nan,nan,nan,nan
+B_robotics_prompts_gripper_tr0,original_e3,0.475,0,0,nan,nan,nan,nan,nan,nan,nan
+B_robotics_prompts_gripper_tr0,original_e3,0.5,0,0,nan,nan,nan,nan,nan,nan,nan
+B_robotics_prompts_gripper_tr0,e3_robotics_prompts,0.43,0,0,nan,nan,nan,nan,nan,nan,nan
+B_robotics_prompts_gripper_tr0,e3_robotics_prompts,0.45,0,0,nan,nan,nan,nan,nan,nan,nan
+B_robotics_prompts_gripper_tr0,e3_robotics_prompts,0.475,0,0,nan,nan,nan,nan,nan,nan,nan
+B_robotics_prompts_gripper_tr0,e3_robotics_prompts,0.5,0,0,nan,nan,nan,nan,nan,nan,nan

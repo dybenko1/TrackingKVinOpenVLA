@@ -1,0 +1,147 @@
+/opt/venv/lib/python3.12/site-packages/transformers/utils/hub.py:106: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+/opt/venv/lib/python3.12/site-packages/tensorflow/python/keras/engine/training_arrays_v1.py:37: UserWarning: A NumPy version >=1.23.5 and <2.5.0 is required for this version of SciPy (detected version 2.5.2)
+  from scipy.sparse import issparse  # pylint: disable=g-import-not-at-top
+WARNING:root:robosuite | failed to import cv2 (No module named 'cv2')
+[robosuite WARNING] No private macro file found! (macros.py:53)
+WARNING:robosuite_logs:No private macro file found!
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+WARNING:robosuite_logs:It is recommended to use a private macro file
+[robosuite WARNING] To setup, run: python /opt/robosuite/robosuite/scripts/setup_macros.py (macros.py:55)
+WARNING:robosuite_logs:To setup, run: python /opt/robosuite/robosuite/scripts/setup_macros.py
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+A new version of the following files was downloaded from https://huggingface.co/openvla/openvla-7b:
+- processing_prismatic.py
+. Make sure to double-check they do not contain any added malicious code. To avoid downloading new versions of the code file, you can pin a revision.
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.48, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+A new version of the following files was downloaded from https://huggingface.co/openvla/openvla-7b:
+- processing_prismatic.py
+. Make sure to double-check they do not contain any added malicious code. To avoid downloading new versions of the code file, you can pin a revision.
+A new version of the following files was downloaded from https://huggingface.co/openvla/openvla-7b:
+- configuration_prismatic.py
+. Make sure to double-check they do not contain any added malicious code. To avoid downloading new versions of the code file, you can pin a revision.
+A new version of the following files was downloaded from https://huggingface.co/openvla/openvla-7b:
+- modeling_prismatic.py
+. Make sure to double-check they do not contain any added malicious code. To avoid downloading new versions of the code file, you can pin a revision.
+WARNING:transformers_modules.openvla.openvla-7b.47a0ec7fc4ec123775a391911046cf33cf9ed83f.modeling_prismatic:Expected `transformers==4.40.1` and `tokenizers==0.19.1` but got `transformers==4.49.0` and `tokenizers==0.21.0`; there might be inference-time regressions due to dependency changes. If in doubt, pleaseuse the above versions.
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:01,  1.93it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:00<00:00,  2.14it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:01<00:00,  2.22it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:01<00:00,  2.31it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:01<00:00,  2.24it/s]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+P0 observation 2/108: A_original_e3_gripper_tr0/task4/state0/step27 model=original E3 fresh=52 reuse=204 D/S_js=2.65723e-05
+P0 observation 3/108: A_original_e3_gripper_tr0/task4/state0/step53 model=original E3 fresh=65 reuse=191 D/S_js=4.30978e-06
+P0 observation 4/108: A_original_e3_gripper_tr0/task4/state0/step78 model=original E3 fresh=57 reuse=199 D/S_js=0.000156039
+P0 observation 5/108: A_original_e3_gripper_tr0/task4/state0/step104 model=original E3 fresh=231 reuse=25 D/S_js=-5.8151e-09
+P0 observation 6/108: A_original_e3_gripper_tr0/task4/state0/step129 model=original E3 fresh=218 reuse=38 D/S_js=-2.32757e-08
+P0 observation 7/108: A_original_e3_gripper_tr0/task4/state1/step2 model=original E3 fresh=39 reuse=217 D/S_js=0.00135766
+P0 observation 8/108: A_original_e3_gripper_tr0/task4/state1/step45 model=original E3 fresh=240 reuse=16 D/S_js=-2.21841e-08
+P0 observation 9/108: A_original_e3_gripper_tr0/task4/state1/step88 model=original E3 fresh=82 reuse=174 D/S_js=0.000119782
+P0 observation 10/108: A_original_e3_gripper_tr0/task4/state1/step131 model=original E3 fresh=67 reuse=189 D/S_js=1.49592e-05
+P0 observation 11/108: A_original_e3_gripper_tr0/task4/state1/step174 model=original E3 fresh=84 reuse=172 D/S_js=0.00251554
+P0 observation 12/108: A_original_e3_gripper_tr0/task4/state1/step217 model=original E3 fresh=77 reuse=179 D/S_js=3.41472e-06
+P0 observation 13/108: A_original_e3_gripper_tr0/task4/state2/step2 model=original E3 fresh=40 reuse=216 D/S_js=0.000119252
+P0 observation 14/108: A_original_e3_gripper_tr0/task4/state2/step27 model=original E3 fresh=56 reuse=200 D/S_js=0.00763123
+P0 observation 15/108: A_original_e3_gripper_tr0/task4/state2/step52 model=original E3 fresh=60 reuse=196 D/S_js=0.00298927
+P0 observation 16/108: A_original_e3_gripper_tr0/task4/state2/step77 model=original E3 fresh=63 reuse=193 D/S_js=1.94861e-06
+P0 observation 17/108: A_original_e3_gripper_tr0/task4/state2/step102 model=original E3 fresh=51 reuse=205 D/S_js=3.34185e-05
+P0 observation 18/108: A_original_e3_gripper_tr0/task4/state2/step127 model=original E3 fresh=65 reuse=191 D/S_js=4.8198e-06
+P0 observation 19/108: A_original_e3_gripper_tr0/task5/state0/step2 model=original E3 fresh=36 reuse=220 D/S_js=0.00152679
+P0 observation 20/108: A_original_e3_gripper_tr0/task5/state0/step24 model=original E3 fresh=50 reuse=206 D/S_js=0.00637799
+P0 observation 21/108: A_original_e3_gripper_tr0/task5/state0/step45 model=original E3 fresh=246 reuse=10 D/S_js=1.61619e-08
+P0 observation 22/108: A_original_e3_gripper_tr0/task5/state0/step67 model=original E3 fresh=53 reuse=203 D/S_js=2.87815e-05
+P0 observation 23/108: A_original_e3_gripper_tr0/task5/state0/step88 model=original E3 fresh=54 reuse=202 D/S_js=2.32977e-06
+P0 observation 24/108: A_original_e3_gripper_tr0/task5/state0/step110 model=original E3 fresh=229 reuse=27 D/S_js=-6.87436e-08
+P0 observation 25/108: A_original_e3_gripper_tr0/task5/state1/step2 model=original E3 fresh=34 reuse=222 D/S_js=0.000973592
+P0 observation 26/108: A_original_e3_gripper_tr0/task5/state1/step22 model=original E3 fresh=54 reuse=202 D/S_js=0.0071865
+P0 observation 27/108: A_original_e3_gripper_tr0/task5/state1/step41 model=original E3 fresh=54 reuse=202 D/S_js=0.00104628
+P0 observation 28/108: A_original_e3_gripper_tr0/task5/state1/step61 model=original E3 fresh=49 reuse=207 D/S_js=0.00194092
+P0 observation 29/108: A_original_e3_gripper_tr0/task5/state1/step80 model=original E3 fresh=231 reuse=25 D/S_js=2.57774e-08
+P0 observation 30/108: A_original_e3_gripper_tr0/task5/state1/step100 model=original E3 fresh=220 reuse=36 D/S_js=1.37035e-08
+P0 observation 31/108: A_original_e3_gripper_tr0/task5/state2/step2 model=original E3 fresh=39 reuse=217 D/S_js=0.00963069
+P0 observation 32/108: A_original_e3_gripper_tr0/task5/state2/step20 model=original E3 fresh=246 reuse=10 D/S_js=0
+P0 observation 33/108: A_original_e3_gripper_tr0/task5/state2/step39 model=original E3 fresh=61 reuse=195 D/S_js=7.67774e-08
+P0 observation 34/108: A_original_e3_gripper_tr0/task5/state2/step57 model=original E3 fresh=52 reuse=204 D/S_js=8.27315e-07
+P0 observation 35/108: A_original_e3_gripper_tr0/task5/state2/step76 model=original E3 fresh=53 reuse=203 D/S_js=9.45452e-08
+P0 observation 36/108: A_original_e3_gripper_tr0/task5/state2/step94 model=original E3 fresh=69 reuse=187 D/S_js=8.54164e-06
+P0 observation 37/108: A_original_e3_gripper_tr0/task7/state0/step2 model=original E3 fresh=53 reuse=203 D/S_js=1.4343e-06
+P0 observation 38/108: A_original_e3_gripper_tr0/task7/state0/step41 model=original E3 fresh=60 reuse=196 D/S_js=0.00194718
+P0 observation 39/108: A_original_e3_gripper_tr0/task7/state0/step80 model=original E3 fresh=230 reuse=26 D/S_js=1.42083e-08
+P0 observation 40/108: A_original_e3_gripper_tr0/task7/state0/step118 model=original E3 fresh=65 reuse=191 D/S_js=3.47825e-05
+P0 observation 41/108: A_original_e3_gripper_tr0/task7/state0/step157 model=original E3 fresh=79 reuse=177 D/S_js=6.63034e-05
+P0 observation 42/108: A_original_e3_gripper_tr0/task7/state0/step196 model=original E3 fresh=111 reuse=145 D/S_js=0.000122085
+P0 observation 43/108: A_original_e3_gripper_tr0/task7/state1/step2 model=original E3 fresh=49 reuse=207 D/S_js=0.0017013
+P0 observation 44/108: A_original_e3_gripper_tr0/task7/state1/step27 model=original E3 fresh=54 reuse=202 D/S_js=0.0068924
+P0 observation 45/108: A_original_e3_gripper_tr0/task7/state1/step51 model=original E3 fresh=60 reuse=196 D/S_js=0.00121461
+P0 observation 46/108: A_original_e3_gripper_tr0/task7/state1/step76 model=original E3 fresh=83 reuse=173 D/S_js=0.00144379
+P0 observation 47/108: A_original_e3_gripper_tr0/task7/state1/step100 model=original E3 fresh=219 reuse=37 D/S_js=3.70472e-08
+P0 observation 48/108: A_original_e3_gripper_tr0/task7/state1/step125 model=original E3 fresh=201 reuse=55 D/S_js=-2.7418e-08
+P0 observation 49/108: A_original_e3_gripper_tr0/task7/state2/step2 model=original E3 fresh=46 reuse=210 D/S_js=0.00194354
+P0 observation 50/108: A_original_e3_gripper_tr0/task7/state2/step45 model=original E3 fresh=232 reuse=24 D/S_js=0
+P0 observation 51/108: A_original_e3_gripper_tr0/task7/state2/step88 model=original E3 fresh=72 reuse=184 D/S_js=0.00328211
+P0 observation 52/108: A_original_e3_gripper_tr0/task7/state2/step131 model=original E3 fresh=127 reuse=129 D/S_js=1.64898e-05
+P0 observation 53/108: A_original_e3_gripper_tr0/task7/state2/step174 model=original E3 fresh=117 reuse=139 D/S_js=0.00168679
+P0 observation 54/108: A_original_e3_gripper_tr0/task7/state2/step217 model=original E3 fresh=120 reuse=136 D/S_js=5.185e-07
+P0 observation 55/108: B_robotics_prompts_gripper_tr0/task4/state0/step2 model=E3-RP fresh=41 reuse=215 D/S_js=0.000661744
+P0 observation 56/108: B_robotics_prompts_gripper_tr0/task4/state0/step30 model=E3-RP fresh=247 reuse=9 D/S_js=2.95282e-08
+P0 observation 57/108: B_robotics_prompts_gripper_tr0/task4/state0/step57 model=E3-RP fresh=67 reuse=189 D/S_js=0.000130797
+P0 observation 58/108: B_robotics_prompts_gripper_tr0/task4/state0/step85 model=E3-RP fresh=224 reuse=32 D/S_js=-4.96753e-08
+P0 observation 59/108: B_robotics_prompts_gripper_tr0/task4/state0/step112 model=E3-RP fresh=67 reuse=189 D/S_js=8.73165e-05
+P0 observation 60/108: B_robotics_prompts_gripper_tr0/task4/state0/step140 model=E3-RP fresh=171 reuse=85 D/S_js=9.30538e-07
+P0 observation 61/108: B_robotics_prompts_gripper_tr0/task4/state1/step2 model=E3-RP fresh=39 reuse=217 D/S_js=0.00135766
+P0 observation 62/108: B_robotics_prompts_gripper_tr0/task4/state1/step45 model=E3-RP fresh=241 reuse=15 D/S_js=0
+P0 observation 63/108: B_robotics_prompts_gripper_tr0/task4/state1/step88 model=E3-RP fresh=80 reuse=176 D/S_js=0.00219826
+P0 observation 64/108: B_robotics_prompts_gripper_tr0/task4/state1/step131 model=E3-RP fresh=63 reuse=193 D/S_js=0.00342711
+P0 observation 65/108: B_robotics_prompts_gripper_tr0/task4/state1/step174 model=E3-RP fresh=88 reuse=168 D/S_js=0.00181937
+P0 observation 66/108: B_robotics_prompts_gripper_tr0/task4/state1/step217 model=E3-RP fresh=87 reuse=169 D/S_js=0.00856845
+P0 observation 67/108: B_robotics_prompts_gripper_tr0/task4/state2/step2 model=E3-RP fresh=40 reuse=216 D/S_js=0.000119252
+P0 observation 68/108: B_robotics_prompts_gripper_tr0/task4/state2/step29 model=E3-RP fresh=59 reuse=197 D/S_js=0.000994657
+P0 observation 69/108: B_robotics_prompts_gripper_tr0/task4/state2/step56 model=E3-RP fresh=60 reuse=196 D/S_js=4.58744e-06
+P0 observation 70/108: B_robotics_prompts_gripper_tr0/task4/state2/step83 model=E3-RP fresh=51 reuse=205 D/S_js=-2.08843e-09
+P0 observation 71/108: B_robotics_prompts_gripper_tr0/task4/state2/step110 model=E3-RP fresh=197 reuse=59 D/S_js=2.51351e-08
+P0 observation 72/108: B_robotics_prompts_gripper_tr0/task4/state2/step137 model=E3-RP fresh=75 reuse=181 D/S_js=0.00202511
+P0 observation 73/108: B_robotics_prompts_gripper_tr0/task5/state0/step2 model=E3-RP fresh=37 reuse=219 D/S_js=0.00238021
+P0 observation 74/108: B_robotics_prompts_gripper_tr0/task5/state0/step21 model=E3-RP fresh=52 reuse=204 D/S_js=0.000483907
+P0 observation 75/108: B_robotics_prompts_gripper_tr0/task5/state0/step40 model=E3-RP fresh=242 reuse=14 D/S_js=6.08223e-09
+P0 observation 76/108: B_robotics_prompts_gripper_tr0/task5/state0/step60 model=E3-RP fresh=240 reuse=16 D/S_js=0
+P0 observation 77/108: B_robotics_prompts_gripper_tr0/task5/state0/step79 model=E3-RP fresh=53 reuse=203 D/S_js=1.64073e-11
+P0 observation 78/108: B_robotics_prompts_gripper_tr0/task5/state0/step98 model=E3-RP fresh=67 reuse=189 D/S_js=3.23937e-05
+P0 observation 79/108: B_robotics_prompts_gripper_tr0/task5/state1/step2 model=E3-RP fresh=34 reuse=222 D/S_js=0.000973592
+P0 observation 80/108: B_robotics_prompts_gripper_tr0/task5/state1/step45 model=E3-RP fresh=234 reuse=22 D/S_js=3.23946e-09
+P0 observation 81/108: B_robotics_prompts_gripper_tr0/task5/state1/step88 model=E3-RP fresh=48 reuse=208 D/S_js=6.33009e-05
+P0 observation 82/108: B_robotics_prompts_gripper_tr0/task5/state1/step131 model=E3-RP fresh=61 reuse=195 D/S_js=2.27329e-06
+P0 observation 83/108: B_robotics_prompts_gripper_tr0/task5/state1/step174 model=E3-RP fresh=69 reuse=187 D/S_js=0.0025657
+P0 observation 84/108: B_robotics_prompts_gripper_tr0/task5/state1/step217 model=E3-RP fresh=67 reuse=189 D/S_js=1.87173e-07
+P0 observation 85/108: B_robotics_prompts_gripper_tr0/task5/state2/step2 model=E3-RP fresh=39 reuse=217 D/S_js=0.00963069
+P0 observation 86/108: B_robotics_prompts_gripper_tr0/task5/state2/step20 model=E3-RP fresh=242 reuse=14 D/S_js=2.44355e-08
+P0 observation 87/108: B_robotics_prompts_gripper_tr0/task5/state2/step38 model=E3-RP fresh=56 reuse=200 D/S_js=8.28474e-05
+P0 observation 88/108: B_robotics_prompts_gripper_tr0/task5/state2/step57 model=E3-RP fresh=54 reuse=202 D/S_js=0.00128937
+P0 observation 89/108: B_robotics_prompts_gripper_tr0/task5/state2/step75 model=E3-RP fresh=235 reuse=21 D/S_js=2.42851e-08
+P0 observation 90/108: B_robotics_prompts_gripper_tr0/task5/state2/step93 model=E3-RP fresh=67 reuse=189 D/S_js=0.000159127
+P0 observation 91/108: B_robotics_prompts_gripper_tr0/task7/state0/step2 model=E3-RP fresh=53 reuse=203 D/S_js=1.4343e-06
+P0 observation 92/108: B_robotics_prompts_gripper_tr0/task7/state0/step37 model=E3-RP fresh=57 reuse=199 D/S_js=0.00266694
+P0 observation 93/108: B_robotics_prompts_gripper_tr0/task7/state0/step73 model=E3-RP fresh=69 reuse=187 D/S_js=1.70755e-08
+P0 observation 94/108: B_robotics_prompts_gripper_tr0/task7/state0/step108 model=E3-RP fresh=69 reuse=187 D/S_js=1.36264e-05
+P0 observation 95/108: B_robotics_prompts_gripper_tr0/task7/state0/step144 model=E3-RP fresh=83 reuse=173 D/S_js=0.0034394
+P0 observation 96/108: B_robotics_prompts_gripper_tr0/task7/state0/step179 model=E3-RP fresh=103 reuse=153 D/S_js=5.80969e-07
+P0 observation 97/108: B_robotics_prompts_gripper_tr0/task7/state1/step2 model=E3-RP fresh=49 reuse=207 D/S_js=0.0017013
+P0 observation 98/108: B_robotics_prompts_gripper_tr0/task7/state1/step26 model=E3-RP fresh=61 reuse=195 D/S_js=2.42825e-05
+P0 observation 99/108: B_robotics_prompts_gripper_tr0/task7/state1/step51 model=E3-RP fresh=64 reuse=192 D/S_js=0.000212636
+P0 observation 100/108: B_robotics_prompts_gripper_tr0/task7/state1/step75 model=E3-RP fresh=243 reuse=13 D/S_js=1.85765e-09
+P0 observation 101/108: B_robotics_prompts_gripper_tr0/task7/state1/step100 model=E3-RP fresh=227 reuse=29 D/S_js=0
+P0 observation 102/108: B_robotics_prompts_gripper_tr0/task7/state1/step124 model=E3-RP fresh=110 reuse=146 D/S_js=4.26193e-07
+P0 observation 103/108: B_robotics_prompts_gripper_tr0/task7/state2/step2 model=E3-RP fresh=47 reuse=209 D/S_js=0.00194451
+P0 observation 104/108: B_robotics_prompts_gripper_tr0/task7/state2/step30 model=E3-RP fresh=240 reuse=16 D/S_js=0
+P0 observation 105/108: B_robotics_prompts_gripper_tr0/task7/state2/step58 model=E3-RP fresh=55 reuse=201 D/S_js=0.000656767
+P0 observation 106/108: B_robotics_prompts_gripper_tr0/task7/state2/step87 model=E3-RP fresh=77 reuse=179 D/S_js=0.00779113
+P0 observation 107/108: B_robotics_prompts_gripper_tr0/task7/state2/step115 model=E3-RP fresh=215 reuse=41 D/S_js=0
+P0 observation 108/108: B_robotics_prompts_gripper_tr0/task7/state2/step143 model=E3-RP fresh=117 reuse=139 D/S_js=0.00605408
+{"status": "complete_pending_analysis", "observations": 108, "local_projection_rows": 13824, "end_to_end_rows": 108}

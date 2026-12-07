@@ -1,0 +1,103 @@
+{
+  "consecutive_pairs": 1,
+  "frames": 2,
+  "limitations": [
+    "Temporal mask stability is not segmentation accuracy; objects legitimately move.",
+    "Oracle role metrics omitted because RGB/oracle geometric alignment has not been independently revalidated.",
+    "BG duration means consecutive classifier BG labels; correctness cannot be assessed without trusted aligned ground truth.",
+    "Adjacent frames within trajectories are dependent; summaries use complete trajectories as the aggregation units."
+  ],
+  "models": [
+    "original_e3",
+    "e3_robotics_prompts"
+  ],
+  "per_trajectory_equal_weight_mean": {
+    "e3_robotics_prompts@0.430": {
+      "mean_bg_retention": NaN,
+      "mean_expected_random_flip_rate": NaN,
+      "mean_fg_coverage": NaN,
+      "mean_fg_retention": NaN,
+      "mean_flip_rate": NaN,
+      "mean_simulated_reuse": NaN,
+      "mean_temporal_fg_iou": NaN
+    },
+    "e3_robotics_prompts@0.450": {
+      "mean_bg_retention": NaN,
+      "mean_expected_random_flip_rate": NaN,
+      "mean_fg_coverage": NaN,
+      "mean_fg_retention": NaN,
+      "mean_flip_rate": NaN,
+      "mean_simulated_reuse": NaN,
+      "mean_temporal_fg_iou": NaN
+    },
+    "e3_robotics_prompts@0.475": {
+      "mean_bg_retention": NaN,
+      "mean_expected_random_flip_rate": NaN,
+      "mean_fg_coverage": NaN,
+      "mean_fg_retention": NaN,
+      "mean_flip_rate": NaN,
+      "mean_simulated_reuse": NaN,
+      "mean_temporal_fg_iou": NaN
+    },
+    "e3_robotics_prompts@0.500": {
+      "mean_bg_retention": NaN,
+      "mean_expected_random_flip_rate": NaN,
+      "mean_fg_coverage": NaN,
+      "mean_fg_retention": NaN,
+      "mean_flip_rate": NaN,
+      "mean_simulated_reuse": NaN,
+      "mean_temporal_fg_iou": NaN
+    },
+    "original_e3@0.430": {
+      "mean_bg_retention": NaN,
+      "mean_expected_random_flip_rate": NaN,
+      "mean_fg_coverage": NaN,
+      "mean_fg_retention": NaN,
+      "mean_flip_rate": NaN,
+      "mean_simulated_reuse": NaN,
+      "mean_temporal_fg_iou": NaN
+    },
+    "original_e3@0.450": {
+      "mean_bg_retention": NaN,
+      "mean_expected_random_flip_rate": NaN,
+      "mean_fg_coverage": NaN,
+      "mean_fg_retention": NaN,
+      "mean_flip_rate": NaN,
+      "mean_simulated_reuse": NaN,
+      "mean_temporal_fg_iou": NaN
+    },
+    "original_e3@0.475": {
+      "mean_bg_retention": NaN,
+      "mean_expected_random_flip_rate": NaN,
+      "mean_fg_coverage": NaN,
+      "mean_fg_retention": NaN,
+      "mean_flip_rate": NaN,
+      "mean_simulated_reuse": NaN,
+      "mean_temporal_fg_iou": NaN
+    },
+    "original_e3@0.500": {
+      "mean_bg_retention": NaN,
+      "mean_expected_random_flip_rate": NaN,
+      "mean_fg_coverage": NaN,
+      "mean_fg_retention": NaN,
+      "mean_flip_rate": NaN,
+      "mean_simulated_reuse": NaN,
+      "mean_temporal_fg_iou": NaN
+    }
+  },
+  "role_ground_truth": "excluded; prior orientation/crop issue not independently resolved in this score-only phase",
+  "source_mask_parity": {
+    "frames_checked": 2,
+    "note": "mask reconstruction uses same RGB, frozen original model, saved detector gripper region, threshold .475 and BG-streak-5; attention is disabled in A",
+    "semantic_mask_match": 2,
+    "simulated_fresh_mask_match": 2
+  },
+  "source_trajectories": 1,
+  "status": "complete",
+  "thresholds": [
+    0.43,
+    0.45,
+    0.475,
+    0.5
+  ]
+}

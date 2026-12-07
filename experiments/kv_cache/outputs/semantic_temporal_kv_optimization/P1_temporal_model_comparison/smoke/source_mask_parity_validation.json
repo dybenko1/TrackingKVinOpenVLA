@@ -1,0 +1,6 @@
+{
+  "frames_checked": 2,
+  "note": "mask reconstruction uses same RGB, frozen original model, saved detector gripper region, threshold .475 and BG-streak-5; attention is disabled in A",
+  "semantic_mask_match": 2,
+  "simulated_fresh_mask_match": 2
+}

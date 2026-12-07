@@ -1,0 +1,12 @@
+{
+  "fresh_cache_anchor": "same observation for numeric isolation",
+  "layers": 32,
+  "masks": "actual saved per-decision refresh masks; deterministic 16/32/64/128/192/256 row profile also recorded",
+  "models": {
+    "A": "original E3 epoch26",
+    "B": "E3-RP epoch26"
+  },
+  "observations": 108,
+  "recorded_worktree_source_commit": "1c5b69bc53e49ae23d268c6486544421989057cb",
+  "seed": 7
+}

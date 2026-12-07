@@ -1,0 +1,29 @@
+{
+  "experiment": "OpenVLA Semantic-Temporal KV Reuse \u2014 Numerical Validation, Temporal Analysis and Execution Optimization",
+  "branch": "thesis/trackb-dense-grounding-v2",
+  "starting_worktree_commit": "1c5b69bc53e49ae23d268c6486544421989057cb",
+  "reference_commits": {
+    "e3_training": "242104220d53006f66ee63b57a5f96aee918b064",
+    "e3_evaluation": "fce37b0e93398cd84c8d429e7fff0ca3f6f31bd8",
+    "threshold_sweep": "1e90fca5f88b4697a8851401a06e1e4e00929c7f",
+    "failure_diagnosis": "422175ef7be7e694e968d2095b0ea8f93d041551",
+    "e3rp_training": "6f0efdc36f258efa21fe000c5f9749aa506d159e",
+    "gripper_relevance": "d361c45a9eb2b708e3e78f4fb05ab500926e88a4",
+    "e3rp_gripper": "835689dea8ccac1195dfb1e2ecbd9f73172c0287"
+  },
+  "phases": {
+    "P0": "numerical parity audit; prerequisite to P2",
+    "P1": "E3 vs E3-RP temporal comparison",
+    "P2": "semantic-temporal K/V reuse",
+    "P3": "block-23 gripper detector",
+    "P4": "execution profiling/optimization"
+  },
+  "fixed_policy_defaults": {
+    "semantic_model": "original E3",
+    "threshold": 0.475,
+    "gripper_region": "frozen existing detector 3x3",
+    "bg_streak": 5,
+    "rolling_cache": true
+  },
+  "no_training": true
+}

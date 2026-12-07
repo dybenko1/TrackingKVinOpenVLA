@@ -1,0 +1,6 @@
+{
+  "oracle_alignment": "not independently re-rendered and overlaid in this phase; all oracle-dependent and role metrics are excluded",
+  "policy_rgb_verified": "224x224 saved policy_input_rgb SHA-256 validated before scoring",
+  "reason": "Prior failure diagnosis documented an RGB/label geometry mismatch; do not reuse its role metrics.",
+  "status": "not_used_unverified"
+}

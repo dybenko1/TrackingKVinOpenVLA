@@ -1,0 +1,118 @@
+{
+  "consecutive_pairs": 2699,
+  "frames": 2717,
+  "limitations": [
+    "Temporal mask stability is not segmentation accuracy; objects legitimately move.",
+    "Oracle role metrics omitted because RGB/oracle geometric alignment has not been independently revalidated.",
+    "BG runs are classifier runs, not verified incorrect-background duration.",
+    "Path-dependent BG-streak simulated reuse is invalidated by recomputation-vs-source mask parity mismatch.",
+    "Adjacent frame pairs are dependent; model comparisons are summarized by complete trajectories."
+  ],
+  "matched_same_frame_model_agreement": {
+    "0.430": {
+      "mean_fg_coverage_difference": 0.013238406330511593,
+      "mean_iou": 0.9721816476126445
+    },
+    "0.450": {
+      "mean_fg_coverage_difference": 0.0059578579315421425,
+      "mean_iou": 0.9796021198405399
+    },
+    "0.475": {
+      "mean_fg_coverage_difference": 0.004278616120721384,
+      "mean_iou": 0.9793097504671134
+    },
+    "0.500": {
+      "mean_fg_coverage_difference": 0.004255612808244387,
+      "mean_iou": 0.9669895410576453
+    }
+  },
+  "models": [
+    "original_e3",
+    "e3_robotics_prompts"
+  ],
+  "role_ground_truth": "excluded; prior orientation/crop issue not independently resolved in this score-only phase",
+  "source_mask_parity": {
+    "frames_checked": 2717,
+    "fresh_mask_reconstruction": "invalidated: small score threshold disagreements accumulate through BG-streak state; no simulated reuse metric is reported",
+    "global_score_mae_mean": 0.0002257813643670977,
+    "global_score_mae_p95": 0.00030047523323446513,
+    "note": "An earlier FP16-score selector replay matched actual fresh masks on 1324/2717 frames. The current FP32 pass validates direct semantic-mask agreement only; it does not replay every stateful selector component. Path-dependent BG-streak reuse exposure is therefore not reported.",
+    "semantic_fg_exact": 2147,
+    "semantic_fg_iou_mean": 0.9960813920212626,
+    "simulated_fresh_mask_exact": null
+  },
+  "source_trajectories": 18,
+  "status": "complete_with_selection_parity_warning",
+  "thresholds": [
+    0.43,
+    0.45,
+    0.475,
+    0.5
+  ],
+  "trajectory_equal_weight_mean": {
+    "e3_robotics_prompts@0.430": {
+      "mean_bg_retention": 0.9732301389939138,
+      "mean_expected_random_flip_rate": 0.48196918028722524,
+      "mean_fg_coverage": 0.5147453966009784,
+      "mean_fg_retention": 0.977163688676456,
+      "mean_flip_rate": 0.024291652274534947,
+      "mean_temporal_fg_iou": 0.9546128662420892
+    },
+    "e3_robotics_prompts@0.450": {
+      "mean_bg_retention": 0.9885517137237743,
+      "mean_expected_random_flip_rate": 0.4316593871871379,
+      "mean_fg_coverage": 0.328160496888829,
+      "mean_fg_retention": 0.978355384187362,
+      "mean_flip_rate": 0.01459256584332666,
+      "mean_temporal_fg_iou": 0.9559020881772109
+    },
+    "e3_robotics_prompts@0.475": {
+      "mean_bg_retention": 0.9905247254609763,
+      "mean_expected_random_flip_rate": 0.34574223786695313,
+      "mean_fg_coverage": 0.22974263833925723,
+      "mean_fg_retention": 0.9715946592706458,
+      "mean_flip_rate": 0.013573199778827974,
+      "mean_temporal_fg_iou": 0.9415645983658606
+    },
+    "e3_robotics_prompts@0.500": {
+      "mean_bg_retention": 0.991145738122117,
+      "mean_expected_random_flip_rate": 0.23550495318058262,
+      "mean_fg_coverage": 0.13810996331292402,
+      "mean_fg_retention": 0.948204585930982,
+      "mean_flip_rate": 0.014601443035907907,
+      "mean_temporal_fg_iou": 0.8988370534814195
+    },
+    "original_e3@0.430": {
+      "mean_bg_retention": 0.9745218270304868,
+      "mean_expected_random_flip_rate": 0.4829112618747917,
+      "mean_fg_coverage": 0.5009998372609836,
+      "mean_fg_retention": 0.9771675593080439,
+      "mean_flip_rate": 0.023752747613209883,
+      "mean_temporal_fg_iou": 0.954512341935433
+    },
+    "original_e3@0.450": {
+      "mean_bg_retention": 0.9888623467901476,
+      "mean_expected_random_flip_rate": 0.4270967889397696,
+      "mean_fg_coverage": 0.32211320560717704,
+      "mean_fg_retention": 0.9784290329787589,
+      "mean_flip_rate": 0.014274556963310953,
+      "mean_temporal_fg_iou": 0.9558864211954587
+    },
+    "original_e3@0.475": {
+      "mean_bg_retention": 0.9907253861050681,
+      "mean_expected_random_flip_rate": 0.3411187059813486,
+      "mean_fg_coverage": 0.22555854273546552,
+      "mean_fg_retention": 0.971547701765836,
+      "mean_flip_rate": 0.013352885944795022,
+      "mean_temporal_fg_iou": 0.9414716046672031
+    },
+    "original_e3@0.500": {
+      "mean_bg_retention": 0.99110250187179,
+      "mean_expected_random_flip_rate": 0.2293611962671082,
+      "mean_fg_coverage": 0.13387935888839625,
+      "mean_fg_retention": 0.9458501734500779,
+      "mean_flip_rate": 0.014763053245562189,
+      "mean_temporal_fg_iou": 0.8945663080535466
+    }
+  }
+}

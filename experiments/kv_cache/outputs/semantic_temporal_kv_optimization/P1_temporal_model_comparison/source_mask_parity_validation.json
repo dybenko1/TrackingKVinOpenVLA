@@ -1,0 +1,10 @@
+{
+  "frames_checked": 2717,
+  "fresh_mask_reconstruction": "invalidated: small score threshold disagreements accumulate through BG-streak state; no simulated reuse metric is reported",
+  "global_score_mae_mean": 0.0002257813643670977,
+  "global_score_mae_p95": 0.00030047523323446513,
+  "note": "An earlier FP16-score selector replay matched actual fresh masks on 1324/2717 frames. The current FP32 pass validates direct semantic-mask agreement only; it does not replay every stateful selector component. Path-dependent BG-streak reuse exposure is therefore not reported.",
+  "semantic_fg_exact": 2147,
+  "semantic_fg_iou_mean": 0.9960813920212626,
+  "simulated_fresh_mask_exact": null
+}

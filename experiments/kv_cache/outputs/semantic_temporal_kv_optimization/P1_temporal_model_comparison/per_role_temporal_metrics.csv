@@ -1,0 +1,11 @@
+role,metric,value,status,reason
+manipulated_object,role_recall,,unavailable,Oracle role geometry was not independently validated for this P1 score-only analysis.
+manipulated_object,role_exposure_to_reuse,,not_reported,Path-dependent BG-streak selector replay did not pass parity validation.
+destination,role_recall,,unavailable,Oracle role geometry was not independently validated for this P1 score-only analysis.
+destination,role_exposure_to_reuse,,not_reported,Path-dependent BG-streak selector replay did not pass parity validation.
+fixture,role_recall,,unavailable,Oracle role geometry was not independently validated for this P1 score-only analysis.
+fixture,role_exposure_to_reuse,,not_reported,Path-dependent BG-streak selector replay did not pass parity validation.
+robot_arm,role_recall,,unavailable,Oracle role geometry was not independently validated for this P1 score-only analysis.
+robot_arm,role_exposure_to_reuse,,not_reported,Path-dependent BG-streak selector replay did not pass parity validation.
+robot_gripper,role_recall,,unavailable,Oracle role geometry was not independently validated for this P1 score-only analysis.
+robot_gripper,role_exposure_to_reuse,,not_reported,Path-dependent BG-streak selector replay did not pass parity validation.

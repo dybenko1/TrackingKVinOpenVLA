@@ -1,0 +1,39 @@
+{
+  "count": 2,
+  "pair_count": 1,
+  "pairs_by_source_trajectory": {
+    "A_original_e3_gripper_tr0/task4/state0": 1
+  },
+  "rows": [
+    {
+      "diagnostic_path": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/bg_streak5/e3_rp_gripper_ablation/A_original_e3_gripper_tr0/diagnostics/task4_state0/decision_0000.npz",
+      "diagnostic_sha256": "db6b70ee86fdc3907f204fcdc3f5f63053f655b5b1044927b1a7afb3f346eacc",
+      "episode_success": true,
+      "recorded_fg_count": 39,
+      "recorded_fresh_mask_sha256": "2661920f2409dd6c8adeb0c44972959f232b6429afa913845d0fd95e7e768234",
+      "recorded_rgb_sha256": "fe668e3fcd3890a59920678edf3300c9a117de55df70fbea59e8bc2058e954a6",
+      "rgb_sha256": "fe668e3fcd3890a59920678edf3300c9a117de55df70fbea59e8bc2058e954a6",
+      "sample_id": "A_original_e3_gripper_tr0/task4/state0/step0",
+      "source_arm": "A_original_e3_gripper_tr0",
+      "state_id": 0,
+      "step": 0,
+      "task_id": 4
+    },
+    {
+      "diagnostic_path": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/bg_streak5/e3_rp_gripper_ablation/A_original_e3_gripper_tr0/diagnostics/task4_state0/decision_0001.npz",
+      "diagnostic_sha256": "e044ab52d6c35fc91e35440e6bcd5ebbaba4f8da4afb80d658e11052f36ac246",
+      "episode_success": true,
+      "recorded_fg_count": 40,
+      "recorded_fresh_mask_sha256": "eb498144e8655f83ec46390a730d1164df75ce56eed1bfb00cd20d51e848baac",
+      "recorded_rgb_sha256": "ac211bacde37040d7129c8f316e85083cacfdfa7fc27f865ca85d4ba209f6768",
+      "rgb_sha256": "ac211bacde37040d7129c8f316e85083cacfdfa7fc27f865ca85d4ba209f6768",
+      "sample_id": "A_original_e3_gripper_tr0/task4/state0/step1",
+      "source_arm": "A_original_e3_gripper_tr0",
+      "state_id": 0,
+      "step": 1,
+      "task_id": 4
+    }
+  ],
+  "selection": "all consecutive saved policy-input RGB frames from nine complete episodes each of original E3 arm A and E3-RP arm B; same frames scored by both models",
+  "unique_rgb_hashes": 2
+}

@@ -1,0 +1,35 @@
+{
+  "experiment": "OpenVLA Semantic-Temporal KV Reuse",
+  "last_updated": "2026-12-07",
+  "phases": {
+    "P0": {
+      "status": "complete_with_documented_numerical_residual",
+      "report": "P0_numerical_parity/NUMERICAL_PARITY_REPORT.md",
+      "observations": 108,
+      "dense_prefill_exact": 108,
+      "selective_action_sequences_exact": 100,
+      "total": 108
+    },
+    "P1": {
+      "status": "complete_with_selection_parity_warning",
+      "report": "P1_temporal_model_comparison/TEMPORAL_COMPARISON_REPORT.md",
+      "frames": 2717,
+      "consecutive_pairs": 2699,
+      "trajectories": 18,
+      "role_metrics": "excluded pending independent spatial alignment validation"
+    },
+    "P2": {
+      "status": "not_started",
+      "gate": "P0 numerical residual is disclosed; P1 selects original E3. Need audit feature cache and implement source-aligned offline gate."
+    },
+    "P3": {
+      "status": "not_started",
+      "note": "Existing block24-based gripper dataset/features are available; block23 detector not yet trained."
+    },
+    "P4": {
+      "status": "not_started",
+      "note": "No runtime optimization measured yet."
+    }
+  },
+  "overall_status": "in_progress"
+}

@@ -1,0 +1,25 @@
+{
+  "phase": "P1 temporal E3 vs E3-RP comparison",
+  "source_code": "experiments/kv_cache/experiments/e3_global_hybrid_r5/run_p1_temporal_comparison.py",
+  "observations": 2717,
+  "consecutive_pairs": 2699,
+  "source_trajectories": 18,
+  "thresholds": [
+    0.43,
+    0.45,
+    0.475,
+    0.5
+  ],
+  "models": [
+    "original_e3",
+    "e3_robotics_prompts"
+  ],
+  "score_precision": "float32 rescore; source FP16 cache retained separately in local cache",
+  "inference": "one shared native OpenVLA DINO forward per RGB batch; each frozen block-24 branch + matching MLP scored same block-23 features",
+  "reuse_simulation": "excluded because stateful fresh-mask selector replay was not validated against source run",
+  "role_metrics": "excluded because RGB/oracle geometry was not independently spatially validated",
+  "evaluation_scope": "previously inspected nine-scenario regression trajectories; not independent holdout",
+  "score_cache_sha256": "6b69fb2214a5ff484128ab5b2a53f9219e200e9a4416fb7c1807d7a58ae9938b",
+  "dataset_manifest_sha256": "369d871847f5c8961bd597a1894b21f1b6a5f0151ddc7d371a971a51d14d8e51",
+  "status": "complete_with_selection_parity_warning"
+}
