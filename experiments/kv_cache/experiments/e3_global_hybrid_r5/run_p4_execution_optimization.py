@@ -148,23 +148,48 @@ def _choose_arm():
     p3_json = P3 / "detector_comparison.json"
     use_p3 = False
     detector_sha = None
+    p3_policy_candidate = {"considered": False, "selected": False, "reason": "P3 swap is unavailable"}
     if p3_status_path.is_file() and p3_json.is_file():
         p3_status = _load(p3_status_path); p3_summary = _load(p3_json)
         if p3_status.get("status") == "complete" and p3_summary.get("passed_closed_loop_gate"):
             swap_status = P3 / "policy_swap/RUN_STATUS.json"
             swap_report = P3 / "policy_swap/BLOCK23_DETECTOR_SWAP_REPORT.md"
             if swap_status.is_file() and swap_report.is_file() and _load(swap_status).get("status") == "complete":
-                use_p3 = True; detector_sha = p3_summary.get("new_checkpoint_sha256")
-                chosen_name = _load(swap_status).get("matched_reference_arm")
-                chosen = next((x for x in configs if x["configuration"] == chosen_name), chosen)
+                p3_policy = _load(P3 / "policy_swap/summary.json")
+                p3_policy_candidate = {"considered": True, "selected": False,
+                    "matched_reference_arm": p3_policy.get("matched_reference_arm"),
+                    "p2_successes": p3_policy.get("old_detector_successes"),
+                    "block23_successes": p3_policy.get("block23_detector_successes"),
+                    "p2_mean_scenario_reuse": p3_policy.get("old_detector_mean_scenario_reuse"),
+                    "block23_mean_scenario_reuse": p3_policy.get("block23_detector_mean_scenario_reuse"),
+                    "p2_mean_latency_ms": p3_policy.get("old_detector_equal_scenario_mean_latency_ms"),
+                    "block23_mean_latency_ms": p3_policy.get("block23_detector_equal_scenario_mean_latency_ms")}
+                chosen_name = p3_policy.get("matched_reference_arm")
+                matched_p2 = next((x for x in configs if x["configuration"] == chosen_name), None)
+                preserves_success = (matched_p2 is not None and
+                    int(p3_policy.get("block23_detector_successes", -1)) >= int(p3_policy.get("old_detector_successes", 0)))
+                if preserves_success:
+                    use_p3 = True; detector_sha = p3_summary.get("new_checkpoint_sha256")
+                    chosen = matched_p2
+                    p3_policy_candidate.update({"selected": True, "reason": "matched closed-loop success was preserved"})
+                else:
+                    p3_policy_candidate.update({"reason": "rejected for P4: matched closed-loop success regressed; P4 retains the P2 detector/policy"})
     arm = chosen["configuration"]
     source = (P3 / "policy_swap" / arm) if use_p3 else (P2M / arm)
-    summary_file = source / "summary.json"
-    if not summary_file.is_file():
-        raise FileNotFoundError(f"Chosen policy summary missing: {summary_file}")
-    return {"arm": arm, "arm_summary": _load(summary_file), "policy_source": str(source),
+    if use_p3:
+        summary_file = source / "summary.json"
+        if not summary_file.is_file():
+            raise FileNotFoundError(f"Chosen block23 detector policy summary missing: {summary_file}")
+        arm_summary = _load(summary_file)
+    else:
+        # P2 stores each arm's aggregate inside the matrix-level config list;
+        # per-arm directories intentionally contain episodes/configuration but
+        # no duplicate summary.json.
+        arm_summary = chosen
+    return {"arm": arm, "arm_summary": arm_summary, "policy_source": str(source),
             "detector_variant": "native_block23" if use_p3 else "original_e3_block24",
-            "p3_detector_sha256": detector_sha, "p3_detector_swap_used": use_p3}
+            "p3_detector_sha256": detector_sha, "p3_detector_swap_used": use_p3,
+            "p3_policy_candidate": p3_policy_candidate}
 
 
 def _select_samples(selection, target=36):
@@ -235,6 +260,7 @@ def preflight():
         "detector_variant": selection["detector_variant"], "P3_detector_sha256": selection["p3_detector_sha256"],
         "p2_policy_summary": selection["arm_summary"], "samples": len(samples), "repeats": REPEATS,
         "variants": VARIANTS,
+        "p3_policy_candidate": selection["p3_policy_candidate"],
         "o5_attention_layout_finding": o5_audit["decision"],
         "timing_scope": "paired fixed-observation OpenVLA inference; uninstrumented ProjectionRowMonitor; P2's measured selection-component costs reported separately",
         "source_cache_limitation": "Per-sample source K/V is a Fresh snapshot of the same observation; isolates execution mechanics, not aged rolling-cache numerical effects.",

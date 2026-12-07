@@ -3,6 +3,7 @@
 from __future__ import annotations
 import csv,hashlib,json,statistics,time
 from pathlib import Path
+import numpy as np
 
 HERE=Path(__file__).resolve();ROOT=HERE.parents[4]
 P2=ROOT/'experiments/kv_cache/outputs/semantic_temporal_kv_optimization/P2_semantic_temporal_reuse/policy_matrix'
