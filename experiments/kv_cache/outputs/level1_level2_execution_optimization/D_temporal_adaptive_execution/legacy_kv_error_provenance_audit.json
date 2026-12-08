@@ -1,0 +1,51 @@
+{
+  "arm_match_audit": [
+    {
+      "arm": "S0_semantic_gripper_tr0",
+      "error_token_rows_joined": 8923,
+      "exact_source_mask_rows": 8828,
+      "gripper_exact_rows": 8921,
+      "reuse_exact_rows": 8887,
+      "semantic_exact_rows": 8909,
+      "source_step_exact_rows": 8828,
+      "target_frames_joined": 54
+    },
+    {
+      "arm": "S1_semantic_gripper_tr20",
+      "error_token_rows_joined": 6709,
+      "exact_source_mask_rows": 4130,
+      "gripper_exact_rows": 6678,
+      "reuse_exact_rows": 4911,
+      "semantic_exact_rows": 6475,
+      "source_step_exact_rows": 4130,
+      "target_frames_joined": 40
+    },
+    {
+      "arm": "T0_semantic_temporal_gripper_tr0",
+      "error_token_rows_joined": 7532,
+      "exact_source_mask_rows": 3816,
+      "gripper_exact_rows": 7472,
+      "reuse_exact_rows": 5765,
+      "semantic_exact_rows": 7215,
+      "source_step_exact_rows": 3816,
+      "target_frames_joined": 45
+    },
+    {
+      "arm": "T1_semantic_temporal_gripper_tr20",
+      "error_token_rows_joined": 8015,
+      "exact_source_mask_rows": 3027,
+      "gripper_exact_rows": 7954,
+      "reuse_exact_rows": 4945,
+      "semantic_exact_rows": 7662,
+      "source_step_exact_rows": 3027,
+      "target_frames_joined": 48
+    }
+  ],
+  "interpretation": "Legacy P2 K/V errors are not treated as S1 measurements. Their target sample aligns with S0; Phase D computes new source-specific S1 errors after replay.",
+  "legacy_error_table_sha256": "6a1f9bdd750d4e4ab0277b0d35e4bf6b90af26ccdfd119c3251e6ec7defb5e71",
+  "legacy_error_target_frames": 54,
+  "s0_exact_source_and_mask_rows": 8828,
+  "s0_key_only_target_overlap": 54,
+  "s1_exact_source_and_mask_rows": 4130,
+  "s1_key_only_target_overlap": 40
+}

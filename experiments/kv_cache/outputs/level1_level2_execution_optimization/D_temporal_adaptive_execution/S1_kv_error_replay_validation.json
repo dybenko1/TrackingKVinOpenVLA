@@ -1,0 +1,15 @@
+{
+  "action_exact_frames": 1041,
+  "attention_checks": 1032,
+  "attention_exact": 1032,
+  "no_simulator_actions": true,
+  "output_csv": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/level1_level2_execution_optimization/D_temporal_adaptive_execution/S1_source_aligned_kv_token_errors.csv",
+  "run_fingerprint": "e5ed672330e162b332b8da5dd6f1ac24bf672fa9f9644e37a9028403c2d0684e",
+  "scenario_count": 9,
+  "source_arm": "S1_semantic_gripper_tr20",
+  "source_maps_exact": 1041,
+  "source_target_token_pairs": 6804,
+  "status": "complete",
+  "steps_replayed": 1041,
+  "target_frame_count": 54
+}

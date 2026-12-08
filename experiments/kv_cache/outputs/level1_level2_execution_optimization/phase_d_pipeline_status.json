@@ -1,0 +1,9 @@
+{
+  "error": "RuntimeError('D_budget_matched_offline_analysis failed after 2 resumable attempts, rc=1')",
+  "log_path": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/level1_level2_execution_optimization/logs/phase_d_continuation.log",
+  "resume_command": "python /opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/experiments/level1_level2_execution_optimization/phase_d_continuation.py",
+  "stage": "phase_d_continuation",
+  "status": "failed_resumable",
+  "updated_unix": 1796708613.4158957,
+  "worker_pid": 64533
+}

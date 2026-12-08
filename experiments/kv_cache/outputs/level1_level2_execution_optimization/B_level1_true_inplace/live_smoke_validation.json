@@ -1,0 +1,283 @@
+{
+  "detector_fallback_count": 0,
+  "detector_valid_count": 6,
+  "inplace_transactions": 5,
+  "k_projection_rows_skipped": [
+    0,
+    5504,
+    5504,
+    5536,
+    5504,
+    288
+  ],
+  "mask_alignment": {
+    "attention_fraction_of_eligible_bg": 0.2,
+    "attention_only_on_nonmandatory_bg": true,
+    "baseline_no_gripper_matches_existing_selector": true,
+    "gripper_center_3x3_tokens": 9,
+    "historical_selector_foreground_count": 250,
+    "no_reuse_inside_gripper": true,
+    "partition_256": true,
+    "threshold": 0.475
+  },
+  "max_token_age": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    4
+  ],
+  "recorded_cache_extras": [
+    {
+      "attention_capture_ms": 7.06389598781243,
+      "attention_ranking_ms": 0.0,
+      "cache_capture": "shallow_tensor_reference_snapshot",
+      "cache_snapshot_bytes": 0,
+      "detector_fallback": false,
+      "detector_valid": true,
+      "inplace_transaction_summary": null,
+      "kv_full_copy_bytes_estimate": 0,
+      "projection_layers_observed": 32,
+      "selection_mask_counts": {},
+      "selection_ms": 0.0
+    },
+    {
+      "attention_capture_ms": 2.2294590016826987,
+      "attention_ranking_ms": 0.09584001963958144,
+      "cache_capture": "shallow_tensor_reference_snapshot",
+      "cache_snapshot_bytes": 0,
+      "detector_fallback": false,
+      "detector_valid": true,
+      "inplace_transaction_summary": {
+        "k_rows_updated": 32,
+        "kind": "selective_in_place",
+        "layers_written": 32,
+        "v_rows_updated": 32
+      },
+      "kv_full_copy_bytes_estimate": 0,
+      "projection_layers_observed": 32,
+      "selection_mask_counts": {
+        "attention_protected": 43,
+        "bg_streak_refresh": 0,
+        "detector_fallback": 0,
+        "foreground": 40,
+        "fresh_union": 84,
+        "gripper_additional": 1,
+        "gripper_protected": 9,
+        "reused": 172,
+        "streak_attention_overlap": 0,
+        "streak_foreground_overlap": 0
+      },
+      "selection_ms": 1.133594021666795
+    },
+    {
+      "attention_capture_ms": 1.8043419695459306,
+      "attention_ranking_ms": 0.10956701589748263,
+      "cache_capture": "shallow_tensor_reference_snapshot",
+      "cache_snapshot_bytes": 0,
+      "detector_fallback": false,
+      "detector_valid": true,
+      "inplace_transaction_summary": {
+        "k_rows_updated": 32,
+        "kind": "selective_in_place",
+        "layers_written": 32,
+        "v_rows_updated": 32
+      },
+      "kv_full_copy_bytes_estimate": 0,
+      "projection_layers_observed": 32,
+      "selection_mask_counts": {
+        "attention_protected": 43,
+        "bg_streak_refresh": 0,
+        "detector_fallback": 0,
+        "foreground": 39,
+        "fresh_union": 84,
+        "gripper_additional": 2,
+        "gripper_protected": 9,
+        "reused": 172,
+        "streak_attention_overlap": 0,
+        "streak_foreground_overlap": 0
+      },
+      "selection_ms": 1.215609023347497
+    },
+    {
+      "attention_capture_ms": 1.8055900000035763,
+      "attention_ranking_ms": 0.09705498814582825,
+      "cache_capture": "shallow_tensor_reference_snapshot",
+      "cache_snapshot_bytes": 0,
+      "detector_fallback": false,
+      "detector_valid": true,
+      "inplace_transaction_summary": {
+        "k_rows_updated": 32,
+        "kind": "selective_in_place",
+        "layers_written": 32,
+        "v_rows_updated": 32
+      },
+      "kv_full_copy_bytes_estimate": 0,
+      "projection_layers_observed": 32,
+      "selection_mask_counts": {
+        "attention_protected": 43,
+        "bg_streak_refresh": 0,
+        "detector_fallback": 0,
+        "foreground": 39,
+        "fresh_union": 83,
+        "gripper_additional": 1,
+        "gripper_protected": 9,
+        "reused": 173,
+        "streak_attention_overlap": 0,
+        "streak_foreground_overlap": 0
+      },
+      "selection_ms": 1.1186820338480175
+    },
+    {
+      "attention_capture_ms": 1.804180967155844,
+      "attention_ranking_ms": 0.09516702266409993,
+      "cache_capture": "shallow_tensor_reference_snapshot",
+      "cache_snapshot_bytes": 0,
+      "detector_fallback": false,
+      "detector_valid": true,
+      "inplace_transaction_summary": {
+        "k_rows_updated": 32,
+        "kind": "selective_in_place",
+        "layers_written": 32,
+        "v_rows_updated": 32
+      },
+      "kv_full_copy_bytes_estimate": 0,
+      "projection_layers_observed": 32,
+      "selection_mask_counts": {
+        "attention_protected": 43,
+        "bg_streak_refresh": 0,
+        "detector_fallback": 0,
+        "foreground": 40,
+        "fresh_union": 84,
+        "gripper_additional": 1,
+        "gripper_protected": 9,
+        "reused": 172,
+        "streak_attention_overlap": 0,
+        "streak_foreground_overlap": 0
+      },
+      "selection_ms": 1.1190340155735612
+    },
+    {
+      "attention_capture_ms": 2.164178993552923,
+      "attention_ranking_ms": 0.0972159905359149,
+      "cache_capture": "shallow_tensor_reference_snapshot",
+      "cache_snapshot_bytes": 0,
+      "detector_fallback": false,
+      "detector_valid": true,
+      "inplace_transaction_summary": {
+        "k_rows_updated": 32,
+        "kind": "selective_in_place",
+        "layers_written": 32,
+        "v_rows_updated": 32
+      },
+      "kv_full_copy_bytes_estimate": 0,
+      "projection_layers_observed": 32,
+      "selection_mask_counts": {
+        "attention_protected": 43,
+        "bg_streak_refresh": 164,
+        "detector_fallback": 0,
+        "foreground": 40,
+        "fresh_union": 247,
+        "gripper_additional": 1,
+        "gripper_protected": 9,
+        "reused": 9,
+        "streak_attention_overlap": 1,
+        "streak_foreground_overlap": 0
+      },
+      "selection_ms": 1.13624898949638
+    }
+  ],
+  "refresh_reasons": [
+    "initial_full_refresh",
+    "per_token_selective_rolling",
+    "per_token_selective_rolling",
+    "per_token_selective_rolling",
+    "per_token_selective_rolling",
+    "per_token_selective_rolling"
+  ],
+  "reuse_counts": [
+    0,
+    172,
+    172,
+    173,
+    172,
+    9
+  ],
+  "runtime_capture": "single generate; shallow prefill tensor references; action IDs decoded from same generation",
+  "selection_mask_counts": [
+    {},
+    {
+      "attention_protected": 43,
+      "bg_streak_refresh": 0,
+      "detector_fallback": 0,
+      "foreground": 40,
+      "fresh_union": 84,
+      "gripper_additional": 1,
+      "gripper_protected": 9,
+      "reused": 172,
+      "streak_attention_overlap": 0,
+      "streak_foreground_overlap": 0
+    },
+    {
+      "attention_protected": 43,
+      "bg_streak_refresh": 0,
+      "detector_fallback": 0,
+      "foreground": 39,
+      "fresh_union": 84,
+      "gripper_additional": 2,
+      "gripper_protected": 9,
+      "reused": 172,
+      "streak_attention_overlap": 0,
+      "streak_foreground_overlap": 0
+    },
+    {
+      "attention_protected": 43,
+      "bg_streak_refresh": 0,
+      "detector_fallback": 0,
+      "foreground": 39,
+      "fresh_union": 83,
+      "gripper_additional": 1,
+      "gripper_protected": 9,
+      "reused": 173,
+      "streak_attention_overlap": 0,
+      "streak_foreground_overlap": 0
+    },
+    {
+      "attention_protected": 43,
+      "bg_streak_refresh": 0,
+      "detector_fallback": 0,
+      "foreground": 40,
+      "fresh_union": 84,
+      "gripper_additional": 1,
+      "gripper_protected": 9,
+      "reused": 172,
+      "streak_attention_overlap": 0,
+      "streak_foreground_overlap": 0
+    },
+    {
+      "attention_protected": 43,
+      "bg_streak_refresh": 164,
+      "detector_fallback": 0,
+      "foreground": 40,
+      "fresh_union": 247,
+      "gripper_additional": 1,
+      "gripper_protected": 9,
+      "reused": 9,
+      "streak_attention_overlap": 1,
+      "streak_foreground_overlap": 0
+    }
+  ],
+  "status": "passed",
+  "steps": 6,
+  "storage_signature_preserved": true,
+  "success": false,
+  "v_projection_rows_skipped": [
+    0,
+    5504,
+    5504,
+    5536,
+    5504,
+    288
+  ]
+}

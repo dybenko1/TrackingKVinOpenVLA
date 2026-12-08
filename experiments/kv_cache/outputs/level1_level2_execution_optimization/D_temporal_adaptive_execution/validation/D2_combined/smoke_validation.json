@@ -1,0 +1,46 @@
+{
+  "candidate": "D2_combined",
+  "checkpoint_sha256": "7ee1fe84b9cec2220d5a7bd3d9c5e3eb2c3a05e9b54679d0e065e671ed8564b4",
+  "diagnostic_only_no_full_matrix": true,
+  "full_refresh_action_token_exact_vs_B3": true,
+  "initial_full_refresh": true,
+  "kind_specific_validation": {
+    "C2_boundary_layers_per_selective_step": [
+      [
+        2,
+        6,
+        9,
+        11
+      ],
+      [
+        2,
+        6,
+        9,
+        11
+      ],
+      [
+        2,
+        6,
+        9,
+        11
+      ],
+      [
+        2,
+        6,
+        9,
+        11
+      ],
+      [
+        2,
+        6,
+        9,
+        11
+      ]
+    ]
+  },
+  "mask_partition_valid": true,
+  "phase_d_decision_records": 6,
+  "run_fingerprint": "463b56dc9270486207cb691c356935e77befcbcd4316af3cb3c20057bee627aa",
+  "six_steps": 6,
+  "status": "passed"
+}

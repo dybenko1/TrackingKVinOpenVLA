@@ -1,0 +1,8 @@
+configuration,decision_type,decisions,mean_policy_latency_ms,median_policy_latency_ms,p95_policy_latency_ms,mean_selection_ms,mean_attention_capture_ms,mean_attention_ranking_ms,mean_rolling_cache_bookkeeping_ms,component_means_scope
+B0_Fresh,full_refresh,1150,853.1316205966995,851.4112175034825,859.7030950477347,,,,,available instrumented decisions by arm; not additive to end-to-end latency
+B1_S1_reference,full_refresh,14,974.3108986461136,965.6466935120989,1026.7141159856692,0.3564371394791773,3.4293143544346094,0.0,0.0,available instrumented decisions by arm; not additive to end-to-end latency
+B1_S1_reference,selective_reuse,1027,991.0841717914349,990.3048090054654,1031.0061869677156,1.13875911342789,2.069913242440743,0.09830354615645129,0.0,available instrumented decisions by arm; not additive to end-to-end latency
+B2_S1_P4_O1O2O3,full_refresh,14,971.512714434149,940.1891995221376,1046.6387800406665,0.36119886707248433,30.797741363390482,0.0,0.0,available instrumented decisions by arm; not additive to end-to-end latency
+B2_S1_P4_O1O2O3,selective_reuse,1118,880.4351023207994,879.1760595049709,896.7003450379707,1.149811930846163,72.32528058460069,0.09930032169636278,0.0,available instrumented decisions by arm; not additive to end-to-end latency
+B3_S1_true_inplace,full_refresh,14,959.9786853692161,947.3021650046576,998.2820800505579,0.3559335018508136,3.379203936284674,0.0,0.0,available instrumented decisions by arm; not additive to end-to-end latency
+B3_S1_true_inplace,selective_reuse,1118,971.9733414845166,968.0575694947038,1015.2025169809349,1.1377608453961545,2.0497809077279014,0.09854603923227445,0.0,available instrumented decisions by arm; not additive to end-to-end latency

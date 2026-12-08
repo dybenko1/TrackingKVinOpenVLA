@@ -1,0 +1,13 @@
+{
+  "candidate": "D1_alpha_0.75",
+  "checkpoint_sha256": "7ee1fe84b9cec2220d5a7bd3d9c5e3eb2c3a05e9b54679d0e065e671ed8564b4",
+  "diagnostic_only_no_full_matrix": true,
+  "full_refresh_action_token_exact_vs_B3": true,
+  "initial_full_refresh": true,
+  "kind_specific_validation": "budget matched at each valid D1 decision",
+  "mask_partition_valid": true,
+  "phase_d_decision_records": 6,
+  "run_fingerprint": "0cb7811e73c3374347d33e7397cb0cc2cd4b09b6cd80484ed2965b47d007f0ff",
+  "six_steps": 6,
+  "status": "passed"
+}

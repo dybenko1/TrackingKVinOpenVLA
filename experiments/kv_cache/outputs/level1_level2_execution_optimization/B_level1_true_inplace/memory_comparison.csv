@@ -1,0 +1,5 @@
+configuration,episodes,mean_episode_peak_gpu_bytes_equal_scenario,max_episode_peak_gpu_bytes
+B0_Fresh,9,16133222798.222221,16362432512
+B1_S1_reference,9,16066561251.555555,16074867712
+B2_S1_P4_O1O2O3,9,16354600732.444445,16365707264
+B3_S1_true_inplace,9,15745768675.555555,15750764544

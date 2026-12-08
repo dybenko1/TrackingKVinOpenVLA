@@ -1,0 +1,33 @@
+{
+  "artifacts": {
+    "episodes/B1_S1_reference/task4_state0.json": {
+      "arm": "B1_S1_reference",
+      "sha256": "2d90db4e1e6613dd7adae5be5bb48ea6071922a00764f40600ecb1cf6b1da375",
+      "source_run_fingerprint": "7433f4f565ab678a7dde83ef6d0c9bffaf045ce4cc3e1365fe26719803db6868",
+      "state_id": 0,
+      "steps": 128,
+      "task_id": 4,
+      "validation": "complete episode artifact; exact arm config, 128 decisions, initial refresh and matching K/V skip records verified; second resume accepted these three before Fresh normalization-key failure"
+    },
+    "episodes/B2_S1_P4_O1O2O3/task4_state0.json": {
+      "arm": "B2_S1_P4_O1O2O3",
+      "sha256": "02b5a53a2f39173d5c7bc08be3b180e1689ecb981e19f72d9fbfa255d3b3905e",
+      "source_run_fingerprint": "725b037240a154fb869060972085c1800d36a114f1af8378edf0fd393009c7af",
+      "state_id": 0,
+      "steps": 128,
+      "task_id": 4,
+      "validation": "complete episode artifact; exact arm config, 128 decisions, initial refresh and matching K/V skip records verified; second resume accepted these three before Fresh normalization-key failure"
+    },
+    "episodes/B3_S1_true_inplace/task4_state0.json": {
+      "arm": "B3_S1_true_inplace",
+      "sha256": "346da8058323794bc69d0d7897ce1120c01bb408a3e4b1bdb5c59a1914b2fd4d",
+      "source_run_fingerprint": "49903167e2b3a72ed32a685c17d7266d6987dc5d7ecacf6636aede1fe37f2faf",
+      "state_id": 0,
+      "steps": 128,
+      "task_id": 4,
+      "validation": "complete episode artifact; exact arm config, 128 decisions, initial refresh and matching K/V skip records verified; second resume accepted these three before Fresh normalization-key failure"
+    }
+  },
+  "purpose": "Allow only these byte-identical complete task4/state0 selective episodes to be reused. Any change to an episode file invalidates its SHA-256 and forces rerun.",
+  "schema_version": 1
+}

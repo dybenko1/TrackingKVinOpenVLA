@@ -1,0 +1,68 @@
+{
+  "actual_k_projection_rows_skipped": 5133984,
+  "actual_v_projection_rows_skipped": 5133984,
+  "candidate": "D2_combined",
+  "mean_policy_latency_ms": 1005.9980599109346,
+  "mean_reuse_coverage_all_decisions": 0.49230717301649646,
+  "mean_steps": 141.44444444444446,
+  "run_fingerprint": "c3428642fed882650607d832fa8c201cff5d0ba511ff0d7b8196fbc3e76c7a30",
+  "scenario_count": 9,
+  "scenario_results": [
+    {
+      "state_id": 0,
+      "steps": 132,
+      "success": true,
+      "task_id": 4
+    },
+    {
+      "state_id": 1,
+      "steps": 154,
+      "success": true,
+      "task_id": 4
+    },
+    {
+      "state_id": 2,
+      "steps": 127,
+      "success": true,
+      "task_id": 4
+    },
+    {
+      "state_id": 0,
+      "steps": 101,
+      "success": true,
+      "task_id": 5
+    },
+    {
+      "state_id": 1,
+      "steps": 102,
+      "success": true,
+      "task_id": 5
+    },
+    {
+      "state_id": 2,
+      "steps": 220,
+      "success": false,
+      "task_id": 5
+    },
+    {
+      "state_id": 0,
+      "steps": 160,
+      "success": true,
+      "task_id": 7
+    },
+    {
+      "state_id": 1,
+      "steps": 124,
+      "success": true,
+      "task_id": 7
+    },
+    {
+      "state_id": 2,
+      "steps": 153,
+      "success": true,
+      "task_id": 7
+    }
+  ],
+  "status": "complete",
+  "successes": 8
+}

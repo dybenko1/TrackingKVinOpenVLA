@@ -1,0 +1,62 @@
+{
+  "E3_checkpoint_sha256": "7ee1fe84b9cec2220d5a7bd3d9c5e3eb2c3a05e9b54679d0e065e671ed8564b4",
+  "alpha": 0.75,
+  "attention_fraction": 0.2,
+  "bg_streak_limit": 5,
+  "candidate": "D1_alpha_0.75",
+  "detector_sha256": "89c1cda35d59f4bed720c63b76100c969df3650fee22c630a384c0cf07fb255f",
+  "horizon": 220,
+  "ordering": null,
+  "phase": "D1_budget_matched",
+  "run_fingerprint": "945ecb7e21d25037a8ceac0189e00b09ec0b971986e3ac5d5e0f6a9a6bc302b6",
+  "runtime": "same validated Level-1 in-place S1 or C2 manager; no extra DINO forward; previous-step layer15 attention",
+  "scenarios": [
+    {
+      "state_id": 0,
+      "task_id": 4
+    },
+    {
+      "state_id": 1,
+      "task_id": 4
+    },
+    {
+      "state_id": 2,
+      "task_id": 4
+    },
+    {
+      "state_id": 0,
+      "task_id": 5
+    },
+    {
+      "state_id": 1,
+      "task_id": 5
+    },
+    {
+      "state_id": 2,
+      "task_id": 5
+    },
+    {
+      "state_id": 0,
+      "task_id": 7
+    },
+    {
+      "state_id": 1,
+      "task_id": 7
+    },
+    {
+      "state_id": 2,
+      "task_id": 7
+    }
+  ],
+  "schedule": null,
+  "seed": 7,
+  "settling_steps": 10,
+  "source_arm": "S1_semantic_gripper_tr20",
+  "source_hashes": {
+    "hidden": "ba2a0e5b61573f296b520207e376f0aa10c3151016b27024129e405b3b64b176",
+    "level1": "6413194f3f822047d7f1a1038cb24de35558c20d782b0bd19f84ed79927eca8e",
+    "phase_d_policy": "61d566ef0b3fb6e42c0debb7d238c6a4ec634b76284394884562e08d8ee02fa0",
+    "runner": "4b99e325830cd61f18cf2e336fae2be41c218aa93f8a893773c9ad74ba4b9054"
+  },
+  "threshold": 0.475
+}

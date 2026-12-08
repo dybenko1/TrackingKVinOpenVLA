@@ -1,0 +1,410 @@
+{
+  "arms": [
+    {
+      "cache_capture_copy_bytes": 0,
+      "configuration": "B0_Fresh",
+      "episodes": 9,
+      "failure_scenarios": "task7/state2",
+      "k_projection_rows_skipped": 0,
+      "max_episode_peak_gpu_memory_bytes": 16362432512,
+      "mean_episode_peak_gpu_memory_bytes_equal_scenario": 16133222798.222221,
+      "mean_latency_ms_equal_scenario": 853.1657481184675,
+      "mean_steps_equal_scenario": 127.77777777777777,
+      "p95_episode_mean_policy_latency_ms": 853.4809032853585,
+      "reuse_coverage_all_decisions_equal_scenario": 0.0,
+      "reuse_coverage_selective_only_equal_scenario": 0.0,
+      "successes": 8,
+      "v_projection_rows_skipped": 0
+    },
+    {
+      "cache_capture_copy_bytes": 157840572416,
+      "configuration": "B1_S1_reference",
+      "episodes": 9,
+      "failure_scenarios": "",
+      "k_projection_rows_skipped": 4210240,
+      "max_episode_peak_gpu_memory_bytes": 16074867712,
+      "mean_episode_peak_gpu_memory_bytes_equal_scenario": 16066561251.555555,
+      "mean_latency_ms_equal_scenario": 990.0252213888267,
+      "mean_steps_equal_scenario": 115.66666666666667,
+      "p95_episode_mean_policy_latency_ms": 995.5152027901022,
+      "reuse_coverage_all_decisions_equal_scenario": 0.4947984997133555,
+      "reuse_coverage_selective_only_equal_scenario": 0.4992256968867991,
+      "successes": 9,
+      "v_projection_rows_skipped": 4210240
+    },
+    {
+      "cache_capture_copy_bytes": 171533402112,
+      "configuration": "B2_S1_P4_O1O2O3",
+      "episodes": 9,
+      "failure_scenarios": "task7/state2",
+      "k_projection_rows_skipped": 4520288,
+      "max_episode_peak_gpu_memory_bytes": 16365707264,
+      "mean_episode_peak_gpu_memory_bytes_equal_scenario": 16354600732.444445,
+      "mean_latency_ms_equal_scenario": 880.8374160075889,
+      "mean_steps_equal_scenario": 125.77777777777777,
+      "p95_episode_mean_policy_latency_ms": 887.5635691806565,
+      "reuse_coverage_all_decisions_equal_scenario": 0.4925856309579722,
+      "reuse_coverage_selective_only_equal_scenario": 0.4968353390665698,
+      "successes": 8,
+      "v_projection_rows_skipped": 4520288
+    },
+    {
+      "cache_capture_copy_bytes": 0,
+      "configuration": "B3_S1_true_inplace",
+      "episodes": 9,
+      "failure_scenarios": "task7/state2",
+      "k_projection_rows_skipped": 4530464,
+      "max_episode_peak_gpu_memory_bytes": 15750764544,
+      "mean_episode_peak_gpu_memory_bytes_equal_scenario": 15745768675.555555,
+      "mean_latency_ms_equal_scenario": 968.7850145717201,
+      "mean_steps_equal_scenario": 125.77777777777777,
+      "p95_episode_mean_policy_latency_ms": 976.0116066818227,
+      "reuse_coverage_all_decisions_equal_scenario": 0.49321299838221466,
+      "reuse_coverage_selective_only_equal_scenario": 0.4974655711822471,
+      "successes": 8,
+      "v_projection_rows_skipped": 4530464
+    }
+  ],
+  "cache_ownership_validation": {
+    "b3_closed_loop_cache_capture_copy_bytes": 0,
+    "basis": "six-decision live CUDA smoke plus nine B3 closed-loop episode records",
+    "inplace_selective_transaction_smoke_passed": true,
+    "inplace_transactions": 5,
+    "limitations": "Ownership evidence is scoped to the instrumented smoke and saved B3 runs; it does not by itself establish numerical equivalence or speedup.",
+    "observed_layers_per_selective_decision": 32,
+    "smoke_status": "passed",
+    "status": "passed",
+    "storage_signature_preserved": true
+  },
+  "episodes": 36,
+  "interpretation": "The nine LIBERO Spatial scenarios are an established regression benchmark; scenario outcomes are not identical trajectories across arms.",
+  "latency_caveat": "Projection-row omission and cache-copy avoidance do not prove acceleration. Compare end-to-end wall-clock timings under matched runtime conditions.",
+  "preflight_validation": {
+    "alignment_status": "passed",
+    "detector_sha256": "89c1cda35d59f4bed720c63b76100c969df3650fee22c630a384c0cf07fb255f",
+    "mask_checks": {
+      "attention_fraction_of_eligible_bg": 0.2,
+      "attention_only_on_nonmandatory_bg": true,
+      "baseline_no_gripper_matches_existing_selector": true,
+      "gripper_center_3x3_tokens": 9,
+      "historical_selector_foreground_count": 250,
+      "no_reuse_inside_gripper": true,
+      "partition_256": true,
+      "threshold": 0.475
+    },
+    "model_sha256": "7ee1fe84b9cec2220d5a7bd3d9c5e3eb2c3a05e9b54679d0e065e671ed8564b4",
+    "source_hashes": {
+      "adaptive_runner": "ac0f74fdb399911fea9766ee5669e458adef76df1ca27610ce895cea87877e0e",
+      "core": "fa593e862685bcb5328db7cb61e7bd7af9f7f3c677fb1307cd4340fa261cf734",
+      "fast_inference": "9a6527afad292ef2a8c8cab8ff3813c5ce0f0387502b2966854336ee75a8ea25",
+      "inplace_helper": "b2590acda10f7bf95ddfdfe3a66c80a6395ee1897b499c9892d738483a11e2b7",
+      "runner": "6413194f3f822047d7f1a1038cb24de35558c20d782b0bd19f84ed79927eca8e"
+    },
+    "status": "selector_static_passed"
+  },
+  "rolling_cache_provenance_validation": {
+    "cache_capture_copy_bytes": 0,
+    "configuration": "B3_S1_true_inplace",
+    "decisions": 1132,
+    "episodes": 9,
+    "fresh_rows_match_current_decision": true,
+    "k_projection_rows_skipped": 4530464,
+    "max_age_limit": 4,
+    "maximum_observed_age": 4,
+    "mean_token_age": 1.2031664090106007,
+    "negative_or_over_4_age_rows": 0,
+    "reused_rows_have_prior_source": true,
+    "run_fingerprints": [
+      "49903167e2b3a72ed32a685c17d7266d6987dc5d7ecacf6636aede1fe37f2faf",
+      "fdde92f0cd2f9044e46d63c5582d903effa0333697f1dc0f8d7d1465a5898bf2"
+    ],
+    "source_step_map_length_per_decision": 256,
+    "status": "passed",
+    "tokens_checked": 289792,
+    "v_projection_rows_skipped": 4530464
+  },
+  "smoke_validation": {
+    "detector_fallback_count": 0,
+    "detector_valid_count": 6,
+    "inplace_transactions": 5,
+    "k_projection_rows_skipped": [
+      0,
+      5504,
+      5504,
+      5536,
+      5504,
+      288
+    ],
+    "mask_alignment": {
+      "attention_fraction_of_eligible_bg": 0.2,
+      "attention_only_on_nonmandatory_bg": true,
+      "baseline_no_gripper_matches_existing_selector": true,
+      "gripper_center_3x3_tokens": 9,
+      "historical_selector_foreground_count": 250,
+      "no_reuse_inside_gripper": true,
+      "partition_256": true,
+      "threshold": 0.475
+    },
+    "max_token_age": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      4
+    ],
+    "recorded_cache_extras": [
+      {
+        "attention_capture_ms": 7.06389598781243,
+        "attention_ranking_ms": 0.0,
+        "cache_capture": "shallow_tensor_reference_snapshot",
+        "cache_snapshot_bytes": 0,
+        "detector_fallback": false,
+        "detector_valid": true,
+        "inplace_transaction_summary": null,
+        "kv_full_copy_bytes_estimate": 0,
+        "projection_layers_observed": 32,
+        "selection_mask_counts": {},
+        "selection_ms": 0.0
+      },
+      {
+        "attention_capture_ms": 2.2294590016826987,
+        "attention_ranking_ms": 0.09584001963958144,
+        "cache_capture": "shallow_tensor_reference_snapshot",
+        "cache_snapshot_bytes": 0,
+        "detector_fallback": false,
+        "detector_valid": true,
+        "inplace_transaction_summary": {
+          "k_rows_updated": 32,
+          "kind": "selective_in_place",
+          "layers_written": 32,
+          "v_rows_updated": 32
+        },
+        "kv_full_copy_bytes_estimate": 0,
+        "projection_layers_observed": 32,
+        "selection_mask_counts": {
+          "attention_protected": 43,
+          "bg_streak_refresh": 0,
+          "detector_fallback": 0,
+          "foreground": 40,
+          "fresh_union": 84,
+          "gripper_additional": 1,
+          "gripper_protected": 9,
+          "reused": 172,
+          "streak_attention_overlap": 0,
+          "streak_foreground_overlap": 0
+        },
+        "selection_ms": 1.133594021666795
+      },
+      {
+        "attention_capture_ms": 1.8043419695459306,
+        "attention_ranking_ms": 0.10956701589748263,
+        "cache_capture": "shallow_tensor_reference_snapshot",
+        "cache_snapshot_bytes": 0,
+        "detector_fallback": false,
+        "detector_valid": true,
+        "inplace_transaction_summary": {
+          "k_rows_updated": 32,
+          "kind": "selective_in_place",
+          "layers_written": 32,
+          "v_rows_updated": 32
+        },
+        "kv_full_copy_bytes_estimate": 0,
+        "projection_layers_observed": 32,
+        "selection_mask_counts": {
+          "attention_protected": 43,
+          "bg_streak_refresh": 0,
+          "detector_fallback": 0,
+          "foreground": 39,
+          "fresh_union": 84,
+          "gripper_additional": 2,
+          "gripper_protected": 9,
+          "reused": 172,
+          "streak_attention_overlap": 0,
+          "streak_foreground_overlap": 0
+        },
+        "selection_ms": 1.215609023347497
+      },
+      {
+        "attention_capture_ms": 1.8055900000035763,
+        "attention_ranking_ms": 0.09705498814582825,
+        "cache_capture": "shallow_tensor_reference_snapshot",
+        "cache_snapshot_bytes": 0,
+        "detector_fallback": false,
+        "detector_valid": true,
+        "inplace_transaction_summary": {
+          "k_rows_updated": 32,
+          "kind": "selective_in_place",
+          "layers_written": 32,
+          "v_rows_updated": 32
+        },
+        "kv_full_copy_bytes_estimate": 0,
+        "projection_layers_observed": 32,
+        "selection_mask_counts": {
+          "attention_protected": 43,
+          "bg_streak_refresh": 0,
+          "detector_fallback": 0,
+          "foreground": 39,
+          "fresh_union": 83,
+          "gripper_additional": 1,
+          "gripper_protected": 9,
+          "reused": 173,
+          "streak_attention_overlap": 0,
+          "streak_foreground_overlap": 0
+        },
+        "selection_ms": 1.1186820338480175
+      },
+      {
+        "attention_capture_ms": 1.804180967155844,
+        "attention_ranking_ms": 0.09516702266409993,
+        "cache_capture": "shallow_tensor_reference_snapshot",
+        "cache_snapshot_bytes": 0,
+        "detector_fallback": false,
+        "detector_valid": true,
+        "inplace_transaction_summary": {
+          "k_rows_updated": 32,
+          "kind": "selective_in_place",
+          "layers_written": 32,
+          "v_rows_updated": 32
+        },
+        "kv_full_copy_bytes_estimate": 0,
+        "projection_layers_observed": 32,
+        "selection_mask_counts": {
+          "attention_protected": 43,
+          "bg_streak_refresh": 0,
+          "detector_fallback": 0,
+          "foreground": 40,
+          "fresh_union": 84,
+          "gripper_additional": 1,
+          "gripper_protected": 9,
+          "reused": 172,
+          "streak_attention_overlap": 0,
+          "streak_foreground_overlap": 0
+        },
+        "selection_ms": 1.1190340155735612
+      },
+      {
+        "attention_capture_ms": 2.164178993552923,
+        "attention_ranking_ms": 0.0972159905359149,
+        "cache_capture": "shallow_tensor_reference_snapshot",
+        "cache_snapshot_bytes": 0,
+        "detector_fallback": false,
+        "detector_valid": true,
+        "inplace_transaction_summary": {
+          "k_rows_updated": 32,
+          "kind": "selective_in_place",
+          "layers_written": 32,
+          "v_rows_updated": 32
+        },
+        "kv_full_copy_bytes_estimate": 0,
+        "projection_layers_observed": 32,
+        "selection_mask_counts": {
+          "attention_protected": 43,
+          "bg_streak_refresh": 164,
+          "detector_fallback": 0,
+          "foreground": 40,
+          "fresh_union": 247,
+          "gripper_additional": 1,
+          "gripper_protected": 9,
+          "reused": 9,
+          "streak_attention_overlap": 1,
+          "streak_foreground_overlap": 0
+        },
+        "selection_ms": 1.13624898949638
+      }
+    ],
+    "refresh_reasons": [
+      "initial_full_refresh",
+      "per_token_selective_rolling",
+      "per_token_selective_rolling",
+      "per_token_selective_rolling",
+      "per_token_selective_rolling",
+      "per_token_selective_rolling"
+    ],
+    "reuse_counts": [
+      0,
+      172,
+      172,
+      173,
+      172,
+      9
+    ],
+    "runtime_capture": "single generate; shallow prefill tensor references; action IDs decoded from same generation",
+    "selection_mask_counts": [
+      {},
+      {
+        "attention_protected": 43,
+        "bg_streak_refresh": 0,
+        "detector_fallback": 0,
+        "foreground": 40,
+        "fresh_union": 84,
+        "gripper_additional": 1,
+        "gripper_protected": 9,
+        "reused": 172,
+        "streak_attention_overlap": 0,
+        "streak_foreground_overlap": 0
+      },
+      {
+        "attention_protected": 43,
+        "bg_streak_refresh": 0,
+        "detector_fallback": 0,
+        "foreground": 39,
+        "fresh_union": 84,
+        "gripper_additional": 2,
+        "gripper_protected": 9,
+        "reused": 172,
+        "streak_attention_overlap": 0,
+        "streak_foreground_overlap": 0
+      },
+      {
+        "attention_protected": 43,
+        "bg_streak_refresh": 0,
+        "detector_fallback": 0,
+        "foreground": 39,
+        "fresh_union": 83,
+        "gripper_additional": 1,
+        "gripper_protected": 9,
+        "reused": 173,
+        "streak_attention_overlap": 0,
+        "streak_foreground_overlap": 0
+      },
+      {
+        "attention_protected": 43,
+        "bg_streak_refresh": 0,
+        "detector_fallback": 0,
+        "foreground": 40,
+        "fresh_union": 84,
+        "gripper_additional": 1,
+        "gripper_protected": 9,
+        "reused": 172,
+        "streak_attention_overlap": 0,
+        "streak_foreground_overlap": 0
+      },
+      {
+        "attention_protected": 43,
+        "bg_streak_refresh": 164,
+        "detector_fallback": 0,
+        "foreground": 40,
+        "fresh_union": 247,
+        "gripper_additional": 1,
+        "gripper_protected": 9,
+        "reused": 9,
+        "streak_attention_overlap": 1,
+        "streak_foreground_overlap": 0
+      }
+    ],
+    "status": "passed",
+    "steps": 6,
+    "storage_signature_preserved": true,
+    "success": false,
+    "v_projection_rows_skipped": [
+      0,
+      5504,
+      5504,
+      5536,
+      5504,
+      288
+    ]
+  },
+  "status": "complete"
+}

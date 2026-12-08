@@ -1,0 +1,93 @@
+{
+  "action_generation": {
+    "action_bin_count": 256,
+    "action_tokens_per_prediction": 7,
+    "action_vocab_size_after_padding_adjustment": 32000,
+    "autoregressive_decode_forward_calls_after_prefill": 6,
+    "valid_action_token_id_range_inclusive": [
+      31744,
+      31999
+    ]
+  },
+  "alignment_status": "passed",
+  "cuda": "12.8",
+  "detector_sha256": "89c1cda35d59f4bed720c63b76100c969df3650fee22c630a384c0cf07fb255f",
+  "experiment": "OpenVLA Level 2 hidden-state skipping",
+  "gpu": "Orin",
+  "horizon": 220,
+  "model_checkpoint_sha256": "7ee1fe84b9cec2220d5a7bd3d9c5e3eb2c3a05e9b54679d0e065e671ed8564b4",
+  "openvla_revision": "962318cec55ac10993ff0f5f43eda9a270b4c873",
+  "phase_a_precision": "retain validated BF16; no runtime precision change selected",
+  "phase_b_baseline": "S1 + true in-place rolling cache + O2/O3; 9 scenarios x 4 arms",
+  "preflight_fingerprint": "e91f454748665567d059bf4a256c13cc063dfd3370622013644a2a102976ca75",
+  "scenario_matrix": [
+    {
+      "state_id": 0,
+      "task_id": 4
+    },
+    {
+      "state_id": 1,
+      "task_id": 4
+    },
+    {
+      "state_id": 2,
+      "task_id": 4
+    },
+    {
+      "state_id": 0,
+      "task_id": 5
+    },
+    {
+      "state_id": 1,
+      "task_id": 5
+    },
+    {
+      "state_id": 2,
+      "task_id": 5
+    },
+    {
+      "state_id": 0,
+      "task_id": 7
+    },
+    {
+      "state_id": 1,
+      "task_id": 7
+    },
+    {
+      "state_id": 2,
+      "task_id": 7
+    }
+  ],
+  "schedules": {
+    "C0_zero_removal": "bounded parity control only; full C0 is contemporaneous B3",
+    "C1_cutoff6": [
+      [
+        5,
+        1.0
+      ]
+    ],
+    "C2_progressive": [
+      [
+        2,
+        0.25
+      ],
+      [
+        6,
+        0.5
+      ],
+      [
+        9,
+        0.75
+      ],
+      [
+        11,
+        1.0
+      ]
+    ]
+  },
+  "seed": 7,
+  "settling_steps": 10,
+  "source_commit": "",
+  "torch": "2.6.0",
+  "transformers": "4.49.0"
+}

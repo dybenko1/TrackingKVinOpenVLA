@@ -1,0 +1,11 @@
+{
+  "b3_closed_loop_cache_capture_copy_bytes": 0,
+  "basis": "six-decision live CUDA smoke plus nine B3 closed-loop episode records",
+  "inplace_selective_transaction_smoke_passed": true,
+  "inplace_transactions": 5,
+  "limitations": "Ownership evidence is scoped to the instrumented smoke and saved B3 runs; it does not by itself establish numerical equivalence or speedup.",
+  "observed_layers_per_selective_decision": 32,
+  "smoke_status": "passed",
+  "status": "passed",
+  "storage_signature_preserved": true
+}

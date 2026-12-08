@@ -1,0 +1,85 @@
+{
+  "attention_fraction": 0.2,
+  "experiment": "Level 2 hidden-state skipping",
+  "gripper": "frozen original E3 detector, 3x3, full-refresh fallback",
+  "hidden_state_order": "lowest previous task relevance among exact S1-reuse candidates; deterministic patch-index tie-break",
+  "horizon": 220,
+  "level1_b3_control": "../B_level1_true_inplace/episodes/B3_S1_true_inplace; contemporaneous and same runtime",
+  "phase": "C1/C2",
+  "precision": "same BF16 policy runtime as B",
+  "refresh": "S1 BG-streak-5 rolling cache",
+  "run_fingerprint": "ac9fbf01c46721683813de2c0c3e84550eee42094eb2e062967c6b2682ca4472",
+  "runtime": {
+    "cuda": "12.8",
+    "gpu": "Orin",
+    "llm_config": {
+      "hidden_size": 4096,
+      "intermediate_size": 11008,
+      "kv_width": 4096,
+      "num_attention_heads": 32,
+      "num_hidden_layers": 32,
+      "num_key_value_heads": 32
+    },
+    "openvla_revision": "962318cec55ac10993ff0f5f43eda9a270b4c873",
+    "torch": "2.6.0",
+    "transformers": "4.49.0"
+  },
+  "scenarios": [
+    {
+      "state_id": 0,
+      "task_id": 4
+    },
+    {
+      "state_id": 1,
+      "task_id": 4
+    },
+    {
+      "state_id": 2,
+      "task_id": 4
+    },
+    {
+      "state_id": 0,
+      "task_id": 5
+    },
+    {
+      "state_id": 1,
+      "task_id": 5
+    },
+    {
+      "state_id": 2,
+      "task_id": 5
+    },
+    {
+      "state_id": 0,
+      "task_id": 7
+    },
+    {
+      "state_id": 1,
+      "task_id": 7
+    },
+    {
+      "state_id": 2,
+      "task_id": 7
+    }
+  ],
+  "schedule": [
+    [
+      5,
+      1.0
+    ]
+  ],
+  "schedule_name": "C1_cutoff6",
+  "seed": 7,
+  "semantic": "original E3 RAW sigmoid cosine",
+  "settling_steps": 10,
+  "source_commit": "",
+  "source_hashes": {
+    "core": "fa593e862685bcb5328db7cb61e7bd7af9f7f3c677fb1307cd4340fa261cf734",
+    "hidden_state_skip": "ba2a0e5b61573f296b520207e376f0aa10c3151016b27024129e405b3b64b176",
+    "level1_cache": "b2590acda10f7bf95ddfdfe3a66c80a6395ee1897b499c9892d738483a11e2b7",
+    "level1_runner": "6413194f3f822047d7f1a1038cb24de35558c20d782b0bd19f84ed79927eca8e",
+    "runner": "e0a650619e9aed8bfe4a42a084411e22660e8abbceb25447337377be51d51179"
+  },
+  "task_relevance": "previous-decision assembled layer-15 attention",
+  "threshold": 0.475
+}

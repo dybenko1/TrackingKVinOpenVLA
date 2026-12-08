@@ -1,0 +1,33 @@
+{
+  "A": {
+    "rows": 432,
+    "status": "complete"
+  },
+  "B": {
+    "episodes": 36,
+    "status": "complete"
+  },
+  "C": {
+    "episodes": 18,
+    "status": "complete",
+    "target_episodes": 18
+  },
+  "D": {
+    "candidate_matrices_validated": true,
+    "candidate_status": "complete",
+    "offline_status": "complete",
+    "orchestration_status": "failed_resumable",
+    "phase_status": "complete",
+    "recovered_after_reporting_fix": true,
+    "replay_validation": "complete"
+  },
+  "phases": {
+    "A_precision_followup": "complete",
+    "B_level1_true_inplace": "complete",
+    "C_level2_hidden_state_skipping": "complete",
+    "D_temporal_adaptive_execution": "complete"
+  },
+  "publication": "reports_ready",
+  "status": "complete",
+  "updated_unix": 1796716704.7274573
+}

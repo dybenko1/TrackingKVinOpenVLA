@@ -1,0 +1,10 @@
+{
+  "completed_rows": 432,
+  "phase": "A_precision_followup",
+  "selected_observations": 36,
+  "stage": "randomized_latency_recheck",
+  "status": "repeated_latency_complete",
+  "target_rows": 432,
+  "updated_unix": 1796652419.0671933,
+  "warmup_calls_per_mode": 1
+}

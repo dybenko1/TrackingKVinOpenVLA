@@ -1,0 +1,21 @@
+{
+  "cache_capture_copy_bytes": 0,
+  "configuration": "B3_S1_true_inplace",
+  "decisions": 1132,
+  "episodes": 9,
+  "fresh_rows_match_current_decision": true,
+  "k_projection_rows_skipped": 4530464,
+  "max_age_limit": 4,
+  "maximum_observed_age": 4,
+  "mean_token_age": 1.2031664090106007,
+  "negative_or_over_4_age_rows": 0,
+  "reused_rows_have_prior_source": true,
+  "run_fingerprints": [
+    "49903167e2b3a72ed32a685c17d7266d6987dc5d7ecacf6636aede1fe37f2faf",
+    "fdde92f0cd2f9044e46d63c5582d903effa0333697f1dc0f8d7d1465a5898bf2"
+  ],
+  "source_step_map_length_per_decision": 256,
+  "status": "passed",
+  "tokens_checked": 289792,
+  "v_projection_rows_skipped": 4530464
+}

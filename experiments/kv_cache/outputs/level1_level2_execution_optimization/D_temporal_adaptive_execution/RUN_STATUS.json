@@ -1,0 +1,7 @@
+{
+  "outcomes": "candidate_outcomes.json",
+  "selection": "candidate_selection.json",
+  "stage": "D_candidates_complete",
+  "status": "complete",
+  "updated_unix": 1796715592.0479333
+}

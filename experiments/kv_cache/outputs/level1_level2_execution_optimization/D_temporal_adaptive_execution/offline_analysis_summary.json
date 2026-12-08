@@ -1,0 +1,11 @@
+{
+  "K_V_error_scope": "D1/D2 error statistics use only S1_source_aligned_kv_token_errors.csv generated from S1-specific source caches; legacy P2 errors from other arms are excluded",
+  "alpha1_checks": 1032,
+  "alpha1_original_mask_exact_fraction": 1.0,
+  "d1_decision_rows": 5160,
+  "d2_frame_boundary_rows": 648,
+  "development_scenarios": "tasks 4 and 5; regression-calibrated because prior results were inspected",
+  "next": "review D1/D2 metrics; optionally select at most one D1 and one D2 candidate for 9-scenario regression comparison",
+  "regression_check_scenarios": "task 7 states 0,1,2; not an independent holdout",
+  "status": "offline_analysis_complete"
+}

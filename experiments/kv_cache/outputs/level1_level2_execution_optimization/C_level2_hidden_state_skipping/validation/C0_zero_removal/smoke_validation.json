@@ -1,0 +1,3023 @@
+{
+  "action_token_count": 7,
+  "action_token_id_range_inclusive": [
+    31744,
+    31999
+  ],
+  "action_tokens_exact_vs_B3_prefix": true,
+  "active_rows": [
+    [
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 0,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 1,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 2,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 3,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 4,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 5,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 6,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 7,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 8,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 9,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 10,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 11,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 12,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 13,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 14,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 15,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 16,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 17,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 18,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 19,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 20,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 21,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 22,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 23,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 24,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 25,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 26,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 27,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 28,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 29,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 30,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 31,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      }
+    ],
+    [
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 0,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 1,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 2,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 3,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 4,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 5,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 6,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 7,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 8,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 9,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 10,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 11,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 12,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 13,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 14,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 15,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 16,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 17,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 18,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 19,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 20,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 21,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 22,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 23,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 24,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 25,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 26,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 27,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 28,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 29,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 30,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 31,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      }
+    ],
+    [
+      {
+        "fresh_kv_rows": 119,
+        "full_kv_context_length": 292,
+        "layer": 0,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 173
+      },
+      {
+        "fresh_kv_rows": 119,
+        "full_kv_context_length": 292,
+        "layer": 1,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 173
+      },
+      {
+        "fresh_kv_rows": 119,
+        "full_kv_context_length": 292,
+        "layer": 2,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 173
+      },
+      {
+        "fresh_kv_rows": 119,
+        "full_kv_context_length": 292,
+        "layer": 3,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 173
+      },
+      {
+        "fresh_kv_rows": 119,
+        "full_kv_context_length": 292,
+        "layer": 4,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 173
+      },
+      {
+        "fresh_kv_rows": 119,
+        "full_kv_context_length": 292,
+        "layer": 5,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 173
+      },
+      {
+        "fresh_kv_rows": 119,
+        "full_kv_context_length": 292,
+        "layer": 6,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 173
+      },
+      {
+        "fresh_kv_rows": 119,
+        "full_kv_context_length": 292,
+        "layer": 7,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 173
+      },
+      {
+        "fresh_kv_rows": 119,
+        "full_kv_context_length": 292,
+        "layer": 8,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 173
+      },
+      {
+        "fresh_kv_rows": 119,
+        "full_kv_context_length": 292,
+        "layer": 9,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 173
+      },
+      {
+        "fresh_kv_rows": 119,
+        "full_kv_context_length": 292,
+        "layer": 10,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 173
+      },
+      {
+        "fresh_kv_rows": 119,
+        "full_kv_context_length": 292,
+        "layer": 11,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 173
+      },
+      {
+        "fresh_kv_rows": 119,
+        "full_kv_context_length": 292,
+        "layer": 12,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 173
+      },
+      {
+        "fresh_kv_rows": 119,
+        "full_kv_context_length": 292,
+        "layer": 13,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 173
+      },
+      {
+        "fresh_kv_rows": 119,
+        "full_kv_context_length": 292,
+        "layer": 14,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 173
+      },
+      {
+        "fresh_kv_rows": 119,
+        "full_kv_context_length": 292,
+        "layer": 15,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 173
+      },
+      {
+        "fresh_kv_rows": 119,
+        "full_kv_context_length": 292,
+        "layer": 16,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 173
+      },
+      {
+        "fresh_kv_rows": 119,
+        "full_kv_context_length": 292,
+        "layer": 17,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 173
+      },
+      {
+        "fresh_kv_rows": 119,
+        "full_kv_context_length": 292,
+        "layer": 18,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 173
+      },
+      {
+        "fresh_kv_rows": 119,
+        "full_kv_context_length": 292,
+        "layer": 19,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 173
+      },
+      {
+        "fresh_kv_rows": 119,
+        "full_kv_context_length": 292,
+        "layer": 20,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 173
+      },
+      {
+        "fresh_kv_rows": 119,
+        "full_kv_context_length": 292,
+        "layer": 21,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 173
+      },
+      {
+        "fresh_kv_rows": 119,
+        "full_kv_context_length": 292,
+        "layer": 22,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 173
+      },
+      {
+        "fresh_kv_rows": 119,
+        "full_kv_context_length": 292,
+        "layer": 23,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 173
+      },
+      {
+        "fresh_kv_rows": 119,
+        "full_kv_context_length": 292,
+        "layer": 24,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 173
+      },
+      {
+        "fresh_kv_rows": 119,
+        "full_kv_context_length": 292,
+        "layer": 25,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 173
+      },
+      {
+        "fresh_kv_rows": 119,
+        "full_kv_context_length": 292,
+        "layer": 26,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 173
+      },
+      {
+        "fresh_kv_rows": 119,
+        "full_kv_context_length": 292,
+        "layer": 27,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 173
+      },
+      {
+        "fresh_kv_rows": 119,
+        "full_kv_context_length": 292,
+        "layer": 28,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 173
+      },
+      {
+        "fresh_kv_rows": 119,
+        "full_kv_context_length": 292,
+        "layer": 29,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 173
+      },
+      {
+        "fresh_kv_rows": 119,
+        "full_kv_context_length": 292,
+        "layer": 30,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 173
+      },
+      {
+        "fresh_kv_rows": 119,
+        "full_kv_context_length": 292,
+        "layer": 31,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 173
+      }
+    ],
+    [
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 0,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 1,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 2,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 3,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 4,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 5,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 6,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 7,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 8,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 9,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 10,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 11,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 12,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 13,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 14,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 15,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 16,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 17,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 18,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 19,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 20,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 21,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 22,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 23,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 24,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 25,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 26,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 27,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 28,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 29,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 30,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      },
+      {
+        "fresh_kv_rows": 120,
+        "full_kv_context_length": 292,
+        "layer": 31,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 172
+      }
+    ],
+    [
+      {
+        "fresh_kv_rows": 283,
+        "full_kv_context_length": 292,
+        "layer": 0,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 9
+      },
+      {
+        "fresh_kv_rows": 283,
+        "full_kv_context_length": 292,
+        "layer": 1,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 9
+      },
+      {
+        "fresh_kv_rows": 283,
+        "full_kv_context_length": 292,
+        "layer": 2,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 9
+      },
+      {
+        "fresh_kv_rows": 283,
+        "full_kv_context_length": 292,
+        "layer": 3,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 9
+      },
+      {
+        "fresh_kv_rows": 283,
+        "full_kv_context_length": 292,
+        "layer": 4,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 9
+      },
+      {
+        "fresh_kv_rows": 283,
+        "full_kv_context_length": 292,
+        "layer": 5,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 9
+      },
+      {
+        "fresh_kv_rows": 283,
+        "full_kv_context_length": 292,
+        "layer": 6,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 9
+      },
+      {
+        "fresh_kv_rows": 283,
+        "full_kv_context_length": 292,
+        "layer": 7,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 9
+      },
+      {
+        "fresh_kv_rows": 283,
+        "full_kv_context_length": 292,
+        "layer": 8,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 9
+      },
+      {
+        "fresh_kv_rows": 283,
+        "full_kv_context_length": 292,
+        "layer": 9,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 9
+      },
+      {
+        "fresh_kv_rows": 283,
+        "full_kv_context_length": 292,
+        "layer": 10,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 9
+      },
+      {
+        "fresh_kv_rows": 283,
+        "full_kv_context_length": 292,
+        "layer": 11,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 9
+      },
+      {
+        "fresh_kv_rows": 283,
+        "full_kv_context_length": 292,
+        "layer": 12,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 9
+      },
+      {
+        "fresh_kv_rows": 283,
+        "full_kv_context_length": 292,
+        "layer": 13,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 9
+      },
+      {
+        "fresh_kv_rows": 283,
+        "full_kv_context_length": 292,
+        "layer": 14,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 9
+      },
+      {
+        "fresh_kv_rows": 283,
+        "full_kv_context_length": 292,
+        "layer": 15,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 9
+      },
+      {
+        "fresh_kv_rows": 283,
+        "full_kv_context_length": 292,
+        "layer": 16,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 9
+      },
+      {
+        "fresh_kv_rows": 283,
+        "full_kv_context_length": 292,
+        "layer": 17,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 9
+      },
+      {
+        "fresh_kv_rows": 283,
+        "full_kv_context_length": 292,
+        "layer": 18,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 9
+      },
+      {
+        "fresh_kv_rows": 283,
+        "full_kv_context_length": 292,
+        "layer": 19,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 9
+      },
+      {
+        "fresh_kv_rows": 283,
+        "full_kv_context_length": 292,
+        "layer": 20,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 9
+      },
+      {
+        "fresh_kv_rows": 283,
+        "full_kv_context_length": 292,
+        "layer": 21,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 9
+      },
+      {
+        "fresh_kv_rows": 283,
+        "full_kv_context_length": 292,
+        "layer": 22,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 9
+      },
+      {
+        "fresh_kv_rows": 283,
+        "full_kv_context_length": 292,
+        "layer": 23,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 9
+      },
+      {
+        "fresh_kv_rows": 283,
+        "full_kv_context_length": 292,
+        "layer": 24,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 9
+      },
+      {
+        "fresh_kv_rows": 283,
+        "full_kv_context_length": 292,
+        "layer": 25,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 9
+      },
+      {
+        "fresh_kv_rows": 283,
+        "full_kv_context_length": 292,
+        "layer": 26,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 9
+      },
+      {
+        "fresh_kv_rows": 283,
+        "full_kv_context_length": 292,
+        "layer": 27,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 9
+      },
+      {
+        "fresh_kv_rows": 283,
+        "full_kv_context_length": 292,
+        "layer": 28,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 9
+      },
+      {
+        "fresh_kv_rows": 283,
+        "full_kv_context_length": 292,
+        "layer": 29,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 9
+      },
+      {
+        "fresh_kv_rows": 283,
+        "full_kv_context_length": 292,
+        "layer": 30,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 9
+      },
+      {
+        "fresh_kv_rows": 283,
+        "full_kv_context_length": 292,
+        "layer": 31,
+        "mlp_down_rows": 292,
+        "mlp_gate_rows": 292,
+        "mlp_up_rows": 292,
+        "output_rows": 292,
+        "query_rows": 292,
+        "reused_kv_rows": 9
+      }
+    ]
+  ],
+  "boundary_monotonicity": true,
+  "boundary_records": [
+    [],
+    [],
+    [],
+    [],
+    []
+  ],
+  "expected_decode_calls_per_layer": 6,
+  "first_decision_refresh": "initial_full_refresh",
+  "fresh_full_refresh_actions_exact": true,
+  "fresh_full_refresh_logits_exact": true,
+  "inplace_transactions": 5,
+  "observed_decode_calls_by_layer": {
+    "0": 6,
+    "1": 6,
+    "10": 6,
+    "11": 6,
+    "12": 6,
+    "13": 6,
+    "14": 6,
+    "15": 6,
+    "16": 6,
+    "17": 6,
+    "18": 6,
+    "19": 6,
+    "2": 6,
+    "20": 6,
+    "21": 6,
+    "22": 6,
+    "23": 6,
+    "24": 6,
+    "25": 6,
+    "26": 6,
+    "27": 6,
+    "28": 6,
+    "29": 6,
+    "3": 6,
+    "30": 6,
+    "31": 6,
+    "4": 6,
+    "5": 6,
+    "6": 6,
+    "7": 6,
+    "8": 6,
+    "9": 6
+  },
+  "projection_rows": [
+    [
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 0,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 1,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 2,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 3,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 4,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 5,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 6,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 7,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 8,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 9,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 10,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 11,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 12,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 13,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 14,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 15,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 16,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 17,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 18,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 19,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 20,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 21,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 22,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 23,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 24,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 25,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 26,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 27,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 28,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 29,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 30,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 31,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      }
+    ],
+    [
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 0,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 1,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 2,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 3,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 4,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 5,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 6,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 7,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 8,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 9,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 10,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 11,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 12,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 13,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 14,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 15,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 16,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 17,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 18,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 19,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 20,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 21,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 22,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 23,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 24,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 25,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 26,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 27,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 28,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 29,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 30,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 31,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      }
+    ],
+    [
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 119,
+        "layer": 0,
+        "q_projected_rows": 292,
+        "v_projected_rows": 119
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 119,
+        "layer": 1,
+        "q_projected_rows": 292,
+        "v_projected_rows": 119
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 119,
+        "layer": 2,
+        "q_projected_rows": 292,
+        "v_projected_rows": 119
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 119,
+        "layer": 3,
+        "q_projected_rows": 292,
+        "v_projected_rows": 119
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 119,
+        "layer": 4,
+        "q_projected_rows": 292,
+        "v_projected_rows": 119
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 119,
+        "layer": 5,
+        "q_projected_rows": 292,
+        "v_projected_rows": 119
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 119,
+        "layer": 6,
+        "q_projected_rows": 292,
+        "v_projected_rows": 119
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 119,
+        "layer": 7,
+        "q_projected_rows": 292,
+        "v_projected_rows": 119
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 119,
+        "layer": 8,
+        "q_projected_rows": 292,
+        "v_projected_rows": 119
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 119,
+        "layer": 9,
+        "q_projected_rows": 292,
+        "v_projected_rows": 119
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 119,
+        "layer": 10,
+        "q_projected_rows": 292,
+        "v_projected_rows": 119
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 119,
+        "layer": 11,
+        "q_projected_rows": 292,
+        "v_projected_rows": 119
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 119,
+        "layer": 12,
+        "q_projected_rows": 292,
+        "v_projected_rows": 119
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 119,
+        "layer": 13,
+        "q_projected_rows": 292,
+        "v_projected_rows": 119
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 119,
+        "layer": 14,
+        "q_projected_rows": 292,
+        "v_projected_rows": 119
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 119,
+        "layer": 15,
+        "q_projected_rows": 292,
+        "v_projected_rows": 119
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 119,
+        "layer": 16,
+        "q_projected_rows": 292,
+        "v_projected_rows": 119
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 119,
+        "layer": 17,
+        "q_projected_rows": 292,
+        "v_projected_rows": 119
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 119,
+        "layer": 18,
+        "q_projected_rows": 292,
+        "v_projected_rows": 119
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 119,
+        "layer": 19,
+        "q_projected_rows": 292,
+        "v_projected_rows": 119
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 119,
+        "layer": 20,
+        "q_projected_rows": 292,
+        "v_projected_rows": 119
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 119,
+        "layer": 21,
+        "q_projected_rows": 292,
+        "v_projected_rows": 119
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 119,
+        "layer": 22,
+        "q_projected_rows": 292,
+        "v_projected_rows": 119
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 119,
+        "layer": 23,
+        "q_projected_rows": 292,
+        "v_projected_rows": 119
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 119,
+        "layer": 24,
+        "q_projected_rows": 292,
+        "v_projected_rows": 119
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 119,
+        "layer": 25,
+        "q_projected_rows": 292,
+        "v_projected_rows": 119
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 119,
+        "layer": 26,
+        "q_projected_rows": 292,
+        "v_projected_rows": 119
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 119,
+        "layer": 27,
+        "q_projected_rows": 292,
+        "v_projected_rows": 119
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 119,
+        "layer": 28,
+        "q_projected_rows": 292,
+        "v_projected_rows": 119
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 119,
+        "layer": 29,
+        "q_projected_rows": 292,
+        "v_projected_rows": 119
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 119,
+        "layer": 30,
+        "q_projected_rows": 292,
+        "v_projected_rows": 119
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 119,
+        "layer": 31,
+        "q_projected_rows": 292,
+        "v_projected_rows": 119
+      }
+    ],
+    [
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 0,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 1,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 2,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 3,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 4,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 5,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 6,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 7,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 8,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 9,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 10,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 11,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 12,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 13,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 14,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 15,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 16,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 17,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 18,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 19,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 20,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 21,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 22,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 23,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 24,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 25,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 26,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 27,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 28,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 29,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 30,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 120,
+        "layer": 31,
+        "q_projected_rows": 292,
+        "v_projected_rows": 120
+      }
+    ],
+    [
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 283,
+        "layer": 0,
+        "q_projected_rows": 292,
+        "v_projected_rows": 283
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 283,
+        "layer": 1,
+        "q_projected_rows": 292,
+        "v_projected_rows": 283
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 283,
+        "layer": 2,
+        "q_projected_rows": 292,
+        "v_projected_rows": 283
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 283,
+        "layer": 3,
+        "q_projected_rows": 292,
+        "v_projected_rows": 283
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 283,
+        "layer": 4,
+        "q_projected_rows": 292,
+        "v_projected_rows": 283
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 283,
+        "layer": 5,
+        "q_projected_rows": 292,
+        "v_projected_rows": 283
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 283,
+        "layer": 6,
+        "q_projected_rows": 292,
+        "v_projected_rows": 283
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 283,
+        "layer": 7,
+        "q_projected_rows": 292,
+        "v_projected_rows": 283
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 283,
+        "layer": 8,
+        "q_projected_rows": 292,
+        "v_projected_rows": 283
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 283,
+        "layer": 9,
+        "q_projected_rows": 292,
+        "v_projected_rows": 283
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 283,
+        "layer": 10,
+        "q_projected_rows": 292,
+        "v_projected_rows": 283
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 283,
+        "layer": 11,
+        "q_projected_rows": 292,
+        "v_projected_rows": 283
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 283,
+        "layer": 12,
+        "q_projected_rows": 292,
+        "v_projected_rows": 283
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 283,
+        "layer": 13,
+        "q_projected_rows": 292,
+        "v_projected_rows": 283
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 283,
+        "layer": 14,
+        "q_projected_rows": 292,
+        "v_projected_rows": 283
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 283,
+        "layer": 15,
+        "q_projected_rows": 292,
+        "v_projected_rows": 283
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 283,
+        "layer": 16,
+        "q_projected_rows": 292,
+        "v_projected_rows": 283
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 283,
+        "layer": 17,
+        "q_projected_rows": 292,
+        "v_projected_rows": 283
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 283,
+        "layer": 18,
+        "q_projected_rows": 292,
+        "v_projected_rows": 283
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 283,
+        "layer": 19,
+        "q_projected_rows": 292,
+        "v_projected_rows": 283
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 283,
+        "layer": 20,
+        "q_projected_rows": 292,
+        "v_projected_rows": 283
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 283,
+        "layer": 21,
+        "q_projected_rows": 292,
+        "v_projected_rows": 283
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 283,
+        "layer": 22,
+        "q_projected_rows": 292,
+        "v_projected_rows": 283
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 283,
+        "layer": 23,
+        "q_projected_rows": 292,
+        "v_projected_rows": 283
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 283,
+        "layer": 24,
+        "q_projected_rows": 292,
+        "v_projected_rows": 283
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 283,
+        "layer": 25,
+        "q_projected_rows": 292,
+        "v_projected_rows": 283
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 283,
+        "layer": 26,
+        "q_projected_rows": 292,
+        "v_projected_rows": 283
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 283,
+        "layer": 27,
+        "q_projected_rows": 292,
+        "v_projected_rows": 283
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 283,
+        "layer": 28,
+        "q_projected_rows": 292,
+        "v_projected_rows": 283
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 283,
+        "layer": 29,
+        "q_projected_rows": 292,
+        "v_projected_rows": 283
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 283,
+        "layer": 30,
+        "q_projected_rows": 292,
+        "v_projected_rows": 283
+      },
+      {
+        "full_kv_context_rows": 292,
+        "k_projected_rows": 283,
+        "layer": 31,
+        "q_projected_rows": 292,
+        "v_projected_rows": 283
+      }
+    ]
+  ],
+  "reuse_counts": [
+    0,
+    172,
+    172,
+    173,
+    172,
+    9
+  ],
+  "s1_reference_logits_exact_all": false,
+  "s1_reference_parity_observations": [
+    {
+      "action_tokens_exact": true,
+      "full_refresh_step": true,
+      "logit_exact": true,
+      "logit_mae": 0.0,
+      "logit_max_abs": 0.0,
+      "step": 0
+    },
+    {
+      "action_tokens_exact": true,
+      "full_refresh_step": false,
+      "logit_exact": false,
+      "logit_mae": 0.08432850241661072,
+      "logit_max_abs": 0.421875,
+      "step": 1
+    },
+    {
+      "action_tokens_exact": true,
+      "full_refresh_step": false,
+      "logit_exact": false,
+      "logit_mae": 0.04019124060869217,
+      "logit_max_abs": 0.39453125,
+      "step": 2
+    },
+    {
+      "action_tokens_exact": true,
+      "full_refresh_step": false,
+      "logit_exact": false,
+      "logit_mae": 0.04898606985807419,
+      "logit_max_abs": 0.375,
+      "step": 3
+    },
+    {
+      "action_tokens_exact": true,
+      "full_refresh_step": false,
+      "logit_exact": false,
+      "logit_mae": 0.10836325585842133,
+      "logit_max_abs": 0.5625,
+      "step": 4
+    },
+    {
+      "action_tokens_exact": true,
+      "full_refresh_step": false,
+      "logit_exact": false,
+      "logit_mae": 0.12448377162218094,
+      "logit_max_abs": 0.375,
+      "step": 5
+    }
+  ],
+  "schedule": "C0_zero_removal",
+  "source_run_fingerprint": "fcb46dce0711ef6cfdc3434c4fa645321927891ce099904c5739adb3ef3b235b",
+  "status": "passed",
+  "steps": 6,
+  "storage_valid": true
+}

@@ -1,0 +1,14 @@
+{
+  "artifact_sha256_verified": 1041,
+  "dev_scenarios": "tasks 4 and 5 (regression-calibrated)",
+  "expected_artifact_count": 1041,
+  "legacy_kv_error_source_rows": 8923,
+  "legacy_kv_error_table_used_as_s1": false,
+  "legacy_kv_error_target_frames": 54,
+  "regression_check_scenarios": "task 7 states 0,1,2; previously inspected, not independent holdout",
+  "saved_decisions": 1041,
+  "scenario_count": 9,
+  "source_arm": "S1_semantic_gripper_tr20",
+  "status": "passed",
+  "temporal_feature_space": "block23"
+}

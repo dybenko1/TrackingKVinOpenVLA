@@ -1,0 +1,9 @@
+configuration,success,mean_steps,actual_kv_reuse,hidden_state_reduction,prefill_latency_ms,mean_policy_latency_ms,p95_policy_latency_ms,peak_gpu_memory_bytes,source
+B0_Fresh,8/9,127.77777777777777,0.0,0.0,,853.1657481184675,853.4809032853585,16362432512,contemporary Phase B closed-loop
+B1_S1_reference,9/9,115.66666666666667,0.4947984997133555,0.0,,990.0252213888267,995.5152027901022,16074867712,contemporary Phase B closed-loop
+B2_S1_P4_O1O2O3,8/9,125.77777777777777,0.4925856309579722,0.0,,880.8374160075889,887.5635691806565,16365707264,contemporary Phase B closed-loop
+B3_S1_true_inplace,8/9,125.77777777777777,0.49321299838221466,0.0,,968.7850145717201,976.0116066818227,15750764544,contemporary Phase B closed-loop
+C1_cutoff6,7/9,146.0,0.49130328131415835,0.3562447517561674,,972.6299496529539,1156.433981837472,15731107840,contemporary Phase C closed-loop; scenario trajectories diverge
+C2_progressive,8/9,141.77777777777777,0.49346296314736043,0.3304452217460988,,958.5459959113799,1074.933539403719,15728412160,contemporary Phase C closed-loop; scenario trajectories diverge
+D1_alpha_0.75,7/9,140.0,0.4964812748015873,,,966.0970992637828,,,"Phase D regression matrix; separate trajectory, selected on tasks 4/5 diagnostics"
+D2_combined,8/9,141.44444444444446,0.49230717301649646,,,1005.9980599109346,,,"Phase D regression matrix; separate trajectory, selected on tasks 4/5 diagnostics"

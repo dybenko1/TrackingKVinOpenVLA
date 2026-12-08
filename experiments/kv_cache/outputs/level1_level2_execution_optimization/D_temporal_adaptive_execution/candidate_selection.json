@@ -1,0 +1,104 @@
+{
+  "D1": {
+    "candidate_gate": "at least 5% lower mean measured remaining temporal K/V error, improvement in >=5 of 6 development scenarios, no role foreground refresh coverage mean decrease exceeding 1 percentage point, and exact matched optional budgets",
+    "comparisons": [
+      {
+        "alpha": 0.75,
+        "candidate_gate_passed": true,
+        "matched_budget_all_decisions": true,
+        "mean_temporal_kv_error_after_proxy_alpha1": 0.16575454772657863,
+        "mean_temporal_kv_error_after_proxy_candidate": 0.15542321271730508,
+        "measured_error_decisions": 36,
+        "minimum_mean_role_foreground_coverage_delta": -0.009125721454620362,
+        "paired_decisions": 680,
+        "relative_reduction": 0.06232911947801073,
+        "scenarios_with_lower_error": 6,
+        "scenarios_with_measurements": 6
+      },
+      {
+        "alpha": 0.5,
+        "candidate_gate_passed": false,
+        "matched_budget_all_decisions": true,
+        "mean_temporal_kv_error_after_proxy_alpha1": 0.16575454772657863,
+        "mean_temporal_kv_error_after_proxy_candidate": 0.13023137338134105,
+        "measured_error_decisions": 36,
+        "minimum_mean_role_foreground_coverage_delta": -0.03378707266905728,
+        "paired_decisions": 680,
+        "relative_reduction": 0.21431191380543618,
+        "scenarios_with_lower_error": 6,
+        "scenarios_with_measurements": 6
+      },
+      {
+        "alpha": 0.25,
+        "candidate_gate_passed": false,
+        "matched_budget_all_decisions": true,
+        "mean_temporal_kv_error_after_proxy_alpha1": 0.16575454772657863,
+        "mean_temporal_kv_error_after_proxy_candidate": 0.11556400949468618,
+        "measured_error_decisions": 36,
+        "minimum_mean_role_foreground_coverage_delta": -0.04061349051840165,
+        "paired_decisions": 680,
+        "relative_reduction": 0.30280036910169456,
+        "scenarios_with_lower_error": 6,
+        "scenarios_with_measurements": 6
+      },
+      {
+        "alpha": 0.0,
+        "candidate_gate_passed": false,
+        "matched_budget_all_decisions": true,
+        "mean_temporal_kv_error_after_proxy_alpha1": 0.16575454772657863,
+        "mean_temporal_kv_error_after_proxy_candidate": 0.11451921977475468,
+        "measured_error_decisions": 36,
+        "minimum_mean_role_foreground_coverage_delta": -0.04286254285012975,
+        "paired_decisions": 680,
+        "relative_reduction": 0.30910360321660363,
+        "scenarios_with_lower_error": 6,
+        "scenarios_with_measurements": 6
+      }
+    ],
+    "control_alpha": 1.0,
+    "decision": "run_one_D1_candidate",
+    "development_scope": "tasks 4/5 across states 0/1/2; regression-calibrated, previously inspected",
+    "regression_check_scope": "task 7 states 0/1/2, excluded from candidate selection",
+    "selected_alpha": 0.75
+  },
+  "D2": {
+    "candidate_gate": "at least 5% lower mean temporal K/V error among tokens removed at the first boundary, improvement in >=5 of 6 development scenarios, no increase in top-decile error recall, and exact matched removed-token budgets",
+    "comparisons": [
+      {
+        "candidate_gate_passed": true,
+        "matched_removal_budget_all_frames": true,
+        "mean_temporal_kv_error_of_early_removed_tokens_attention_only": 0.13431010360592552,
+        "mean_temporal_kv_error_of_early_removed_tokens_candidate": 0.10199697231876592,
+        "ordering": "drift_only",
+        "paired_development_frames": 36,
+        "relative_reduction": 0.2405860052194465,
+        "scenarios_with_lower_removed_error": 6,
+        "scenarios_with_measurements": 6,
+        "top_decile_error_recall_delta": -0.14945436507936508
+      },
+      {
+        "candidate_gate_passed": true,
+        "matched_removal_budget_all_frames": true,
+        "mean_temporal_kv_error_of_early_removed_tokens_attention_only": 0.13431010360592552,
+        "mean_temporal_kv_error_of_early_removed_tokens_candidate": 0.09707624085970784,
+        "ordering": "combined",
+        "paired_development_frames": 36,
+        "relative_reduction": 0.2772230960037394,
+        "scenarios_with_lower_removed_error": 6,
+        "scenarios_with_measurements": 6,
+        "top_decile_error_recall_delta": -0.15466269841269842
+      }
+    ],
+    "control_ordering": "attention_only",
+    "decision": "run_one_D2_candidate",
+    "development_scope": "tasks 4/5 states 0/1/2; regression-calibrated, previously inspected",
+    "primary_selection_boundary_layer": 2,
+    "regression_check_scope": "task 7 states 0/1/2, excluded from candidate selection",
+    "selected_ordering": "combined"
+  },
+  "regression_calibration_caveat": "Tasks 4/5 were previously examined in the established regression benchmark; they are not an independent holdout.",
+  "selection_method": "predeclared development-only evidence gates",
+  "status": "selection_complete",
+  "task7_used_for_selection": false,
+  "updated_unix": 1796712054.5532923
+}

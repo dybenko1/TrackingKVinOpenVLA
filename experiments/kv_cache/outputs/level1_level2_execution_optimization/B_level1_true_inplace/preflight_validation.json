@@ -1,0 +1,23 @@
+{
+  "alignment_status": "passed",
+  "detector_sha256": "89c1cda35d59f4bed720c63b76100c969df3650fee22c630a384c0cf07fb255f",
+  "mask_checks": {
+    "attention_fraction_of_eligible_bg": 0.2,
+    "attention_only_on_nonmandatory_bg": true,
+    "baseline_no_gripper_matches_existing_selector": true,
+    "gripper_center_3x3_tokens": 9,
+    "historical_selector_foreground_count": 250,
+    "no_reuse_inside_gripper": true,
+    "partition_256": true,
+    "threshold": 0.475
+  },
+  "model_sha256": "7ee1fe84b9cec2220d5a7bd3d9c5e3eb2c3a05e9b54679d0e065e671ed8564b4",
+  "source_hashes": {
+    "adaptive_runner": "ac0f74fdb399911fea9766ee5669e458adef76df1ca27610ce895cea87877e0e",
+    "core": "fa593e862685bcb5328db7cb61e7bd7af9f7f3c677fb1307cd4340fa261cf734",
+    "fast_inference": "9a6527afad292ef2a8c8cab8ff3813c5ce0f0387502b2966854336ee75a8ea25",
+    "inplace_helper": "b2590acda10f7bf95ddfdfe3a66c80a6395ee1897b499c9892d738483a11e2b7",
+    "runner": "6413194f3f822047d7f1a1038cb24de35558c20d782b0bd19f84ed79927eca8e"
+  },
+  "status": "selector_static_passed"
+}

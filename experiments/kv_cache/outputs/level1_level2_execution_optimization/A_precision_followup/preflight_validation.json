@@ -1,0 +1,27 @@
+{
+  "artifact_sha256_verified": true,
+  "bounded_rows_checked": 108,
+  "bucket_rows": [
+    32,
+    64,
+    96,
+    128,
+    160,
+    192,
+    224,
+    256,
+    288,
+    320,
+    384
+  ],
+  "p0_manifest_rows": 108,
+  "precision_modes": [
+    "A0_bf16_native",
+    "A1_fp32_runtime_conversion",
+    "A2_no_reduced_bf16_reduction",
+    "A3_bucketed_padded"
+  ],
+  "pytorch_bf16_accumulation_control": true,
+  "reference_source_commit": "d11f55ec6bb7d2340f3c8936250ebda66cfa66e7",
+  "status": "passed"
+}

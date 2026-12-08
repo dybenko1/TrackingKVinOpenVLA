@@ -1,0 +1,107 @@
+{
+  "arms": {
+    "B0_Fresh": {
+      "fresh": true
+    },
+    "B1_S1_reference": {
+      "clone_prefill": true,
+      "fresh": false,
+      "manager": "reference"
+    },
+    "B2_S1_P4_O1O2O3": {
+      "clone_prefill": true,
+      "fresh": false,
+      "manager": "p4"
+    },
+    "B3_S1_true_inplace": {
+      "clone_prefill": false,
+      "fresh": false,
+      "manager": "inplace"
+    }
+  },
+  "cache_semantics": {
+    "B1": "copy-on-write reference merge; one owned prefill snapshot during generation capture",
+    "B2": "O1 ping-pong buffers + O2 cached indices + O3 production checks; one owned prefill snapshot during generation capture",
+    "B3": "direct index_copy_ into persistent source K/V; shallow prefill references; no successful-step full-cache clone/copy"
+  },
+  "cuda": "12.8",
+  "detector_sha256": "89c1cda35d59f4bed720c63b76100c969df3650fee22c630a384c0cf07fb255f",
+  "detector_threshold": 0.10108617693185806,
+  "experiment": "Level 1 cache execution comparison",
+  "gpu": "Orin",
+  "horizon": 220,
+  "model_checkpoint_sha256": "7ee1fe84b9cec2220d5a7bd3d9c5e3eb2c3a05e9b54679d0e065e671ed8564b4",
+  "openvla_revision": "962318cec55ac10993ff0f5f43eda9a270b4c873",
+  "run_fingerprint": "732a916dd0796733ce5a49da90b1115dda06dd1d035d35728cf6c03e8539b250",
+  "s1": {
+    "BG_streak": 5,
+    "attention_layer": 15,
+    "attention_source": "previous-decision assembled Q/K",
+    "detector": "original E3 block24; 3x3",
+    "precision": "BF16 policy runtime",
+    "semantic": "original E3 epoch26 RAW sigmoid cosine",
+    "task_relevance_fraction": 0.2,
+    "temporal_gate": false,
+    "threshold": 0.475
+  },
+  "scenarios": [
+    {
+      "state_id": 0,
+      "task_id": 4
+    },
+    {
+      "state_id": 1,
+      "task_id": 4
+    },
+    {
+      "state_id": 2,
+      "task_id": 4
+    },
+    {
+      "state_id": 0,
+      "task_id": 5
+    },
+    {
+      "state_id": 1,
+      "task_id": 5
+    },
+    {
+      "state_id": 2,
+      "task_id": 5
+    },
+    {
+      "state_id": 0,
+      "task_id": 7
+    },
+    {
+      "state_id": 1,
+      "task_id": 7
+    },
+    {
+      "state_id": 2,
+      "task_id": 7
+    }
+  ],
+  "seed": 7,
+  "selection_preflight": {
+    "attention_fraction_of_eligible_bg": 0.2,
+    "attention_only_on_nonmandatory_bg": true,
+    "baseline_no_gripper_matches_existing_selector": true,
+    "gripper_center_3x3_tokens": 9,
+    "historical_selector_foreground_count": 250,
+    "no_reuse_inside_gripper": true,
+    "partition_256": true,
+    "threshold": 0.475
+  },
+  "settling_steps": 10,
+  "source_commit": "",
+  "source_hashes": {
+    "adaptive_runner": "ac0f74fdb399911fea9766ee5669e458adef76df1ca27610ce895cea87877e0e",
+    "core": "fa593e862685bcb5328db7cb61e7bd7af9f7f3c677fb1307cd4340fa261cf734",
+    "fast_inference": "9a6527afad292ef2a8c8cab8ff3813c5ce0f0387502b2966854336ee75a8ea25",
+    "inplace_helper": "b2590acda10f7bf95ddfdfe3a66c80a6395ee1897b499c9892d738483a11e2b7",
+    "runner": "6413194f3f822047d7f1a1038cb24de35558c20d782b0bd19f84ed79927eca8e"
+  },
+  "torch": "2.6.0",
+  "transformers": "4.49.0"
+}

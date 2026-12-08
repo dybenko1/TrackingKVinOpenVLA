@@ -1,0 +1,44 @@
+{
+  "name": "OpenVLA true in-place KV cache, hidden-state skipping, and temporal-aware execution",
+  "branch": "thesis/trackb-dense-grounding-v2",
+  "reference_commit": "d11f55ec6bb7d2340f3c8936250ebda66cfa66e7",
+  "reference_policy": {
+    "semantic_model": "original E3 Expanded epoch 26",
+    "semantic_score": "RAW sigmoid cosine",
+    "foreground_threshold": 0.475,
+    "gripper_detector": "original E3 block24 detector; 3x3 patches",
+    "task_relevance_fraction": 0.20,
+    "task_relevance_source": "previous-decision assembled Llama attention, layer 15",
+    "refresh": "BG-streak-5",
+    "cache": "rolling per-token K/V; temporal gate disabled",
+    "policy_weights_and_decode": "frozen"
+  },
+  "phases": {
+    "A_precision_followup": {"status": "preflight", "depends_on": [], "outputs": "A_precision_followup/"},
+    "B_level1_true_inplace": {"status": "blocked_on_A_decision", "depends_on": ["A_precision_followup"], "outputs": "B_level1_true_inplace/"},
+    "C_level2_hidden_state_skipping": {"status": "blocked_on_B_validation", "depends_on": ["B_level1_true_inplace"], "outputs": "C_level2_hidden_state_skipping/"},
+    "D_temporal_adaptive_execution": {"status": "blocked_on_C_validation", "depends_on": ["C_level2_hidden_state_skipping"], "outputs": "D_temporal_adaptive_execution/"}
+  },
+  "upstream_references": {
+    "vla_cache_repository": "siyuhsu/vla-cache",
+    "vla_cache_main_sha": "a4909880573868dee2769343d52e793c0341678b",
+    "transformers_repository": "siyuhsu/transformers",
+    "transformers_vla_cache_openvla_sha": "2302fce58afa3a4f8461625b1394f9e9c8a7f1ea",
+    "implementation_policy": "inspect and adapt mechanisms; do not replace the installed Transformers runtime"
+  },
+  "runtime": {
+    "container": "trackb-v1-coco-object-20261126",
+    "image": "openvla-talk2dino-siglip:20261116",
+    "docker_runtime_verified": true,
+    "torch": "2.6.0",
+    "transformers": "4.49.0",
+    "cuda": "12.8",
+    "gpu": "NVIDIA Orin"
+  },
+  "evaluation_cells": ["task4/state0", "task4/state1", "task4/state2", "task5/state0", "task5/state1", "task5/state2", "task7/state0", "task7/state1", "task7/state2"],
+  "seed": 7,
+  "horizon": 220,
+  "settling_steps": 10,
+  "historical_policy_matrix_is_regression_only": true,
+  "historical_p0_divergent_count": 8
+}

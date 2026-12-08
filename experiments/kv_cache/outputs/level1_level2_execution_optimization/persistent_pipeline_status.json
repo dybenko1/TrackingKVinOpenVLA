@@ -1,0 +1,19 @@
+{
+  "A_recheck": "repeated_latency_complete",
+  "B_completed": 36,
+  "C_status": {
+    "completed_episodes": 18,
+    "phase": "C_level2_hidden_state_skipping",
+    "stage": "closed_loop",
+    "status": "complete",
+    "target_episodes": 18,
+    "updated_unix": 1796656646.3047297
+  },
+  "log_path": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/level1_level2_execution_optimization/logs/persistent_pipeline.log",
+  "next_action": "D temporal calibration/replay and report publication",
+  "source_commit": "d11f55ec6bb7d2340f3c8936250ebda66cfa66e7",
+  "stage": "C_complete_D_pending",
+  "status": "complete_C_D_pending",
+  "updated_unix": 1796656649.8685956,
+  "worker_pid": 61169
+}
