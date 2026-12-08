@@ -1,0 +1,6 @@
+configuration,Transformers_attention_interface,actual_SDPA_kernel,evidence,status
+B0_Fresh,not consistently recorded; C2 source explicitly requires config._attn_implementation == sdpa,not recorded,"C2 implementation calls ALL_ATTENTION_FUNCTIONS[""sdpa""]; no profiler kernel trace saved",partial
+B1_S1_reference,not consistently recorded; C2 source explicitly requires config._attn_implementation == sdpa,not recorded,"C2 implementation calls ALL_ATTENTION_FUNCTIONS[""sdpa""]; no profiler kernel trace saved",partial
+B2_S1_P4_O1O2O3,not consistently recorded; C2 source explicitly requires config._attn_implementation == sdpa,not recorded,"C2 implementation calls ALL_ATTENTION_FUNCTIONS[""sdpa""]; no profiler kernel trace saved",partial
+B3_S1_true_inplace,not consistently recorded; C2 source explicitly requires config._attn_implementation == sdpa,not recorded,"C2 implementation calls ALL_ATTENTION_FUNCTIONS[""sdpa""]; no profiler kernel trace saved",partial
+C2_progressive,not consistently recorded; C2 source explicitly requires config._attn_implementation == sdpa,not recorded,"C2 implementation calls ALL_ATTENTION_FUNCTIONS[""sdpa""]; no profiler kernel trace saved",partial

@@ -1,0 +1,8 @@
+{
+  "reference_commit": "4325502a8b08272e280f944cc62297176654814a",
+  "historical_runtime_manifests": "not fully recoverable from inspected saved artifacts",
+  "phase_a": {"fresh_ms": 1400.157, "measurement": "saved-observation same-image fresh reference, reused across selective mode comparisons", "runtime_versions_and_thermal_state": "not verified"},
+  "phase_b": {"fresh_ms": 853.132, "measurement": "1150 synchronized live policy decisions; input preparation through action decoding and cache checks; simulator stepping outside timer", "runtime_versions_and_thermal_state": "see original run config; cross-phase parity not established"},
+  "comparability": "not demonstrated",
+  "current_host": {"hostname": "ubuntu", "docker_context": "default", "docker_socket": "/var/run/docker.sock", "docker_access": "permission denied", "nvidia_device": "NvRm/Nvmap initialization failure"}
+}

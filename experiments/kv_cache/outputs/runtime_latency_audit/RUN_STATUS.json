@@ -1,0 +1,12 @@
+{
+  "status": "evidence_audit_complete_measurement_blocked",
+  "reference_commit": "4325502a8b08272e280f944cc62297176654814a",
+  "agent1": "complete",
+  "agent2": "complete",
+  "gpu_benchmarks_run": false,
+  "gpu_benchmark_blocker": "Docker daemon socket permission denied at /var/run/docker.sock; local NVIDIA initialization failed with NvRm/Nvmap errors.",
+  "matched_fresh_b2_b3_c2_measurements": "not available; required for causal latency conclusions",
+  "production_code_modified": false,
+  "unrelated_processes_terminated": false,
+  "publication": "pending"
+}

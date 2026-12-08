@@ -1,0 +1,131 @@
+{
+  "reference_commit": "4325502a8b08272e280f944cc62297176654814a",
+  "files": [
+    {
+      "path": "AGENT_EXECUTION_SUMMARY.md",
+      "size_bytes": 1379,
+      "sha256": "c18f1c7d3750d0248a75b90c043cc1e37de01602cb6103c5921557e4c60c23ce"
+    },
+    {
+      "path": "MASTER_RUNTIME_DIAGNOSTIC_REPORT.md",
+      "size_bytes": 6553,
+      "sha256": "24914fe571fbb4c3f0f89eb89ba96803f38dfdb0835a3746670ef6bf0bee772f"
+    },
+    {
+      "path": "RECOMMENDED_OPTIMIZATIONS.md",
+      "size_bytes": 1369,
+      "sha256": "e0991a0cc89780528cd2fa0045a96eaeb6f9dceb24ceb1d646bd43f55f29058c"
+    },
+    {
+      "path": "RUN_STATUS.json",
+      "size_bytes": 567,
+      "sha256": "70ab91e6ce1290c9cea6f95a8b46859791ba028717feca159193f68b621d1cb3"
+    },
+    {
+      "path": "agent1_baseline_level1/B1_B2_B3_execution_path_comparison.csv",
+      "size_bytes": 1159,
+      "sha256": "d9624f2266740d51059a215f54548a22db6ca3e0738ba6bb226807dd6003b803"
+    },
+    {
+      "path": "agent1_baseline_level1/FRESH_LATENCY_DISCREPANCY_REPORT.md",
+      "size_bytes": 3895,
+      "sha256": "170b3ecb172a8aa31e3134fa3fd4d3e968b300c41ab3d390750af024ee653868"
+    },
+    {
+      "path": "agent1_baseline_level1/LEVEL1_EXECUTION_DIAGNOSIS.md",
+      "size_bytes": 3546,
+      "sha256": "564727de7dd8f294eee697bee2540b5834bb6011ab706ea0b05bede31618b5e9"
+    },
+    {
+      "path": "agent1_baseline_level1/historical_timing_scope_comparison.csv",
+      "size_bytes": 1376,
+      "sha256": "68df26aa65139339db53473f6a9876303b28a73737becbcf74415d6a2b2a54b4"
+    },
+    {
+      "path": "agent2_prefill_level2/FULL_POLICY_LATENCY_REPORT.md",
+      "size_bytes": 7889,
+      "sha256": "aec7b90aa003ad01b049a1433b194715ed6ac4d114bb5482489d397bf69812dc"
+    },
+    {
+      "path": "agent2_prefill_level2/LEVEL2_PREFILL_DIAGNOSIS.md",
+      "size_bytes": 4603,
+      "sha256": "bb3e5ad674f4cad006a0df0a43b203e0f336223acbbff6358fdccd078acc0807"
+    },
+    {
+      "path": "agent2_prefill_level2/attention_backend_comparison.csv",
+      "size_bytes": 1193,
+      "sha256": "cf968e7f6249f947236eeb191f4cc5a847dda64e437f5bad851d1b5643a7ccec"
+    },
+    {
+      "path": "agent2_prefill_level2/flop_accounting_from_recorded_shapes.csv",
+      "size_bytes": 7672734,
+      "sha256": "bd274457171af7ccba95c00de3f2232f3029b9a4f9a123ff20bc4ef26e764dfa"
+    },
+    {
+      "path": "agent2_prefill_level2/full_policy_component_latency.csv",
+      "size_bytes": 7358,
+      "sha256": "f9b2aca5ccfc64f4ead3a32286d2f8095e842dcf763a55b2221cc34ffadd7138"
+    },
+    {
+      "path": "agent2_prefill_level2/layerwise_prefill_latency.csv",
+      "size_bytes": 2523,
+      "sha256": "17ed4135121a5f2f89ec417c177e5f5101f606b88b5d02675f7e58241f45bca1"
+    },
+    {
+      "path": "agent2_prefill_level2/llama_prefill_component_latency.csv",
+      "size_bytes": 7898,
+      "sha256": "9644274f7a883042ed182f0746b92275f95e844a23630be9476966b4912ce9eb"
+    },
+    {
+      "path": "figures/b2_b3_incremental_latency.svg",
+      "size_bytes": 721,
+      "sha256": "d785060fa5336bbae749d9132a7c7b4342caac9849ccf6c263123acc452571f9"
+    },
+    {
+      "path": "figures/b3_c2_incremental_latency.svg",
+      "size_bytes": 723,
+      "sha256": "ceb09b50eae43db6fb582f4dfe84586422b171f43e6b35f948db2e4c5457151d"
+    },
+    {
+      "path": "figures/estimated_flops_vs_latency.svg",
+      "size_bytes": 784,
+      "sha256": "9f7f0f7c69b43470f9c78cdf55d221a7455474f80ca8b514e1144921688aa863"
+    },
+    {
+      "path": "figures/full_policy_component_latency.svg",
+      "size_bytes": 1194,
+      "sha256": "89779ae7a0a4c1cb79ea2e1f34b56ef9212060b97e419eb9f4f779cbe4a5f9a6"
+    },
+    {
+      "path": "figures/historical_fresh_latency.svg",
+      "size_bytes": 767,
+      "sha256": "2ea03fe22b8f619193a96214201a566aa17ecb628c433a34919972bd3515a508"
+    },
+    {
+      "path": "figures/layerwise_latency_vs_active_rows.svg",
+      "size_bytes": 6494,
+      "sha256": "5cac85f24bd615909a09a267354d069f620e6e3dba8e9db30c32b5575ef4f872"
+    },
+    {
+      "path": "figures/llama_prefill_component_latency.svg",
+      "size_bytes": 989,
+      "sha256": "0082e92b9e56add432b36c6ab970c052c0e5b385dced56b27f34ccfbc762eacc"
+    },
+    {
+      "path": "matched_input_latency_benchmark.csv",
+      "size_bytes": 516,
+      "sha256": "f487516bddf9e5d2041db7881e4a06e6f8caebff6d60f827f9cfc361f76dbf19"
+    },
+    {
+      "path": "profiling_overhead_comparison.csv",
+      "size_bytes": 655,
+      "sha256": "1532e9dc41659e6d53352158b9df4d3a2bb97d9a8ed544e517a14f5ee2e9cd73"
+    },
+    {
+      "path": "runtime_environment_comparison.json",
+      "size_bytes": 887,
+      "sha256": "fe2b8bf05783894b1fb675e04896aa8e13f65ad704bdcea9e7454b144151059c"
+    }
+  ],
+  "count": 25
+}

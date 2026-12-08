@@ -1,0 +1,71 @@
+configuration,component,mean_ms,measurement_status,notes
+B0_Fresh,full_policy_decision,853.165748,measured,Saved closed-loop policy_latency_ms; per-decision end-to-end scope; no additive breakdown
+B0_Fresh,preprocess_and_transfer,,not_measured,No comparable component timing artifact in saved run
+B0_Fresh,DINOv2,,not_measured,No comparable component timing artifact in saved run
+B0_Fresh,SigLIP,,not_measured,No comparable component timing artifact in saved run
+B0_Fresh,multimodal_projector,,not_measured,No comparable component timing artifact in saved run
+B0_Fresh,semantic_grounding,,not_measured,No comparable component timing artifact in saved run
+B0_Fresh,gripper_detector,,not_measured,No comparable component timing artifact in saved run
+B0_Fresh,token_selection,,not_measured,No comparable component timing artifact in saved run
+B0_Fresh,attention_relevance,,not_measured,No comparable component timing artifact in saved run
+B0_Fresh,cache_bookkeeping,,not_measured,No comparable component timing artifact in saved run
+B0_Fresh,Llama_prefill,,not_measured,No comparable component timing artifact in saved run
+B0_Fresh,action_token_generation,,not_measured,No comparable component timing artifact in saved run
+B0_Fresh,action_unnormalization,,not_measured,No comparable component timing artifact in saved run
+B0_Fresh,simulator_communication,,not_measured,No comparable component timing artifact in saved run
+B1_S1_reference,full_policy_decision,990.025221,measured,Saved closed-loop policy_latency_ms; per-decision end-to-end scope; no additive breakdown
+B1_S1_reference,preprocess_and_transfer,,not_measured,No comparable component timing artifact in saved run
+B1_S1_reference,DINOv2,,not_measured,No comparable component timing artifact in saved run
+B1_S1_reference,SigLIP,,not_measured,No comparable component timing artifact in saved run
+B1_S1_reference,multimodal_projector,,not_measured,No comparable component timing artifact in saved run
+B1_S1_reference,semantic_grounding,,not_measured,No comparable component timing artifact in saved run
+B1_S1_reference,gripper_detector,,not_measured,No comparable component timing artifact in saved run
+B1_S1_reference,token_selection,,not_measured,No comparable component timing artifact in saved run
+B1_S1_reference,attention_relevance,,not_measured,No comparable component timing artifact in saved run
+B1_S1_reference,cache_bookkeeping,,not_measured,No comparable component timing artifact in saved run
+B1_S1_reference,Llama_prefill,,not_measured,No comparable component timing artifact in saved run
+B1_S1_reference,action_token_generation,,not_measured,No comparable component timing artifact in saved run
+B1_S1_reference,action_unnormalization,,not_measured,No comparable component timing artifact in saved run
+B1_S1_reference,simulator_communication,,not_measured,No comparable component timing artifact in saved run
+B2_S1_P4_O1O2O3,full_policy_decision,880.837416,measured,Saved closed-loop policy_latency_ms; per-decision end-to-end scope; no additive breakdown
+B2_S1_P4_O1O2O3,preprocess_and_transfer,,not_measured,No comparable component timing artifact in saved run
+B2_S1_P4_O1O2O3,DINOv2,,not_measured,No comparable component timing artifact in saved run
+B2_S1_P4_O1O2O3,SigLIP,,not_measured,No comparable component timing artifact in saved run
+B2_S1_P4_O1O2O3,multimodal_projector,,not_measured,No comparable component timing artifact in saved run
+B2_S1_P4_O1O2O3,semantic_grounding,,not_measured,No comparable component timing artifact in saved run
+B2_S1_P4_O1O2O3,gripper_detector,,not_measured,No comparable component timing artifact in saved run
+B2_S1_P4_O1O2O3,token_selection,,not_measured,No comparable component timing artifact in saved run
+B2_S1_P4_O1O2O3,attention_relevance,,not_measured,No comparable component timing artifact in saved run
+B2_S1_P4_O1O2O3,cache_bookkeeping,,not_measured,No comparable component timing artifact in saved run
+B2_S1_P4_O1O2O3,Llama_prefill,,not_measured,No comparable component timing artifact in saved run
+B2_S1_P4_O1O2O3,action_token_generation,,not_measured,No comparable component timing artifact in saved run
+B2_S1_P4_O1O2O3,action_unnormalization,,not_measured,No comparable component timing artifact in saved run
+B2_S1_P4_O1O2O3,simulator_communication,,not_measured,No comparable component timing artifact in saved run
+B3_S1_true_inplace,full_policy_decision,968.785015,measured,Saved closed-loop policy_latency_ms; per-decision end-to-end scope; no additive breakdown
+B3_S1_true_inplace,preprocess_and_transfer,,not_measured,No comparable component timing artifact in saved run
+B3_S1_true_inplace,DINOv2,,not_measured,No comparable component timing artifact in saved run
+B3_S1_true_inplace,SigLIP,,not_measured,No comparable component timing artifact in saved run
+B3_S1_true_inplace,multimodal_projector,,not_measured,No comparable component timing artifact in saved run
+B3_S1_true_inplace,semantic_grounding,,not_measured,No comparable component timing artifact in saved run
+B3_S1_true_inplace,gripper_detector,,not_measured,No comparable component timing artifact in saved run
+B3_S1_true_inplace,token_selection,,not_measured,No comparable component timing artifact in saved run
+B3_S1_true_inplace,attention_relevance,,not_measured,No comparable component timing artifact in saved run
+B3_S1_true_inplace,cache_bookkeeping,,not_measured,No comparable component timing artifact in saved run
+B3_S1_true_inplace,Llama_prefill,,not_measured,No comparable component timing artifact in saved run
+B3_S1_true_inplace,action_token_generation,,not_measured,No comparable component timing artifact in saved run
+B3_S1_true_inplace,action_unnormalization,,not_measured,No comparable component timing artifact in saved run
+B3_S1_true_inplace,simulator_communication,,not_measured,No comparable component timing artifact in saved run
+C2_progressive,full_policy_decision,958.545996,measured,Saved closed-loop policy_latency_ms; per-decision end-to-end scope; no additive breakdown
+C2_progressive,preprocess_and_transfer,,not_measured,No comparable component timing artifact in saved run
+C2_progressive,DINOv2,,not_measured,No comparable component timing artifact in saved run
+C2_progressive,SigLIP,,not_measured,No comparable component timing artifact in saved run
+C2_progressive,multimodal_projector,,not_measured,No comparable component timing artifact in saved run
+C2_progressive,semantic_grounding,,not_measured,No comparable component timing artifact in saved run
+C2_progressive,gripper_detector,,not_measured,No comparable component timing artifact in saved run
+C2_progressive,token_selection,,not_measured,No comparable component timing artifact in saved run
+C2_progressive,attention_relevance,,not_measured,No comparable component timing artifact in saved run
+C2_progressive,cache_bookkeeping,,not_measured,No comparable component timing artifact in saved run
+C2_progressive,Llama_prefill,,not_measured,No comparable component timing artifact in saved run
+C2_progressive,action_token_generation,,not_measured,No comparable component timing artifact in saved run
+C2_progressive,action_unnormalization,,not_measured,No comparable component timing artifact in saved run
+C2_progressive,simulator_communication,,not_measured,No comparable component timing artifact in saved run

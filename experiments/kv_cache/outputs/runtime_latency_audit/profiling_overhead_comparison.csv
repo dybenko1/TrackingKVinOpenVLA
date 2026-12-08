@@ -1,0 +1,6 @@
+configuration,scope,mean_policy_latency_ms,attention_capture_ms,selection_ms,interpretation
+B2 full refresh,Phase B instrumented non-additive,971.513,30.798,0.361,Component means not additive to policy latency
+B2 selective reuse,Phase B instrumented non-additive,880.435,72.325,1.150,Anomalous host attribution; not isolated exclusive GPU cost
+B3 full refresh,Phase B instrumented non-additive,959.979,3.379,0.356,Component means not additive to policy latency
+B3 selective reuse,Phase B instrumented non-additive,971.973,2.050,1.138,Component means not additive to policy latency
+C2,Phase C no component profile,958.55,,,,No prefill/kernel profile saved

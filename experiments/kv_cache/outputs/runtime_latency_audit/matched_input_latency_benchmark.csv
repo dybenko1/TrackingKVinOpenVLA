@@ -1,0 +1,4 @@
+comparison,matched_observations,measurement_scope,mean_ms,median_ms,p95_ms,paired_delta_ms,status,notes
+Phase A Fresh source vs Phase B B0,0,not matched across phase/runtime/timer scopes,, , , ,not_measured,Numbers 1400.157 and 853.132 are not causal paired results
+B2 vs B3,0,closed-loop scenario means only,880.84, , ,87.95,not_matched,No execution-only matched source K/V benchmark exists
+B3 vs C2,0,closed-loop scenario means only,968.79 vs 958.55, , ,-10.24,not_matched,No prefill-only matched benchmark exists
