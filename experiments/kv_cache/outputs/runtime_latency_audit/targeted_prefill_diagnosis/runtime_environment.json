@@ -1,0 +1,65 @@
+{
+  "capture_date": "2026-12-08",
+  "container": "trackb-v1-coco-object-20261126",
+  "image": "openvla-talk2dino-siglip:20261116",
+  "worktree_branch": "thesis/trackb-dense-grounding-v2",
+  "reference_commit": "e4cc321d29ace1d7c13ccd47333ae10511436f8a",
+  "openvla_revision": "962318cec55ac10993ff0f5f43eda9a270b4c873",
+  "openvla_checkpoint_sha256": "7ee1fe84b9cec2220d5a7bd3d9c5e3eb2c3a05e9b54679d0e065e671ed8564b",
+  "runtime": {
+    "JetPack": "R36.4.4",
+    "PyTorch": "2.6.0",
+    "CUDA runtime": "12.8",
+    "Transformers": "4.49.0",
+    "Tokenizers": "0.21.0",
+    "model source expects Transformers": "4.40.1",
+    "model source expects Tokenizers": "0.19.1",
+    "Nsight Compute": "2025.1.0",
+    "Nsight Systems in container": "not available",
+    "tegrastats host": "available",
+    "tegrastats container": "not available",
+    "Torch profiler activities": [
+      "CPU",
+      "CUDA"
+    ],
+    "BF16": "available"
+  },
+  "manifest_sha256": "3436ba3e38245efd1cad2e9811a40a7adbf156874b82b27d7abe400a30f7077f",
+  "profile_samples": [
+    0,
+    17,
+    35
+  ],
+  "profile_modes": {
+    "capture_on": [
+      "Fresh",
+      "B3",
+      "C2"
+    ],
+    "capture_off": [
+      "B3",
+      "C2"
+    ]
+  },
+  "raw_traces_container": [
+    "/tmp/targeted_prefill_traces",
+    "/tmp/targeted_prefill_traces_capture_off"
+  ],
+  "raw_traces_committed": false,
+  "limitations": [
+    "A bounded NCU GEMM smoke passed, but no model-kernel NCU counters were collected.",
+    "Host Nsight trace around docker exec showed no model CUDA kernels.",
+    "No system clocks or power settings were changed.",
+    "Profiler timings are intrusive and overlapping."
+  ],
+  "host_tegrastats_observation": {
+    "samples": 359,
+    "ram_used_mb_min": 20552,
+    "ram_used_mb_max": 33225,
+    "ram_total_mb": 62841,
+    "gr3d_utilization_max_percent": 99,
+    "junction_temp_c_min": 48.125,
+    "junction_temp_c_max": 52.093,
+    "interpretation": "short host telemetry window spanning profiler work; not per-configuration attribution"
+  }
+}

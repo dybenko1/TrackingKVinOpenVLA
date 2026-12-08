@@ -1,0 +1,5 @@
+comparison,measured_delta_ms,protocol,isolated_contribution,interpretation
+B3-B2,+94.755 wall,"36 observations x 5, manager-only capture disabled",None,attention ruled out for this benchmark; cache operations not isolated
+B3-Fresh,+86.911 wall / +78.528 prefill,36 x 3 capture-on paired,None,whole path only
+C2-B3,-10.958 wall / -6.056 prefill,36 x 3 capture-on paired,None,C2 lower than B3; no operation attribution
+C2-Fresh,+75.953 wall / +72.473 prefill,36 x 3 capture-on paired,None,prefill gap dominates at subsystem level

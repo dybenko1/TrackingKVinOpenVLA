@@ -1,0 +1,4 @@
+configuration,source_interface,profiler_evidence,dispatched_attention_kernel,status
+Fresh,Transformers SDPA,aten::scaled_dot_product_attention present; actual CUDA kernels recorded in cuda_kernel_summary.csv,not unambiguously correlated to SDPA op by current trace export,backend kernel attribution unresolved
+B3,Transformers SDPA,aten::scaled_dot_product_attention present; actual CUDA kernels recorded in cuda_kernel_summary.csv,not unambiguously correlated to SDPA op by current trace export,backend kernel attribution unresolved
+C2,Transformers SDPA,aten::scaled_dot_product_attention present; actual CUDA kernels recorded in cuda_kernel_summary.csv,not unambiguously correlated to SDPA op by current trace export,backend kernel attribution unresolved

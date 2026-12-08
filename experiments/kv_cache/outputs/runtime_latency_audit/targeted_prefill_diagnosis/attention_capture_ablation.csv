@@ -1,0 +1,6 @@
+configuration,attention_capture,mean_wall_ms,mean_prefill_ms,measurement_source,comparability
+B2,disabled,868.973,,"matched manager-only 36 observations, 5 repeats",B2/B3 manager comparison
+B3,disabled,963.727,,"matched manager-only 36 observations, 5 repeats",B2/B3 manager comparison
+Fresh,native,852.582,239.246,"matched Fresh/B3/C2 36 observations, 3 repeats",same run as B3/C2
+B3,enabled,939.493,317.774,"matched Fresh/B3/C2 36 observations, 3 repeats",same run as Fresh/C2
+C2,enabled,928.535,311.719,"matched Fresh/B3/C2 36 observations, 3 repeats",same run as Fresh/B3

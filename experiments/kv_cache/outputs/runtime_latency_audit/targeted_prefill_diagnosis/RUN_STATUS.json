@@ -1,0 +1,25 @@
+{
+  "status": "completed_with_measurement_limitations",
+  "completed_at": "2026-12-08",
+  "reference_commit": "e4cc321d29ace1d7c13ccd47333ae10511436f8a",
+  "branch": "thesis/trackb-dense-grounding-v2",
+  "profile_samples": [
+    0,
+    17,
+    35
+  ],
+  "traces": 15,
+  "capture_enabled": [
+    "Fresh",
+    "B3",
+    "C2"
+  ],
+  "capture_disabled": [
+    "B3",
+    "C2"
+  ],
+  "gpu_worker": "completed; no active profiler process",
+  "publication": "pending commit/push verification",
+  "unresolved": "Full production-timed capture on/off B2/B3 2x2 and causal operation-level production latency decomposition",
+  "capture_disabled_controls_note": "B3 and C2 intrusive profiler controls only; B2 was not implemented in the profiler runner"
+}

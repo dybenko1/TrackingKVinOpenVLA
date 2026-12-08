@@ -1,0 +1,59 @@
+{
+  "status": "complete",
+  "completed": [
+    {
+      "sample_index": 0,
+      "mode": "B3",
+      "trace": "sample_000_b3.json",
+      "operators": "sample_000_b3_operators.csv",
+      "status": "complete"
+    },
+    {
+      "sample_index": 0,
+      "mode": "C2",
+      "trace": "sample_000_c2.json",
+      "operators": "sample_000_c2_operators.csv",
+      "status": "complete"
+    },
+    {
+      "sample_index": 17,
+      "mode": "B3",
+      "trace": "sample_017_b3.json",
+      "operators": "sample_017_b3_operators.csv",
+      "status": "complete"
+    },
+    {
+      "sample_index": 17,
+      "mode": "C2",
+      "trace": "sample_017_c2.json",
+      "operators": "sample_017_c2_operators.csv",
+      "status": "complete"
+    },
+    {
+      "sample_index": 35,
+      "mode": "B3",
+      "trace": "sample_035_b3.json",
+      "operators": "sample_035_b3_operators.csv",
+      "status": "complete"
+    },
+    {
+      "sample_index": 35,
+      "mode": "C2",
+      "trace": "sample_035_c2.json",
+      "operators": "sample_035_c2_operators.csv",
+      "status": "complete"
+    }
+  ],
+  "selected_samples": [
+    0,
+    17,
+    35
+  ],
+  "modes": [
+    "B3",
+    "C2"
+  ],
+  "capture_attention": false,
+  "manifest_sha256": "3436ba3e38245efd1cad2e9811a40a7adbf156874b82b27d7abe400a30f7077f",
+  "trace_note": "intrusive PyTorch profiler traces; do not use their elapsed time as production latency"
+}
