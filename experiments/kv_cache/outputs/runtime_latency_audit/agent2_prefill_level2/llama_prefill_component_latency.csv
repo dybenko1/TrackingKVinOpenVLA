@@ -79,3 +79,8 @@ C2_progressive,mlp_gate_up,,not_measured,No CUDA-event or synchronized component
 C2_progressive,mlp_down,,not_measured,No CUDA-event or synchronized component timing saved
 C2_progressive,task_relevance_capture,,not_measured,No CUDA-event or synchronized component timing saved
 C2_progressive,total_llama_prefill,,not_measured,No CUDA-event or synchronized component timing saved
+B0_Fresh_matched,llama_prefill_forward,239.246,measured_cuda_event,"36 saved observations, 3 repeats, same manifest as B3/C2"
+B1_S1_reference,llama_prefill_forward,,not_measured,No matched B1 harness/record
+B2_manager_matched,llama_prefill_forward,251.227,measured_cuda_event,"36 saved observations, 3 repeats, paired Fresh; manager-only fixed-mask run"
+B3_relevance_matched,llama_prefill_forward,317.774,measured_cuda_event,"36 saved observations, 3 repeats; fixed saved mask; relevance path retained"
+C2_progressive_matched,llama_prefill_forward,311.719,measured_cuda_event,"36 saved observations, 3 repeats; fixed saved mask and previous relevance"

@@ -1,0 +1,16 @@
+{
+  "status": "complete",
+  "samples": 36,
+  "repeats": 3,
+  "warmups": 1,
+  "modes": [
+    "Fresh",
+    "B3",
+    "C2"
+  ],
+  "source_anchor": "per-image E3 full-prefill generated outside timed region",
+  "selector": "fixed saved B3 mask; selector/relevance cost excluded",
+  "c2_relevance_order": "layer-15 sidecar score from preceding saved RGB; sidecar cost excluded",
+  "manifest_sha256": "3f1757249792918524545649db5a6a41d061a062de0ed929f370fbc389d2bf99",
+  "rows": 324
+}

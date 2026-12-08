@@ -1,8 +1,31 @@
 {
   "reference_commit": "4325502a8b08272e280f944cc62297176654814a",
   "historical_runtime_manifests": "not fully recoverable from inspected saved artifacts",
-  "phase_a": {"fresh_ms": 1400.157, "measurement": "saved-observation same-image fresh reference, reused across selective mode comparisons", "runtime_versions_and_thermal_state": "not verified"},
-  "phase_b": {"fresh_ms": 853.132, "measurement": "1150 synchronized live policy decisions; input preparation through action decoding and cache checks; simulator stepping outside timer", "runtime_versions_and_thermal_state": "see original run config; cross-phase parity not established"},
+  "phase_a": {
+    "fresh_ms": 1400.157,
+    "measurement": "saved-observation same-image fresh reference, reused across selective mode comparisons",
+    "runtime_versions_and_thermal_state": "not verified"
+  },
+  "phase_b": {
+    "fresh_ms": 853.132,
+    "measurement": "1150 synchronized live policy decisions; input preparation through action decoding and cache checks; simulator stepping outside timer",
+    "runtime_versions_and_thermal_state": "see original run config; cross-phase parity not established"
+  },
   "comparability": "not demonstrated",
-  "current_host": {"hostname": "ubuntu", "docker_context": "default", "docker_socket": "/var/run/docker.sock", "docker_access": "permission denied", "nvidia_device": "NvRm/Nvmap initialization failure"}
+  "current_host": {
+    "hostname": "ubuntu",
+    "docker_context": "default",
+    "docker_socket": "/var/run/docker.sock",
+    "docker_access": "ordinary shell denied; approved elevated Docker exec succeeded",
+    "nvidia_device": "local host access failed NvRm/Nvmap; validated container exposed NVIDIA Orin GPU"
+  },
+  "container": "trackb-v1-coco-object-20261126",
+  "container_image": "openvla-talk2dino-siglip:20261116",
+  "torch": "2.6.0",
+  "transformers": "4.49.0",
+  "tokenizers": "0.21.0",
+  "policy_precision": "BF16",
+  "openvla_revision": "962318cec55ac10993ff0f5f43eda9a270b4c873",
+  "checkpoint_sha256": "7ee1fe84b9cec2220d5a7bd3d9c5e3eb2c3a05e9b54679d0e065e671ed8564b",
+  "nvidia_smi_limitation": "Orin driver reports no process/utilization/memory metrics; exclusive queue verified by container process list; clocks/temperature not captured during timing"
 }

@@ -24,9 +24,19 @@ These differences confirm that removing snapshot copies alone was insufficient t
 
 **Not supported yet:** asserting that `index_copy_` or any single storage operation accounts for all 87.95 ms.
 
-## Minimum decisive measurement and access blocker
+## Matched execution measurement (completed)
 
-Use the same saved observations, identical masks, and identical source K/V snapshots for B2 and B3. Restore cache state outside the timed region; randomized repeated order; synchronized policy-call boundary; report paired deltas. Separately time cache assembly/update and attention capture without adding per-operation global synchronization to production latency. Current session cannot run this: Docker access is denied at `/var/run/docker.sock`, and local NVIDIA initialization fails with NvRm/Nvmap errors. No unrelated process was stopped and no benchmark was launched.
+We ran the validated container serially over 36 saved exact RGB/mask pairs (4 per scenario), with 5 randomized repeats per Fresh/B2/B3. Each trial restored a clone of a common fresh-prefill anchor outside the synchronized wall timer. No aged rolling K/V snapshots were saved, so this is a manager-execution microbenchmark, not a production aged-cache replay.
+
+| Arm | Mean wall | Median | P95 |
+|---|---:|---:|---:|
+| Fresh | 857.35 ms | 856.92 ms | 864.73 ms |
+| B2 | 868.97 ms | 865.33 ms | 886.41 ms |
+| B3 | 963.73 ms | 960.92 ms | 981.61 ms |
+
+Paired B3−B2 = 94.75 ms mean / 95.19 ms median; B2−Fresh = 11.63 ms; B3−Fresh = 106.38 ms. These numbers are from this rebuilt-anchor run and must be kept separate from historical closed-loop means. The manager comparison disables attention capture to isolate cache-update behavior; it does not attribute the gap to a specific operation.
+
+CUDA prefill timing was later added for B2 with a corrected `inputs_embeds` event hook: B2 was 251.23 ms mean; paired Fresh from the same manifest was 239.25 ms, +11.98 ms. The B2/B3 manager run did not capture prefill events for its first pass; B3 prefill is measured in the separate relevance-enabled C2 run at 317.77 ms and is not a like-for-like B2 prefill comparison. Cache assembly/update, attention capture, and individual storage operation contributions remain unisolated.
 
 ## Recommendation
 

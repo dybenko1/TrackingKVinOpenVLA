@@ -1,4 +1,8 @@
-comparison,matched_observations,measurement_scope,mean_ms,median_ms,p95_ms,paired_delta_ms,status,notes
-Phase A Fresh source vs Phase B B0,0,not matched across phase/runtime/timer scopes,, , , ,not_measured,Numbers 1400.157 and 853.132 are not causal paired results
-B2 vs B3,0,closed-loop scenario means only,880.84, , ,87.95,not_matched,No execution-only matched source K/V benchmark exists
-B3 vs C2,0,closed-loop scenario means only,968.79 vs 958.55, , ,-10.24,not_matched,No prefill-only matched benchmark exists
+dataset,arm,n,wall_mean_ms,wall_median_ms,wall_p95_ms,prefill_n,prefill_mean_ms
+B2_prefill_arm,B2,108,866.5013453546972,864.0577225014567,880.4640599992126,108,251.22654596964517
+fresh_anchor_manager,B2,180,868.9727858329812,865.3303989849519,886.4060459891334,0,
+fresh_anchor_manager,B3,180,963.7274899849823,960.9159234969411,981.6087940125726,0,
+fresh_anchor_manager,Fresh,180,857.3473931506871,856.919995509088,864.7318879957311,0,
+matched_B3_C2,B3,108,939.4931060933568,936.4160645054653,955.0372689845972,108,317.77449996383103
+matched_B3_C2,C2,108,928.5351820796711,905.6717845087405,1006.2233539647423,108,311.7188624629268
+matched_B3_C2,Fresh,108,852.5822300289292,851.5238205145579,858.8699320098385,108,239.24617173936633

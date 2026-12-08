@@ -2,7 +2,7 @@
 
 ## Status
 
-This is an evidence-first audit, not a completed causal benchmark. Existing values show a large discrepancy, but the historical and contemporary timing contracts have not been proven equivalent. No GPU measurements were run by this workstream.
+This is an evidence-first audit of the historical discrepancy, not a completed causal benchmark. The agent's source-audit workstream did not run GPU measurements; the lead subsequently ran the matched GPU timing follow-up documented below. Existing historical values show a large discrepancy, but the historical and contemporary timing contracts have not been proven equivalent.
 
 ## Observed values
 
@@ -29,10 +29,10 @@ The inspected material does not establish that Phase A and Phase B used identica
 
 No evidence yet attributes a measured portion of the 547 ms to preprocessing, vision, prefill, decoding, synchronization, instrumentation, or hardware state. Those remain hypotheses until a matched run isolates them.
 
-## Minimum decisive follow-up
+## Matched Fresh recheck (completed)
 
-The local execution environment reported no Docker permission (`/var/run/docker.sock`) and local NVIDIA initialization failed (NvRm/Nvmap). Therefore a matched run cannot be responsibly scheduled from this session. On the authorized Jetson container, run both actual Fresh implementations on the same 36 saved observations, same checkpoint/prompt/processor/BF16 runtime, randomized order, excluded warmups, and synchronized timer boundaries. Record per-call start/end definitions and repeat count. Keep GPU exclusive during measurement.
+A new bounded benchmark on the validated Orin runtime used the same 36 saved RGB inputs and policy prompts, with synchronized wall timers and 3 repeat measurements for Fresh in the C2 timing run. Fresh measured 852.58 ms mean wall and 239.25 ms mean Llama prefill CUDA-event interval. This agrees closely with Phase B B0 (853.13 ms) under the same current runtime, but it does not recreate the old Phase A code path. The historical ~547 ms gap therefore remains unexplained; Phase A was not rerun because the exact old runtime path/revision is not preserved in a directly executable matched harness. The new run establishes that current Fresh is about 853 ms, not why the old saved-observation reference was ~1,400 ms.
 
 ## Conclusion
 
-The 1.4 s and 0.853 s figures are currently **not demonstrated to be comparable**. Phase B's lower value is a measured contemporary result, not proof that OpenVLA became 547 ms faster. The discrepancy's causal explanation remains unresolved pending matched execution-path timing.
+The 1.4 s and 0.853 s figures are currently **not demonstrated to be comparable**. Phase B's lower value is a measured contemporary result, not proof that OpenVLA became 547 ms faster. The discrepancy's causal explanation remains unresolved: the Phase A path was not reproduced side-by-side.

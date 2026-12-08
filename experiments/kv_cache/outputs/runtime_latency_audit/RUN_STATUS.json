@@ -1,12 +1,42 @@
 {
-  "status": "evidence_audit_complete_measurement_blocked",
+  "status": "matched_timing_audit_complete_profiler_details_unavailable",
   "reference_commit": "4325502a8b08272e280f944cc62297176654814a",
   "agent1": "complete",
   "agent2": "complete",
-  "gpu_benchmarks_run": false,
-  "gpu_benchmark_blocker": "Docker daemon socket permission denied at /var/run/docker.sock; local NVIDIA initialization failed with NvRm/Nvmap errors.",
-  "matched_fresh_b2_b3_c2_measurements": "not available; required for causal latency conclusions",
+  "gpu_benchmarks_run": true,
+  "container": "trackb-v1-coco-object-20261126",
+  "gpu_queue": "serial; 36 saved observations; Fresh/B2/B3 manager run 5 repeats; Fresh/B3/C2 prefill and Fresh/B2 prefill follow-up 3 repeats",
+  "matched_fresh_b2_b3": "complete",
+  "matched_fresh_b3_c2_prefill": "complete",
+  "b2_prefill_followup": "complete",
+  "intrusive_per_operator_kernel_profile": "not run",
+  "gpu_telemetry": "Jetson nvidia-smi does not report utilization/memory; clocks and temperature not captured during run",
   "production_code_modified": false,
   "unrelated_processes_terminated": false,
-  "publication": "pending"
+  "recovered_issues": [
+    "double-entry of RefreshAttentionSidecar causing recursion",
+    "host absolute diagnostic paths not mapped into container",
+    "CSV field union omitted relevance_source",
+    "prefill hook initially watched input_ids instead of inputs_embeds"
+  ],
+  "publication": "reports and compact benchmarks are published with this branch revision; see commit recorded in repository history",
+  "docker_access": "validated container accessed via approved elevated docker exec after ordinary shell socket denial",
+  "matched_observations": 36,
+  "matched_runs": {
+    "Fresh_B2_B3_manager_only": {
+      "repeats": 5,
+      "rows_per_arm": 180,
+      "capture_attention": false
+    },
+    "Fresh_B3_C2_prefill": {
+      "repeats": 3,
+      "warmups": 1,
+      "rows_per_arm": 108
+    },
+    "Fresh_B2_prefill_followup": {
+      "repeats": 3,
+      "rows_per_arm": 108
+    }
+  },
+  "profiler_limitation": "per-operator/kernel dispatch profiling and clock/temperature telemetry were not collected"
 }

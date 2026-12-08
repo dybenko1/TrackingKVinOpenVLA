@@ -2,7 +2,7 @@
 
 ## Evidence scope
 
-This is an evidence-first audit of the saved Phase B/C run artifacts and the executed Level 2 source. No GPU benchmark was run for this workstream. The current Codex host cannot access the Jetson Docker daemon (`permission denied` on `/var/run/docker.sock`), and local `nvidia-smi` fails with NvRm/Nvmap initialization errors. Therefore component-level GPU timing and actual dispatched SDPA/GEMM kernel identification remain unavailable here. Existing closed-loop end-to-end values are retained as measured historical results, not recomputed.
+This is an evidence-first audit of the saved Phase B/C run artifacts and the executed Level 2 source. The subagent source-audit workstream did not run GPU measurements. The lead subsequently accessed the validated Jetson container through the approved elevated Docker path and completed matched GPU timing runs; those results are summarized at the end of this report. Intrusive per-operator timing and actual dispatched SDPA/GEMM kernel identification remain unavailable. Existing closed-loop end-to-end values are retained as measured historical results, not recomputed.
 
 ## Full-policy results recovered
 
@@ -44,7 +44,7 @@ The main interpretation supported today is narrower: saved arithmetic estimates 
 
 The minimum decisive run is an exclusive-GPU, matched-observation benchmark on saved B3 observations (roughly 36 across the nine scenarios), with identical prompts, BF16 model/runtime, selector masks and source K/V snapshots. Restore cache state outside timed regions. Measure B3 and C2 in balanced order with warmup and repeated synchronized wall timing; capture prefill-only boundaries separately from generation. Use CUDA events for selected operations and one intrusive profiler trace per configuration (not for production latency). Record the dispatched SDPA/GEMM kernels, GPU clocks/temperature/power/memory, PyTorch/Transformers versions, decode-call count, and per-layer operation scopes. Report paired medians/means/P95 and profiler overhead. A separate live-selector pass is needed only if selection overhead cannot be reconstructed from production records.
 
-This requires authorized Docker/GPU access on Jetson. The present session is blocked from both devices by the errors above; no worker or unrelated process was terminated.
+An intrusive profiler run remains future work; it is not blocked by the Docker socket issue. Matched production-style timing ran in the validated container. Jetson telemetry did not expose utilization or memory statistics, and no clock/temperature trace was captured. No worker or unrelated process was terminated.
 
 ## Recommendations (diagnostic, not implemented)
 
@@ -61,3 +61,8 @@ No B2+C2 combined configuration was implemented. Whether C2 should build on B2 o
 - `layerwise_prefill_latency.csv`: summarized measured active-row/context shapes, not times.
 - `flop_accounting_from_recorded_shapes.csv`: copied shape-derived estimates.
 - `attention_backend_comparison.csv`: distinguishes the Transformers SDPA interface from unknown dispatched CUDA kernels.
+
+
+## New matched Fresh/B2/B3/C2 timing evidence
+
+See `../matched_input_latency_benchmark.csv` and `../paired_latency_deltas.csv`. Matched Fresh/B3/C2 prefill events are 239.25/317.77/311.72 ms; the separate B2-only matched prefill run measured 251.23 ms. B1 prefill remains unavailable. These are one Llama-forward event durations with hooks, not exclusive operator timings. C2 remains slower than Fresh in full-policy wall latency on this matched workload despite modestly lower prefill time than B3.

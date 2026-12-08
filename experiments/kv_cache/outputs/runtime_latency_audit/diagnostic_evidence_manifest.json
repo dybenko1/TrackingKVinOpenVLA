@@ -1,15 +1,16 @@
 {
   "reference_commit": "4325502a8b08272e280f944cc62297176654814a",
+  "count": 32,
   "files": [
     {
       "path": "AGENT_EXECUTION_SUMMARY.md",
-      "size_bytes": 1379,
-      "sha256": "c18f1c7d3750d0248a75b90c043cc1e37de01602cb6103c5921557e4c60c23ce"
+      "size_bytes": 1916,
+      "sha256": "67e675d01294bc307c49ce30b6e0c00d3dfca1169766330cd8fabbe9513ec2ae"
     },
     {
       "path": "MASTER_RUNTIME_DIAGNOSTIC_REPORT.md",
-      "size_bytes": 6553,
-      "sha256": "24914fe571fbb4c3f0f89eb89ba96803f38dfdb0835a3746670ef6bf0bee772f"
+      "size_bytes": 9253,
+      "sha256": "d65520d986681b285ab9d2d5b987b5db33f6396db5355c35bd6b1860c8062748"
     },
     {
       "path": "RECOMMENDED_OPTIMIZATIONS.md",
@@ -18,8 +19,8 @@
     },
     {
       "path": "RUN_STATUS.json",
-      "size_bytes": 567,
-      "sha256": "70ab91e6ce1290c9cea6f95a8b46859791ba028717feca159193f68b621d1cb3"
+      "size_bytes": 1806,
+      "sha256": "6442a4c1ef3a7180c3c8dc5bfea2a834f6585c6c4ddb258a77cc1b7208713299"
     },
     {
       "path": "agent1_baseline_level1/B1_B2_B3_execution_path_comparison.csv",
@@ -28,13 +29,13 @@
     },
     {
       "path": "agent1_baseline_level1/FRESH_LATENCY_DISCREPANCY_REPORT.md",
-      "size_bytes": 3895,
-      "sha256": "170b3ecb172a8aa31e3134fa3fd4d3e968b300c41ab3d390750af024ee653868"
+      "size_bytes": 4231,
+      "sha256": "29c9f38a10d2cc0618ede056ced25534b6dfe813fef2e5c0035ec16e457909d5"
     },
     {
       "path": "agent1_baseline_level1/LEVEL1_EXECUTION_DIAGNOSIS.md",
-      "size_bytes": 3546,
-      "sha256": "564727de7dd8f294eee697bee2540b5834bb6011ab706ea0b05bede31618b5e9"
+      "size_bytes": 4340,
+      "sha256": "a23da348c62f663c2531a1de031b8adaf096fb93645b57439159b91895b0cf7d"
     },
     {
       "path": "agent1_baseline_level1/historical_timing_scope_comparison.csv",
@@ -43,13 +44,13 @@
     },
     {
       "path": "agent2_prefill_level2/FULL_POLICY_LATENCY_REPORT.md",
-      "size_bytes": 7889,
-      "sha256": "aec7b90aa003ad01b049a1433b194715ed6ac4d114bb5482489d397bf69812dc"
+      "size_bytes": 8564,
+      "sha256": "aadb47ff72565f54cbd2f271a7235bb09d2008e665f1c71b83cdcd1f3915228f"
     },
     {
       "path": "agent2_prefill_level2/LEVEL2_PREFILL_DIAGNOSIS.md",
-      "size_bytes": 4603,
-      "sha256": "bb3e5ad674f4cad006a0df0a43b203e0f336223acbbff6358fdccd078acc0807"
+      "size_bytes": 5244,
+      "sha256": "3c3fef7fb02913ea4bcdf93bcf096aaf7ef04f52a88d2e0b793d68d022077b71"
     },
     {
       "path": "agent2_prefill_level2/attention_backend_comparison.csv",
@@ -73,18 +74,18 @@
     },
     {
       "path": "agent2_prefill_level2/llama_prefill_component_latency.csv",
-      "size_bytes": 7898,
-      "sha256": "9644274f7a883042ed182f0746b92275f95e844a23630be9476966b4912ce9eb"
+      "size_bytes": 8550,
+      "sha256": "1d5d000ee9035fb8dcd3d9c84d74756b0b496e7330cf032e428798aa2bcedfa5"
     },
     {
       "path": "figures/b2_b3_incremental_latency.svg",
-      "size_bytes": 721,
-      "sha256": "d785060fa5336bbae749d9132a7c7b4342caac9849ccf6c263123acc452571f9"
+      "size_bytes": 1136,
+      "sha256": "cc7ed5b22fecb66c59983b2af9c3c63513b078d34f837862e3e07226b19bba10"
     },
     {
       "path": "figures/b3_c2_incremental_latency.svg",
-      "size_bytes": 723,
-      "sha256": "ceb09b50eae43db6fb582f4dfe84586422b171f43e6b35f948db2e4c5457151d"
+      "size_bytes": 1134,
+      "sha256": "3fa38badab76153e9dc51d722fa6964ae11486b39889ee3ed26cc036a1078ea4"
     },
     {
       "path": "figures/estimated_flops_vs_latency.svg",
@@ -93,8 +94,8 @@
     },
     {
       "path": "figures/full_policy_component_latency.svg",
-      "size_bytes": 1194,
-      "sha256": "89779ae7a0a4c1cb79ea2e1f34b56ef9212060b97e419eb9f4f779cbe4a5f9a6"
+      "size_bytes": 1598,
+      "sha256": "6feab9ccc24d754a1bd08a2cb944a982effc39a9aa8754ffc6251c061169bdea"
     },
     {
       "path": "figures/historical_fresh_latency.svg",
@@ -108,13 +109,18 @@
     },
     {
       "path": "figures/llama_prefill_component_latency.svg",
-      "size_bytes": 989,
-      "sha256": "0082e92b9e56add432b36c6ab970c052c0e5b385dced56b27f34ccfbc762eacc"
+      "size_bytes": 1624,
+      "sha256": "e12c3ddfb4a6ccedab20106c521613c3d000ed93032608cc8b3a519e895dc27c"
     },
     {
       "path": "matched_input_latency_benchmark.csv",
-      "size_bytes": 516,
-      "sha256": "f487516bddf9e5d2041db7881e4a06e6f8caebff6d60f827f9cfc361f76dbf19"
+      "size_bytes": 733,
+      "sha256": "98cd6e4ba5e7aa6adf9aa7eb5a044b8361473582317415267912eab62e1ec2b6"
+    },
+    {
+      "path": "paired_latency_deltas.csv",
+      "size_bytes": 664,
+      "sha256": "4afe69665fde0e208ea955c56af2f1209cc41d57220e7929f3d40c4aeb24b86c"
     },
     {
       "path": "profiling_overhead_comparison.csv",
@@ -123,9 +129,48 @@
     },
     {
       "path": "runtime_environment_comparison.json",
-      "size_bytes": 887,
-      "sha256": "fe2b8bf05783894b1fb675e04896aa8e13f65ad704bdcea9e7454b144151059c"
+      "size_bytes": 1589,
+      "sha256": "d0aded9b56980f784bcd2f427543043d229ae3d7e3f587d3d7bab3c7f02b98df"
+    },
+    {
+      "path": "shared_benchmarks/REPRODUCTION.md",
+      "size_bytes": 1884,
+      "sha256": "2bacf5b40197815a3f9d62532b595083422b0dfe127af4afa262550ab53bda7b"
+    },
+    {
+      "path": "shared_benchmarks/matched_b2_prefill_calls.csv",
+      "size_bytes": 11218,
+      "sha256": "0036b3322f6e520d508dba0f217a9e0c611c04290ff65e38bf46b4149b6f21b1"
+    },
+    {
+      "path": "shared_benchmarks/matched_fresh_b2_b3_calls.csv",
+      "size_bytes": 37975,
+      "sha256": "225c6d46f266cc2973a70966e2080097df0ecc48cd1ce1a9f7a1fa473d8ed3d3"
+    },
+    {
+      "path": "shared_benchmarks/matched_prefill_c2/RUN_STATUS.json",
+      "size_bytes": 478,
+      "sha256": "0ed8dd023cc76dfecaa82c8b28b64fbe49e6a219ab790a926bff5d60aa01844c"
+    },
+    {
+      "path": "shared_benchmarks/matched_prefill_c2_calls.csv",
+      "size_bytes": 96927,
+      "sha256": "cdecaac8622fd9fb9161e597f099538039a10e95629f2b8cfceaed0a9d41d27b"
+    },
+    {
+      "path": "shared_benchmarks/matched_sample_manifest.json",
+      "size_bytes": 19201,
+      "sha256": "47fa342069fe4157d44be0a08081d1aa111380ec606beb23fc5150a4c917168f"
     }
   ],
-  "count": 25
+  "source_harnesses": [
+    {
+      "path": "experiments/kv_cache/experiments/level1_level2_execution_optimization/matched_b2_b3_benchmark.py",
+      "sha256": "a9f3a2b8681c170d896d334839f34464f35fc01bfc906a7da2df863145f0f14c"
+    },
+    {
+      "path": "experiments/kv_cache/experiments/level1_level2_execution_optimization/matched_prefill_profile.py",
+      "sha256": "b322f67dc5c6b2e096e69ecf0abf1d8044460325ddc547d49132868c20a144b2"
+    }
+  ]
 }
