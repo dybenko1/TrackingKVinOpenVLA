@@ -44,7 +44,7 @@
   "source_file_manifest_sha256": "a1ac57592d45fc1182a2f55b489a2ed2287f2258e17f5e64e643b550e5ede6eb",
   "status": "blocked",
   "stage": "F2_preflight",
-  "last_update": "2026-12-08T15:13:40Z",
+  "last_update": "2026-12-08T15:16:40Z",
   "gpu_owner": "Lead /root; no exclusive lease acquired",
   "completed_valid": {
     "cpu_tests": 32,
@@ -53,6 +53,8 @@
   "planned_gpu_calls": 1218,
   "independent_validation": "PASS for compact F1 CPU-only snapshot; GPU parity not assessed",
   "local_live": true,
-  "published_snapshot": false,
-  "source_base_commit": "c27ebcbcce5f0e03dc178ea364519b723391308b"
+  "published_snapshot": true,
+  "source_base_commit": "c27ebcbcce5f0e03dc178ea364519b723391308b",
+  "published_commit": "241abda615111836b0a9ad59605ffa03f1709cf7",
+  "remote_branch_verified": "241abda615111836b0a9ad59605ffa03f1709cf7"
 }
