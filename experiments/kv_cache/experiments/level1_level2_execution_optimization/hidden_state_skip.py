@@ -87,6 +87,66 @@ def make_rectangular_causal_mask(full_mask: torch.Tensor | None,
     return out.masked_fill(~causal[None, None], torch.finfo(dtype).min)
 
 
+class RectangularCausalMaskCache:
+    """Per-prefill memoization keyed by the exact mask and active-position tensors.
+
+    C2 keeps active positions unchanged between its declared pruning boundaries.
+    The input attention mask is also read-only during one decoder prefill. Cache
+    entries retain strong references to both key tensors, and tensor version
+    counters invalidate entries after in-place changes. A new active-position
+    tensor after pruning naturally selects a different entry.
+    """
+    def __init__(self):
+        self._entries: dict[tuple[Any, ...], tuple[torch.Tensor | None, torch.Tensor, torch.Tensor]] = {}
+        self.hits = 0
+        self.misses = 0
+
+    @staticmethod
+    def _version(tensor: torch.Tensor | None):
+        if tensor is None:
+            return None
+        try:
+            return int(tensor._version)
+        except (AttributeError, RuntimeError):
+            # Inference tensors intentionally omit a version counter. The
+            # attention mask is read-only within a single model prefill, so
+            # identity is still a valid per-prefill key for that tensor.
+            try:
+                if torch.is_inference(tensor):
+                    return "inference"
+            except (AttributeError, RuntimeError):
+                pass
+            return None
+
+    def get(self, full_mask: torch.Tensor | None,
+            active_positions: torch.Tensor,
+            full_length: int, *, dtype: torch.dtype,
+            device: torch.device) -> torch.Tensor:
+        # If version tracking is unavailable for either tensor, bypass reuse.
+        mask_version = self._version(full_mask)
+        position_version = self._version(active_positions)
+        if position_version is None or (full_mask is not None and mask_version is None):
+            self.misses += 1
+            return make_rectangular_causal_mask(full_mask, active_positions, full_length,
+                dtype=dtype, device=device)
+        key = (id(full_mask), mask_version, id(active_positions), position_version,
+               int(full_length), dtype, str(device))
+        entry = self._entries.get(key)
+        if entry is not None and entry[0] is full_mask and entry[1] is active_positions:
+            self.hits += 1
+            return entry[2]
+        mask = make_rectangular_causal_mask(full_mask, active_positions, full_length,
+            dtype=dtype, device=device)
+        self._entries[key] = (full_mask, active_positions, mask)
+        self.misses += 1
+        return mask
+
+    def clear(self):
+        self._entries.clear()
+        self.hits = 0
+        self.misses = 0
+
+
 def active_attention_relevance(module: Any, q_rot: torch.Tensor, full_k: torch.Tensor,
                                full_mask: torch.Tensor | None,
                                active_positions: torch.Tensor,
@@ -253,6 +313,7 @@ class HiddenStateSkipContext:
         self.inplace_storage = storage
         self.capture_attention = bool(capture_attention)
         self.diagnostic_snapshot = bool(diagnostic_snapshot)
+        self._rectangular_mask_cache = RectangularCausalMaskCache()
         self.source_snapshot = None
         self.original_forwards: dict[int, Any] = {}
         self.scores = None
@@ -358,7 +419,7 @@ class HiddenStateSkipContext:
                     key, value = old_k.clone(), old_v.clone()
                     key.index_copy_(2, fresh_positions, fresh_k.to(key.dtype))
                     value.index_copy_(2, fresh_positions, fresh_v.to(value.dtype))
-                causal_mask = make_rectangular_causal_mask(attention_mask, active,
+                causal_mask = self._rectangular_mask_cache.get(attention_mask, active,
                     self.full_length, dtype=q_rot.dtype, device=q_rot.device)
                 cache_kwargs = {"sin": sin, "cos": cos, "cache_position": cache_position}
                 key_context, value_context = past_key_value.update(key, value, _li, cache_kwargs)

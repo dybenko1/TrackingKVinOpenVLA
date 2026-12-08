@@ -1,0 +1,55 @@
+{
+  "files": [
+    {
+      "category": "implementation",
+      "path": "experiments/kv_cache/experiments/level1_level2_execution_optimization/inplace_kv_cache.py",
+      "sha256": "301952be82adc1bfdf76ea319e86b4d69364cd03e532cea501a9490a1fbaa537",
+      "size_bytes": 8467
+    },
+    {
+      "category": "implementation",
+      "path": "experiments/kv_cache/experiments/level1_level2_execution_optimization/hidden_state_skip.py",
+      "sha256": "b2d66d8a5bc02f643cd5760583306301c500be06483e512785d91104d32b9545",
+      "size_bytes": 31005
+    },
+    {
+      "category": "implementation",
+      "path": "experiments/kv_cache/experiments/level1_level2_execution_optimization/matched_b2_b3_benchmark.py",
+      "sha256": "77e85de50dc7f93df9290a7a629ce532c80fd7082551c8faed8fc7d5904887ef",
+      "size_bytes": 24601
+    },
+    {
+      "category": "implementation",
+      "path": "experiments/kv_cache/experiments/level1_level2_execution_optimization/runtime_provenance.py",
+      "sha256": "e1bd7c5a591cc9889aa75e117e252374f88ed749bb541dd666634ec6b6b3e39b",
+      "size_bytes": 6484
+    },
+    {
+      "category": "test",
+      "path": "experiments/kv_cache/experiments/level1_level2_execution_optimization/test_inplace_kv_cache.py",
+      "sha256": "47969ac850560c501dc3edbc784fce5fb9b268e6ea2844aeb17f5f720850d741",
+      "size_bytes": 10948
+    },
+    {
+      "category": "test",
+      "path": "experiments/kv_cache/experiments/level1_level2_execution_optimization/test_hidden_state_skip.py",
+      "sha256": "eca1cf024ee9b282031bf03d60a7453922a3683c4a0c2314e28ac4bd97b825f8",
+      "size_bytes": 11232
+    },
+    {
+      "category": "test",
+      "path": "experiments/kv_cache/experiments/level1_level2_execution_optimization/test_runtime_provenance.py",
+      "sha256": "10a26f3f99b06dfae88086d072d6cd381694e01943fd1cdcb9c8116a4bf0de20",
+      "size_bytes": 5141
+    },
+    {
+      "category": "preexisting_modified_loaded_dependency_not_owned_by_this_change",
+      "path": "experiments/kv_cache/experiments/adaptive_hybrid_kv_runner.py",
+      "sha256": "ac0f74fdb399911fea9766ee5669e458adef76df1ca27610ce895cea87877e0e",
+      "size_bytes": 67947
+    }
+  ],
+  "note": "The adaptive runner is a preexisting dirty dependency, included for runtime provenance but not part of the CEO-V2 implementation commit.",
+  "schema_version": 1,
+  "source_head": "c27ebcbcce5f0e03dc178ea364519b723391308b"
+}

@@ -1,0 +1,58 @@
+{
+  "experiment": "CEO-V2",
+  "phase": "F1",
+  "state": "waiting_for_explicit_exclusive_gpu_window",
+  "source_branch": "thesis/trackb-dense-grounding-v2",
+  "implementation": "F1 CPU implementation complete; independent CPU audit passed; no GPU/model validation",
+  "cpu_tests": {
+    "passed": 32,
+    "failed": 0,
+    "duration_seconds": 8.39,
+    "cuda_disabled": true
+  },
+  "runtime_provenance": {
+    "cpu_import_resolution": "verified",
+    "model_loaded_manifest": "pending exclusive GPU window",
+    "container_git_metadata": "host-only; commit/diff must be injected"
+  },
+  "gpu_gate": {
+    "state": "blocked_no_explicit_exclusive_lease",
+    "evidence": "Fresh read-only process search found no probe_aj2.py or user CUDA workload; only NVIDIA system daemons were present. The validated container is running. Three tegrastats samples showed GR3D_FREQ 0%. This is an idle snapshot, not an explicit exclusive lab scheduling window/lease.",
+    "no_model_or_gpu_benchmark_started": true
+  },
+  "last_valid_artifact": "experiments/kv_cache/outputs/level1_level2_execution_optimization/CEO_V2/F2/cpu_preflight/sample_manifest.json",
+  "resume_command": "Recheck Jetson process/GPU telemetry, acquire the lab-approved exclusive window, then run CEO-V2 F2 provenance and preflight with host source commit/diff injected.",
+  "code_review_fixes": [
+    "Imported E3_SHA from the validated loader module.",
+    "Capture optional provenance modules only if already imported by the measurement process.",
+    "Require a dedicated CEO_V2 output path for opt-in manifests."
+  ],
+  "saved_artifact_preflight": {
+    "pairs": 36,
+    "same_rgb_and_mask": true,
+    "source_step_maps_equal": 35,
+    "source_step_map_mismatch": {
+      "task_id": 7,
+      "state_id": 2,
+      "step": 48,
+      "token_index": 98,
+      "b2_source_step": 47,
+      "b3_source_step": 46
+    },
+    "not_aged_cache_parity": true
+  },
+  "source_file_manifest_sha256": "a1ac57592d45fc1182a2f55b489a2ed2287f2258e17f5e64e643b550e5ede6eb",
+  "status": "blocked",
+  "stage": "F2_preflight",
+  "last_update": "2026-12-08T15:13:40Z",
+  "gpu_owner": "Lead /root; no exclusive lease acquired",
+  "completed_valid": {
+    "cpu_tests": 32,
+    "paired_cpu_preflight_observations": 36
+  },
+  "planned_gpu_calls": 1218,
+  "independent_validation": "PASS for compact F1 CPU-only snapshot; GPU parity not assessed",
+  "local_live": true,
+  "published_snapshot": false,
+  "source_base_commit": "c27ebcbcce5f0e03dc178ea364519b723391308b"
+}

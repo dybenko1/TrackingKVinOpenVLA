@@ -38,6 +38,7 @@ class InPlaceRollingKVCache:
         if expected_layers < 1: raise ValueError("expected_layers must be positive")
         self.expected_layers = int(expected_layers)
         self.cache = None
+        self.layer_tensors = None
         self.signature = None
         self.valid = False
         self.in_transaction = False
@@ -65,6 +66,10 @@ class InPlaceRollingKVCache:
         lengths = {item[2][2] for item in sig}
         if len(lengths) != 1: raise ValueError("Full-refresh cache layers have inconsistent sequence lengths")
         self.cache = cache; self.signature = sig; self.valid = True
+        # Cache the validated layer pairs so each K/V write does not rebuild a
+        # 32-element Python list. require_valid() checks the live list's storage
+        # signature before every transaction, and finish() checks it again.
+        self.layer_tensors = tuple(_cache_layers(cache))
         self.in_transaction = False; self.pending_commit = False; self.failure_reason = None
         self.writes.clear(); self.last_summary = {"kind": "full_refresh", "layers": len(sig), "sequence_length": lengths.pop()}
         return self.cache
@@ -87,26 +92,46 @@ class InPlaceRollingKVCache:
     def update(self, layer: int, kind: str, source: torch.Tensor, fresh_rows: torch.Tensor,
                positions: torch.Tensor, *, axis: int = 2):
         if not self.in_transaction or not self.valid: raise RuntimeError("No valid active in-place transaction")
+        try:
+            return self._update_active(layer, kind, source, fresh_rows, positions, axis=axis)
+        except BaseException as exc:
+            if self.in_transaction or self.pending_commit:
+                self.invalidate(f"Layer {layer} {str(kind).upper()} update failed: {exc!r}")
+            raise
+
+    def _update_active(self, layer: int, kind: str, source: torch.Tensor, fresh_rows: torch.Tensor,
+                       positions: torch.Tensor, *, axis: int):
         if kind not in ("key", "value"): raise ValueError("kind must be key or value")
         if not 0 <= int(layer) < self.expected_layers: raise IndexError("layer index outside cache")
         if axis != 2: raise ValueError("OpenVLA cache row axis must be 2")
-        layers = _cache_layers(self.cache)
-        expected = layers[int(layer)][0 if kind == "key" else 1]
-        if source is not expected: raise RuntimeError("Caller source is not the cache-owned tensor")
+        if self.layer_tensors is None:
+            raise RuntimeError("No validated cache layer references are installed")
+        expected = self.layer_tensors[int(layer)][0 if kind == "key" else 1]
+        if source is not expected:
+            reason = "Caller source is not the cache-owned tensor"
+            self.invalidate(reason)
+            raise RuntimeError(reason)
         if fresh_rows.ndim != source.ndim or fresh_rows.shape[:2] != source.shape[:2] or fresh_rows.shape[3:] != source.shape[3:]:
             raise ValueError("Fresh row tensor is incompatible with source cache layout")
         idx = torch.as_tensor(positions, dtype=torch.long, device=source.device)
         if idx.ndim != 1 or idx.numel() != fresh_rows.shape[axis]: raise ValueError("Projection rows and indices differ")
+        state = self.writes.get(int(layer))
+        if state is not None and (state.key if kind == "key" else state.value):
+            reason = f"Layer {layer} {kind.upper()} was written more than once"
+            self.invalidate(reason)
+            raise RuntimeError(reason)
         if idx.numel():
             if int(idx.min()) < 0 or int(idx.max()) >= source.shape[axis]: raise IndexError("Cache write index out of bounds")
             if torch.unique(idx).numel() != idx.numel(): raise ValueError("Duplicate cache update positions")
-        source.index_copy_(axis, idx, fresh_rows.to(device=source.device, dtype=source.dtype))
+        try:
+            source.index_copy_(axis, idx, fresh_rows.to(device=source.device, dtype=source.dtype))
+        except BaseException as exc:
+            self.invalidate(f"Layer {layer} {kind.upper()} row write failed: {exc!r}")
+            raise
         state = self.writes.setdefault(int(layer), _LayerWrite())
         if kind == "key":
-            if state.key: raise RuntimeError(f"Layer {layer} K was written more than once")
             state.key = True
         else:
-            if state.value: raise RuntimeError(f"Layer {layer} V was written more than once")
             state.value = True
         return source
 
@@ -134,5 +159,6 @@ class InPlaceRollingKVCache:
 
     def invalidate(self, reason: str):
         self.valid = False; self.in_transaction = False; self.pending_commit = False
+        self.layer_tensors = None
         self.failure_reason = str(reason)
 

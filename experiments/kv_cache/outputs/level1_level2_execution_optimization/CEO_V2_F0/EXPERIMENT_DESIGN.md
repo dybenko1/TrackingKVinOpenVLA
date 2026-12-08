@@ -1,8 +1,9 @@
 # CEO-V2 F0 — Experiment Design
 
-**Status:** planning only; awaiting researcher approval
+**Status:** F0 reviewed; conditional execution approved; GPU work gated on provenance, validation and exclusive scheduling
 **Protocol:** `THESIS_EXPERIMENT_MANAGEMENT.md`, Box file `2641402383725`, version 1.0
-**Repository branch / reference:** `thesis/trackb-dense-grounding-v2` at `a488f5674e1e039ec71c6091f6f9b83ffcf137a7`
+**F0 version:** v1 plus versioned amendment `F0_AMENDMENT_1.md`
+**Repository branch / reviewed baseline:** `thesis/trackb-dense-grounding-v2` at `c27ebcbcce5f0e03dc178ea364519b723391308b`
 **Scope boundary:** no production code, GPU benchmark, GPU smoke test, or interruption of experiments is authorized in F0.
 
 ## Research question

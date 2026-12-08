@@ -1,63 +1,135 @@
 {
   "experiment_id": "CEO-V2",
   "protocol": "THESIS_EXPERIMENT_MANAGEMENT.md v1.0",
-  "phase": "F0 complete; awaiting researcher approval",
+  "phase": "F1 CPU implementation and independent review complete; F2 GPU execution waiting for explicit exclusive Jetson scheduling",
   "repository_branch": "thesis/trackb-dense-grounding-v2",
-  "reference_commit": "a488f5674e1e039ec71c6091f6f9b83ffcf137a7",
-  "files_are_proposed_assignments_only": true,
+  "reference_commit": "c27ebcbcce5f0e03dc178ea364519b723391308b",
+  "files_are_proposed_assignments_only": false,
   "concurrency": {
     "available_tool": "collaboration.spawn_agent",
     "agents_spawned_for_this_f0": 0,
     "max_live_slots_in_current_session_including_lead": 4,
     "gpu_benchmarks": "serialized; exclusive Jetson queue; no concurrent GPU runs",
-    "worktree_policy": "one isolated worktree per implementation owner; immutable experiment branch/run ID; shared integration only through reviewed commits"
+    "worktree_policy": "This F1 handoff uses the existing shared target worktree with disjoint file ownership; no agent commits. Before any overlapping edits, use isolated worktrees. Immutable run IDs and reviewed Lead integration remain mandatory."
   },
   "roles": [
     {
       "role": "Lead",
-      "owner": "root / experiment lead",
-      "packages": ["CEO20-PROV", "integration", "CEO25", "reporting", "publication after authorization"],
-      "files": ["runtime provenance and orchestration manifests", "shared interfaces", "master report"],
-      "dependencies": ["researcher approval", "baseline source gate", "validated package handoffs"],
-      "responsibilities": ["freeze run IDs/configs", "review each PR/diff", "manage serialized GPU queue", "maintain status/history", "integrate accepted changes"]
+      "owner": "/root",
+      "packages": [
+        "CEO20-PROV",
+        "integration",
+        "CEO25",
+        "reporting",
+        "publish validated compact artifacts incrementally; no additional publication approval required"
+      ],
+      "files": [
+        "runtime provenance and orchestration manifests",
+        "shared interfaces",
+        "master report"
+      ],
+      "dependencies": [
+        "conditional F0 execution approval",
+        "baseline source gate",
+        "validated package handoffs"
+      ],
+      "responsibilities": [
+        "freeze run IDs/configs",
+        "review each PR/diff",
+        "manage serialized GPU queue",
+        "maintain status/history",
+        "integrate accepted changes"
+      ],
+      "status": "Lead owns integration/provenance and serialized GPU queue; F1 CPU package implemented; F2 GPU gate pending exclusive slot"
     },
     {
-      "role": "Agent 1 — Level 1 storage",
-      "owner": "assign after F0 approval",
-      "packages": ["CEO21 storage-related cleanup", "CEO22"],
-      "files": ["experiments/kv_cache/experiments/level1_level2_execution_optimization/inplace_kv_cache.py", "fast_inference.py", "focused Level 1 tests"],
-      "dependencies": ["CEO20 source provenance", "approved cache transaction interface"],
-      "handoff": "isolated branch/worktree, unit/failure-injection evidence, source diff, run manifest; no direct GPU benchmark without queue slot"
+      "role": "Agent 1 \u2014 Level 1 storage",
+      "owner": "/root/targeted_level1",
+      "status": "CPU implementation delivered; combined CPU suite passed (32 tests); independent audit passed",
+      "packages": [
+        "CEO21 storage-related cleanup",
+        "CEO22"
+      ],
+      "files": [
+        "experiments/kv_cache/experiments/level1_level2_execution_optimization/inplace_kv_cache.py",
+        "fast_inference.py",
+        "focused Level 1 tests"
+      ],
+      "dependencies": [
+        "CEO20 source provenance",
+        "approved cache transaction interface"
+      ],
+      "handoff": "Shared target worktree, disjoint owned files; delivered Level 1 fail-closed cache update and test evidence; no agent commit or GPU run."
     },
     {
-      "role": "Agent 2 — Level 2 transformer",
-      "owner": "assign after F0 approval",
-      "packages": ["CEO21 position-readback cleanup", "CEO23"],
-      "files": ["experiments/kv_cache/experiments/level1_level2_execution_optimization/hidden_state_skip.py", "run_level2_hidden_state.py", "focused Level 2 tests"],
-      "dependencies": ["CEO20 source provenance", "stable cache/storage interface from Lead/Agent 1"],
-      "handoff": "isolated branch/worktree; tests for mask, positions, causality, SDPA and row selection; proposed diff and evidence"
+      "role": "Agent 2 \u2014 Level 2 transformer",
+      "owner": "/root/targeted_level2",
+      "status": "CPU implementation delivered; combined CPU suite passed (32 tests); independent audit passed",
+      "packages": [
+        "CEO21 position-readback cleanup",
+        "CEO23"
+      ],
+      "files": [
+        "experiments/kv_cache/experiments/level1_level2_execution_optimization/hidden_state_skip.py",
+        "run_level2_hidden_state.py",
+        "focused Level 2 tests"
+      ],
+      "dependencies": [
+        "CEO20 source provenance",
+        "stable cache/storage interface from Lead/Agent 1"
+      ],
+      "handoff": "Shared target worktree, disjoint owned files; delivered Level 2 mask cache and test evidence; no agent commit or GPU run."
     },
     {
-      "role": "Agent 3 — execution and measurements",
-      "owner": "assign after F0 approval",
-      "packages": ["T1/T2/T3/T4 queue execution", "measurement records"],
-      "files": ["new CEO-V2-only runner/benchmark files", "RUN_STATUS.json", "RUN_HISTORY.jsonl", "raw compact measurement outputs"],
-      "dependencies": ["reviewed implementation merge", "Lead-owned GPU lease", "independent T0 sign-off"],
+      "role": "Agent 3 \u2014 execution and measurements",
+      "owner": "queued for GPU phase; not yet assigned",
+      "packages": [
+        "T1/T2/T3/T4 queue execution",
+        "measurement records"
+      ],
+      "files": [
+        "new CEO-V2-only runner/benchmark files",
+        "RUN_STATUS.json",
+        "RUN_HISTORY.jsonl",
+        "raw compact measurement outputs"
+      ],
+      "dependencies": [
+        "reviewed implementation merge",
+        "Lead-owned GPU lease",
+        "independent T0 sign-off"
+      ],
       "handoff": "run ID, exact command, container/source hashes, input ordering, warmup/repeat log, raw results and interruptions; must not alter implementation during measured run"
     },
     {
-      "role": "Agent 4 — independent validator",
-      "owner": "assign after F0 approval",
-      "packages": ["T0/T1 parity review", "independent metric and provenance audit"],
-      "files": ["VALIDATION_REPORT.md", "audit scripts/tests in separate validation area"],
-      "dependencies": ["frozen reference inputs and outputs", "run manifests and source commits"],
-      "handoff": "recompute masks/actions/cache summaries independently; check source IDs, masks, positions, timings and exclusions; no implementation ownership"
+      "role": "Agent 4 \u2014 independent validator",
+      "owner": "/root/ceo_v2_validator",
+      "status": "Independent read-only review passed for F0 and F1 CPU/provenance package; GPU/model parity remains unvalidated",
+      "packages": [
+        "T0/T1 parity review",
+        "independent metric and provenance audit"
+      ],
+      "files": [
+        "VALIDATION_REPORT.md",
+        "audit scripts/tests in separate validation area"
+      ],
+      "dependencies": [
+        "frozen reference inputs and outputs",
+        "run manifests and source commits"
+      ],
+      "handoff": "Reviewed exact source manifest, test evidence, output immutability and provenance gates; no implementation edits."
     }
   ],
   "parallelism": {
-    "can_overlap": ["Agent 1 and Agent 2 implementation in isolated worktrees after shared interfaces are frozen", "CPU-only tests and provenance/report preparation", "independent validator can review frozen tests and reference artifacts"],
-    "must_serialize": ["all Jetson model loads, GPU smoke tests, profiler runs, timed benchmarks and LIBERO episodes"],
-    "slot_constraint": "At most three agents plus Lead are live simultaneously under current four-slot collaboration capacity. Sequence or combine non-overlapping roles; do not claim five concurrent agents."
+    "can_overlap": [
+      "Disjoint CPU-only Level 1 and Level 2 implementation work occurred in the shared target worktree under exclusive file ownership; no commits were made by agents.",
+      "CPU tests and provenance/report preparation.",
+      "Independent validator reviewed the implementation and artifacts read-only."
+    ],
+    "must_serialize": [
+      "all Jetson model loads, GPU smoke tests, profiler runs, timed benchmarks and LIBERO episodes"
+    ],
+    "slot_constraint": "Current actual roster is Lead plus Agent 1, Agent 2 and Agent 4 (four live slots). Agent 3 is queued and will replace/rotate into a slot only after implementation agents hand off; independent validation remains active. Never claim five concurrent agents.",
+    "agents_spawned_for_this_f0": 0
   },
   "communication": {
     "handoff": "Agent sends Lead immutable run ID, commit, files changed, exact command, logs, validation summary and unresolved issues.",

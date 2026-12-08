@@ -44,6 +44,117 @@ def test_updates_in_owned_storage_and_preserves_unselected_rows():
         assert torch.equal(value.index_select(2, indices), torch.full((1, 2, 2, 3), 200.0 + layer))
 
 
+def test_cached_layer_references_match_live_cache_and_write_results():
+    cache = make_cache()
+    store = InPlaceRollingKVCache(expected_layers=2)
+    store.initialize_from_full_refresh(cache)
+    assert all(
+        cached_key is live_key and cached_value is live_value
+        for (cached_key, cached_value), (live_key, live_value)
+        in zip(store.layer_tensors, zip(cache.key_cache, cache.value_cache))
+    )
+
+    store.begin(cache)
+    positions = torch.tensor([0, 5])
+    for layer, (key, value) in enumerate(zip(cache.key_cache, cache.value_cache)):
+        store.update(layer, "key", key, torch.full((1, 2, 2, 3), 20.0 + layer), positions)
+        store.update(layer, "value", value, torch.full((1, 2, 2, 3), 30.0 + layer), positions)
+    store.finish(successful=True)
+    store.commit()
+
+    for layer, (key, value) in enumerate(zip(cache.key_cache, cache.value_cache)):
+        expected_key = torch.full_like(key, float(layer))
+        expected_value = torch.full_like(value, float(layer + 10))
+        expected_key.index_copy_(2, positions, torch.full((1, 2, 2, 3), 20.0 + layer))
+        expected_value.index_copy_(2, positions, torch.full((1, 2, 2, 3), 30.0 + layer))
+        assert torch.equal(key, expected_key)
+        assert torch.equal(value, expected_value)
+
+
+def test_cache_list_replacement_during_update_fails_closed():
+    cache = make_cache(layers=1)
+    store = InPlaceRollingKVCache(expected_layers=1)
+    store.initialize_from_full_refresh(cache)
+    original_key = cache.key_cache[0].clone()
+    original_value = cache.value_cache[0].clone()
+    store.begin(cache)
+
+    # Inject an external cache-storage replacement after the transaction starts.
+    cache.key_cache[0] = cache.key_cache[0].clone()
+    cache.value_cache[0] = cache.value_cache[0].clone()
+    store.update(0, "key", store.layer_tensors[0][0], torch.full((1, 2, 1, 3), 77.0), torch.tensor([2]))
+    store.update(0, "value", store.layer_tensors[0][1], torch.full((1, 2, 1, 3), 88.0), torch.tensor([2]))
+    store.finish(successful=True)
+
+    assert not store.valid
+    assert not store.pending_commit
+    assert store.layer_tensors is None
+    assert torch.equal(cache.key_cache[0], original_key)
+    assert torch.equal(cache.value_cache[0], original_value)
+
+
+def test_duplicate_layer_write_fails_before_mutating_cache():
+    cache = make_cache(layers=1)
+    store = InPlaceRollingKVCache(expected_layers=1)
+    store.initialize_from_full_refresh(cache)
+    store.begin(cache)
+    key = cache.key_cache[0]
+    store.update(0, "key", key, torch.full((1, 2, 1, 3), 11.0), torch.tensor([2]))
+    before_duplicate = key.clone()
+
+    with pytest.raises(RuntimeError, match="written more than once"):
+        store.update(0, "key", key, torch.full((1, 2, 1, 3), 99.0), torch.tensor([2]))
+
+    assert torch.equal(key, before_duplicate)
+    assert not store.valid
+    assert not store.in_transaction
+    assert "written more than once" in store.failure_reason
+
+
+def test_replacement_live_source_mismatch_invalidates_without_mutation():
+    cache = make_cache(layers=1)
+    store = InPlaceRollingKVCache(expected_layers=1)
+    store.initialize_from_full_refresh(cache)
+    store.begin(cache)
+    detached_source = cache.key_cache[0]
+    detached_before = detached_source.clone()
+    replacement = detached_source.clone()
+    replacement_before = replacement.clone()
+    cache.key_cache[0] = replacement
+
+    with pytest.raises(RuntimeError, match="not the cache-owned tensor"):
+        store.update(0, "key", cache.key_cache[0], torch.full((1, 2, 1, 3), 99.0), torch.tensor([2]))
+
+    assert torch.equal(detached_source, detached_before)
+    assert torch.equal(replacement, replacement_before)
+    assert not store.valid
+    assert not store.in_transaction
+    assert store.layer_tensors is None
+    assert "not the cache-owned tensor" in store.failure_reason
+
+
+def test_row_write_exception_invalidates_even_after_partial_mutation(monkeypatch):
+    cache = make_cache(layers=1)
+    store = InPlaceRollingKVCache(expected_layers=1)
+    store.initialize_from_full_refresh(cache)
+    store.begin(cache)
+    original_index_copy = torch.Tensor.index_copy_
+
+    def mutate_then_fail(tensor, axis, index, source):
+        original_index_copy(tensor, axis, index, source)
+        raise RuntimeError("injected row-write failure")
+
+    monkeypatch.setattr(torch.Tensor, "index_copy_", mutate_then_fail)
+    with pytest.raises(RuntimeError, match="injected row-write failure"):
+        store.update(0, "key", cache.key_cache[0], torch.full((1, 2, 1, 3), 55.0), torch.tensor([2]))
+
+    assert not store.valid
+    assert not store.in_transaction
+    assert not store.pending_commit
+    assert "row write failed" in store.failure_reason
+    assert torch.equal(cache.key_cache[0][:, :, 2, :], torch.full((1, 2, 3), 55.0))
+
+
 def test_partial_transaction_invalidates_cache_for_full_refresh():
     cache = make_cache()
     store = InPlaceRollingKVCache(expected_layers=2)
@@ -77,9 +188,33 @@ def test_rejects_non_owned_source_and_bad_shapes():
     store.begin(cache)
     with pytest.raises(RuntimeError, match="cache-owned"):
         store.update(0, "key", cache.key_cache[0].clone(), torch.ones((1, 2, 1, 3)), torch.tensor([2]))
+    assert not store.valid
+    assert not store.in_transaction
+
+    # A fresh full-refresh transaction is required after every rejected update.
+    store.initialize_from_full_refresh(cache)
+    store.begin(cache)
     with pytest.raises(ValueError, match="incompatible"):
         store.update(0, "key", cache.key_cache[0], torch.ones((1, 2, 1, 4)), torch.tensor([2]))
-    store.finish(successful=False, reason="test aborted after validation error")
+    assert not store.valid
+    assert not store.in_transaction
+
+
+def test_invalid_index_fails_closed_without_cache_mutation():
+    cache = make_cache(layers=1)
+    store = InPlaceRollingKVCache(expected_layers=1)
+    store.initialize_from_full_refresh(cache)
+    store.begin(cache)
+    key = cache.key_cache[0]
+    before = key.clone()
+
+    with pytest.raises(IndexError, match="out of bounds"):
+        store.update(0, "key", key, torch.ones((1, 2, 1, 3)), torch.tensor([key.shape[2]]))
+
+    assert torch.equal(key, before)
+    assert not store.valid
+    assert not store.in_transaction
+    assert "update failed" in store.failure_reason
 
 
 def test_signature_change_invalidates_owned_storage():
