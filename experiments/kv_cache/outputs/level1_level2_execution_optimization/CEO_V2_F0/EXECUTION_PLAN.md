@@ -1,6 +1,6 @@
 # CEO-V2 F0 — Technical Execution Plan
 
-F0 was reviewed and conditionally approved by the researcher; F1 is in progress. Commands below remain proposals unless explicitly recorded in the run history. Paths are relative to the isolated `trackb-dense-grounding-v2` worktree. Use the existing validated container and Jetson; GPU commands must be serialized.
+F0 was reviewed and conditionally approved by the researcher; F1 is complete and F2 is starting under management protocol v1.1. Commands below remain proposals unless explicitly recorded in the run history. Paths are relative to the isolated `trackb-dense-grounding-v2` worktree. Use the existing validated container and Jetson; GPU commands must be serialized.
 
 ## 0. Provenance and harness gate — CEO‑V2.0
 
@@ -180,6 +180,10 @@ Already present and reusable: B2/B3 matched-input timing with anchor reset and r
 
 Small additions likely needed after approval: a CEO-V2 run registry and immutable package/run IDs; source-import manifest emitted from inside the target container at actual import time; GPU queue/lease and machine/clock/thermal capture; paired bootstrap/clustered uncertainty report; failure-injection tests for each newly changed transaction; a true aged-cache replay adapter if existing saved trajectory format cannot feed every decision without simulator actions; and independent validator output separated from author-generated metrics. Reuse existing JSON/CSV writers and supervisors; do not rebuild a general experiment framework.
 
-The host is an ARM64 Tegra Jetson and authorized Docker access succeeds with elevated read-only commands. The one active container is the validated image; its only live container process is `sleep infinity`. The host has another user's CPU-heavy process with a `--gpu` flag. `tegrastats` observed GR3D 0% in two brief samples, which does not grant exclusivity. GPU work is therefore waiting on a lab-approved exclusive window; no benchmark is running. Tmux remains inaccessible from this session.
+The preceding host snapshot and its explicit-window conclusion were superseded on 2026-12-09 by protocol v1.1 and `F0_AMENDMENT_2.md`. Current resource evidence and the v1.1 proceed/pause decision are recorded in that amendment and updated in the live CEO-V2 status.
 
-Potential blockers: exclusive Jetson GPU window; container worktree Git metadata points to a host-only admin path; historical import manifests may be insufficient; missing `cv2` import and NumPy 2.5.2/SciPy compatibility warning require preflight assessment without changing the validated image; no existing harness may preserve aged K/V/selector snapshots; profiler availability; thermal variance. The nine-scenario suite has prior exposure and cannot be called blind validation.
+Potential blockers: container worktree Git metadata points to a host-only admin path; historical import manifests may be insufficient; missing `cv2` import and NumPy 2.5.2/SciPy compatibility warning require preflight assessment without changing the validated image; no existing harness may preserve aged K/V/selector snapshots; profiler availability; thermal variance. The nine-scenario suite has prior exposure and cannot be called blind validation.
+
+## Management protocol v1.1 (superseding operational conflicts)
+
+The user's v1.1 instruction and `CEO_V2_F0/F0_AMENDMENT_2.md` supersede all references above and in Amendment 1 to an explicit exclusive GPU reservation, lease, or window as a default prerequisite. Check Docker and host processes plus `tegrastats` before each serialized GPU stage. Proceed when no conflicting GPU workload is present; pause and coordinate only for an actual conflict or applicable lab policy. Reuse the established container, mounts, runners, phase status/history, and publication workflow. Do not create a new reservation/queue system or add an approval gate. This operational change does not modify scientific controls, acceptance criteria, source provenance, or validation requirements.

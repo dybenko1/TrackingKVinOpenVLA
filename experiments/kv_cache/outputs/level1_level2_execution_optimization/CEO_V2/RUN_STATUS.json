@@ -1,0 +1,33 @@
+{
+  "experiment": "CEO-V2",
+  "protocol_version": "1.1",
+  "phase": "F2",
+  "status": "waiting_on_competing_gpu_workload",
+  "stage": "matched_timing_screen_resource_gate",
+  "run_id": null,
+  "source_commit": "470f0406f971538841e1d86baab514fc78cf1711",
+  "source_branch": "thesis/trackb-dense-grounding-v2",
+  "source_code_changes_since_provenance": true,
+  "worker_pid": null,
+  "updated_utc": "2026-12-09T01:31:28Z",
+  "latest_gate_result": "cpu_and_live_parity_passed; timing awaits competing GPU workload to clear",
+  "latest_recovery": "Fixed candidate active-position plan refresh after mask update; full regression suite 64 passed; final cache parity passed in all four flag modes.",
+  "latest_error": null,
+  "resource_gate": {
+    "container": "trackb-v1-coco-object-20261126",
+    "image_id": "sha256:c86805fdb29ae95aa84f146246bc0b4351230ae9524cb77084866fb497e29db7",
+    "competing_gpu_workload_visible": true,
+    "evidence": "tegrastats GR3D 32-59%; active other-account moeval OLMoE process PID 3045582",
+    "no_processes_interrupted": true
+  },
+  "completed_valid": {
+    "cpu_tests": 64,
+    "live_modes": 4,
+    "steps_per_mode": 6,
+    "transactions_per_mode": 5,
+    "matched_timing_calls": 0
+  },
+  "last_valid_artifact": "experiments/kv_cache/outputs/level1_level2_execution_optimization/CEO_V2/F2/l2_cache_parity_retry_20261209T014000Z/l2_candidate_smoke.json",
+  "resume_command": "After tegrastats/process recheck confirms no competing GPU workload, inject fresh runtime provenance then docker exec -d trackb-v1-coco-object-20261126 bash /opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/experiments/level1_level2_execution_optimization/run_matched_prefill_matrix.sh",
+  "report": "experiments/kv_cache/outputs/level1_level2_execution_optimization/CEO_V2/F2/VALIDATION_REPORT.md"
+}

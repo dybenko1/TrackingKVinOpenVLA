@@ -1,7 +1,7 @@
 {
   "experiment": "CEO-V2",
   "phase": "F1",
-  "state": "waiting_for_explicit_exclusive_gpu_window",
+  "state": "F1_complete_F2_live_validation_started",
   "source_branch": "thesis/trackb-dense-grounding-v2",
   "implementation": "F1 CPU implementation complete; independent CPU audit passed; no GPU/model validation",
   "cpu_tests": {
@@ -16,12 +16,16 @@
     "container_git_metadata": "host-only; commit/diff must be injected"
   },
   "gpu_gate": {
-    "state": "blocked_no_explicit_exclusive_lease",
-    "evidence": "Fresh read-only process search found no probe_aj2.py or user CUDA workload; only NVIDIA system daemons were present. The validated container is running. Three tegrastats samples showed GR3D_FREQ 0%. This is an idle snapshot, not an explicit exclusive lab scheduling window/lease.",
-    "no_model_or_gpu_benchmark_started": true
+    "state": "available_at_preflight_snapshot",
+    "checked_utc": "2026-12-09T00:05:26Z",
+    "host": "ubuntu",
+    "container": "trackb-v1-coco-object-20261126",
+    "image_id": "sha256:c86805fdb29ae95aa84f146246bc0b4351230ae9524cb77084866fb497e29db7",
+    "competing_gpu_workload_visible": false,
+    "note": "Another user has lightweight editor/VPN processes; no active model or GPU worker was visible. Recheck before each GPU stage."
   },
   "last_valid_artifact": "experiments/kv_cache/outputs/level1_level2_execution_optimization/CEO_V2/F2/cpu_preflight/sample_manifest.json",
-  "resume_command": "Recheck Jetson process/GPU telemetry, acquire the lab-approved exclusive window, then run CEO-V2 F2 provenance and preflight with host source commit/diff injected.",
+  "resume_command": "Resume/inspect CEO_V2/F2/RUN_STATUS.json and F2/RUN_HISTORY.jsonl; do not repeat completed smoke steps.",
   "code_review_fixes": [
     "Imported E3_SHA from the validated loader module.",
     "Capture optional provenance modules only if already imported by the measurement process.",
@@ -42,9 +46,9 @@
     "not_aged_cache_parity": true
   },
   "source_file_manifest_sha256": "a1ac57592d45fc1182a2f55b489a2ed2287f2258e17f5e64e643b550e5ede6eb",
-  "status": "blocked",
+  "status": "cpu_implementation_validated",
   "stage": "F2_preflight",
-  "last_update": "2026-12-08T15:16:40Z",
+  "last_update": "2026-12-09T00:05:26Z",
   "gpu_owner": "Lead /root; no exclusive lease acquired",
   "completed_valid": {
     "cpu_tests": 32,
@@ -56,5 +60,14 @@
   "published_snapshot": true,
   "source_base_commit": "c27ebcbcce5f0e03dc178ea364519b723391308b",
   "published_commit": "241abda615111836b0a9ad59605ffa03f1709cf7",
-  "remote_branch_verified": "241abda615111836b0a9ad59605ffa03f1709cf7"
+  "remote_branch_verified": "241abda615111836b0a9ad59605ffa03f1709cf7",
+  "protocol_version": "1.1",
+  "superseding_protocol_note": "Any mention of waiting for an exclusive reservation/window is superseded by v1.1; current actual resource conflicts are tracked in CEO_V2/RUN_STATUS.json.",
+  "latest_regression_validation": {
+    "package": "F2 Level 1/2 execution optimization",
+    "passed": 64,
+    "failed": 0,
+    "duration_seconds": 8.78,
+    "timestamp_utc": "2026-12-09T01:31:28Z"
+  }
 }

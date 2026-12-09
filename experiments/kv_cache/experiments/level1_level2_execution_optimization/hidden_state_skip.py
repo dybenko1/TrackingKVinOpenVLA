@@ -16,6 +16,11 @@ from typing import Any, Iterable
 import numpy as np
 import torch
 
+from experiments.kv_cache.experiments.level1_level2_execution_optimization.ceo_v2_level2_execution import (
+    ActivePositionIndexPlan,
+    PositionEmbeddingIndexCache,
+)
+
 
 def nested_removal_schedule(candidate_count: int, *, kind: str) -> tuple[tuple[int, float], ...]:
     """Return declared (zero-based block, cumulative fraction) pruning points."""
@@ -288,7 +293,8 @@ class HiddenStateSkipContext:
                  fresh_visual_mask: np.ndarray, schedule: NestedHiddenStateSchedule,
                  storage: Any, *, capture_attention: bool = True,
                  diagnostic_snapshot: bool = False, relevance_provider=None,
-                 expected_decode_calls: int | None = None):
+                 expected_decode_calls: int | None = None,
+                 use_index_plan: bool = False, use_rope_index_cache: bool = False):
         self.model = model
         self.source = source_cache
         self.layout = dict(layout)
@@ -314,6 +320,24 @@ class HiddenStateSkipContext:
         self.capture_attention = bool(capture_attention)
         self.diagnostic_snapshot = bool(diagnostic_snapshot)
         self._rectangular_mask_cache = RectangularCausalMaskCache()
+        # Opt-in CEO-V2 Level-2 execution-only candidates. Defaults preserve
+        # every existing Level-2 run and its output fingerprint.
+        self.use_index_plan = bool(use_index_plan)
+        self.use_rope_index_cache = bool(use_rope_index_cache)
+        self._active_index_plan = ActivePositionIndexPlan() if self.use_index_plan else None
+        self._position_embedding_cache = (
+            PositionEmbeddingIndexCache() if self.use_rope_index_cache else None)
+        self._mandatory_absolute_positions = None
+        self._candidate_transaction_positions: tuple[int, ...] | None = None
+        self._candidate_mask_history = []
+        if self.use_index_plan and self.diagnostic_snapshot:
+            self._candidate_mask_history.append({
+                "event": "constructor",
+                "fresh_visual_count": int(self.fresh_visual.sum()),
+                "schedule_eligible_count": int(self.schedule.eligible.sum()),
+                "schedule_order_count": int(self.schedule.order.size),
+                "active_tensor_id": id(self.schedule.active),
+            })
         self.source_snapshot = None
         self.original_forwards: dict[int, Any] = {}
         self.scores = None
@@ -328,8 +352,24 @@ class HiddenStateSkipContext:
         value = np.asarray(mask, dtype=bool)
         if value.shape != (256,):
             raise ValueError("Need one 256-position refresh mask")
+        if self.use_index_plan and self.diagnostic_snapshot:
+            self._candidate_mask_history.append({
+                "event": "set_mask_before_rebuild",
+                "fresh_visual_count": int(value.sum()),
+                "schedule_eligible_count": int(self.schedule.eligible.sum()),
+                "schedule_order_count": int(self.schedule.order.size),
+                "active_tensor_id": id(self.schedule.active),
+            })
         self.mask = value.copy()
         self.fresh_visual = value.copy()
+        # In the live path this callback runs inside the model forward: the
+        # manager context has already entered, but the DINO tap runs before
+        # the first Llama decoder layer. Rebuild the index-plan's mandatory
+        # absolute positions together with the schedule so the first decoder
+        # layer sees the selected mask rather than the factory's all-true
+        # placeholder.
+        if self.use_index_plan and self._started:
+            self._refresh_mandatory_absolute_positions()
         if self.relevance_provider is not None:
             relevance = np.asarray(self.relevance_provider(), dtype=np.float32)
             if relevance.shape != (256,) or not np.isfinite(relevance).all():
@@ -343,6 +383,32 @@ class HiddenStateSkipContext:
             visual_start=self.schedule.visual_start,
             schedule=self.schedule_template, ordering=self.ordering)
         self.schedule.active = active_positions
+        if self.use_index_plan and self.diagnostic_snapshot:
+            self._candidate_mask_history.append({
+                "event": "set_mask_after_rebuild",
+                "fresh_visual_count": int(self.fresh_visual.sum()),
+                "schedule_eligible_count": int(self.schedule.eligible.sum()),
+                "schedule_order_count": int(self.schedule.order.size),
+                "active_tensor_id": id(self.schedule.active),
+            })
+        self._candidate_transaction_positions = None
+        if self._active_index_plan is not None:
+            self._active_index_plan.clear()
+        if self._position_embedding_cache is not None:
+            self._position_embedding_cache.clear()
+
+    def _refresh_mandatory_absolute_positions(self):
+        """Refresh sorted CLS, selected visual, and language cache-write rows."""
+        visual_start = int(self.layout["visual"][0])
+        language_start, language_end = map(int, self.layout["language"])
+        mandatory = np.concatenate((np.array([0], np.int64),
+            np.flatnonzero(self.fresh_visual).astype(np.int64) + visual_start,
+            np.arange(language_start, language_end + 1, dtype=np.int64)))
+        if mandatory.size > 1 and np.any(mandatory[1:] <= mandatory[:-1]):
+            raise RuntimeError("Mandatory token positions are not sorted and unique")
+        device = self.schedule.active.device
+        self._mandatory_absolute_positions = torch.as_tensor(
+            mandatory, dtype=torch.long, device=device)
 
     def __enter__(self):
         from experiments.kv_cache.experiments.adaptive_hybrid_kv_runner import cache_identity_signature, cache_layers
@@ -356,6 +422,19 @@ class HiddenStateSkipContext:
                 raise RuntimeError(f"Layer {li} cache context length is not the original prefill length")
         self.source_versions = cache_identity_signature(self.source)
         self.schedule.reset(cache_layers(self.source)[0][0].device)
+        self._candidate_transaction_positions = None
+        if self.use_index_plan and self.diagnostic_snapshot:
+            self.diag["selection_mask_state_before_context_entry"] = {
+                "mask_set_calls": sum(1 for x in self._candidate_mask_history
+                                       if x["event"] == "set_mask_after_rebuild"),
+                "history": list(self._candidate_mask_history),
+                "fresh_visual_count": int(self.fresh_visual.sum()),
+                "schedule_eligible_count": int(self.schedule.eligible.sum()),
+                "schedule_order_count": int(self.schedule.order.size),
+                "active_tensor_id": id(self.schedule.active),
+            }
+        if self.use_index_plan:
+            self._refresh_mandatory_absolute_positions()
         if self.diagnostic_snapshot:
             self.source_snapshot = [(k.detach().clone(), v.detach().clone())
                                     for k, v in cache_layers(self.source)]
@@ -390,25 +469,72 @@ class HiddenStateSkipContext:
                 kv_heads = attn.k_proj.out_features // attn.head_dim
                 q_raw = attn.q_proj(normed).view(b, active_len, q_heads, attn.head_dim).transpose(1, 2)
                 cos, sin = position_embeddings
-                q_cos = cos.index_select(1, active)
-                q_sin = sin.index_select(1, active)
+                if self._position_embedding_cache is not None:
+                    q_cos, q_sin = self._position_embedding_cache.select(cos, sin, active)
+                else:
+                    q_cos = cos.index_select(1, active)
+                    q_sin = sin.index_select(1, active)
                 from transformers.models.llama.modeling_llama import apply_rotary_pos_emb, repeat_kv
                 q_rot, _ = apply_rotary_pos_emb(q_raw, q_raw, q_cos, q_sin)
 
                 visual_start, visual_end = self.layout["visual"]
-                fresh_abs = np.flatnonzero(self.fresh_visual).astype(np.int64) + int(visual_start)
-                mandatory_abs_np = np.concatenate((np.array([0], np.int64), fresh_abs,
-                    np.arange(int(self.layout["language"][0]), int(self.layout["language"][1]) + 1, dtype=np.int64)))
-                mandatory_abs = torch.as_tensor(mandatory_abs_np, dtype=torch.long, device=active.device)
-                # Every mandatory row must remain active at every selected layer boundary.
-                local_fresh_mask = torch.isin(active, mandatory_abs)
-                fresh_local = torch.nonzero(local_fresh_mask, as_tuple=False).flatten()
-                fresh_positions = active.index_select(0, fresh_local)
+                if self._active_index_plan is not None:
+                    # Cache exact row mapping across layers until pruning
+                    # replaces the active-position tensor.
+                    fresh_rows = self._active_index_plan.get(
+                        active, self._mandatory_absolute_positions)
+                    fresh_local = fresh_rows.local_rows
+                    fresh_positions = fresh_rows.absolute_positions
+                else:
+                    fresh_abs = np.flatnonzero(self.fresh_visual).astype(np.int64) + int(visual_start)
+                    mandatory_abs_np = np.concatenate((np.array([0], np.int64), fresh_abs,
+                        np.arange(int(self.layout["language"][0]), int(self.layout["language"][1]) + 1, dtype=np.int64)))
+                    mandatory_abs = torch.as_tensor(mandatory_abs_np, dtype=torch.long, device=active.device)
+                    # Every mandatory row must remain active at every selected layer boundary.
+                    local_fresh_mask = torch.isin(active, mandatory_abs)
+                    fresh_local = torch.nonzero(local_fresh_mask, as_tuple=False).flatten()
+                    fresh_positions = active.index_select(0, fresh_local)
+                if self.use_index_plan and self.diagnostic_snapshot:
+                    current_tuple = tuple(int(x) for x in fresh_positions.detach().cpu().tolist())
+                    previous_tuple = self._candidate_transaction_positions
+                    if previous_tuple is None:
+                        self._candidate_transaction_positions = current_tuple
+                    elif current_tuple != previous_tuple:
+                        reference_local = torch.nonzero(
+                            torch.isin(active, self._mandatory_absolute_positions),
+                            as_tuple=False).flatten()
+                        reference_positions = active.index_select(0, reference_local)
+                        reference_tuple = tuple(int(x) for x in reference_positions.detach().cpu().tolist())
+                        n = min(len(previous_tuple), len(current_tuple))
+                        first_difference = next((i for i in range(n)
+                            if previous_tuple[i] != current_tuple[i]), None)
+                        previous_value = (previous_tuple[first_difference]
+                            if first_difference is not None else None)
+                        current_value = (current_tuple[first_difference]
+                            if first_difference is not None else None)
+                        missing_from_current = sorted(set(previous_tuple) - set(current_tuple))[:12]
+                        added_in_current = sorted(set(current_tuple) - set(previous_tuple))[:12]
+                        matches_reference = current_tuple == reference_tuple
+                        raise RuntimeError(
+                            "Level-2 candidate changes cache-write positions across decoder layers: "
+                            f"layer={_li}, prior_len={len(previous_tuple)}, current_len={len(current_tuple)}, "
+                            f"first_difference_index={first_difference}, prior_value={previous_value}, "
+                            f"current_value={current_value}, missing={missing_from_current}, "
+                            f"added={added_in_current}, active_len={active.numel()}, "
+                            f"active_id={id(active)}, plan_hits={self._active_index_plan.hits}, "
+                            f"plan_misses={self._active_index_plan.misses}, "
+                            f"candidate_matches_torch_isin={matches_reference}, "
+                            f"current_equals_previous={current_tuple == previous_tuple}, "
+                            f"mask_set_history={self._candidate_mask_history}"
+                        )
                 fresh_hidden = normed.index_select(1, fresh_local)
                 k_heads = attn.k_proj.out_features // attn.head_dim
                 fresh_k_raw = attn.k_proj(fresh_hidden).view(b, fresh_hidden.shape[1], k_heads, attn.head_dim).transpose(1, 2)
                 fresh_v = attn.v_proj(fresh_hidden).view(b, fresh_hidden.shape[1], kv_heads, attn.head_dim).transpose(1, 2)
-                fk_cos, fk_sin = cos.index_select(1, fresh_positions), sin.index_select(1, fresh_positions)
+                if self._position_embedding_cache is not None:
+                    fk_cos, fk_sin = self._position_embedding_cache.select(cos, sin, fresh_positions)
+                else:
+                    fk_cos, fk_sin = cos.index_select(1, fresh_positions), sin.index_select(1, fresh_positions)
                 _, fresh_k = apply_rotary_pos_emb(fresh_k_raw, fresh_k_raw, fk_cos, fk_sin)
                 old_k = self.source.key_cache[_li]
                 old_v = self.source.value_cache[_li]
@@ -472,6 +598,26 @@ class HiddenStateSkipContext:
         for li, layer in enumerate(self.model.language_model.model.layers):
             if li in self.original_forwards:
                 layer.forward = self.original_forwards[li]
+        if self._active_index_plan is not None:
+            self.diag["active_index_plan_cache"] = {
+                "enabled": True,
+                "hits": self._active_index_plan.hits,
+                "misses": self._active_index_plan.misses,
+            }
+            self._active_index_plan.clear()
+        else:
+            self.diag["active_index_plan_cache"] = {"enabled": False, "hits": 0, "misses": 0}
+        if self._position_embedding_cache is not None:
+            self.diag["position_embedding_index_cache"] = {
+                "enabled": True,
+                "hits": self._position_embedding_cache.hits,
+                "misses": self._position_embedding_cache.misses,
+                "bypasses": self._position_embedding_cache.bypasses,
+            }
+            self._position_embedding_cache.clear()
+        else:
+            self.diag["position_embedding_index_cache"] = {
+                "enabled": False, "hits": 0, "misses": 0, "bypasses": 0}
         if self.storage is not None and exc_type is not None:
             self.storage.finish(successful=False, reason=repr(exc))
             self.storage.invalidate(f"hidden-state execution failed: {exc!r}")

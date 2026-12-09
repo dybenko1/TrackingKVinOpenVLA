@@ -90,6 +90,8 @@ def make_schedule_factory(core, level1, hidden_module, schedule_kind, *, diagnos
             diagnostic_snapshot=diagnostic_snapshot,
             relevance_provider=lambda: level1.ACTIVE.get("latest_attention", np.zeros(256, np.float32)),
             expected_decode_calls=expected_decode_calls,
+            use_index_plan=os.environ.get("CEO_V2_L2_INDEX_PLAN", "0") == "1",
+            use_rope_index_cache=os.environ.get("CEO_V2_L2_ROPE_INDEX_CACHE", "0") == "1",
         )
         level1.ACTIVE["latest_hidden_manager"] = manager
         return manager
@@ -507,6 +509,10 @@ def main():
             "action_vocab_size_after_padding_adjustment":int(model.vocab_size),"action_bin_count":int(model.config.n_action_bins),
             "valid_action_token_id_range_inclusive":[int(model.vocab_size-model.config.n_action_bins),int(model.vocab_size-1)]},
         "scenario_matrix":[{"task_id":t,"state_id":s} for t in TASKS for s in STATES],"seed":SEED,"horizon":220,"settling_steps":10}
+    cfg["level2_execution_optimizations"]={
+        "active_position_index_plan":os.environ.get("CEO_V2_L2_INDEX_PLAN", "0") == "1",
+        "rope_position_embedding_index_cache":os.environ.get("CEO_V2_L2_ROPE_INDEX_CACHE", "0") == "1",
+    }
     cfg["preflight_fingerprint"]=hashlib.sha256(json.dumps(cfg,sort_keys=True).encode()).hexdigest()
     atomic_json(OUT/"experiment_configuration.json",cfg)
     if args.phase=="smoke":

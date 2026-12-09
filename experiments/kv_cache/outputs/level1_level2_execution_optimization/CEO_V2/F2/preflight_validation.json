@@ -1,0 +1,48 @@
+{
+  "phase": "F2",
+  "gate": "four_mode_live_cache_and_action_parity",
+  "status": "passed",
+  "checkpoint_sha256": "7ee1fe84b9cec2220d5a7bd3d9c5e3eb2c3a05e9b54679d0e065e671ed8564b4",
+  "detector_sha256": "89c1cda35d59f4bed720c63b76100c969df3650fee22c630a384c0cf07fb255f",
+  "spatial_alignment": "passed",
+  "steps_per_configuration": 6,
+  "transactions_per_configuration": 5,
+  "configurations": [
+    {
+      "configuration": "control_flags_off",
+      "status": "passed",
+      "index_plan": false,
+      "rope_cache": false,
+      "final_kv_sha256": "67a857ff56019998a4d92eff9fa4bbc4fd725007fd86b039b291a203f2685eae",
+      "all_behavior_cache_provenance_equal_to_control": true
+    },
+    {
+      "configuration": "index_plan_only",
+      "status": "passed",
+      "index_plan": true,
+      "rope_cache": false,
+      "final_kv_sha256": "67a857ff56019998a4d92eff9fa4bbc4fd725007fd86b039b291a203f2685eae",
+      "all_behavior_cache_provenance_equal_to_control": true
+    },
+    {
+      "configuration": "rope_cache_only",
+      "status": "passed",
+      "index_plan": false,
+      "rope_cache": true,
+      "final_kv_sha256": "67a857ff56019998a4d92eff9fa4bbc4fd725007fd86b039b291a203f2685eae",
+      "all_behavior_cache_provenance_equal_to_control": true
+    },
+    {
+      "configuration": "index_and_rope",
+      "status": "passed",
+      "index_plan": true,
+      "rope_cache": true,
+      "final_kv_sha256": "67a857ff56019998a4d92eff9fa4bbc4fd725007fd86b039b291a203f2685eae",
+      "all_behavior_cache_provenance_equal_to_control": true
+    }
+  ],
+  "all_final_kv_hashes_identical": true,
+  "evidence_file": "l2_cache_parity_retry_20261209T014000Z/l2_candidate_smoke.json",
+  "matched_timing_started": false,
+  "timing_gate": "waiting_on_actual_competing_GPU_workload; see CEO_V2/RUN_STATUS.json"
+}
