@@ -1,0 +1,3 @@
+
+[2026-12-09T16:06:23.531742+00:00] $ /opt/venv/bin/python -u /opt/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg/experiments/kv_cache/experiments/vla_cache_semantic_fgbg/aggregate_v2_gripper.py
+fatal: not a git repository: /home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-talk2dino-siglip/.git/worktrees/trackb-vla-cache-semantic-fgbg1

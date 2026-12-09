@@ -24,14 +24,46 @@ def apply(source_root: Path) -> None:
     if got != UPSTREAM_SHA:
         raise RuntimeError(f"Expected official VLA-Cache {UPSTREAM_SHA}, got {got}")
     runner = source_root / "experiments/robot/libero/run_libero_eval.py"
+    # The pinned reference tree persists V1's overlay. Extend that runner in
+    # place instead of applying pristine-upstream anchors a second time.
+    if "VLA_CACHE_CONDITION" in runner.read_text():
+        replace_once(runner,
+            '    if condition not in {"V0-Fresh", "V0-Cache", "V1-E3"}:\n'
+            '        raise ValueError(f"Unknown VLA_CACHE_CONDITION={condition!r}")\n'
+            '    cfg.use_vla_cache = condition != "V0-Fresh"\n'
+            '    cfg.e3_semantic_selector = condition == "V1-E3"\n',
+            '    if condition not in {"V0-Fresh", "V0-Cache", "V1-E3", "V2-E3-Gripper"}:\n'
+            '        raise ValueError(f"Unknown VLA_CACHE_CONDITION={condition!r}")\n'
+            '    cfg.use_vla_cache = condition != "V0-Fresh"\n'
+            '    cfg.e3_semantic_selector = condition in {"V1-E3", "V2-E3-Gripper"}\n'
+            '    cfg.e3_gripper_protection = condition == "V2-E3-Gripper"\n')
+        replace_once(runner,
+            '        cfg.e3_runtime = e3_runtime\n',
+            '        cfg.e3_runtime = e3_runtime\n'
+            '    if cfg.e3_gripper_protection:\n'
+            '        from experiments.kv_cache.experiments.vla_cache_semantic_fgbg.gripper_runtime import load_gripper_detector\n'
+            '        cfg.gripper_detector, cfg.gripper_detector_manifest = load_gripper_detector()\n'
+            '        cfg.gripper_confidence_threshold = float(cfg.gripper_detector_manifest["confidence_threshold"])\n')
+        replace_once(runner,
+            '                        "e3_task_relevance_ms": float(trace.task_relevance_ms) if trace is not None else None,\n',
+            '                        "e3_task_relevance_ms": float(trace.task_relevance_ms) if trace is not None else None,\n'
+            '                        "gripper_detection_ms": float(trace.gripper_detection_ms) if trace is not None else None,\n'
+            '                        "gripper_detection_valid": trace.gripper_valid if trace is not None else None,\n'
+            '                        "gripper_confidence": trace.gripper_confidence if trace is not None else None,\n'
+            '                        "gripper_protected_tokens": int(trace.gripper_protected_tokens) if trace is not None else 0,\n')
+        replace_once(runner,
+            '                        "full_refresh_decision": bool(full_refresh_decision),\n',
+            '                        "full_refresh_decision": bool(full_refresh_decision or (trace is not None and trace.full_refresh_fallback)),\n')
+        return
     replace_once(runner, "import os\nimport sys\n", "import os\nimport sys\nimport csv\nimport json\nimport time\nimport torch\n")
     replace_once(runner,
         "    # Set random seed\n    set_seed_everywhere(cfg.seed)\n",
         '''    condition = os.environ.get("VLA_CACHE_CONDITION", "V0-Cache")
-    if condition not in {"V0-Fresh", "V0-Cache", "V1-E3"}:
+    if condition not in {"V0-Fresh", "V0-Cache", "V1-E3", "V2-E3-Gripper"}:
         raise ValueError(f"Unknown VLA_CACHE_CONDITION={condition!r}")
     cfg.use_vla_cache = condition != "V0-Fresh"
-    cfg.e3_semantic_selector = condition == "V1-E3"
+    cfg.e3_semantic_selector = condition in {"V1-E3", "V2-E3-Gripper"}
+    cfg.e3_gripper_protection = condition == "V2-E3-Gripper"
     cfg.pretrained_checkpoint = os.environ.get("VLA_CACHE_CHECKPOINT", cfg.pretrained_checkpoint)
     out_dir = Path(os.environ.get("VLA_CACHE_RUN_DIR", "./experiments/logs/vla_cache_semantic_fgbg"))
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -57,6 +89,13 @@ def apply(source_root: Path) -> None:
         from experiments.kv_cache.experiments.vla_cache_semantic_fgbg.e3_runtime import load_e3_runtime
         e3_runtime = load_e3_runtime(model)
         cfg.e3_runtime = e3_runtime
+    if cfg.e3_gripper_protection:
+        from experiments.kv_cache.experiments.vla_cache_semantic_fgbg.gripper_runtime import load_gripper_detector
+        cfg.gripper_detector, cfg.gripper_detector_manifest = load_gripper_detector()
+        cfg.gripper_confidence_threshold = float(cfg.gripper_detector_manifest["confidence_threshold"])
+    if cfg.e3_gripper_protection:
+        from experiments.kv_cache.experiments.vla_cache_semantic_fgbg.gripper_runtime import load_gripper_detector
+        cfg.gripper_detector, cfg.gripper_detector_manifest = load_gripper_detector()
 ''')
     replace_once(runner,
         "    for task_id in tqdm.tqdm(range(num_tasks_in_suite)):\n",
@@ -159,6 +198,11 @@ def apply(source_root: Path) -> None:
                         "effective_kv_projection_reuse_fraction": float(effective_reuse_fraction),
                         "e3_scoring_ms": float(trace.scoring_ms) if trace is not None else None,
                         "e3_task_relevance_ms": float(trace.task_relevance_ms) if trace is not None else None,
+                        "gripper_detection_ms": float(trace.gripper_detection_ms) if trace is not None else None,
+                        "gripper_detection_valid": trace.gripper_valid if trace is not None else None,
+                        "gripper_confidence": trace.gripper_confidence if trace is not None else None,
+                        "gripper_protected_tokens": int(trace.gripper_protected_tokens) if trace is not None else 0,
+                        "gripper_center_xy": list(trace.gripper_center_xy) if trace is not None and trace.gripper_center_xy is not None else None,
                         "official_selector_timings": getattr(cfg, "vla_cache_selector_timings", None) if trace is None else None,
                     })
 ''')

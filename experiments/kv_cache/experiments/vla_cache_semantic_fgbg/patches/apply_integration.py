@@ -39,8 +39,63 @@ def apply(source_root: Path) -> None:
 
     utils = source_root / "experiments/robot/openvla_utils.py"
     robot = source_root / "experiments/robot/robot_utils.py"
-    if not utils.is_file() or not robot.is_file():
+    model = source_root / "prismatic/extern/hf/modeling_prismatic.py"
+    if not utils.is_file() or not robot.is_file() or not model.is_file():
         raise FileNotFoundError("Expected official OpenVLA utility files were not found")
+
+    # Upgrade an already-installed earlier V2 overlay in place. In control
+    # arms the detector is absent and the config value is None, so the hook
+    # must use the frozen S1 default rather than float(None).
+    utils_text = utils.read_text()
+    old_threshold = 'gripper_confidence_threshold=float(getattr(cfg, "gripper_confidence_threshold", 0.10108617693185806))'
+    new_threshold = 'gripper_confidence_threshold=float(getattr(cfg, "gripper_confidence_threshold", None) or 0.10108617693185806)'
+    if old_threshold in utils_text:
+        utils.write_text(utils_text.replace(old_threshold, new_threshold))
+
+    # The detector decides after the existing visual forward. If confidence
+    # fails, convert that same observation to a true full refresh by dropping
+    # the old cache immediately before the language-model call. Normal policy
+    # calls do not set this one-shot flag.
+    replace_once(
+        model,
+        """            # Dispatch to Language Model
+            language_model_output = self.language_model(
+""",
+        """            # A low-confidence E3 gripper detection requests a full refresh.
+            # The one-shot flag is set by the passive DINO hook after features are captured.
+            if getattr(self, "_vla_cache_force_full_refresh", False):
+                past_key_values = None
+                self._vla_cache_force_full_refresh = False
+
+            # Dispatch to Language Model
+            language_model_output = self.language_model(
+""",
+    )
+
+    # The V1 overlay may already be present in the persistent reference tree.
+    # In that case update only the existing hook call with optional detector
+    # arguments instead of trying to reapply anchors from pristine upstream.
+    current_utils = utils.read_text()
+    if "install_e3_selection_hook" in current_utils:
+        old_call = """            allow_reuse=e3_allow_reuse,
+            task_relevant_selection=task_relevant_selection,
+            layer_mask_schedule=get_layer_mask_schedule,
+        )"""
+        new_call = """            allow_reuse=e3_allow_reuse,
+            task_relevant_selection=task_relevant_selection,
+            layer_mask_schedule=get_layer_mask_schedule,
+            gripper_detector=getattr(cfg, "gripper_detector", None),
+            gripper_confidence_threshold=float(getattr(cfg, "gripper_confidence_threshold", None) or 0.10108617693185806),
+        )"""
+        replace_once(utils, old_call, new_call)
+        replace_once(utils,
+            '    # Get action. Always remove the hook, even when policy inference raises.\n',
+            '    # The pinned OpenVLA custom model uses the VLA-Cache Transformers fork Cache API.\n'
+            '    # Explicitly advertise that supported cache class to GenerationMixin validation.\n'
+            '    if prompt_cache is not None:\n'
+            '        vla._supports_cache_class = True\n'
+            '    # Get action. Always remove the hook, even when policy inference raises.\n')
+        return
 
     replace_once(
         robot,
@@ -132,6 +187,8 @@ def apply(source_root: Path) -> None:
             allow_reuse=e3_allow_reuse,
             task_relevant_selection=task_relevant_selection,
             layer_mask_schedule=get_layer_mask_schedule,
+            gripper_detector=getattr(cfg, "gripper_detector", None),
+            gripper_confidence_threshold=float(getattr(cfg, "gripper_confidence_threshold", None) or 0.10108617693185806),
         )
 
     # Get action. Always remove the hook, even when policy inference raises.

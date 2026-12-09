@@ -110,12 +110,13 @@ class ProjectionMonitor:
         }
 
 
-def policy_call(cfg, model, processor, image: Image.Image, *, cache, e3_runtime=None, queries=None):
+def policy_call(cfg, model, processor, image: Image.Image, *, cache, e3_runtime=None, queries=None, previous_image=None):
     from experiments.robot.openvla_utils import get_vla_action
     if "/references/vla-cache-a490988/src/openvla/" not in get_vla_action.__code__.co_filename:
         raise RuntimeError(f"Loaded non-upstream OpenVLA action utility: {get_vla_action.__code__.co_filename}")
 
-    obs = {"full_image": np.asarray(image.convert("RGB")), "prev_image": np.asarray(image.convert("RGB"))}
+    previous = image if previous_image is None else previous_image
+    obs = {"full_image": np.asarray(image.convert("RGB")), "prev_image": np.asarray(previous.convert("RGB"))}
     return get_vla_action(
         cfg, model, processor, str(CHECKPOINT), obs, TASK, "libero_spatial",
         center_crop=True, last_caches=cache, e3_projected_queries=queries,
@@ -233,6 +234,16 @@ def main() -> None:
     result["e3_projected_query_shape"] = list(queries.shape)
     result["e3_query_cache_entries"] = len(runtime["query_cache"])
     result["e3_checkpoint_sha256"] = runtime["checkpoint_sha256"]
+    if os.environ.get("VLA_CACHE_GRIPPER_SMOKE") == "1":
+        from experiments.kv_cache.experiments.vla_cache_semantic_fgbg.gripper_runtime import load_gripper_detector
+        cfg.gripper_detector, cfg.gripper_detector_manifest = load_gripper_detector()
+        cfg.gripper_confidence_threshold = float(cfg.gripper_detector_manifest["confidence_threshold"])
+        # Test-only fail-safe validation: force the saved detector output below
+        # confidence for this smoke invocation. This does not touch detector
+        # weights, manifest, or the production runner's frozen threshold.
+        if os.environ.get("VLA_CACHE_EXPECT_GRIPPER_FALLBACK") == "1":
+            cfg.gripper_confidence_threshold = 2.0
+        result["gripper_detector_manifest"] = cfg.gripper_detector_manifest
 
     # E3 full refresh on the same observation: action parity and one DINO hook.
     cfg.use_vla_cache = True
@@ -256,6 +267,11 @@ def main() -> None:
     result["e3_full_refresh_feature_capture_calls"] = int(e3_trace.calls)
     result["e3_full_refresh_fg_tokens"] = int(e3_trace.foreground.sum())
     result["e3_full_refresh_bg_candidates"] = len(e3_trace.background_candidates)
+    result["e3_full_refresh_gripper_valid"] = e3_trace.gripper_valid
+    result["e3_full_refresh_gripper_confidence"] = e3_trace.gripper_confidence
+    result["e3_full_refresh_gripper_center_xy"] = e3_trace.gripper_center_xy
+    result["e3_full_refresh_gripper_protected_tokens"] = e3_trace.gripper_protected_tokens
+    result["e3_full_refresh_gripper_detection_ms"] = e3_trace.gripper_detection_ms
     result["e3_full_refresh_projection_rows"] = e3_prefill_projection
     result["smoke_policy_decisions"] += 1
 
@@ -269,7 +285,19 @@ def main() -> None:
     result["e3_reuse_projection_rows"] = monitor.summary(list(model.language_model.model.pruning_loc))
     result["e3_reuse_fg_tokens"] = int(reuse_trace.foreground.sum())
     result["e3_reuse_bg_candidates"] = len(reuse_trace.background_candidates)
+    result["e3_reuse_gripper_valid"] = reuse_trace.gripper_valid
+    result["e3_reuse_gripper_confidence"] = reuse_trace.gripper_confidence
+    result["e3_reuse_gripper_center_xy"] = reuse_trace.gripper_center_xy
+    result["e3_reuse_gripper_mask"] = reuse_trace.gripper_mask.tolist() if reuse_trace.gripper_mask is not None else None
+    result["e3_reuse_gripper_protected_tokens"] = reuse_trace.gripper_protected_tokens
+    result["e3_reuse_gripper_detection_ms"] = reuse_trace.gripper_detection_ms
+    result["e3_reuse_full_refresh_fallback"] = bool(reuse_trace.full_refresh_fallback)
     result["e3_reuse_lm_positions"] = list(reuse_trace.reusable_lm_positions or [])
+    if reuse_trace.gripper_mask is not None and reuse_trace.gripper_valid:
+        protected_positions = {int(p) + 1 for p in np.flatnonzero(reuse_trace.gripper_mask)}
+        if protected_positions.intersection(reuse_trace.reusable_lm_positions or []):
+            raise RuntimeError("Smoke failed: a gripper-protected patch was reusable")
+        result["e3_reuse_gripper_protection_invariant"] = True
     result["e3_reuse_config_positions"] = getattr(model.language_model.config, "reusable_patches", None)
     if result["e3_reuse_config_positions"] is not None:
         result["e3_reuse_config_positions"] = [int(x) for x in result["e3_reuse_config_positions"].detach().cpu().tolist()]
@@ -296,7 +324,20 @@ def main() -> None:
         v0_projection, result["fresh_projection_rows"]
     )
     failures = []
-    if not result["e3_actual_kv_projection_rows_reduced"]:
+    expect_fallback = os.environ.get("VLA_CACHE_EXPECT_GRIPPER_FALLBACK") == "1"
+    result["expected_gripper_fallback_test"] = expect_fallback
+    if expect_fallback:
+        e3_rows = result["e3_reuse_projection_rows"]["pruning_layers"]
+        fresh_rows = result["fresh_projection_rows"]["pruning_layers"]
+        fallback_full_rows = all(
+            e3_rows[str(layer)]["k_input_rows"][0] == fresh_rows[str(layer)]["k_input_rows"][0]
+            and e3_rows[str(layer)]["v_input_rows"][0] == fresh_rows[str(layer)]["v_input_rows"][0]
+            for layer in model.language_model.model.pruning_loc
+        )
+        result["e3_fallback_full_projection_parity"] = bool(fallback_full_rows)
+        if reuse_trace.gripper_valid is not False or not reuse_trace.full_refresh_fallback or not fallback_full_rows:
+            failures.append("Invalid-confidence detector did not trigger a full K/V refresh")
+    elif not result["e3_actual_kv_projection_rows_reduced"]:
         failures.append("E3 reuse did not reduce actual K/V projection input rows")
     if not result["v0_actual_kv_projection_rows_reduced"]:
         failures.append("Original VLA-Cache reuse did not reduce actual K/V projection input rows")

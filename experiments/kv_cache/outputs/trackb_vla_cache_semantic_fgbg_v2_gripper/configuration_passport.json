@@ -1,0 +1,109 @@
+{
+  "configuration_id": "V2-E3-Gripper",
+  "experiment_id": "VLA-CACHE-SEMANTIC-FGBG-V2-GRIPPER-20261209",
+  "parent_configuration": "V1-E3",
+  "parent_commit": "7897c131ebbbc111066f15b9c27352a8f94f4a9c",
+  "source_commit_before_publication": "7897c131ebbbc111066f15b9c27352a8f94f4a9c",
+  "branch": "thesis/trackb-vla-cache-semantic-fgbg",
+  "intervention": "Add the frozen S1 DINO-block-24 gripper keypoint head and exclude its detected 3x3 patch neighborhood from E3 background reuse candidates.",
+  "inherited_configuration": {
+    "openvla_checkpoint_overlay": "/opt/openvla/cache/datasets/vla_cache_semantic_fgbg/openvla_checkpoint_overlay",
+    "e3_checkpoint": "/opt/openvla/cache/datasets/trackb_talk2dino_openvla_e3_libero_expanded/checkpoints/best_development.pt",
+    "e3_epoch": 26,
+    "e3_checkpoint_sha256": "7ee1fe84b9cec2220d5a7bd3d9c5e3eb2c3a05e9b54679d0e065e671ed8564b4",
+    "foreground_probability_threshold": 0.475,
+    "feature_source": "native normalized OpenVLA DINOv2 block-24 patches [1,256,1024] captured from the policy's existing visual pass",
+    "cache_policy": "pinned VLA-Cache task relevance, entropy-adaptive layer schedule, K/V storage/retrieval/update and transformer execution unchanged",
+    "action_generation": "existing deterministic policy decoding; no OpenVLA weights changed"
+  },
+  "new_component": {
+    "source": "historical S1 frozen gripper keypoint head",
+    "checkpoint_path": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/bg_streak5/gripper_relevance_ablation/detector_checkpoints/best_dev.pt",
+    "checkpoint_sha256": "89c1cda35d59f4bed720c63b76100c969df3650fee22c630a384c0cf07fb255f",
+    "confidence_threshold": 0.10108617693185806,
+    "patch_protection": "3x3 row-major mask centered at decoded soft-argmax patch, clipped at image boundaries",
+    "low_confidence_behavior": "full refresh for that observation",
+    "additional_dino_forward": false
+  },
+  "benchmark": {
+    "suite": "LIBERO Spatial",
+    "tasks": [
+      4,
+      5,
+      7
+    ],
+    "initial_states": [
+      0,
+      1,
+      2
+    ],
+    "seed": 7,
+    "settling_actions": 10,
+    "horizon": 220,
+    "new_closed_loop_episodes": 9
+  },
+  "matched_saved_observation_benchmark": {
+    "unique_observations": 36,
+    "arms": [
+      "V0-Fresh",
+      "V0-Cache",
+      "V1-E3",
+      "V2-E3-Gripper"
+    ],
+    "aged_replay_calls": 144,
+    "rebuilt_same_image_calls": 36,
+    "excluded_warmup_calls": 7,
+    "recorded_calls": 180
+  },
+  "validation": {
+    "unit_tests_passed": 13,
+    "positive_cuda_smoke": "passed",
+    "fresh_decoded_action_exact": true,
+    "one_native_feature_capture": true,
+    "actual_kv_projection_rows_skipped": true,
+    "protected_gripper_positions_excluded_from_reuse": true,
+    "forced_fallback_smoke": "passed",
+    "fallback_matches_fresh_projection_rows": true,
+    "forced_confidence_cutoff_confined_to_smoke": true
+  },
+  "results": {
+    "successes": 7,
+    "episodes": 9,
+    "candidate_reuse_coverage_including_refresh": 0.46366970658207773,
+    "actual_kv_projection_row_reuse": 0.34841531119921804,
+    "scenario_weighted_policy_latency_ms": 917.3393971038616,
+    "mean_detector_latency_ms": 1.5155199352388908,
+    "detector_valid_fraction": 1.0,
+    "T2_aged_V2_mean_latency_ms": 930.5829057250069,
+    "T2_aged_V2_mean_reuse_latency_ms": 918.3553045149893
+  },
+  "decision": "Pending researcher review. V2 achieved 7/9 (the historical Fresh rate, one more than V1-E3); it did not reach the preferred 8/9. Actual K/V projection reuse was effectively unchanged from V1-E3. Do not promote as a new parent without review.",
+  "execution": {
+    "container": "trackb-v1-coco-object-20261126",
+    "vla_cache_revision": "a4909880573868dee2769343d52e793c0341678b",
+    "transformers_revision": "2302fce58afa3a4f8461625b1394f9e9c8a7f1ea",
+    "final_run_status": {
+      "experiment_id": "VLA-CACHE-SEMANTIC-FGBG-V2-GRIPPER-20261209",
+      "protocol_version": "THESIS_EXPERIMENT_MANAGEMENT.md v1.1",
+      "status": "completed_with_limitations",
+      "stage": "completed_with_validation",
+      "started_at_utc": "2026-12-09T15:39:43.349936+00:00",
+      "updated_at_utc": "2026-12-09T16:06:43.541775+00:00",
+      "worker_pid": 82939,
+      "host": "ubuntu",
+      "container": "ubuntu",
+      "branch": "thesis/trackb-vla-cache-semantic-fgbg",
+      "parent_commit": "7897c131ebbbc111066f15b9c27352a8f94f4a9c",
+      "completed_scenarios": 9,
+      "planned_scenarios": 9,
+      "blockers": [],
+      "resume_command": "python -u /opt/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg/experiments/kv_cache/experiments/vla_cache_semantic_fgbg/run_v2_gripper_pipeline.py",
+      "smoke_validation": "/opt/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg/experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/integration_smoke/live_smoke_validation.json",
+      "smoke_passed": true,
+      "fallback_validation": "/opt/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg/experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/fallback_smoke/live_smoke_validation.json",
+      "fallback_passed": true,
+      "attempt": 1,
+      "next_action": "review artifacts and publish validated source/results"
+    }
+  }
+}

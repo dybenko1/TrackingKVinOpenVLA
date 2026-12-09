@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/opt/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg/experiments/kv_cache/experiments/vla_cache_semantic_fgbg/run_v2_gripper_pipeline.py", line 256, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/opt/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg/experiments/kv_cache/experiments/vla_cache_semantic_fgbg/run_v2_gripper_pipeline.py", line 132, in main
+    update(status, "failed_preflight", status="blocked", blockers=missing)
+TypeError: update() got multiple values for argument 'status'

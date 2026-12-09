@@ -1,0 +1,53 @@
+{
+  "branch": "thesis/trackb-vla-cache-semantic-fgbg",
+  "source_commit_before_publication": "7897c131ebbbc111066f15b9c27352a8f94f4a9c",
+  "parent_experiment_commit": "7897c131ebbbc111066f15b9c27352a8f94f4a9c",
+  "container": "trackb-v1-coco-object-20261126",
+  "vla_cache_source_revision": "a4909880573868dee2769343d52e793c0341678b",
+  "transformers_source_revision": "2302fce58afa3a4f8461625b1394f9e9c8a7f1ea",
+  "loaded_runtime_from_successful_live_smoke": {
+    "cuda_device": "Orin",
+    "torch_version": "2.6.0",
+    "transformers_version": "4.47.0",
+    "attention_backend": "sdpa",
+    "llama_forward_source": "/opt/openvla/cache/references/transformers-2302fce58afa3a4f8461625b1394f9e9c8a7f1ea/src/transformers/models/llama/modeling_llama.py",
+    "decoder_layer_forward_source": "/opt/openvla/cache/references/transformers-2302fce58afa3a4f8461625b1394f9e9c8a7f1ea/src/transformers/models/llama/modeling_llama.py",
+    "attention_forward_source": "/opt/openvla/cache/references/transformers-2302fce58afa3a4f8461625b1394f9e9c8a7f1ea/src/transformers/models/llama/modeling_llama.py",
+    "dino_blocks": 24,
+    "dino_embed_dim": 1024,
+    "checkpoint_overlay": "/opt/openvla/cache/datasets/vla_cache_semantic_fgbg/openvla_checkpoint_overlay",
+    "e3_checkpoint_sha256": "7ee1fe84b9cec2220d5a7bd3d9c5e3eb2c3a05e9b54679d0e065e671ed8564b4"
+  },
+  "smoke_validation": {
+    "positive_detector": "passed",
+    "fresh_e3_action_exact": true,
+    "native_feature_capture_calls": 1,
+    "actual_kv_rows_reduced": true,
+    "forced_fallback_status": "passed",
+    "forced_fallback_full_projection_parity": true,
+    "fallback_was_forced_only_in_smoke": true
+  },
+  "sha256": {
+    "actual_libero_runner": "c4e10c59bfcfa6f7daa8c320eebcef741c2d124a50f6372bc98eafbe541deb40",
+    "actual_policy_utility": "583234bd1d9bba2570d824c7e9fc720e4da24838ec639a6ca734ad3381893b37",
+    "actual_model_forward": "d99f23bbd9bd21bccbcdec681b1772d3bbd27cbbfb084bdfe5137dac55c7d680",
+    "e3_runtime": "bb52853fb33495df5aae1e21b9820b31889d33b2371f67eea8ef0d435d62759d",
+    "v2_integration": "f08c67b60d2fa380093ad424e78302989fd35d9d016bf15d7160d56ef748a28f",
+    "v2_detector_runtime": "7a0f8cfd769a659dc2dcf9a92b8e55ab79dd88d0679ef3670ecc77f999664063",
+    "e3_checkpoint": "7ee1fe84b9cec2220d5a7bd3d9c5e3eb2c3a05e9b54679d0e065e671ed8564b4",
+    "gripper_checkpoint": "89c1cda35d59f4bed720c63b76100c969df3650fee22c630a384c0cf07fb255f"
+  },
+  "paths": {
+    "actual_libero_runner": "/opt/openvla/cache/references/vla-cache-a490988/src/openvla/experiments/robot/libero/run_libero_eval.py",
+    "actual_policy_utility": "/opt/openvla/cache/references/vla-cache-a490988/src/openvla/experiments/robot/openvla_utils.py",
+    "actual_model_forward": "/opt/openvla/cache/references/vla-cache-a490988/src/openvla/prismatic/extern/hf/modeling_prismatic.py",
+    "e3_runtime": "/opt/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg/experiments/kv_cache/experiments/vla_cache_semantic_fgbg/e3_runtime.py",
+    "v2_integration": "/opt/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg/experiments/kv_cache/experiments/vla_cache_semantic_fgbg/integration.py",
+    "v2_detector_runtime": "/opt/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg/experiments/kv_cache/experiments/vla_cache_semantic_fgbg/gripper_runtime.py",
+    "e3_checkpoint": "/opt/openvla/cache/datasets/trackb_talk2dino_openvla_e3_libero_expanded/checkpoints/best_development.pt",
+    "gripper_checkpoint": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/bg_streak5/gripper_relevance_ablation/detector_checkpoints/best_dev.pt"
+  },
+  "source_branch": "thesis/trackb-vla-cache-semantic-fgbg",
+  "source_commit_verified_from_host_worktree": true,
+  "container_git_note": "Container worktree metadata referenced an unavailable sibling worktree path; source identity was independently verified using the mounted host worktree."
+}

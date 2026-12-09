@@ -1,0 +1,109 @@
+{
+  "outlier_threshold_ms": 3000.0,
+  "conditions": {
+    "V0-Fresh": {
+      "calls": 1235,
+      "outlier_calls_over_threshold": 3,
+      "scenario_maxima_ms": {
+        "task4_state0": 1654.4220519717783,
+        "task4_state1": 44253.48644994665,
+        "task4_state2": 1042.1209570486099,
+        "task5_state0": 1094.6081629954278,
+        "task5_state1": 1033.6623520124704,
+        "task5_state2": 1031.6277779638767,
+        "task7_state0": 1055.3360370686278,
+        "task7_state1": 1046.6666439315304,
+        "task7_state2": 1048.6448089359328
+      }
+    },
+    "V0-Cache": {
+      "calls": 1244,
+      "outlier_calls_over_threshold": 0,
+      "scenario_maxima_ms": {
+        "task4_state0": 1510.9335510060191,
+        "task4_state1": 990.2701890096068,
+        "task4_state2": 980.90891900938,
+        "task5_state0": 985.9555689617991,
+        "task5_state1": 991.6142789879814,
+        "task5_state2": 987.2105460381135,
+        "task7_state0": 980.5729310028255,
+        "task7_state1": 984.5350560499355,
+        "task7_state2": 991.4579639444128
+      }
+    },
+    "V1-E3": {
+      "calls": 1398,
+      "outlier_calls_over_threshold": 1,
+      "scenario_maxima_ms": {
+        "task4_state0": 1431.5151689806953,
+        "task4_state1": 983.633992029354,
+        "task4_state2": 1003.0374639900401,
+        "task5_state0": 987.3888939619064,
+        "task5_state1": 991.9482721015811,
+        "task5_state2": 8419.841622002423,
+        "task7_state0": 1012.4699970474467,
+        "task7_state1": 993.470040964894,
+        "task7_state2": 1002.2909170947969
+      }
+    }
+  },
+  "outliers": [
+    {
+      "condition": "V0-Fresh",
+      "task_id": 4,
+      "initial_state_id": 1,
+      "policy_decision": 34,
+      "latency_ms": 4794.60860195104,
+      "full_refresh_decision": false,
+      "component_timing_fields": {
+        "official_selector_timings": null,
+        "selector_timings_ms": null,
+        "e3_scoring_ms": null,
+        "e3_task_relevance_ms": null
+      }
+    },
+    {
+      "condition": "V0-Fresh",
+      "task_id": 4,
+      "initial_state_id": 1,
+      "policy_decision": 81,
+      "latency_ms": 44253.48644994665,
+      "full_refresh_decision": false,
+      "component_timing_fields": {
+        "official_selector_timings": null,
+        "selector_timings_ms": null,
+        "e3_scoring_ms": null,
+        "e3_task_relevance_ms": null
+      }
+    },
+    {
+      "condition": "V0-Fresh",
+      "task_id": 4,
+      "initial_state_id": 1,
+      "policy_decision": 91,
+      "latency_ms": 9526.03775600437,
+      "full_refresh_decision": false,
+      "component_timing_fields": {
+        "official_selector_timings": null,
+        "selector_timings_ms": null,
+        "e3_scoring_ms": null,
+        "e3_task_relevance_ms": null
+      }
+    },
+    {
+      "condition": "V1-E3",
+      "task_id": 5,
+      "initial_state_id": 2,
+      "policy_decision": 39,
+      "latency_ms": 8419.841622002423,
+      "full_refresh_decision": false,
+      "component_timing_fields": {
+        "official_selector_timings": null,
+        "selector_timings_ms": null,
+        "e3_scoring_ms": 2.7968169888481498,
+        "e3_task_relevance_ms": 3.7335370434448123
+      }
+    }
+  ],
+  "interpretation": "All outlier observations remain in the parent results. The extreme-call records lack usable component timing fields, so they cannot be attributed to selector overhead."
+}

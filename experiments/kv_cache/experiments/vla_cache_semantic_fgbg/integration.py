@@ -23,6 +23,13 @@ class E3SelectionTrace:
     background_candidates: list[int] | None = None
     reusable_lm_positions: list[int] | None = None
     overlay: np.ndarray | None = None
+    gripper_mask: np.ndarray | None = None
+    gripper_center_xy: tuple[float, float] | None = None
+    gripper_confidence: float | None = None
+    gripper_valid: bool | None = None
+    gripper_detection_ms: float = 0.0
+    gripper_protected_tokens: int = 0
+    full_refresh_fallback: bool = False
     scoring_ms: float = 0.0
     task_relevance_ms: float = 0.0
 
@@ -48,6 +55,8 @@ def install_e3_selection_hook(
     allow_reuse: bool,
     task_relevant_selection: Callable[..., tuple[Any, list[int]]],
     layer_mask_schedule: Callable[..., Any],
+    gripper_detector: Any | None = None,
+    gripper_confidence_threshold: float = 0.10108617693185806,
 ) -> tuple[Any, E3SelectionTrace]:
     """Install one block-24 forward hook and update official VLA-Cache config.
 
@@ -69,6 +78,7 @@ def install_e3_selection_hook(
     if not allow_reuse:
         vla.language_model.config.reusable_patches = None
         vla.language_model.config.proportion_attn_var = None
+    vla._vla_cache_force_full_refresh = False
 
     trace = E3SelectionTrace()
 
@@ -97,6 +107,39 @@ def install_e3_selection_hook(
         trace.foreground = foreground_np
         trace.background_candidates = np.flatnonzero(~foreground_np).astype(int).tolist()
 
+        # The historical S1 keypoint head was trained on the same normalized
+        # E3/OpenVLA block-24 patch representation. Reuse this capture; never
+        # launch another DINO forward or block execution for detection.
+        if gripper_detector is not None:
+            from experiments.kv_cache.experiments.e3_global_hybrid_r5.gripper_relevance_ablation import (
+                gripper_protection_mask,
+            )
+            detector_started = time.perf_counter()
+            with torch.inference_mode():
+                logits = gripper_detector(patches.unsqueeze(0))
+                center, confidence = gripper_detector.decode(logits)
+            center_xy = center[0].detach().float().cpu().tolist()
+            confidence_value = float(confidence[0].detach().float().cpu())
+            valid = bool(np.isfinite(center_xy).all() and np.isfinite(confidence_value)
+                         and confidence_value >= float(gripper_confidence_threshold))
+            mask = (gripper_protection_mask(center_xy[0], center_xy[1]) if valid
+                    else np.zeros(NUM_PATCHES, dtype=bool))
+            trace.gripper_mask = np.asarray(mask, dtype=bool).copy()
+            trace.gripper_center_xy = (float(center_xy[0]), float(center_xy[1])) if valid else None
+            trace.gripper_confidence = confidence_value
+            trace.gripper_valid = valid
+            trace.gripper_protected_tokens = int(trace.gripper_mask.sum())
+            trace.gripper_detection_ms = (time.perf_counter() - detector_started) * 1000.0
+            if valid:
+                trace.background_candidates = np.flatnonzero(
+                    (~foreground_np) & (~trace.gripper_mask)
+                ).astype(int).tolist()
+            else:
+                # Match historical S1 fail-safe behavior: an uncertain
+                # keypoint forces a full visual refresh for this observation.
+                trace.background_candidates = []
+                trace.full_refresh_fallback = True
+
         if not allow_reuse:
             trace.reusable_lm_positions = []
             return
@@ -109,13 +152,37 @@ def install_e3_selection_hook(
             previous_attentions, image, trace.background_candidates
         )
         trace.task_relevance_ms = (time.perf_counter() - task_started) * 1000.0
-        vla.language_model.config.reusable_patches = (
-            torch.tensor(reusable_positions, dtype=torch.long, device=next(vla.language_model.parameters()).device)
-            if reusable_positions else None
-        )
-        vla.language_model.config.proportion_attn_var = layer_mask_schedule(previous_attentions)
+        if reusable_positions:
+            vla.language_model.config.reusable_patches = torch.tensor(
+                reusable_positions,
+                dtype=torch.long,
+                device=next(vla.language_model.parameters()).device,
+            )
+            vla.language_model.config.proportion_attn_var = layer_mask_schedule(previous_attentions)
+        else:
+            # VLA-Cache's patched Llama layers require the reuse schedule and
+            # token list to be enabled together. An empty candidate set is an
+            # ordinary full-refresh decision, so clear both controls.
+            vla.language_model.config.reusable_patches = None
+            vla.language_model.config.proportion_attn_var = None
+            trace.full_refresh_fallback = True
+            vla._vla_cache_force_full_refresh = True
         trace.overlay = np.asarray(overlay)
         trace.reusable_lm_positions = [int(index) for index in reusable_positions]
+        if __import__("os").environ.get("VLA_CACHE_DEBUG_SELECTION") == "1":
+            print(
+                "E3_SELECTION_DEBUG",
+                {
+                    "foreground": int(trace.foreground.sum()),
+                    "background_candidates": len(trace.background_candidates),
+                    "gripper_valid": trace.gripper_valid,
+                    "gripper_protected": trace.gripper_protected_tokens,
+                    "reusable_count": len(trace.reusable_lm_positions),
+                    "reusable_min": min(trace.reusable_lm_positions, default=None),
+                    "reusable_max": max(trace.reusable_lm_positions, default=None),
+                },
+                flush=True,
+            )
 
     handle = dino.blocks[23].register_forward_hook(capture)
     return handle, trace
@@ -131,8 +198,16 @@ def validate_selection_trace(trace: E3SelectionTrace, *, allow_reuse: bool) -> N
         raise RuntimeError(f"Unexpected E3 score matrix shape {trace.scores.shape}")
     if trace.foreground.shape != (NUM_PATCHES,):
         raise RuntimeError(f"Unexpected E3 foreground mask shape {trace.foreground.shape}")
-    if trace.background_candidates != np.flatnonzero(~trace.foreground).astype(int).tolist():
-        raise RuntimeError("E3 background candidates do not equal the semantic foreground complement")
+    if trace.gripper_mask is not None and trace.gripper_valid:
+        if np.any(np.isin(trace.background_candidates, np.flatnonzero(trace.gripper_mask))):
+            raise RuntimeError("E3 background candidates include a gripper-protected patch")
+    expected_background = ~trace.foreground
+    if trace.gripper_mask is not None and trace.gripper_valid:
+        expected_background &= ~trace.gripper_mask
+    if trace.gripper_mask is not None and trace.gripper_valid is False:
+        expected_background[:] = False
+    if trace.background_candidates != np.flatnonzero(expected_background).astype(int).tolist():
+        raise RuntimeError("E3 background candidates do not match semantic BG minus gripper protection/fallback")
     if allow_reuse:
         if trace.reusable_lm_positions is None:
             raise RuntimeError("Expected task-relevance filtered candidates on a reuse step")
@@ -141,6 +216,14 @@ def validate_selection_trace(trace: E3SelectionTrace, *, allow_reuse: bool) -> N
             raise RuntimeError("Official reuse positions are not a subset of E3 BG patches with the BOS offset")
         if any(i < 1 or i > NUM_PATCHES for i in trace.reusable_lm_positions):
             raise RuntimeError("VLA-Cache reusable position is outside the 256 visual-token range")
+        if trace.gripper_mask is not None:
+            protected_lm_positions = {int(p) + 1 for p in np.flatnonzero(trace.gripper_mask)}
+            if protected_lm_positions.intersection(trace.reusable_lm_positions):
+                raise RuntimeError("A gripper-protected visual token was returned as reusable")
+            if trace.gripper_valid is False and trace.reusable_lm_positions:
+                raise RuntimeError("Invalid gripper detection must force a full visual refresh")
+        if trace.full_refresh_fallback and trace.reusable_lm_positions:
+            raise RuntimeError("Full-refresh fallback returned reusable positions")
 
 
 class ProjectionRowMonitor:

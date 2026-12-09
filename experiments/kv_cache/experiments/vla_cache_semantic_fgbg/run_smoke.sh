@@ -9,8 +9,8 @@ SITE=/opt/openvla/cache/datasets/vla_cache_semantic_fgbg/runtime_site
 export HF_HOME=/opt/openvla/cache/huggingface
 export TRANSFORMERS_OFFLINE=1 HF_HUB_OFFLINE=1
 export VLA_CACHE_CHECKPOINT=/opt/openvla/cache/datasets/vla_cache_semantic_fgbg/openvla_checkpoint_overlay
-export VLA_CACHE_RUN_DIR="$REPO/experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg/runtime_smoke"
-export VLA_CACHE_SMOKE_IMAGE=/opt/openvla/cache/datasets/trackb_talk2dino_openvla_e3_libero_expanded/images/eb3136f2c4b74471c9c8ff37.jpg
+export VLA_CACHE_RUN_DIR="${VLA_CACHE_RUN_DIR:-$REPO/experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg/runtime_smoke}"
+export VLA_CACHE_SMOKE_IMAGE="${VLA_CACHE_SMOKE_IMAGE:-/opt/openvla/cache/datasets/trackb_talk2dino_openvla_e3_libero_expanded/images/eb3136f2c4b74471c9c8ff37.jpg}"
 export LIBERO_CONFIG_PATH="$VLA_CACHE_RUN_DIR/libero_config"
 export NUMBA_CACHE_DIR="$VLA_CACHE_RUN_DIR/numba_cache"
 export MPLCONFIGDIR="$VLA_CACHE_RUN_DIR/matplotlib"

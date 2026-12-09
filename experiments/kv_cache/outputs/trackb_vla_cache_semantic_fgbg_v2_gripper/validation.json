@@ -1,0 +1,41 @@
+{
+  "status": "passed_with_documented_limitations",
+  "unit_tests": {
+    "passed": 13,
+    "failed": 0,
+    "log": "logs/unit_tests.log"
+  },
+  "positive_live_cuda_smoke": {
+    "status": "passed",
+    "decoded_action_exact_vs_fresh": true,
+    "native_dino_capture_calls": 1,
+    "actual_kv_projection_skipping": true,
+    "gripper_protection_invariant": true,
+    "detection_confidence": 0.1597299724817276,
+    "protected_patches": 9
+  },
+  "forced_fallback_smoke": {
+    "status": "passed",
+    "full_projection_parity": true,
+    "test_only_cutoff_override": true
+  },
+  "matched_timing": {
+    "recorded_calls": 180,
+    "aged_replay_calls": 144,
+    "same_image_calls": 36,
+    "unique_saved_images": 36
+  },
+  "closed_loop": {
+    "complete_scenarios": 9,
+    "expected_scenarios": 9,
+    "detector_valid_fraction": 1.0,
+    "actual_kv_projection_rows_omitted": 1015154
+  },
+  "limitations": [
+    "Smoke action parity compares decoded actions, not vocabulary logits.",
+    "The smoke-only forced confidence cutoff validates fail-safe behavior; production uses the frozen S1 threshold.",
+    "The inherited VLA-Cache exposes no per-token source-step ledger.",
+    "The nine scenarios are a regression benchmark, not generalization data.",
+    "Historical closed-loop trajectories are references and were not rerun for V0/V1."
+  ]
+}

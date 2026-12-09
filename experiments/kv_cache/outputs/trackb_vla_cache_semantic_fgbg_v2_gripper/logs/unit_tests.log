@@ -1,0 +1,14 @@
+
+[2026-12-09T15:37:10.229452+00:00] $ /opt/venv/bin/python -B -m unittest experiments.kv_cache.experiments.vla_cache_semantic_fgbg.test_v2_gripper_selector experiments.kv_cache.experiments.vla_cache_semantic_fgbg.test_e3_selector experiments.kv_cache.experiments.vla_cache_semantic_fgbg.test_projection_monitor experiments.kv_cache.experiments.vla_cache_semantic_fgbg.patches.test_apply_integration experiments.kv_cache.experiments.vla_cache_semantic_fgbg.patches.test_apply_runner_patch
+.............
+----------------------------------------------------------------------
+Ran 13 tests in 0.083s
+
+OK
+
+[2026-12-09T15:39:43.355272+00:00] $ /opt/venv/bin/python -B -m unittest experiments.kv_cache.experiments.vla_cache_semantic_fgbg.test_v2_gripper_selector experiments.kv_cache.experiments.vla_cache_semantic_fgbg.test_e3_selector experiments.kv_cache.experiments.vla_cache_semantic_fgbg.test_projection_monitor experiments.kv_cache.experiments.vla_cache_semantic_fgbg.patches.test_apply_integration experiments.kv_cache.experiments.vla_cache_semantic_fgbg.patches.test_apply_runner_patch
+.............
+----------------------------------------------------------------------
+Ran 13 tests in 0.096s
+
+OK

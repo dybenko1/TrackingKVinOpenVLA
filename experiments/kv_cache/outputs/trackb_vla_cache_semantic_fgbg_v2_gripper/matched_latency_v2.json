@@ -1,0 +1,301 @@
+{
+  "status": "complete",
+  "arms": [
+    "V0-Fresh",
+    "V0-Cache",
+    "V1-E3",
+    "V2-E3-Gripper"
+  ],
+  "paired_distinct_observations": 36,
+  "sequence_count": 9,
+  "frames_per_sequence": 4,
+  "same_image_checks_per_arm": 9,
+  "warmup_policy": "one full refresh plus one reuse decision per cache arm; excluded",
+  "aged_cache_protocol": "each sequence starts from a measured independent full refresh and carries its returned K/V through three different subsequent saved observations; no simulator or policy action generation",
+  "same_image_protocol": "for each sequence and cache arm, build a new full-refresh cache and time one reuse call on the identical RGB and instruction",
+  "run_order": "four arms rotated by sequence and frame index",
+  "source_manifest": [
+    {
+      "task_id": 4,
+      "state_id": 0,
+      "instruction": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+      "frames": [
+        {
+          "step": 0,
+          "artifact": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/bg_streak5/gripper_relevance_ablation/gripper/diagnostics/task4_state0/decision_0000.npz",
+          "artifact_sha256": "d16725e231b92982072c3d52cfe759c1a01b021eb39f29d3395b1cd6d7046b5f",
+          "rgb_sha256": "fe668e3fcd3890a59920678edf3300c9a117de55df70fbea59e8bc2058e954a6"
+        },
+        {
+          "step": 1,
+          "artifact": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/bg_streak5/gripper_relevance_ablation/gripper/diagnostics/task4_state0/decision_0001.npz",
+          "artifact_sha256": "c205ac505406424c684697b73b096d6a2196d9815002003752ebd37fd8282512",
+          "rgb_sha256": "ac211bacde37040d7129c8f316e85083cacfdfa7fc27f865ca85d4ba209f6768"
+        },
+        {
+          "step": 2,
+          "artifact": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/bg_streak5/gripper_relevance_ablation/gripper/diagnostics/task4_state0/decision_0002.npz",
+          "artifact_sha256": "f76cc137dc058b7f059db5d28004e467510ac4440381ef37531e702d47541d26",
+          "rgb_sha256": "8a8e98775347476a292c2ebc3a4ff61678ee2572e45d42ad469232e8d4a3373b"
+        },
+        {
+          "step": 3,
+          "artifact": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/bg_streak5/gripper_relevance_ablation/gripper/diagnostics/task4_state0/decision_0003.npz",
+          "artifact_sha256": "b4ea6f59f3c67d17de0d94cfc567e134d919cf1b595f4de0572f48f9ffdaf11a",
+          "rgb_sha256": "74d7c8f96fb0e4a136311a333259e5d409ff955d013699d6145ce2956182355e"
+        }
+      ]
+    },
+    {
+      "task_id": 4,
+      "state_id": 1,
+      "instruction": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+      "frames": [
+        {
+          "step": 0,
+          "artifact": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/bg_streak5/gripper_relevance_ablation/gripper/diagnostics/task4_state1/decision_0000.npz",
+          "artifact_sha256": "b931ca7e0c3f56e8cfd57691090166a160f9e8aa93e233dec3b90954eaea0777",
+          "rgb_sha256": "bdc52ac5c9d18a6a9f32528b872ba570949f9c71e87363e5a5c6f6c6e5b8b70b"
+        },
+        {
+          "step": 1,
+          "artifact": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/bg_streak5/gripper_relevance_ablation/gripper/diagnostics/task4_state1/decision_0001.npz",
+          "artifact_sha256": "173c74608739ae973e748f8570560f3f276201b7aaad76cef38016972a49439c",
+          "rgb_sha256": "63f97bdf9a45742279368c75c9307dd907962cd0f70e0ccfc00be7a30cfcb638"
+        },
+        {
+          "step": 2,
+          "artifact": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/bg_streak5/gripper_relevance_ablation/gripper/diagnostics/task4_state1/decision_0002.npz",
+          "artifact_sha256": "235f0748a0705cad4b2900d0ccf8afbe563696cbcb117f8e2b7a804f6c353afb",
+          "rgb_sha256": "d717d57fc06983ca02cee11e9b5702fbde0be6357be725b81448749082117cdc"
+        },
+        {
+          "step": 3,
+          "artifact": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/bg_streak5/gripper_relevance_ablation/gripper/diagnostics/task4_state1/decision_0003.npz",
+          "artifact_sha256": "76a0844bbfa70df013e411e4e6bfaa0e0afe077b3b6c371b4b5ca492d072f656",
+          "rgb_sha256": "07b3c666751919ea4cc71a3046e5b49f321d571a6720f1639ce97737fffbf112"
+        }
+      ]
+    },
+    {
+      "task_id": 4,
+      "state_id": 2,
+      "instruction": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+      "frames": [
+        {
+          "step": 0,
+          "artifact": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/bg_streak5/gripper_relevance_ablation/gripper/diagnostics/task4_state2/decision_0000.npz",
+          "artifact_sha256": "687740cac606d657c8c223f4ac350637ce317c5255566a043202b79a27925ad7",
+          "rgb_sha256": "abf2f3264bcc23f6428a62cfb0767b26018e15588903e7ce92423e66e2691fa1"
+        },
+        {
+          "step": 1,
+          "artifact": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/bg_streak5/gripper_relevance_ablation/gripper/diagnostics/task4_state2/decision_0001.npz",
+          "artifact_sha256": "02fe3bbddd64aa87d1db2e3ba4916eb51767471b7c9dc12732ca30af65eb8eed",
+          "rgb_sha256": "7e9ce919917a3b257aae548187491a6d02bac9d0c174b335bd95e8ee1dc29142"
+        },
+        {
+          "step": 2,
+          "artifact": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/bg_streak5/gripper_relevance_ablation/gripper/diagnostics/task4_state2/decision_0002.npz",
+          "artifact_sha256": "b474b780811e86a6498e249a090a424b1c182f1638b780be0c11f61aa7438099",
+          "rgb_sha256": "a86176da11d7e306a4811cdde2fd446ab5b9c47a0ef3958ad5b1582078d03a83"
+        },
+        {
+          "step": 3,
+          "artifact": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/bg_streak5/gripper_relevance_ablation/gripper/diagnostics/task4_state2/decision_0003.npz",
+          "artifact_sha256": "81a92994dd4a1f50eb691afe66585684f816ed9cd54f383d14e9bc06e12617b1",
+          "rgb_sha256": "ce099c2da3d08a990a737e58d6c95993529c3fd09ca15665556c91a5f8960fc3"
+        }
+      ]
+    },
+    {
+      "task_id": 5,
+      "state_id": 0,
+      "instruction": "pick up the black bowl on the ramekin and place it on the plate",
+      "frames": [
+        {
+          "step": 0,
+          "artifact": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/bg_streak5/gripper_relevance_ablation/gripper/diagnostics/task5_state0/decision_0000.npz",
+          "artifact_sha256": "07ab458ae2b971677a4367f18f1792c7ccfae585bf0234615ec21da1337f1116",
+          "rgb_sha256": "2f511bc99adef957cc64575866ccbae02c37bd8b41d7366fa0891d79d7a52383"
+        },
+        {
+          "step": 1,
+          "artifact": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/bg_streak5/gripper_relevance_ablation/gripper/diagnostics/task5_state0/decision_0001.npz",
+          "artifact_sha256": "711360ad1d5db2bfff2219d1375328b03c177217dfdc53f14c4f3157cd4ee61e",
+          "rgb_sha256": "ffca90eb45ea3983a3939efa61e04a862ea027aafcbcd501cc04c0f5a9ecd154"
+        },
+        {
+          "step": 2,
+          "artifact": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/bg_streak5/gripper_relevance_ablation/gripper/diagnostics/task5_state0/decision_0002.npz",
+          "artifact_sha256": "b83c6cecf9f83046d25cafe89badbcb34860c63adf5e02862da2f3dbbed7c771",
+          "rgb_sha256": "e2d72942376d126f15e918eb841e9326e8e287639c55c06ded1b1ff2b0a142b8"
+        },
+        {
+          "step": 3,
+          "artifact": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/bg_streak5/gripper_relevance_ablation/gripper/diagnostics/task5_state0/decision_0003.npz",
+          "artifact_sha256": "137a1bdb64466717b6e12fc0f77b7c2afb421ffbd72a79728fc8ddf514b0b8b9",
+          "rgb_sha256": "db2a8b690cf3cbd87bc8835d0fe15d2d8da30de70214579f2c2f0e4976a4ef1f"
+        }
+      ]
+    },
+    {
+      "task_id": 5,
+      "state_id": 1,
+      "instruction": "pick up the black bowl on the ramekin and place it on the plate",
+      "frames": [
+        {
+          "step": 0,
+          "artifact": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/bg_streak5/gripper_relevance_ablation/gripper/diagnostics/task5_state1/decision_0000.npz",
+          "artifact_sha256": "133452ea127b7d6f741baa22a7a48a8ee291f23a84ee1c17df6126cdfc22a14d",
+          "rgb_sha256": "bfc493a08047aebb70055f4e3468a53c868320fa344d1366fe2aae4993ff500c"
+        },
+        {
+          "step": 1,
+          "artifact": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/bg_streak5/gripper_relevance_ablation/gripper/diagnostics/task5_state1/decision_0001.npz",
+          "artifact_sha256": "d2512d0ac832a7d0e9e8876f70e4378f5342642ac4ddf9115edbe32b3a194270",
+          "rgb_sha256": "ab038dd61d73d38e73d578e54bcb2078b084fb6e87a9d9111aca9c95b2209de6"
+        },
+        {
+          "step": 2,
+          "artifact": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/bg_streak5/gripper_relevance_ablation/gripper/diagnostics/task5_state1/decision_0002.npz",
+          "artifact_sha256": "aa104b7ddfef0063224bf972264acf643b0d946c4cfe740baf4086de87001345",
+          "rgb_sha256": "019f7f77ce4b884d828c83ec5a95328d21466064c349ac8b0d91e59daddf7ab2"
+        },
+        {
+          "step": 3,
+          "artifact": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/bg_streak5/gripper_relevance_ablation/gripper/diagnostics/task5_state1/decision_0003.npz",
+          "artifact_sha256": "5ae3a684c5e69396fdddf184d375b06a1ee30d125cbfbaab1846a4e2c2edc592",
+          "rgb_sha256": "2911e8ac1b85a3c8cc3cddc5de1ae60f997d581e0e0ac135009cf5f69cec9071"
+        }
+      ]
+    },
+    {
+      "task_id": 5,
+      "state_id": 2,
+      "instruction": "pick up the black bowl on the ramekin and place it on the plate",
+      "frames": [
+        {
+          "step": 0,
+          "artifact": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/bg_streak5/gripper_relevance_ablation/gripper/diagnostics/task5_state2/decision_0000.npz",
+          "artifact_sha256": "74270285d03a341762645e6c138be4d9f27dfc182c8e9f9eab8d091a2bd318a1",
+          "rgb_sha256": "59764fc4ed025719a2696ffefb63893d306c5cb44c4144bce33fd26a63d61b75"
+        },
+        {
+          "step": 1,
+          "artifact": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/bg_streak5/gripper_relevance_ablation/gripper/diagnostics/task5_state2/decision_0001.npz",
+          "artifact_sha256": "199d2c5ea92bbdd6a8f5e882d499908a1b2991b9d404bcaee12275c7c861484b",
+          "rgb_sha256": "17f59075423e37da9056febc166f44a0e506827ff88e59bea00ee0622a480f36"
+        },
+        {
+          "step": 2,
+          "artifact": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/bg_streak5/gripper_relevance_ablation/gripper/diagnostics/task5_state2/decision_0002.npz",
+          "artifact_sha256": "594c1073c559345a81b22a5f091b415be9e3b75213794986311b1c878f981e97",
+          "rgb_sha256": "da4125608907a983417dfa809c1e93b3476ff9a9fea92bbcb713b809c2fd7461"
+        },
+        {
+          "step": 3,
+          "artifact": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/bg_streak5/gripper_relevance_ablation/gripper/diagnostics/task5_state2/decision_0003.npz",
+          "artifact_sha256": "1249186af84f1e5f223174c1262ab32cbc625f482dd72038ade8e5d857e8b16b",
+          "rgb_sha256": "f9ffac7e00bac863bed78505e2a76503e843ed4e7480df53df32edd264fbbfd4"
+        }
+      ]
+    },
+    {
+      "task_id": 7,
+      "state_id": 0,
+      "instruction": "pick up the black bowl on the stove and place it on the plate",
+      "frames": [
+        {
+          "step": 0,
+          "artifact": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/bg_streak5/gripper_relevance_ablation/gripper/diagnostics/task7_state0/decision_0000.npz",
+          "artifact_sha256": "ce9bd256813a69d906f418791a9240d30f3e3fb2dbaa76da3f06db6e62a32397",
+          "rgb_sha256": "5815ce4ea053c27654cdc8164c7bf573630fe507751b461df1f612ca6fa0dfab"
+        },
+        {
+          "step": 1,
+          "artifact": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/bg_streak5/gripper_relevance_ablation/gripper/diagnostics/task7_state0/decision_0001.npz",
+          "artifact_sha256": "70114d32f0693fcc54960a64b1876bba4a9c60ae31815fc78996f673b75ccffa",
+          "rgb_sha256": "96132b45572ae4beb4f52780cb639a3f466d4f28707d7e70e5779c2384d26f34"
+        },
+        {
+          "step": 2,
+          "artifact": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/bg_streak5/gripper_relevance_ablation/gripper/diagnostics/task7_state0/decision_0002.npz",
+          "artifact_sha256": "45ca8f0fb2559412fc749c62416af270e08957835dd538b6b2503c6fc6baaa15",
+          "rgb_sha256": "eadca833aa7344cd65e4fc00eda60ab24966b2aad86638d5621b75093a7fe844"
+        },
+        {
+          "step": 3,
+          "artifact": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/bg_streak5/gripper_relevance_ablation/gripper/diagnostics/task7_state0/decision_0003.npz",
+          "artifact_sha256": "ddf8fd6caf377baeff2e3e93f5a78317edcc69d6fbfb1845755d8b0a5a0b0a4b",
+          "rgb_sha256": "d8be3cb10e2201629d3e74625562824fad07414f3b6a5bc35de9b019f5048a08"
+        }
+      ]
+    },
+    {
+      "task_id": 7,
+      "state_id": 1,
+      "instruction": "pick up the black bowl on the stove and place it on the plate",
+      "frames": [
+        {
+          "step": 0,
+          "artifact": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/bg_streak5/gripper_relevance_ablation/gripper/diagnostics/task7_state1/decision_0000.npz",
+          "artifact_sha256": "3622326e13f7d425bb2d37695415b025177e474ef47347346bf246d82f36a568",
+          "rgb_sha256": "5ab0c2b63a1851cc0db8e3cac0411dec3d25a71bf55279f4ab91016a97f200c9"
+        },
+        {
+          "step": 1,
+          "artifact": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/bg_streak5/gripper_relevance_ablation/gripper/diagnostics/task7_state1/decision_0001.npz",
+          "artifact_sha256": "f4cf57fc1736176c1147010419abf19327a83bf46656f41e45a116fbda3b3de2",
+          "rgb_sha256": "7bc31d87e4a7efc43bc551480fb1d48092af835fb653b04ee7e9f79b8482a1fe"
+        },
+        {
+          "step": 2,
+          "artifact": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/bg_streak5/gripper_relevance_ablation/gripper/diagnostics/task7_state1/decision_0002.npz",
+          "artifact_sha256": "8306057af425c87387ce1053692c20f2ee50a8d5e7804a2a07890318908ca075",
+          "rgb_sha256": "26bdd3b050f1fb330ba3411dc5902f8a258c27c192249a0e7c5d5ff1ce0fc0e2"
+        },
+        {
+          "step": 3,
+          "artifact": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/bg_streak5/gripper_relevance_ablation/gripper/diagnostics/task7_state1/decision_0003.npz",
+          "artifact_sha256": "62829139c278a79b078b8f2907ba3d772c68b0c09e108bc8c804db9b211a7cff",
+          "rgb_sha256": "13b5e9fcd8405671262c4c96c223a59f36d1fcaee37030099bfd8dad3c70ca2c"
+        }
+      ]
+    },
+    {
+      "task_id": 7,
+      "state_id": 2,
+      "instruction": "pick up the black bowl on the stove and place it on the plate",
+      "frames": [
+        {
+          "step": 0,
+          "artifact": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/bg_streak5/gripper_relevance_ablation/gripper/diagnostics/task7_state2/decision_0000.npz",
+          "artifact_sha256": "5344ba215bb29680f9f7bd2f80404cb0ab64fdb8be436dd7994cdd75e532dea1",
+          "rgb_sha256": "6f44b0658df2b6652f726cd37c2126dcc9a27bee6755c0d099332b0a55edf835"
+        },
+        {
+          "step": 1,
+          "artifact": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/bg_streak5/gripper_relevance_ablation/gripper/diagnostics/task7_state2/decision_0001.npz",
+          "artifact_sha256": "15e801994647cd49ca4e4ce71949b1a1ed04ae464c664b0783c0cd6bd9e4ce0c",
+          "rgb_sha256": "d9ad2381d53702cf919cc39c5734607789148c034386c2ab6b6bc664330be65d"
+        },
+        {
+          "step": 2,
+          "artifact": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/bg_streak5/gripper_relevance_ablation/gripper/diagnostics/task7_state2/decision_0002.npz",
+          "artifact_sha256": "00d236e099b2c2ee0c0dcf038d49305002142b39a5af8620caf41cb6dc490d1a",
+          "rgb_sha256": "7765cd73c0d849db128a92fe2c17302031bbf0e5d5598d14318fbf8d6cebf456"
+        },
+        {
+          "step": 3,
+          "artifact": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/bg_streak5/gripper_relevance_ablation/gripper/diagnostics/task7_state2/decision_0003.npz",
+          "artifact_sha256": "c0e24f1c0563b6d000855ef8976a6725c8a6de83f481dc645bf9ea565772d8dd",
+          "rgb_sha256": "c5ebe53fd0deb5a8de781be497071c940b1becbfee937722028aeea452b900ca"
+        }
+      ]
+    }
+  ],
+  "records_file": "/opt/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg/experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/matched_latency_v2_records.jsonl",
+  "peak_cuda_allocated_bytes": 17494797312,
+  "record_count": 180
+}

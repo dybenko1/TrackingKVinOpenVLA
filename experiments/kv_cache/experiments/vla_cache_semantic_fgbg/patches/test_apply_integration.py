@@ -25,26 +25,32 @@ class IntegrationPatchTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp) / "src" / "openvla"
             (root / "experiments/robot").mkdir(parents=True)
+            (root / "prismatic/extern/hf").mkdir(parents=True)
             (root / "experiments/robot/openvla_utils.py").write_bytes(pristine("experiments/robot/openvla_utils.py"))
             (root / "experiments/robot/robot_utils.py").write_bytes(pristine("experiments/robot/robot_utils.py"))
+            (root / "prismatic/extern/hf/modeling_prismatic.py").write_bytes(pristine("prismatic/extern/hf/modeling_prismatic.py"))
             with patch("subprocess.check_output", return_value="a4909880573868dee2769343d52e793c0341678b\n"):
                 apply(root)
                 # The exact-anchor patch is idempotent.
                 apply(root)
             openvla = (root / "experiments/robot/openvla_utils.py").read_text()
             robot = (root / "experiments/robot/robot_utils.py").read_text()
+            model = (root / "prismatic/extern/hf/modeling_prismatic.py").read_text()
             self.assertIn("find_static_patches(image, prev_image, top_k=130)", openvla)
             self.assertIn("install_e3_selection_hook", openvla)
             self.assertIn("validate_selection_trace", openvla)
             self.assertIn("e3_projected_queries=getattr(cfg", robot)
+            self.assertIn("_vla_cache_force_full_refresh", model)
             self.assertEqual(openvla.count("install_e3_selection_hook("), 1)
 
     def test_refuses_wrong_source_revision(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp) / "src" / "openvla"
             (root / "experiments/robot").mkdir(parents=True)
+            (root / "prismatic/extern/hf").mkdir(parents=True)
             (root / "experiments/robot/openvla_utils.py").write_bytes(pristine("experiments/robot/openvla_utils.py"))
             (root / "experiments/robot/robot_utils.py").write_bytes(pristine("experiments/robot/robot_utils.py"))
+            (root / "prismatic/extern/hf/modeling_prismatic.py").write_bytes(pristine("prismatic/extern/hf/modeling_prismatic.py"))
             with patch("subprocess.check_output", return_value="deadbeef\n"):
                 with self.assertRaisesRegex(RuntimeError, "Expected official VLA-Cache"):
                     apply(root)
