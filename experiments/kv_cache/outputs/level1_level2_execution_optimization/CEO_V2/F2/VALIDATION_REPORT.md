@@ -38,3 +38,7 @@ Per management protocol v1.1, this is an actual competing GPU workload, so the t
 ## Limits
 
 The RoPE index cache assumes position embeddings remain immutable during one prefill; the smoke validates that use case, not arbitrary mutation safety. The six observations are for screening only. No acceleration claim, final candidate acceptance, aged-cache claim, or policy-level benefit is made here.
+
+## Persistent wait process
+
+A detached one-shot user service is active on the established Jetson account: `ceo-v2-matched-screen-wait.service` (host PID 3057176). It checks the competing process and requires a 60-second idle `tegrastats` sample before submitting the existing four-arm screen to the Docker container. Log: `experiments/kv_cache/experiments/level1_level2_execution_optimization/worker_logs/matched_screen_20261209T014100Z_gpu_wait.log`. Inspect with `systemctl --user status ceo-v2-matched-screen-wait.service` and `journalctl --user -fu ceo-v2-matched-screen-wait.service`; the service stops after submitting the benchmark.

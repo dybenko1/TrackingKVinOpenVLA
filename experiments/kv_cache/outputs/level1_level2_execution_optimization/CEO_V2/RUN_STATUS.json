@@ -9,7 +9,7 @@
   "source_branch": "thesis/trackb-dense-grounding-v2",
   "source_code_changes_since_provenance": true,
   "worker_pid": null,
-  "updated_utc": "2026-12-09T01:31:28Z",
+  "updated_utc": "2026-12-09T01:46:44Z",
   "latest_gate_result": "cpu_and_live_parity_passed; timing awaits competing GPU workload to clear",
   "latest_recovery": "Fixed candidate active-position plan refresh after mask update; full regression suite 64 passed; final cache parity passed in all four flag modes.",
   "latest_error": null,
@@ -29,5 +29,13 @@
   },
   "last_valid_artifact": "experiments/kv_cache/outputs/level1_level2_execution_optimization/CEO_V2/F2/l2_cache_parity_retry_20261209T014000Z/l2_candidate_smoke.json",
   "resume_command": "After tegrastats/process recheck confirms no competing GPU workload, inject fresh runtime provenance then docker exec -d trackb-v1-coco-object-20261126 bash /opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/experiments/level1_level2_execution_optimization/run_matched_prefill_matrix.sh",
-  "report": "experiments/kv_cache/outputs/level1_level2_execution_optimization/CEO_V2/F2/VALIDATION_REPORT.md"
+  "report": "experiments/kv_cache/outputs/level1_level2_execution_optimization/CEO_V2/F2/VALIDATION_REPORT.md",
+  "host_wait_service": {
+    "unit": "ceo-v2-matched-screen-wait.service",
+    "pid": 3057176,
+    "state": "active_waiting",
+    "log": "experiments/kv_cache/experiments/level1_level2_execution_optimization/worker_logs/matched_screen_20261209T014100Z_gpu_wait.log",
+    "verified_utc": "2026-12-09T01:46:44Z",
+    "launches_only_after": "no known competing process and sustained 60-second idle tegrastats sample"
+  }
 }
