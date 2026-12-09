@@ -9,17 +9,17 @@
   "source_branch": "thesis/trackb-dense-grounding-v2",
   "source_code_changes_since_provenance": true,
   "worker_pid": null,
-  "updated_utc": "2026-12-09T01:56:49Z",
-  "latest_gate_result": "live parity passed; matched timing pending actual competing workload; provenance launcher now fail-closed",
+  "updated_utc": "2026-12-09T02:00:50Z",
+  "latest_gate_result": "smoke/parity pass; provenance handoff fails closed; persistent screen waits for actual competitor to clear",
   "latest_recovery": "Fixed candidate active-position plan refresh after mask update; full regression suite 64 passed; final cache parity passed in all four flag modes.",
   "latest_error": null,
   "resource_gate": {
     "container": "trackb-v1-coco-object-20261126",
     "image_id": "sha256:c86805fdb29ae95aa84f146246bc0b4351230ae9524cb77084866fb497e29db7",
     "competing_gpu_workload_visible": true,
-    "evidence": "latest tegrastats GR3D 53%, 59%, 38%; RAM 16.2/62.8 GiB; other-account model process PID 3045582 still active at ~84% one CPU core",
+    "evidence": "Latest 3 tegrastats samples: GR3D 28%, 52%, 50%; RAM 16.4/62.8 GiB; other-account OLMoE evaluation PID 3045582 remains active at ~84% of one CPU core.",
     "no_processes_interrupted": true,
-    "verified_utc": "2026-12-09T01:56:49Z",
+    "verified_utc": "2026-12-09T02:00:50Z",
     "management_rule": "THESIS_EXPERIMENT_MANAGEMENT.md v1.1: no formal reservation required; wait while an actual competing GPU workload is present."
   },
   "completed_valid": {
@@ -34,12 +34,12 @@
   "report": "experiments/kv_cache/outputs/level1_level2_execution_optimization/CEO_V2/F2/VALIDATION_REPORT.md",
   "host_wait_service": {
     "unit": "ceo-v2-matched-screen-wait.service",
-    "pid": 3060280,
+    "pid": 3065941,
     "state": "active_waiting",
     "log": "experiments/kv_cache/experiments/level1_level2_execution_optimization/worker_logs/matched_screen_20261209T014100Z_gpu_wait.log",
-    "verified_utc": "2026-12-09T01:50:44Z",
+    "verified_utc": "2026-12-09T01:59:40Z",
     "launches_only_after": "no known competing process and sustained 60-second idle tegrastats sample"
   },
-  "published_snapshot": "0a1894d2ecddff5e9d0e6746093e96f794d10a16",
-  "independent_validation": "PASS for saved smoke claims; reviewer requested provenance fail-closed and exact call accounting, both addressed in current launcher/report. No timing validated yet."
+  "published_snapshot": "0c212e209df1ad22149e6e9f13b151345e83a213",
+  "independent_validation": "Smoke evidence and v1.1 resource gate PASS; provenance checks now fail closed for missing/invalid source identity; no timing result yet."
 }

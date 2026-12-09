@@ -24,7 +24,7 @@ Evidence: `F2/l2_cache_parity_retry_20261209T014000Z/l2_candidate_smoke.json`, `
 
 ## Current scheduling state
 
-The six-observation paired matched-prefill timing screen has **not started**. A fresh host `tegrastats` sample showed 32–59% GR3D utilization and RAM around 9.3/62.8 GiB. Host process inspection found another account's active OLMoE evaluation (`moeval.cli entropy`, PID 3045582) at about 86% of one CPU core; its GPU use is consistent with the telemetry. The existing OpenVLA Docker container is still running and accessible. No process was signalled or changed.
+The six-observation paired matched-prefill timing screen has **not started**. Fresh host checks at 2026-12-09 01:59:59–02:00:01 UTC showed 28%, 52%, and 50% GR3D utilization and RAM around 16.4/62.8 GiB. Host process inspection found another account's active OLMoE evaluation (`moeval.cli entropy`, PID 3045582) at about 86% of one CPU core; its GPU use is consistent with the telemetry. The existing OpenVLA Docker container is still running and accessible. No process was signalled or changed.
 
 Per management protocol v1.1, this is an actual competing GPU workload, so the timing screen is waiting for GPU availability. This is not a formal reservation requirement and is not an implementation failure. Paired timing results captured during another model's GPU workload would be confounded. Recheck host/container processes and `tegrastats`; launch the frozen four-arm screen only after no competing GPU workload is visible.
 
@@ -37,7 +37,7 @@ Per management protocol v1.1, this is an actual competing GPU workload, so the t
 
 ## Independent review and provenance gate
 
-The independent F2 review passed the saved smoke-evidence checks and requested explicit total-call accounting plus fail-closed source provenance. The container launcher now requires the injected source commit, branch, dirty flag, 64-character diff hash, container name, and immutable image ID before launching the timing process. The wait service supplies these values dynamically from the current worktree and Docker inspection; missing values terminate before model load.
+The independent F2 review passed the saved smoke-evidence checks and requested explicit total-call accounting plus fail-closed source provenance. The container launcher now requires a 40-hex source commit, the exact research branch, a boolean dirty flag, a 64-hex diff hash, container name, and immutable image ID before launching. It rejects clean/dirty values inconsistent with the empty/nonempty diff hash. The wait service derives commit, branch, dirty state and diff hash dynamically from the current worktree and supplies the inspected container/image identity. CPU negative checks confirmed missing provenance exits before model load and malformed commit SHA exits with status 2.
 
 ## Limits
 

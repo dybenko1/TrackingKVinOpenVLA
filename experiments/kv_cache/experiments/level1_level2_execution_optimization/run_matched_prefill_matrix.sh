@@ -14,8 +14,18 @@ SOURCE_DIRTY=${CEO_V2_SOURCE_DIRTY:?CEO_V2_SOURCE_DIRTY is required}
 SOURCE_DIFF=${CEO_V2_SOURCE_DIFF_SHA256:?CEO_V2_SOURCE_DIFF_SHA256 is required}
 CONTAINER_NAME=${CEO_V2_CONTAINER_NAME:?CEO_V2_CONTAINER_NAME is required}
 CONTAINER_IMAGE=${CEO_V2_CONTAINER_IMAGE_ID:?CEO_V2_CONTAINER_IMAGE_ID is required}
+[[ "$SOURCE_COMMIT" =~ ^[0-9a-f]{40}$ ]] || { echo "invalid source commit SHA" >&2; exit 2; }
+[[ "$SOURCE_BRANCH" == "thesis/trackb-dense-grounding-v2" ]] || { echo "unexpected source branch" >&2; exit 2; }
+[[ "$SOURCE_DIRTY" == "true" || "$SOURCE_DIRTY" == "false" ]] || { echo "source dirty flag must be true or false" >&2; exit 2; }
 [[ "$SOURCE_DIFF" =~ ^[0-9a-f]{64}$ ]] || { echo "invalid source diff SHA-256" >&2; exit 2; }
 [[ "$CONTAINER_IMAGE" =~ ^sha256:[0-9a-f]{64}$ ]] || { echo "invalid container image ID" >&2; exit 2; }
+EMPTY_DIFF_SHA256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+if [[ "$SOURCE_DIRTY" == "false" && "$SOURCE_DIFF" != "$EMPTY_DIFF_SHA256" ]]; then
+  echo "clean source status conflicts with non-empty diff hash" >&2; exit 2
+fi
+if [[ "$SOURCE_DIRTY" == "true" && "$SOURCE_DIFF" == "$EMPTY_DIFF_SHA256" ]]; then
+  echo "dirty source status conflicts with empty diff hash" >&2; exit 2
+fi
 RUN_ROOT="$BASE/matched_timing/$RUN_ID"
 MASTER_STATUS="$ROOT/experiments/kv_cache/outputs/level1_level2_execution_optimization/CEO_V2/RUN_STATUS.json"
 mkdir -p "$RUN_ROOT"
