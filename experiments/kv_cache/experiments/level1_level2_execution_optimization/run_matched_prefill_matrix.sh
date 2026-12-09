@@ -9,18 +9,34 @@ MANIFEST=/tmp/ceo_v2_matched_samples6.json
 BASE="$ROOT/experiments/kv_cache/outputs/level1_level2_execution_optimization/CEO_V2/F2"
 RUN_ID=${CEO_V2_RUN_ID:?CEO_V2_RUN_ID is required}
 RUN_ROOT="$BASE/matched_timing/$RUN_ID"
+MASTER_STATUS="$ROOT/experiments/kv_cache/outputs/level1_level2_execution_optimization/CEO_V2/RUN_STATUS.json"
 mkdir -p "$RUN_ROOT"
 
 write_status() {
   local status="$1" stage="$2" detail="$3"
-  python - "$RUN_ROOT/RUN_STATUS.json" "$status" "$stage" "$detail" <<'PY'
+  python - "$RUN_ROOT/RUN_STATUS.json" "$MASTER_STATUS" "$status" "$stage" "$detail" "$RUN_ID" "$$" <<'PY'
 import json, pathlib, sys, time
-p, status, stage, detail = sys.argv[1:]
-pathlib.Path(p).write_text(json.dumps({
+p, master, status, stage, detail, run_id, pid = sys.argv[1:]
+run_status = {
     "experiment": "CEO-V2 F2 matched prefill screen",
     "status": status, "stage": stage, "detail": detail,
+    "run_id": run_id, "worker_pid": int(pid),
     "updated_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
-}, indent=2) + "\n")
+}
+pathlib.Path(p).write_text(json.dumps(run_status, indent=2) + "\n")
+mp = pathlib.Path(master)
+master_status = json.loads(mp.read_text()) if mp.exists() else {}
+master_status.update({
+    "phase": "F2", "status": status,
+    "stage": "matched_timing_screen_" + stage,
+    "run_id": run_id, "worker_pid": int(pid),
+    "updated_utc": run_status["updated_utc"],
+    "latest_gate_result": detail,
+    "last_valid_artifact": str(pathlib.Path(p).parent),
+})
+tmp = mp.with_suffix(mp.suffix + ".tmp")
+tmp.write_text(json.dumps(master_status, indent=2) + "\n")
+tmp.replace(mp)
 PY
 }
 
