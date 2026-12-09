@@ -1,7 +1,7 @@
 {
   "experiment_id": "CEO-V2",
-  "protocol": "THESIS_EXPERIMENT_MANAGEMENT.md v1.0",
-  "phase": "F1 CPU implementation and independent review complete; F2 GPU execution waiting for explicit exclusive Jetson scheduling",
+  "protocol": "THESIS_EXPERIMENT_MANAGEMENT.md v1.1",
+  "phase": "F2 implementation and live parity gates passed; matched GPU screen pending actual competitor completion",
   "repository_branch": "thesis/trackb-dense-grounding-v2",
   "reference_commit": "c27ebcbcce5f0e03dc178ea364519b723391308b",
   "files_are_proposed_assignments_only": false,
@@ -9,8 +9,9 @@
     "available_tool": "collaboration.spawn_agent",
     "agents_spawned_for_this_f0": 0,
     "max_live_slots_in_current_session_including_lead": 4,
-    "gpu_benchmarks": "serialized; exclusive Jetson queue; no concurrent GPU runs",
-    "worktree_policy": "This F1 handoff uses the existing shared target worktree with disjoint file ownership; no agent commits. Before any overlapping edits, use isolated worktrees. Immutable run IDs and reviewed Lead integration remain mandatory."
+    "gpu_benchmarks": "serialized on the Jetson; no formal reservation is required; pause only for an observed competing GPU workload or applicable lab policy",
+    "worktree_policy": "This F1 handoff uses the existing shared target worktree with disjoint file ownership; no agent commits. Before any overlapping edits, use isolated worktrees. Immutable run IDs and reviewed Lead integration remain mandatory.",
+    "slot_constraint": "Use the actual live agent roster; do not claim parallel GPU work. Implementation, read-only review and reporting can overlap only with disjoint ownership."
   },
   "roles": [
     {
@@ -40,7 +41,7 @@
         "maintain status/history",
         "integrate accepted changes"
       ],
-      "status": "Lead owns integration/provenance and serialized GPU queue; F1 CPU package implemented; F2 GPU gate pending exclusive slot"
+      "status": "Owns integration/provenance and serial GPU scheduling; F2 parity passed; persistent waiter is active pending an observed competitor clearing."
     },
     {
       "role": "Agent 1 \u2014 Level 1 storage",
@@ -64,7 +65,7 @@
     {
       "role": "Agent 2 \u2014 Level 2 transformer",
       "owner": "/root/targeted_level2",
-      "status": "CPU implementation delivered; combined CPU suite passed (32 tests); independent audit passed",
+      "status": "CPU implementation delivered; regression suite now 64 tests passing; no agent GPU execution.",
       "packages": [
         "CEO21 position-readback cleanup",
         "CEO23"
@@ -98,12 +99,13 @@
         "Lead-owned GPU lease",
         "independent T0 sign-off"
       ],
-      "handoff": "run ID, exact command, container/source hashes, input ordering, warmup/repeat log, raw results and interruptions; must not alter implementation during measured run"
+      "handoff": "run ID, exact command, container/source hashes, input ordering, warmup/repeat log, raw results and interruptions; must not alter implementation during measured run",
+      "status": "Assigned to persistent F2 measurement stage after timing gate; screen starts only after 60 seconds of idle tegrastats and no known competitor."
     },
     {
       "role": "Agent 4 \u2014 independent validator",
       "owner": "/root/ceo_v2_validator",
-      "status": "Independent read-only review passed for F0 and F1 CPU/provenance package; GPU/model parity remains unvalidated",
+      "status": "Independent read-only F2 validation requested; reviewing saved parity, call accounting, resource gate and provenance; no GPU work.",
       "packages": [
         "T0/T1 parity review",
         "independent metric and provenance audit"
@@ -121,12 +123,11 @@
   ],
   "parallelism": {
     "can_overlap": [
-      "Disjoint CPU-only Level 1 and Level 2 implementation work occurred in the shared target worktree under exclusive file ownership; no commits were made by agents.",
-      "CPU tests and provenance/report preparation.",
-      "Independent validator reviewed the implementation and artifacts read-only."
+      "Disjoint CPU implementation and tests.",
+      "Read-only independent validation and report preparation."
     ],
     "must_serialize": [
-      "all Jetson model loads, GPU smoke tests, profiler runs, timed benchmarks and LIBERO episodes"
+      "All Jetson model loads, GPU smoke tests, timing screens, profiler runs and LIBERO episodes."
     ],
     "slot_constraint": "Current actual roster is Lead plus Agent 1, Agent 2 and Agent 4 (four live slots). Agent 3 is queued and will replace/rotate into a slot only after implementation agents hand off; independent validation remains active. Never claim five concurrent agents.",
     "agents_spawned_for_this_f0": 0
@@ -134,7 +135,7 @@
   "communication": {
     "handoff": "Agent sends Lead immutable run ID, commit, files changed, exact command, logs, validation summary and unresolved issues.",
     "status_source": "live local RUN_STATUS.json and append-only RUN_HISTORY.jsonl; remote GitHub is a published snapshot only.",
-    "gpu_queue_owner": "Lead",
+    "gpu_queue_owner": "Lead; v1.1 permits execution when telemetry shows no conflicting GPU workload; current competing process and wait service are recorded in CEO_V2/RUN_STATUS.json.",
     "independent_signoff_required_before_timing": true
   }
 }
