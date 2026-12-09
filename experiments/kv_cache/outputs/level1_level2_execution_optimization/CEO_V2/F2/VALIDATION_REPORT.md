@@ -6,7 +6,7 @@ The opt-in Level 2 execution candidates are implemented in the existing Level 1/
 
 ## CPU and static checks
 
-- Full package regression suite: **64 passed, 0 failed** (8.78 s).
+- Full package regression suite: **67 passed, 0 failed** (8.57 s).
 - Python compilation of the matched-prefill runner passed.
 - Shell syntax validation of the four-arm runner passed.
 - A narrower recheck of the two directly affected test modules also passed: 28 tests.
@@ -24,7 +24,7 @@ Evidence: `F2/l2_cache_parity_retry_20261209T014000Z/l2_candidate_smoke.json`, `
 
 ## Current scheduling state
 
-The six-observation paired matched-prefill timing screen has **not started**. Fresh host checks at 2026-12-09 01:59:59–02:00:01 UTC showed 28%, 52%, and 50% GR3D utilization and RAM around 16.4/62.8 GiB. Host process inspection found another account's active OLMoE evaluation (`moeval.cli entropy`, PID 3045582) at about 86% of one CPU core; its GPU use is consistent with the telemetry. The existing OpenVLA Docker container is still running and accessible. No process was signalled or changed.
+The six-observation paired matched-prefill timing screen has **not started**. Fresh host checks at 2026-12-09 02:04:46–02:04:48 UTC showed 42%, 41%, and 49% GR3D utilization and RAM around 16.3/62.8 GiB. Host process inspection found another account's active OLMoE evaluation (`moeval.cli entropy`, PID 3045582) at about 86% of one CPU core; its GPU use is consistent with the telemetry. The existing OpenVLA Docker container is still running and accessible. No process was signalled or changed.
 
 Per management protocol v1.1, this is an actual competing GPU workload, so the timing screen is waiting for GPU availability. This is not a formal reservation requirement and is not an implementation failure. Paired timing results captured during another model's GPU workload would be confounded. Recheck host/container processes and `tegrastats`; launch the frozen four-arm screen only after no competing GPU workload is visible.
 
@@ -46,3 +46,5 @@ The RoPE index cache assumes position embeddings remain immutable during one pre
 ## Persistent wait process
 
 A detached one-shot user service is active on the established Jetson account: `ceo-v2-matched-screen-wait.service` (host PID 3057176). It checks the competing process and requires a 60-second idle `tegrastats` sample before submitting the existing four-arm screen to the Docker container. Under v1.1, this actual-conflict check is sufficient; no formal reservation or explicit GPU lease is required absent a separate lab rule. Log: `experiments/kv_cache/experiments/level1_level2_execution_optimization/worker_logs/matched_screen_20261209T014100Z_gpu_wait.log`. Inspect with `systemctl --user status ceo-v2-matched-screen-wait.service` and `journalctl --user -fu ceo-v2-matched-screen-wait.service`; the service stops after submitting the benchmark.
+
+The worker now runs the CPU pairing/summary stage after all four arms. It requires exactly 90 timed rows per arm, five repeats for each sample/mode, matching RGB/mask hashes across modes/configurations, and finite nonnegative timing values. It writes `paired_sample_metrics.csv`, `paired_effects.csv`, and `summary.json`; bootstrap uncertainty is clustered by the six saved sample images, with technical repeats averaged within each image. The result remains a screen only.

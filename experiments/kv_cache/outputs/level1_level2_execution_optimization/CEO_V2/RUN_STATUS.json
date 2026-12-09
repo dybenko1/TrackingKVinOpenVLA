@@ -9,21 +9,21 @@
   "source_branch": "thesis/trackb-dense-grounding-v2",
   "source_code_changes_since_provenance": true,
   "worker_pid": null,
-  "updated_utc": "2026-12-09T02:00:50Z",
-  "latest_gate_result": "smoke/parity pass; provenance handoff fails closed; persistent screen waits for actual competitor to clear",
+  "updated_utc": "2026-12-09T02:05:10Z",
+  "latest_gate_result": "CPU suite 67 passed; live parity and source-provenance gates passed; matched timing waits for active competitor to clear",
   "latest_recovery": "Fixed candidate active-position plan refresh after mask update; full regression suite 64 passed; final cache parity passed in all four flag modes.",
   "latest_error": null,
   "resource_gate": {
     "container": "trackb-v1-coco-object-20261126",
     "image_id": "sha256:c86805fdb29ae95aa84f146246bc0b4351230ae9524cb77084866fb497e29db7",
     "competing_gpu_workload_visible": true,
-    "evidence": "Latest 3 tegrastats samples: GR3D 28%, 52%, 50%; RAM 16.4/62.8 GiB; other-account OLMoE evaluation PID 3045582 remains active at ~84% of one CPU core.",
+    "evidence": "Latest host tegrastats 42%, 41%, 49% GR3D; RAM 16.3/62.8 GiB; other-account OLMoE evaluation PID 3045582 remains active at ~84% one CPU core.",
     "no_processes_interrupted": true,
-    "verified_utc": "2026-12-09T02:00:50Z",
+    "verified_utc": "2026-12-09T02:05:10Z",
     "management_rule": "THESIS_EXPERIMENT_MANAGEMENT.md v1.1: no formal reservation required; wait while an actual competing GPU workload is present."
   },
   "completed_valid": {
-    "cpu_tests": 64,
+    "cpu_tests": 67,
     "live_modes": 4,
     "steps_per_mode": 6,
     "transactions_per_mode": 5,
@@ -40,6 +40,6 @@
     "verified_utc": "2026-12-09T01:59:40Z",
     "launches_only_after": "no known competing process and sustained 60-second idle tegrastats sample"
   },
-  "published_snapshot": "0c212e209df1ad22149e6e9f13b151345e83a213",
+  "published_snapshot": "de6ad627be17849f7c8a179b6c2ad4f86c101e75",
   "independent_validation": "Smoke evidence and v1.1 resource gate PASS; provenance checks now fail closed for missing/invalid source identity; no timing result yet."
 }

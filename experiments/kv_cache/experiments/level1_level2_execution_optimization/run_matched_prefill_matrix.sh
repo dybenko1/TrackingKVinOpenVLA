@@ -82,4 +82,11 @@ run_arm control_flags_off 0 0
 run_arm index_plan_only 1 0
 run_arm rope_cache_only 0 1
 run_arm index_and_rope 1 1
+write_status running analysis "validating pair identity and computing screening-only paired summaries"
+python -u "$ROOT/experiments/kv_cache/experiments/level1_level2_execution_optimization/summarize_matched_prefill.py" \
+    "$RUN_ROOT" >"$RUN_ROOT/summary.log" 2>&1 || {
+      rc=$?
+      write_status failed analysis "paired summary failed with status $rc; see $RUN_ROOT/summary.log"
+      exit "$rc"
+    }
 write_status complete all_arms "four configurations complete; see per-arm RUN_STATUS.json and CSV"
