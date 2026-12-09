@@ -26,7 +26,7 @@ def write_csv(path: Path, rows: list[dict]) -> None:
         return
     keys = list(dict.fromkeys(k for row in rows for k in row.keys()))
     with path.open("w", newline="") as f:
-        writer = csv.DictWriter(f, fieldnames=keys, extrasaction="ignore")
+        writer = csv.DictWriter(f, fieldnames=keys, extrasaction="ignore", lineterminator="\n")
         writer.writeheader()
         for row in rows:
             writer.writerow({k: json.dumps(v, sort_keys=True) if isinstance(v, (dict, list)) else v for k, v in row.items()})
@@ -162,6 +162,32 @@ def main() -> None:
         report.append(f"| {arm} | {s['successes']}/{s['completed_scenarios']} | {s['mean_completion_decisions_equal_scenario_weight']:.1f} | {100*s['candidate_reuse_coverage_all_decisions']:.1f}% | {100*s['actual_kv_projection_row_reuse_fraction_at_pruning_layers']:.1f}% | {s['policy_latency_scenario_weighted_mean_ms']:.1f} |")
     report.extend([
         "",
+        "The scenario-weighted mean policy latency fell by "
+        f"{100*(1-summaries['V0-Cache']['policy_latency_scenario_weighted_mean_ms']/summaries['V0-Fresh']['policy_latency_scenario_weighted_mean_ms']):.1f}% "
+        "for V0-Cache and "
+        f"{100*(1-summaries['V1-E3']['policy_latency_scenario_weighted_mean_ms']/summaries['V0-Fresh']['policy_latency_scenario_weighted_mean_ms']):.1f}% "
+        "for V1-E3 relative to Fresh on this matched nine-scenario regression set. V1-E3 was "
+        f"{100*(summaries['V1-E3']['policy_latency_scenario_weighted_mean_ms']/summaries['V0-Cache']['policy_latency_scenario_weighted_mean_ms']-1):.1f}% "
+        "slower than V0-Cache on this statistic, while succeeding in one fewer scenario. These are measured policy-call latency differences, not proof that the additional E3 reuse caused an end-to-end speedup.",
+        "",
+        "### Scenario outcomes",
+        "",
+        "| Task / initial state | V0-Fresh | V0-Cache | V1-E3 | Fresh → E3 |",
+        "|---|---:|---:|---:|---|",
+    ])
+    outcome = {
+        arm: {(int(row["task_id"]), int(row["initial_state_id"])): bool(row["success"]) for row in scenario_by_arm[arm]}
+        for arm in ARMS
+    }
+    for key in sorted(outcome["V0-Fresh"]):
+        flags = [outcome[arm][key] for arm in ARMS]
+        transition = "same" if flags[0] == flags[2] else ("recovered" if flags[2] else "regressed")
+        report.append(
+            f"| {key[0]} / {key[1]} | {'success' if flags[0] else 'failure'} | "
+            f"{'success' if flags[1] else 'failure'} | {'success' if flags[2] else 'failure'} | {transition} |"
+        )
+    report.extend([
+        "",
         "Candidate reuse is distinct from K/V projection rows actually omitted. The latter is computed from hooked K and V inputs at the official pruning layers only; it is not whole-model compute savings. Full-refresh decisions contribute zero candidate reuse in the denominator.",
         "",
         "## Synchronized fixed-input latency",
@@ -185,6 +211,12 @@ def main() -> None:
         "The validated runtime used Jetson AGX Orin, PyTorch 2.6.0, Transformers 4.47.0, tokenizers 0.21.0, and SDPA. OpenVLA warns that its training environment expected Transformers 4.40.1 and tokenizers 0.19.1; this experiment uses the pinned VLA-Cache fork required for its pruning implementation. The fork falls back from SDPA to manual attention when requesting attentions. Timing comparisons include this same attention-output requirement in each arm and must be interpreted as implementation/runtime measurements, not isolated kernel speedups.",
         "",
         "A single saved-image live smoke verified exact decoded-action equality between Fresh and the E3 full refresh and measured actual K/V projection-row reductions in reuse. Closed-loop results are a nine-scenario regression benchmark, not an independent generalization test. Shared Jetson workloads can affect wall time; use per-scenario and interleaved fixed-input distributions rather than claiming speedup from token counts alone.",
+        "",
+        "The interleaved fixed-input run used two warm-up rounds, both excluded from timing. For V0-Cache and V1-E3, the first warm-up call was the full refresh; consequently the reported timed samples for those arms are reuse calls only. Fresh timed samples are full calls. This fixed-input section is therefore an exact-image Fresh-versus-reuse comparison, not a matched full-refresh comparison; no cache-arm full-refresh latency is claimed from it. The scenario-weighted closed-loop means above include each arm's actual mix of refresh and reuse decisions.",
+        "",
+        "V1-E3 increased candidate reuse coverage by 13.6 percentage points and measured K/V projection-row reuse at the pruning layers by 10.5 points over V0-Cache, but did not improve scenario-weighted policy latency over V0-Cache and had one fewer success. This supports the expected distinction between more selected reusable patches and lower end-to-end inference time.",
+        "",
+        "The first V0-Fresh launch encountered a runner-local NumPy import error, and rollout video output initially lacked a writable directory. Both were repaired without changing model, task, or selector settings. The failed startup attempts are preserved in the condition logs; only completed episode rows contribute to the tables.",
         "",
         "## Artifacts",
         "",

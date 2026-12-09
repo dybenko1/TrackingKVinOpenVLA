@@ -1,0 +1,23 @@
+{
+  "captured_at_utc": "2026-12-09T08:28:26Z",
+  "experiment_source_commit": "3b49b647dd25267c4d70c7fb9d27eae53980046c",
+  "container": "trackb-v1-coco-object-20261126",
+  "official_vla_cache_commit": "a4909880573868dee2769343d52e793c0341678b",
+  "official_source_overlay_sha256": "186fd5540c07af384a29c79a032cc4619d30ae771f976a4a949e183d029631e1",
+  "transformers_fork_commit": "2302fce58afa3a4f8461625b1394f9e9c8a7f1ea",
+  "transformers_version": "4.47.0",
+  "tokenizers_version": "0.21.0",
+  "torch_version": "2.6.0",
+  "cuda_version": "12.8",
+  "device": "Orin",
+  "gpu_memory_free_bytes_at_capture": 37013049344,
+  "gpu_memory_total_bytes": 65893367808,
+  "gpu_free_bytes_at_preflight": 49183027200,
+  "openvla_model_revision": "962318cec55ac10993ff0f5f43eda9a270b4c873",
+  "openvla_policy_weights_modified": false,
+  "e3_checkpoint": "/opt/openvla/cache/datasets/trackb_talk2dino_openvla_e3_libero_expanded/checkpoints/best_development.pt",
+  "e3_checkpoint_sha256": "7ee1fe84b9cec2220d5a7bd3d9c5e3eb2c3a05e9b54679d0e065e671ed8564b4",
+  "e3_epoch": 26,
+  "e3_threshold": 0.475,
+  "attention_output_runtime_note": "output_attentions=True falls back from SDPA to manual attention in the pinned Transformers fork"
+}

@@ -1,0 +1,31 @@
+{
+  "experiment_id": "vla_cache_semantic_fgbg",
+  "status": "complete",
+  "stage": "complete",
+  "started_at_utc": "2026-12-09T08:22:27.065722+00:00",
+  "updated_at_utc": "2026-12-09T09:32:31.392758+00:00",
+  "pid": 77792,
+  "host": "ubuntu",
+  "branch": "thesis/trackb-vla-cache-semantic-fgbg",
+  "upstream_vla_cache_commit": "a4909880573868dee2769343d52e793c0341678b",
+  "transformers_fork_commit": "2302fce58afa3a4f8461625b1394f9e9c8a7f1ea",
+  "completed_scenarios": {
+    "V0-Fresh": 9,
+    "V0-Cache": 9,
+    "V1-E3": 9
+  },
+  "active_condition": null,
+  "last_error": null,
+  "resume_command": "python -u experiments/kv_cache/experiments/vla_cache_semantic_fgbg/run_matrix.py",
+  "last_return_code": 0,
+  "recovered_errors": [
+    {
+      "issue": "runner-local NumPy import shadowing",
+      "resolution": "removed local import that shadowed module-level alias; rerun skipped completed scenarios"
+    },
+    {
+      "issue": "rollout video directory not writable for container user",
+      "resolution": "created experiment runtime output directory with the runner UID; subsequent scenarios completed"
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "experiment_id": "vla_cache_semantic_fgbg",
+  "conditions": {
+    "V0-Fresh": {
+      "completed_scenarios": 9,
+      "successes": 7,
+      "success_rate": 0.7777777777777778,
+      "mean_completion_decisions_equal_scenario_weight": 137.22222222222223,
+      "pooled_policy_decisions": 1235,
+      "full_refresh_decisions": 9,
+      "selective_decisions": 1226,
+      "candidate_reusable_tokens_mean_all_decisions": 0.0,
+      "candidate_reuse_coverage_all_decisions": 0.0,
+      "actual_kv_projection_rows_omitted": 0,
+      "actual_kv_projection_row_reuse_fraction_at_pruning_layers": 0.0,
+      "actual_hidden_state_rows_omitted_at_pruning_layers": 0,
+      "actual_kv_reuse_fraction_selective_decisions": 0.0,
+      "policy_latency_pooled_ms": {
+        "mean": 1032.5260391451327,
+        "median": 976.7078349832445,
+        "p95": 1032.4882224667817
+      },
+      "policy_latency_scenario_weighted_mean_ms": 1014.2380820342727,
+      "e3_score_and_cpu_transfer_ms_mean": null,
+      "e3_task_relevance_ms_mean": null,
+      "official_static_selector_ms_mean": null,
+      "official_task_relevance_ms_mean": null,
+      "peak_cuda_allocated_bytes_max": 15995513344
+    },
+    "V0-Cache": {
+      "completed_scenarios": 9,
+      "successes": 7,
+      "success_rate": 0.7777777777777778,
+      "mean_completion_decisions_equal_scenario_weight": 138.22222222222223,
+      "pooled_policy_decisions": 1244,
+      "full_refresh_decisions": 9,
+      "selective_decisions": 1235,
+      "candidate_reusable_tokens_mean_all_decisions": 83.51446945337621,
+      "candidate_reuse_coverage_all_decisions": 0.3262283963022508,
+      "actual_kv_projection_rows_omitted": 699754,
+      "actual_kv_projection_row_reuse_fraction_at_pruning_layers": 0.24304575312319388,
+      "actual_hidden_state_rows_omitted_at_pruning_layers": 349877,
+      "actual_kv_reuse_fraction_selective_decisions": 0.24481222256425803,
+      "policy_latency_pooled_ms": {
+        "mean": 917.6596878349131,
+        "median": 913.2037055096589,
+        "p95": 963.2355341454966
+      },
+      "policy_latency_scenario_weighted_mean_ms": 916.8422827029794,
+      "e3_score_and_cpu_transfer_ms_mean": null,
+      "e3_task_relevance_ms_mean": null,
+      "official_static_selector_ms_mean": 1.0785636354695969,
+      "official_task_relevance_ms_mean": 2.6843239903454506,
+      "peak_cuda_allocated_bytes_max": 15932110336
+    },
+    "V1-E3": {
+      "completed_scenarios": 9,
+      "successes": 6,
+      "success_rate": 0.6666666666666666,
+      "mean_completion_decisions_equal_scenario_weight": 155.33333333333334,
+      "pooled_policy_decisions": 1398,
+      "full_refresh_decisions": 9,
+      "selective_decisions": 1389,
+      "candidate_reusable_tokens_mean_all_decisions": 118.41058655221745,
+      "candidate_reuse_coverage_all_decisions": 0.4625413537195994,
+      "actual_kv_projection_rows_omitted": 1123702,
+      "actual_kv_projection_row_reuse_fraction_at_pruning_layers": 0.3477386045175921,
+      "actual_hidden_state_rows_omitted_at_pruning_layers": 561851,
+      "actual_kv_reuse_fraction_selective_decisions": 0.34990935039788007,
+      "policy_latency_pooled_ms": {
+        "mean": 916.3692227722304,
+        "median": 908.2323769689538,
+        "p95": 924.6820132306311
+      },
+      "policy_latency_scenario_weighted_mean_ms": 919.0436615699992,
+      "e3_score_and_cpu_transfer_ms_mean": 1.803321411046406,
+      "e3_task_relevance_ms_mean": 2.434219165158209,
+      "official_static_selector_ms_mean": null,
+      "official_task_relevance_ms_mean": null,
+      "peak_cuda_allocated_bytes_max": 16188033024
+    }
+  },
+  "interleaved_fixed_input_latency": {
+    "V0-Fresh": {
+      "all": {
+        "mean": 989.5218943226306,
+        "median": 988.9929629862309,
+        "p95": 999.2697914887685
+      },
+      "full_refresh": {
+        "mean": 989.5218943226306,
+        "median": 988.9929629862309,
+        "p95": 999.2697914887685
+      },
+      "reuse": {
+        "mean": null,
+        "median": null,
+        "p95": null
+      }
+    },
+    "V0-Cache": {
+      "all": {
+        "mean": 965.2200343844015,
+        "median": 959.1548665193841,
+        "p95": 990.1295664312784
+      },
+      "full_refresh": {
+        "mean": null,
+        "median": null,
+        "p95": null
+      },
+      "reuse": {
+        "mean": 965.2200343844015,
+        "median": 959.1548665193841,
+        "p95": 990.1295664312784
+      }
+    },
+    "V1-E3": {
+      "all": {
+        "mean": 943.988026905572,
+        "median": 938.8011999544688,
+        "p95": 968.872599961469
+      },
+      "full_refresh": {
+        "mean": null,
+        "median": null,
+        "p95": null
+      },
+      "reuse": {
+        "mean": 943.988026905572,
+        "median": 938.8011999544688,
+        "p95": 968.872599961469
+      }
+    }
+  },
+  "scenario_count_expected_per_condition": 9,
+  "complete": true,
+  "interpretation": {
+    "candidate_reuse": "selector candidate patch positions (not itself proof of projection savings)",
+    "actual_kv_projection_row_reuse_fraction": "measured K/V input rows omitted only at official pruning layers 2,6,9,11; not a whole-model FLOP or latency fraction",
+    "hidden_state_rows_omitted": "measured decoder hidden rows omitted at official pruning layers 2,6,9,11",
+    "latency": "end-to-end synchronized host wall time; report scenario-weighted closed-loop means and interleaved fixed-input timings separately"
+  }
+}
