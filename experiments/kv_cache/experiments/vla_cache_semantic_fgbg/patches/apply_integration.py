@@ -1,0 +1,165 @@
+#!/usr/bin/env python3
+"""Apply the minimal E3 selector hook to the pinned official VLA-Cache copy.
+
+This is an idempotent, exact-anchor source overlay. It changes no policy
+weights, cache implementation, task-relevance ranking, or Transformer code.
+The research worktree supplies `integration.py`; the official reference tree
+remains pinned separately at a4909880573868dee2769343d52e793c0341678b.
+"""
+from __future__ import annotations
+
+import argparse
+import subprocess
+from pathlib import Path
+
+UPSTREAM_SHA = "a4909880573868dee2769343d52e793c0341678b"
+
+
+def replace_once(path: Path, old: str, new: str) -> None:
+    text = path.read_text()
+    if new in text:
+        return
+    count = text.count(old)
+    if count != 1:
+        raise RuntimeError(f"Patch anchor must occur exactly once in {path}, found {count}")
+    path.write_text(text.replace(old, new, 1))
+
+
+def apply(source_root: Path) -> None:
+    source_root = source_root.resolve()
+    upstream = source_root.parents[1]
+    # Accept any safe-directory configuration without mutating global git
+    # settings. This verifies the exact source parent before touching files.
+    got = subprocess.check_output(
+        ["git", "-c", "safe.directory=*", "-C", str(upstream), "rev-parse", "HEAD"],
+        text=True,
+    ).strip()
+    if got != UPSTREAM_SHA:
+        raise RuntimeError(f"Expected official VLA-Cache {UPSTREAM_SHA}, got {got}")
+
+    utils = source_root / "experiments/robot/openvla_utils.py"
+    robot = source_root / "experiments/robot/robot_utils.py"
+    if not utils.is_file() or not robot.is_file():
+        raise FileNotFoundError("Expected official OpenVLA utility files were not found")
+
+    replace_once(
+        robot,
+        """        action, last_caches, result_image = get_vla_action(
+            cfg, model, processor, cfg.pretrained_checkpoint, obs, task_label, cfg.unnorm_key, center_crop=cfg.center_crop, last_caches=last_caches
+        )""",
+        """        action, last_caches, result_image = get_vla_action(
+            cfg, model, processor, cfg.pretrained_checkpoint, obs, task_label, cfg.unnorm_key,
+            center_crop=cfg.center_crop, last_caches=last_caches,
+            e3_projected_queries=getattr(cfg, "e3_projected_queries", None),
+            e3_enabled=bool(getattr(cfg, "e3_semantic_selector", False)),
+        )""",
+    )
+
+    replace_once(
+        utils,
+        "def get_vla_action(cfg, vla, processor, base_vla_name, obs, task_label, unnorm_key, center_crop=False, last_caches=None):",
+        "def get_vla_action(cfg, vla, processor, base_vla_name, obs, task_label, unnorm_key, center_crop=False, last_caches=None, e3_projected_queries=None, e3_enabled=False):",
+    )
+
+    replace_once(
+        utils,
+        """    if cfg.use_vla_cache:
+        print(\">> VLA-Cache inference mode\")
+        # Step 1: Identify visually stable patches across frames
+        if prompt_cache is not None:
+            stable_patches = find_static_patches(image, prev_image, top_k=130)
+
+        # Step 2: Use prior attention to filter out task-relevant tokens
+        if prev_attn is not None:
+            result_image, remaining_static_tokens_indices = task_relevant_selection(
+                prev_attn, image, stable_patches
+            )
+
+            # Step 3: Merge remaining static token indices and update model config
+            mask_indices = torch.tensor(remaining_static_tokens_indices, device=DEVICE) if remaining_static_tokens_indices else None
+
+            vla.language_model.config.reusable_patches = mask_indices
+            vla.language_model.config.proportion_attn_var = get_layer_mask_schedule(prev_attn)
+""",
+        """    if cfg.use_vla_cache:
+        print(\">> VLA-Cache inference mode\")
+        if e3_enabled:
+            if e3_projected_queries is None:
+                raise ValueError(\"E3 selector enabled without cached projected query embeddings\")
+            # The selector is installed after processor input construction, on
+            # the same DINO block-24 forward that feeds the policy.
+            vla.language_model.config.reusable_patches = None
+            vla.language_model.config.proportion_attn_var = None
+        else:
+            # Original VLA-Cache visual-stability path; unchanged for V0-Cache.
+            selector_timings = {"static_patch_ms": 0.0, "task_relevance_ms": 0.0}
+            if prompt_cache is not None:
+                selector_started = time.perf_counter()
+                stable_patches = find_static_patches(image, prev_image, top_k=130)
+                selector_timings["static_patch_ms"] = (time.perf_counter() - selector_started) * 1000.0
+            if prev_attn is not None:
+                selector_started = time.perf_counter()
+                result_image, remaining_static_tokens_indices = task_relevant_selection(
+                    prev_attn, image, stable_patches
+                )
+                selector_timings["task_relevance_ms"] = (time.perf_counter() - selector_started) * 1000.0
+                mask_indices = torch.tensor(remaining_static_tokens_indices, device=DEVICE) if remaining_static_tokens_indices else None
+                vla.language_model.config.reusable_patches = mask_indices
+                vla.language_model.config.proportion_attn_var = get_layer_mask_schedule(prev_attn)
+            cfg.vla_cache_selector_timings = selector_timings
+""",
+    )
+
+    replace_once(
+        utils,
+        (
+            "    # Get action.\n"
+            "    action, last_caches = vla.predict_action(**inputs, unnorm_key=unnorm_key, do_sample=False, return_dict_in_generate=True," + " " + "\n"
+            "                                                        output_attentions = True, past_key_values=prompt_cache)\n"
+            "   " + "\n"
+            "    result_image = np.array(result_image)\n"
+        ),
+        """    # Install a passive hook before the *existing* vision forward. It
+    # computes the E3 background candidate set from DINO's native block-24
+    # output, then delegates task filtering and layer scheduling to upstream.
+    e3_handle = None
+    e3_trace = None
+    e3_allow_reuse = prompt_cache is not None and prev_attn is not None
+    if e3_enabled:
+        from experiments.kv_cache.experiments.vla_cache_semantic_fgbg.integration import install_e3_selection_hook
+        e3_handle, e3_trace = install_e3_selection_hook(
+            vla, e3_projected_queries, prev_attn, image,
+            allow_reuse=e3_allow_reuse,
+            task_relevant_selection=task_relevant_selection,
+            layer_mask_schedule=get_layer_mask_schedule,
+        )
+
+    # Get action. Always remove the hook, even when policy inference raises.
+    try:
+        action, last_caches = vla.predict_action(**inputs, unnorm_key=unnorm_key, do_sample=False, return_dict_in_generate=True,
+                                                  output_attentions=True, past_key_values=prompt_cache)
+    finally:
+        if e3_handle is not None:
+            e3_handle.remove()
+    if e3_enabled:
+        from experiments.kv_cache.experiments.vla_cache_semantic_fgbg.integration import validate_selection_trace
+        validate_selection_trace(e3_trace, allow_reuse=e3_allow_reuse)
+        cfg.e3_last_trace = e3_trace
+        if e3_trace.overlay is not None:
+            result_image = Image.fromarray(e3_trace.overlay)
+
+    result_image = np.array(result_image)
+""",
+    )
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--source-root", type=Path, required=True, help="Pinned VLA-Cache src/openvla directory")
+    args = parser.parse_args()
+    apply(args.source_root)
+    print(f"Applied E3 selector integration to VLA-Cache {UPSTREAM_SHA}")
+
+
+if __name__ == "__main__":
+    main()

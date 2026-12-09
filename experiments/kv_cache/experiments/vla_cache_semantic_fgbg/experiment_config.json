@@ -1,0 +1,61 @@
+{
+  "experiment_id": "vla_cache_semantic_fgbg",
+  "branch": "thesis/trackb-vla-cache-semantic-fgbg",
+  "parent_commit": "9245848436bdbc7952d14eda78a09331bf19c1f0",
+  "reference": {
+    "repository": "https://github.com/siyuhsu/vla-cache",
+    "commit": "a4909880573868dee2769343d52e793c0341678b",
+    "license": "Apache-2.0",
+    "transformers_repository": "https://github.com/siyuhsu/transformers",
+    "transformers_commit": "2302fce58afa3a4f8461625b1394f9e9c8a7f1ea"
+  },
+  "model": {
+    "checkpoint": "/opt/openvla/cache/huggingface/transformers/models--openvla--openvla-7b-finetuned-libero-spatial/snapshots/962318cec55ac10993ff0f5f43eda9a270b4c873",
+    "vision_backbone": "OpenVLA LIBERO Spatial checkpoint DINOv2 path",
+    "policy_weights_modified": false,
+    "selector": "E3 Expanded Global RAW",
+    "selector_checkpoint": "/opt/openvla/cache/datasets/trackb_talk2dino_openvla_e3_libero_expanded/checkpoints/best_development.pt",
+    "selector_checkpoint_sha256": "7ee1fe84b9cec2220d5a7bd3d9c5e3eb2c3a05e9b54679d0e065e671ed8564b4",
+    "selector_epoch": 26,
+    "selector_threshold": 0.475,
+    "selector_probability": "sigmoid(cosine(normalized projected query, normalized DINOv2 patch))",
+    "semantic_foreground_rule": "max over independent instruction-derived query probabilities >= 0.475",
+    "semantic_background_rule": "complement of semantic foreground"
+  },
+  "conditions": [
+    {"id": "V0-Fresh", "parent": "OpenVLA", "change": "none"},
+    {"id": "V0-Cache", "parent": "official VLA-Cache", "change": "none; official static-patch detector"},
+    {"id": "V1-E3", "parent": "official VLA-Cache", "change": "replace initial static-patch detector only with E3 semantic FG/BG selection"}
+  ],
+  "inherited_vla_cache_mechanisms": [
+    "previous-frame RGB static-patch candidate selection for V0-Cache",
+    "layer-15 previous text-to-visual task-relevance filtering",
+    "attention-entropy layer-adaptive reuse schedule",
+    "official reusable-patch cache update and transformer execution behavior"
+  ],
+  "e3_condition_inherited_mechanisms": [
+    "layer-15 previous text-to-visual task-relevance filtering",
+    "attention-entropy layer-adaptive reuse schedule",
+    "official reusable-patch cache update and transformer execution behavior"
+  ],
+  "regression_benchmark": {
+    "suite": "libero_spatial",
+    "tasks": [4, 5, 7],
+    "initial_states": [0, 1, 2],
+    "seed": 7,
+    "settling_steps": 10,
+    "horizon": 220,
+    "episodes_per_condition": 9
+  },
+  "measurement_policy": {
+    "latency": "interleaved matched input order where fixed-input measurements are possible; log shared-resource variability",
+    "closed_loop": "reset every scenario from its matching initial state per condition; report all nine outcomes per arm",
+    "reuse": "report candidate reuse and realized K/V reuse separately",
+    "hidden_state": "measure computation at official pruning layers and avoid inferring savings from candidate-token count",
+    "gpu_scheduling": "serialize this experiment's own GPU benchmarks; do not require an idle GPU when concurrent Jetson use is present"
+  },
+  "artifacts": {
+    "output_dir": "experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg",
+    "large_checkpoints_and_datasets_committed": false
+  }
+}
