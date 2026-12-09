@@ -31,9 +31,13 @@ Per management protocol v1.1, this is an actual competing GPU workload, so the t
 ## Frozen timing screen and resumption
 
 - Input manifest: `/tmp/ceo_v2_matched_samples6.json` (six existing saved observations, tasks 4/5/7, states 0/1, step 1; exact RGB/mask hashes already paired).
-- For each sample: 2 warmups + 5 timed repeats for Fresh, B3, and C2; four sequential flag modes; **504 policy-prefill calls total: 360 timed + 144 warmups** (6 × 3 × 7 × 4), plus the 24 unmeasured anchors and prior-attention preparations. This is a bounded screen, not 36-observation confirmation or closed-loop evaluation.
+- For each sample: 2 warmups + 5 timed repeats for Fresh, B3, and C2; four sequential flag modes; **552 total policy calls:** 504 matched calls (360 timed + 144 warmups; 6 × 3 modes × 7 calls × 4 configurations), plus 24 unmeasured E3 anchors and 24 prior-attention sidecar calls (one each per sample/configuration). This is a bounded screen, not 36-observation confirmation or closed-loop evaluation.
 - The same E3 full-prefill anchor and saved mask are restored for each selective repeat. Selector/relevance preparation remains outside the timed interval; layer-15 attention capture is inside the B3/C2 policy call. It is not an aged-cache replay.
 - Resume command, from host worktree: `docker exec -d trackb-v1-coco-object-20261126 bash /opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/experiments/level1_level2_execution_optimization/run_matched_prefill_matrix.sh`. Inject the run ID, host commit/dirty/diff hashes, container name, and immutable image ID before launch; preserve each arm directory as unique.
+
+## Independent review and provenance gate
+
+The independent F2 review passed the saved smoke-evidence checks and requested explicit total-call accounting plus fail-closed source provenance. The container launcher now requires the injected source commit, branch, dirty flag, 64-character diff hash, container name, and immutable image ID before launching the timing process. The wait service supplies these values dynamically from the current worktree and Docker inspection; missing values terminate before model load.
 
 ## Limits
 
@@ -41,4 +45,4 @@ The RoPE index cache assumes position embeddings remain immutable during one pre
 
 ## Persistent wait process
 
-A detached one-shot user service is active on the established Jetson account: `ceo-v2-matched-screen-wait.service` (host PID 3057176). It checks the competing process and requires a 60-second idle `tegrastats` sample before submitting the existing four-arm screen to the Docker container. Log: `experiments/kv_cache/experiments/level1_level2_execution_optimization/worker_logs/matched_screen_20261209T014100Z_gpu_wait.log`. Inspect with `systemctl --user status ceo-v2-matched-screen-wait.service` and `journalctl --user -fu ceo-v2-matched-screen-wait.service`; the service stops after submitting the benchmark.
+A detached one-shot user service is active on the established Jetson account: `ceo-v2-matched-screen-wait.service` (host PID 3057176). It checks the competing process and requires a 60-second idle `tegrastats` sample before submitting the existing four-arm screen to the Docker container. Under v1.1, this actual-conflict check is sufficient; no formal reservation or explicit GPU lease is required absent a separate lab rule. Log: `experiments/kv_cache/experiments/level1_level2_execution_optimization/worker_logs/matched_screen_20261209T014100Z_gpu_wait.log`. Inspect with `systemctl --user status ceo-v2-matched-screen-wait.service` and `journalctl --user -fu ceo-v2-matched-screen-wait.service`; the service stops after submitting the benchmark.

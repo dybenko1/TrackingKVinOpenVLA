@@ -8,6 +8,14 @@ SCRIPT="$ROOT/experiments/kv_cache/experiments/level1_level2_execution_optimizat
 MANIFEST=/tmp/ceo_v2_matched_samples6.json
 BASE="$ROOT/experiments/kv_cache/outputs/level1_level2_execution_optimization/CEO_V2/F2"
 RUN_ID=${CEO_V2_RUN_ID:?CEO_V2_RUN_ID is required}
+SOURCE_COMMIT=${CEO_V2_SOURCE_COMMIT:?CEO_V2_SOURCE_COMMIT is required}
+SOURCE_BRANCH=${CEO_V2_SOURCE_BRANCH:?CEO_V2_SOURCE_BRANCH is required}
+SOURCE_DIRTY=${CEO_V2_SOURCE_DIRTY:?CEO_V2_SOURCE_DIRTY is required}
+SOURCE_DIFF=${CEO_V2_SOURCE_DIFF_SHA256:?CEO_V2_SOURCE_DIFF_SHA256 is required}
+CONTAINER_NAME=${CEO_V2_CONTAINER_NAME:?CEO_V2_CONTAINER_NAME is required}
+CONTAINER_IMAGE=${CEO_V2_CONTAINER_IMAGE_ID:?CEO_V2_CONTAINER_IMAGE_ID is required}
+[[ "$SOURCE_DIFF" =~ ^[0-9a-f]{64}$ ]] || { echo "invalid source diff SHA-256" >&2; exit 2; }
+[[ "$CONTAINER_IMAGE" =~ ^sha256:[0-9a-f]{64}$ ]] || { echo "invalid container image ID" >&2; exit 2; }
 RUN_ROOT="$BASE/matched_timing/$RUN_ID"
 MASTER_STATUS="$ROOT/experiments/kv_cache/outputs/level1_level2_execution_optimization/CEO_V2/RUN_STATUS.json"
 mkdir -p "$RUN_ROOT"
