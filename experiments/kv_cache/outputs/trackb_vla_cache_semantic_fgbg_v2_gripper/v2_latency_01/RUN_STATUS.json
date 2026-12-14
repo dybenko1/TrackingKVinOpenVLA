@@ -1,0 +1,8 @@
+{
+  "experiment_id": "V2-LATENCY-01",
+  "state": "complete",
+  "pid": 259,
+  "planned_episodes": 27,
+  "completed_episodes": 27,
+  "timestamp_utc": "2026-12-14T11:10:12.315938+00:00"
+}

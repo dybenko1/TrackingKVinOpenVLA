@@ -3,8 +3,16 @@
   "protocol_version": "THESIS_EXPERIMENT_MANAGEMENT.md v1.1",
   "container": "trackb-v1-coco-object-20261126",
   "suite": "libero_spatial",
-  "task_ids": [4, 5, 7],
-  "initial_state_ids": [0, 1, 2],
+  "task_ids": [
+    4,
+    5,
+    7
+  ],
+  "initial_state_ids": [
+    0,
+    1,
+    2
+  ],
   "policy_seed": 7,
   "libero_env_seed_as_in_upstream_helper": 0,
   "settling_steps": 10,
@@ -19,8 +27,22 @@
   "e3_threshold": 0.475,
   "gripper_protection": "clipped radius-one 3 by 3",
   "arm_order_by_task": {
-    "4": ["F0-Original", "V0-Cache", "V2-E3-Gripper"],
-    "5": ["V0-Cache", "V2-E3-Gripper", "F0-Original"],
-    "7": ["V2-E3-Gripper", "F0-Original", "V0-Cache"]
-  }
+    "4": [
+      "F0-Original",
+      "V0-Cache",
+      "V2-E3-Gripper"
+    ],
+    "5": [
+      "V0-Cache",
+      "V2-E3-Gripper",
+      "F0-Original"
+    ],
+    "7": [
+      "V2-E3-Gripper",
+      "F0-Original",
+      "V0-Cache"
+    ]
+  },
+  "e3_checkpoint_sha256": "7ee1fe84b9cec2220d5a7bd3d9c5e3eb2c3a05e9b54679d0e065e671ed8564b4",
+  "gripper_checkpoint_sha256": "89c1cda35d59f4bed720c63b76100c969df3650fee22c630a384c0cf07fb255f"
 }

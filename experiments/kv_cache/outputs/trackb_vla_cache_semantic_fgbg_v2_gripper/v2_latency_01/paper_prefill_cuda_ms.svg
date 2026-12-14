@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="650" height="170">
+<rect width="650" height="170" fill="white"/>
+<g font-family="sans-serif" font-size="15" fill="#18304a"><text x="15" y="22">Paper-scope prefill-loop CUDA elapsed (ms)</text>
+<text x="15" y="57">F0-Original</text>
+<rect x="190" y="40" width="315.00" height="24" fill="#327ca1"/>
+<text x="515.00" y="57">253.94</text>
+<text x="15" y="95">V0-Cache</text>
+<rect x="190" y="78" width="258.20" height="24" fill="#327ca1"/>
+<text x="458.20" y="95">208.15</text>
+<text x="15" y="133">V2-E3-Gripper</text>
+<rect x="190" y="116" width="236.17" height="24" fill="#327ca1"/>
+<text x="436.17" y="133">190.39</text>
+</g></svg>
