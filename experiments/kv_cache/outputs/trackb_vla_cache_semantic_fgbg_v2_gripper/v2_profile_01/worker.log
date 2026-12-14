@@ -1,0 +1,93 @@
+/opt/venv/lib/python3.12/site-packages/tensorflow/python/keras/engine/training_arrays_v1.py:37: UserWarning: A NumPy version >=1.23.5 and <2.5.0 is required for this version of SciPy (detected version 2.5.2)
+  from scipy.sparse import issparse  # pylint: disable=g-import-not-at-top
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /opt/robosuite/robosuite/scripts/setup_macros.py (macros.py:55)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+/opt/openvla/cache/references/transformers-2302fce58afa3a4f8461625b1394f9e9c8a7f1ea/src/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+[*] Instantiating Pretrained VLA model
+[*] Loading in BF16 with Flash-Attention Enabled
+Created backup of original config at: /opt/openvla/cache/datasets/vla_cache_semantic_fgbg/openvla_checkpoint_overlay/config.json.back.20261214_092401
+Updated config.json at: /opt/openvla/cache/datasets/vla_cache_semantic_fgbg/openvla_checkpoint_overlay/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+12/14 [09:24:01] WARNING  | >> Expected                modeling_prismatic.py:229
+                          `transformers==4.40.1` and
+                          `tokenizers==0.19.1` but got
+                          `transformers==4.47.0` and
+                          `tokenizers==0.21.0`; there
+                          might be inference-time
+                          regressions due to
+                          dependency changes. If in
+                          doubt, pleaseuse the above
+                          versions.
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:01,  1.58it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:01<00:01,  1.83it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:01<00:00,  1.93it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:02<00:00,  2.07it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:02<00:00,  1.96it/s]
+WARNING: No local dataset_statistics.json file found for current checkpoint.
+You can ignore this if you are loading the base VLA (i.e. not fine-tuned) checkpoint.Otherwise, you may run into errors when trying to call `predict_action()` due to an absent `unnorm_key`.
+Loaded model: <class 'transformers_modules.openvla_checkpoint_overlay.modeling_prismatic.OpenVLAForActionPrediction'>
+Logging to local log file: /opt/openvla/cache/datasets/v2_profile_01/logs/EVAL-libero_spatial-openvla-2026_12_14-09_24_01--V2-PROFILE-01.txt
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Task suite: libero_spatial
+  0%|          | 0/3 [00:00<?, ?it/s][Warning]: datasets path /opt/LIBERO/libero/datasets does not exist!
+[Warning]: datasets path /opt/LIBERO/libero/datasets does not exist!
+
+Task: pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate
+Starting episode 1...
+>> VLA-Cache inference mode
+LlamaModel is using LlamaSdpaAttention, but `torch.nn.functional.scaled_dot_product_attention` does not support `output_attentions=True`. Falling back to the manual attention implementation, but specifying the manual implementation will be required from Transformers version v5.0.0 onwards. This warning can be removed using the argument `attn_implementation="eager"` when loading the model.
+Current CUDA latency: 327.106171 ms | Average CUDA latency: 327.106171 ms, Average TFLOPs: 1.913345
+>> VLA-Cache inference mode
+Current CUDA latency: 258.355103 ms | Average CUDA latency: 292.730637 ms, Average TFLOPs: 1.582702
+>> VLA-Cache inference mode
+Current CUDA latency: 192.673401 ms | Average CUDA latency: 259.378225 ms, Average TFLOPs: 1.478376
+>> VLA-Cache inference mode
+Current CUDA latency: 193.096420 ms | Average CUDA latency: 242.807774 ms, Average TFLOPs: 1.422003
+>> VLA-Cache inference mode
+Current CUDA latency: 191.322586 ms | Average CUDA latency: 232.510736 ms, Average TFLOPs: 1.386209
+>> VLA-Cache inference mode
+Current CUDA latency: 265.126770 ms | Average CUDA latency: 237.946742 ms, Average TFLOPs: 1.362346
+  0%|          | 0/3 [00:17<?, ?it/s]
+Selected live decision and profile replay complete
+Exception ignored in: <function MjRenderContext.__del__ at 0xfffec4ff2b60>
+Traceback (most recent call last):
+  File "/opt/robosuite/robosuite/utils/binding_utils.py", line 200, in __del__
+    self.gl_ctx.free()
+  File "/opt/robosuite/robosuite/renderers/context/egl_context.py", line 149, in free
+    EGL.eglMakeCurrent(EGL_DISPLAY, EGL.EGL_NO_SURFACE, EGL.EGL_NO_SURFACE, EGL.EGL_NO_CONTEXT)
+  File "/opt/venv/lib/python3.12/site-packages/OpenGL/error.py", line 230, in glCheckError
+    raise self._errorClass(
+OpenGL.raw.EGL._errors.EGLError: EGLError(
+	err = EGL_NOT_INITIALIZED,
+	baseOperation = eglMakeCurrent,
+	cArguments = (
+		<OpenGL._opaque.EGLDisplay_pointer object at 0xfffe793e29d0>,
+		<OpenGL._opaque.EGLSurface_pointer object at 0xfffec4fb84d0>,
+		<OpenGL._opaque.EGLSurface_pointer object at 0xfffec4fb84d0>,
+		<OpenGL._opaque.EGLContext_pointer object at 0xfffec4fb8250>,
+	),
+	result = 0
+)
+Exception ignored in: <function EGLGLContext.__del__ at 0xfffec4ff2a20>
+Traceback (most recent call last):
+  File "/opt/robosuite/robosuite/renderers/context/egl_context.py", line 155, in __del__
+    self.free()
+  File "/opt/robosuite/robosuite/renderers/context/egl_context.py", line 149, in free
+    EGL.eglMakeCurrent(EGL_DISPLAY, EGL.EGL_NO_SURFACE, EGL.EGL_NO_SURFACE, EGL.EGL_NO_CONTEXT)
+  File "/opt/venv/lib/python3.12/site-packages/OpenGL/error.py", line 230, in glCheckError
+    raise self._errorClass(
+OpenGL.raw.EGL._errors.EGLError: EGLError(
+	err = EGL_NOT_INITIALIZED,
+	baseOperation = eglMakeCurrent,
+	cArguments = (
+		<OpenGL._opaque.EGLDisplay_pointer object at 0xfffe793e29d0>,
+		<OpenGL._opaque.EGLSurface_pointer object at 0xfffec4fb84d0>,
+		<OpenGL._opaque.EGLSurface_pointer object at 0xfffec4fb84d0>,
+		<OpenGL._opaque.EGLContext_pointer object at 0xfffec4fb8250>,
+	),
+	result = 0
+)

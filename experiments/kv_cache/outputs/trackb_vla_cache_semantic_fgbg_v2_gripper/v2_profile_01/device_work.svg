@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="790" height="240" viewBox="0 0 790 240">
+<rect width="790" height="240" fill="white"/>
+<g font-family="sans-serif" fill="#19253b" font-size="15">
+<text x="15" y="26" font-weight="bold">Correlated CUDA work in the profiled decision (ms)</text>
+<text x="15" y="67">Six Llama decode forwards</text>
+<rect x="240" y="51" width="472.32" height="22" fill="#316c98"/>
+<text x="721.32" y="67">524.80</text>
+<text x="15" y="101">Llama prefill</text>
+<rect x="240" y="85" width="164.37" height="22" fill="#316c98"/>
+<text x="413.37" y="101">182.63</text>
+<text x="15" y="135">Vision</text>
+<rect x="240" y="119" width="26.64" height="22" fill="#316c98"/>
+<text x="275.64" y="135">29.60</text>
+<text x="15" y="169">Vocabulary projections</text>
+<rect x="240" y="153" width="9.76" height="22" fill="#316c98"/>
+<text x="258.76" y="169">10.84</text>
+<text x="15" y="203">Multimodal projector</text>
+<rect x="240" y="187" width="1.22" height="22" fill="#316c98"/>
+<text x="250.22" y="203">1.36</text>
+</g></svg>
