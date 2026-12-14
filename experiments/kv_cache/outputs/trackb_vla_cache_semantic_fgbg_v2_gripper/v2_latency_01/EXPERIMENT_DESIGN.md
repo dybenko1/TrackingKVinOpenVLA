@@ -1,0 +1,11 @@
+# V2-LATENCY-01 execution design
+
+THESIS_EXPERIMENT_MANAGEMENT v1.1. Research branch thesis/trackb-vla-cache-semantic-fgbg. Frozen implementation 0889080716028aa808af65c3321018e8d4939c57, verification 0fb07408fec0fbc91da62870277c279ea0e240b2, profile 876ba44f9a75413c8346802acc896c79a77f6fe6.
+
+Hypothesis: V2's additional pruning reduces decoder prefill latency versus V0. F0 uses official OpenVLA with fresh cross-decision state, V0 uses RGB stability, V2 uses E3 and gripper protection. All use the Spatial policy checkpoint, seed 7, 10 settling steps, and 220 decision horizon. Run exactly three arms across tasks 4/5/7 and states 0/1/2, 27 episodes. Balance arm order across scenario blocks and serialize our GPU work. Retain failed tasks and timing outliers. Separately identify execution failures for recovery.
+
+Agent 1 owns the paper source review and official F0 environment. Agent 2 owns timing instrumentation and sequential run execution. The lead independently checks timer scope and owns result aggregation and publication. Reuse the existing VLA-Cache runner and scenario manifests. Freeze the selectors, checkpoints and precision. Check loaded paths and backend, and compare instrumented versus ordinary outputs before accepting timing.
+
+Primary scope: upstream multi-row Llama decoder loop at the published fork pin. A CUDA event immediately before the layer loop follows an existing synchronization. The end event precedes final normalization and LM head. Report that source scope even though the authors describe initial token decoding in issue 15. Also record synchronized historical get_action wall latency and subsequent action generation separately. The paper defines action frequency as actions per chunk divided by end-to-end chunk latency, distinct from simulator loop frequency. Backend differences constrain F0 comparisons. V0 and V2 should retain the same backend path.
+
+Report per-decision mean, median and P95, as well as equal-scenario means. Pair uncertainty by scenario, resampling scenario IDs with replacement and retaining the configuration pairing. Report bootstrap, selective and fallback decisions separately when recorded. Use complete episodes for comparative success and timing. Preserve partial evidence and mark missing measures explicitly.
