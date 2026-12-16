@@ -1,0 +1,26 @@
+{
+  "experiment_id": "V2-MEM-01",
+  "state": "completed",
+  "stage": "completed",
+  "episodes_planned": 9,
+  "episodes_complete": 9,
+  "decisions": 1186,
+  "analysis_valid": true,
+  "source_tree_sha256": {
+    "passive_runner.py": "61e4ea1c5ec38b123170df26ebe8a28a022d4ebe34a0f5de0cf9448c7477f3a1",
+    "passive_observer.py": "82d172e020df4a48eeeb90aed136c52b46778184bc21b09c6329aa326b263a99",
+    "test_analyze_mem01.py": "3c11239853f49baafa22bac6058ffdfddeec2b745beea602504c61c1f9e14325",
+    "analyze_mem01.py": "23b43999cebd7c611c67bb00c5a36be08702c9c51d5fdcb22a3c67630224687a",
+    "build_mem01_report.py": "5c58967fdd6cf8d70876d8a4d9c69675df0e682279f65acefbdb98845c48d8e2",
+    "persistent_supervisor.sh": "b682f211aba24ae05b39347ae11cec4fd13ec910a9029e361678fc304a05d41c"
+  },
+  "raw_data_manifest_sha256": "29367025da57958bd4c8519fb0136c823d6101bf5292932408e252dcd492fe8e",
+  "persistent_data_root": "cache/datasets/v2_mem_01/closed_loop",
+  "container": "trackb-v1-coco-object-20261126",
+  "worker_note": "runner exited after writing the final 7:2 episode; detached status watcher was stopped after detecting a defunct child and a complete nine-ledger set",
+  "blockers": [],
+  "publication_state": "ready",
+  "last_update_utc": "2026-12-16T08:29:41.198199+00:00",
+  "output_summary_sha256": "4b9168786582d8502043951c42057d4e6e0dd79154b2caf11b2ab41529ec91fc",
+  "validation_sha256": "523885a807f0ef881c3aa70c4eedd89dffadf836ce9f5ff278b61b8ec1b6ab20"
+}

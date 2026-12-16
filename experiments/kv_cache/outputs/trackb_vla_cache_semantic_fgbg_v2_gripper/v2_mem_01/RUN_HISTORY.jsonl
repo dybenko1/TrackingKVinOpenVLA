@@ -1,0 +1,5 @@
+{"event": "passive observer implemented", "status": "complete", "details": "DINO and layer position taps, selector masks, per-layer source ages/drift; no model outputs changed"}
+{"event": "two-decision parity validation", "status": "passed", "details": "instrumented vs uninstrumented actions, selector masks/schedule, outgoing KV+attention hashes exact"}
+{"event": "nine-scenario replay", "status": "complete", "episodes": 9, "decisions": 1186, "successes": 8, "failures": ["task 7 state 0 horizon"]}
+{"event": "MEM-01A-E analysis", "status": "passed", "records": 1186, "validation_warnings": 0, "calibration_cutoff": 0.05570436269044876}
+{"event": "report generation", "status": "complete", "timestamp_utc": "2026-12-16T08:27:52.595967+00:00"}

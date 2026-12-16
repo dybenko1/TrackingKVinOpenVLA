@@ -1,0 +1,416 @@
+{
+  "experiment_id": "V2-MEM-01",
+  "calibration_states": [
+    0
+  ],
+  "heldout_states": [
+    1,
+    2
+  ],
+  "primary_change_cutoff_p95_state0": 0.05570436269044876,
+  "sensitivity_cutoffs": [
+    0.01,
+    0.025,
+    0.05,
+    0.1
+  ],
+  "episodes": 9,
+  "decisions": 1186,
+  "categories": {
+    "0": "GRIPPER",
+    "1": "FOREGROUND",
+    "2": "RELEVANT_BACKGROUND",
+    "3": "BACKGROUND"
+  },
+  "age_convention": "Observer raw age_before=t-source_step is retained as age_capture_before; analyzed pre-decision age is prior decision age_after (unknown at first decision). Post-decision reused age increments by one; recomputed age resets to zero.",
+  "limitations": [
+    "Results describe the nine regression scenarios only.",
+    "Feature drift is a proxy, not proof of KV equivalence.",
+    "The group analysis is an offline tiled invalidation simulation."
+  ],
+  "mem01a": {
+    "calibration": {
+      "GRIPPER": {
+        "equal_episode_update_rate": 0.288016155291063,
+        "ci95": [
+          0.19837645865043121,
+          0.41200324412003236
+        ],
+        "episodes": 3
+      },
+      "FOREGROUND": {
+        "equal_episode_update_rate": 0.12378852707088571,
+        "ci95": [
+          0.05863719080676686,
+          0.22555774278215224
+        ],
+        "episodes": 3
+      },
+      "RELEVANT_BACKGROUND": {
+        "equal_episode_update_rate": 0.021350979999956044,
+        "ci95": [
+          0.010765393199422345,
+          0.03969508227200892
+        ],
+        "episodes": 3
+      },
+      "BACKGROUND": {
+        "equal_episode_update_rate": 0.02693446760128469,
+        "ci95": [
+          0.015542890977721857,
+          0.04645199761478832
+        ],
+        "episodes": 3
+      }
+    },
+    "heldout": {
+      "GRIPPER": {
+        "equal_episode_update_rate": 0.39349804899459295,
+        "ci95": [
+          0.37401734650203006,
+          0.4209134978508356
+        ],
+        "episodes": 6
+      },
+      "FOREGROUND": {
+        "equal_episode_update_rate": 0.17075070450489596,
+        "ci95": [
+          0.13207176800028433,
+          0.21226872746898465
+        ],
+        "episodes": 6
+      },
+      "RELEVANT_BACKGROUND": {
+        "equal_episode_update_rate": 0.030966267230520653,
+        "ci95": [
+          0.026470058646417813,
+          0.03551146783827626
+        ],
+        "episodes": 6
+      },
+      "BACKGROUND": {
+        "equal_episode_update_rate": 0.03834179744456568,
+        "ci95": [
+          0.034893574641804224,
+          0.04180478089345658
+        ],
+        "episodes": 6
+      }
+    }
+  },
+  "mem01b": {
+    "calibration": {
+      "1": {
+        "episodes": 3,
+        "patch_transition_pairs": 1269,
+        "known_current_category_pairs": 1269,
+        "future_change_probability_equal_episode": 0.12984058962153575,
+        "future_change_probability_ci95": [
+          0.06948640483383686,
+          0.18385650224215247
+        ],
+        "continued_background_probability_equal_episode": 0.8755271643933433,
+        "continued_background_probability_ci95": [
+          0.8353658536585366,
+          0.9033232628398792
+        ],
+        "future_mean_cosine_distance_equal_episode": 0.02743312263258016,
+        "episodes_for_change_ci": 3,
+        "episodes_for_retention_ci": 3
+      },
+      "2": {
+        "episodes": 3,
+        "patch_transition_pairs": 1096,
+        "known_current_category_pairs": 1096,
+        "future_change_probability_equal_episode": 0.09861033357487263,
+        "future_change_probability_ci95": [
+          0.03754266211604096,
+          0.17048346055979643
+        ],
+        "continued_background_probability_equal_episode": 0.9297893778771047,
+        "continued_background_probability_ci95": [
+          0.9024390243902439,
+          0.9556313993174061
+        ],
+        "future_mean_cosine_distance_equal_episode": 0.02291792902984055,
+        "episodes_for_change_ci": 3,
+        "episodes_for_retention_ci": 3
+      },
+      "3-4": {
+        "episodes": 3,
+        "patch_transition_pairs": 1955,
+        "known_current_category_pairs": 1955,
+        "future_change_probability_equal_episode": 0.06975116572115153,
+        "future_change_probability_ci95": [
+          0.0166358595194085,
+          0.12642045454545456
+        ],
+        "continued_background_probability_equal_episode": 0.9464242112620832,
+        "continued_background_probability_ci95": [
+          0.9366197183098591,
+          0.9537892791127541
+        ],
+        "future_mean_cosine_distance_equal_episode": 0.016980884059521407,
+        "episodes_for_change_ci": 3,
+        "episodes_for_retention_ci": 3
+      },
+      "5-9": {
+        "episodes": 3,
+        "patch_transition_pairs": 4166,
+        "known_current_category_pairs": 4166,
+        "future_change_probability_equal_episode": 0.03465574063961795,
+        "future_change_probability_ci95": [
+          0.0169061707523246,
+          0.05059920106524634
+        ],
+        "continued_background_probability_equal_episode": 0.970586907754913,
+        "continued_background_probability_ci95": [
+          0.9621877110060769,
+          0.9788672865595943
+        ],
+        "future_mean_cosine_distance_equal_episode": 0.012901733426684906,
+        "episodes_for_change_ci": 3,
+        "episodes_for_retention_ci": 3
+      },
+      "10+": {
+        "episodes": 3,
+        "patch_transition_pairs": 45614,
+        "known_current_category_pairs": 45614,
+        "future_change_probability_equal_episode": 0.019606979072692408,
+        "future_change_probability_ci95": [
+          0.011772652706745152,
+          0.033879781420765025
+        ],
+        "continued_background_probability_equal_episode": 0.9899529394773593,
+        "continued_background_probability_ci95": [
+          0.9873224043715846,
+          0.9919424876966131
+        ],
+        "future_mean_cosine_distance_equal_episode": 0.007148800666929873,
+        "episodes_for_change_ci": 3,
+        "episodes_for_retention_ci": 3
+      }
+    },
+    "heldout": {
+      "1": {
+        "episodes": 6,
+        "patch_transition_pairs": 2418,
+        "known_current_category_pairs": 2417,
+        "future_change_probability_equal_episode": 0.15412074872631706,
+        "future_change_probability_ci95": [
+          0.12577674089541924,
+          0.1851730541094254
+        ],
+        "continued_background_probability_equal_episode": 0.8901102634083385,
+        "continued_background_probability_ci95": [
+          0.8627344955546498,
+          0.9163085908562864
+        ],
+        "future_mean_cosine_distance_equal_episode": 0.031496121821050285,
+        "episodes_for_change_ci": 6,
+        "episodes_for_retention_ci": 6
+      },
+      "2": {
+        "episodes": 6,
+        "patch_transition_pairs": 2141,
+        "known_current_category_pairs": 2140,
+        "future_change_probability_equal_episode": 0.13210050304739065,
+        "future_change_probability_ci95": [
+          0.12454198551723303,
+          0.13893116252225032
+        ],
+        "continued_background_probability_equal_episode": 0.9355125564693062,
+        "continued_background_probability_ci95": [
+          0.9226095073801496,
+          0.9504988662131518
+        ],
+        "future_mean_cosine_distance_equal_episode": 0.02832101616686925,
+        "episodes_for_change_ci": 6,
+        "episodes_for_retention_ci": 6
+      },
+      "3-4": {
+        "episodes": 6,
+        "patch_transition_pairs": 3878,
+        "known_current_category_pairs": 3876,
+        "future_change_probability_equal_episode": 0.1087844801055929,
+        "future_change_probability_ci95": [
+          0.08952069450269506,
+          0.12749394600951136
+        ],
+        "continued_background_probability_equal_episode": 0.9508934993890308,
+        "continued_background_probability_ci95": [
+          0.9414739580782936,
+          0.9602314000819001
+        ],
+        "future_mean_cosine_distance_equal_episode": 0.0241133618912035,
+        "episodes_for_change_ci": 6,
+        "episodes_for_retention_ci": 6
+      },
+      "5-9": {
+        "episodes": 6,
+        "patch_transition_pairs": 7750,
+        "known_current_category_pairs": 7744,
+        "future_change_probability_equal_episode": 0.0700845980869071,
+        "future_change_probability_ci95": [
+          0.060136043905788465,
+          0.08225476345583987
+        ],
+        "continued_background_probability_equal_episode": 0.9703682777664913,
+        "continued_background_probability_ci95": [
+          0.9671974029866087,
+          0.9730820865943213
+        ],
+        "future_mean_cosine_distance_equal_episode": 0.019536203795722174,
+        "episodes_for_change_ci": 6,
+        "episodes_for_retention_ci": 6
+      },
+      "10+": {
+        "episodes": 6,
+        "patch_transition_pairs": 69656,
+        "known_current_category_pairs": 69542,
+        "future_change_probability_equal_episode": 0.024211850588402656,
+        "future_change_probability_ci95": [
+          0.02090385003582638,
+          0.027916125875944258
+        ],
+        "continued_background_probability_equal_episode": 0.9890997413938666,
+        "continued_background_probability_ci95": [
+          0.9872307186355816,
+          0.9911268438459917
+        ],
+        "future_mean_cosine_distance_equal_episode": 0.008963760712087874,
+        "episodes_for_change_ci": 6,
+        "episodes_for_retention_ci": 6
+      }
+    }
+  },
+  "mem01c": {},
+  "mem01d": {
+    "stable_recomputed_patch_decision_count": 5351036,
+    "changed_reused_patch_decision_count": 143542,
+    "attribution_note": "Exact overlap attribution requires observer masks; this summary does not infer causal reasons from row counts."
+  },
+  "mem01e": {
+    "group_sizes": {
+      "1": 256,
+      "2": 64,
+      "4": 16
+    },
+    "records": 398496,
+    "by_split": {
+      "calibration": {
+        "1": {
+          "valid_group_decisions": 118272,
+          "episode_count": 3,
+          "changed_group_fraction_equal_episode": 0.05237965827696581,
+          "changed_group_fraction_ci95": [
+            0.03342608447488585,
+            0.0893305200729927
+          ],
+          "mean_hypothetical_stable_members_per_group_decision": 0.0,
+          "actual_stable_members_recomputed": 112332
+        },
+        "2": {
+          "valid_group_decisions": 29568,
+          "episode_count": 3,
+          "changed_group_fraction_equal_episode": 0.10199696913170318,
+          "changed_group_fraction_ci95": [
+            0.07063356164383562,
+            0.1594434306569343
+          ],
+          "mean_hypothetical_stable_members_per_group_decision": 0.19182900432900432,
+          "actual_stable_members_recomputed": 112332
+        },
+        "4": {
+          "valid_group_decisions": 7392,
+          "episode_count": 3,
+          "changed_group_fraction_equal_episode": 0.1926799196390633,
+          "changed_group_fraction_ci95": [
+            0.1329908675799087,
+            0.2846715328467153
+          ],
+          "mean_hypothetical_stable_members_per_group_decision": 2.1444805194805197,
+          "actual_stable_members_recomputed": 112332
+        }
+      },
+      "heldout": {
+        "1": {
+          "valid_group_decisions": 183040,
+          "episode_count": 6,
+          "changed_group_fraction_equal_episode": 0.07299748035842318,
+          "changed_group_fraction_ci95": [
+            0.06418943517126474,
+            0.08303929859154298
+          ],
+          "mean_hypothetical_stable_members_per_group_decision": 0.0,
+          "actual_stable_members_recomputed": 169465
+        },
+        "2": {
+          "valid_group_decisions": 45760,
+          "episode_count": 6,
+          "changed_group_fraction_equal_episode": 0.13902894257787224,
+          "changed_group_fraction_ci95": [
+            0.1283473758699867,
+            0.15055705610696823
+          ],
+          "mean_hypothetical_stable_members_per_group_decision": 0.26593094405594403,
+          "actual_stable_members_recomputed": 169465
+        },
+        "4": {
+          "valid_group_decisions": 11440,
+          "episode_count": 6,
+          "changed_group_fraction_equal_episode": 0.24763732386010853,
+          "changed_group_fraction_ci95": [
+            0.2316327555308367,
+            0.2659135280199334
+          ],
+          "mean_hypothetical_stable_members_per_group_decision": 2.8077797202797203,
+          "actual_stable_members_recomputed": 169465
+        }
+      }
+    },
+    "neighbor_cooccurrence_by_split": {
+      "calibration": {
+        "episodes": 3,
+        "valid_neighbor_pairs": 221760,
+        "observed_cochange_probability_equal_episode": 0.030136777770510853,
+        "observed_ci95": [
+          0.016533485540334854,
+          0.05679744525547445
+        ],
+        "independence_expected_probability_equal_episode": 0.006615336656520404,
+        "expected_ci95": [
+          0.0028389511268343826,
+          0.01369417832522303
+        ],
+        "excess_over_independence_equal_episode": 0.02352144111399045,
+        "excess_ci95": [
+          0.013220605022831051,
+          0.043103266930251426
+        ],
+        "episodes_for_ci": 3
+      },
+      "heldout": {
+        "episodes": 6,
+        "valid_neighbor_pairs": 343200,
+        "observed_cochange_probability_equal_episode": 0.04416811978258137,
+        "observed_ci95": [
+          0.03651681523709471,
+          0.05251677593565563
+        ],
+        "independence_expected_probability_equal_episode": 0.010105836383521902,
+        "expected_ci95": [
+          0.007866743070454976,
+          0.012536741436141694
+        ],
+        "excess_over_independence_equal_episode": 0.03406228339905948,
+        "excess_ci95": [
+          0.02865007216663974,
+          0.03990167328600042
+        ],
+        "episodes_for_ci": 6
+      }
+    },
+    "note": "Counterfactual group refresh triggers when any member has finite feature drift above the development-calibrated cutoff; stable finite-drift members in that group are hypothetical amplification. Actual per-token any-layer refresh is reported separately. Groups without finite drift are excluded from trigger denominators."
+  }
+}

@@ -1,0 +1,10 @@
+scenario,task_id,initial_state_id,success,policy_decisions,episode_wall_seconds,episode_status
+4/0,4,0,True,138,157.67078211298212,complete
+4/1,4,1,True,158,215.995022210991,complete
+4/2,4,2,True,127,142.77082594297826,complete
+5/0,5,0,True,107,122.10459454898955,complete
+5/1,5,1,True,94,106.85591612599092,complete
+5/2,5,2,True,88,101.40150716900826,complete
+7/0,7,0,False,220,323.14396802301053,complete
+7/1,7,1,True,129,153.61874599999283,complete
+7/2,7,2,True,125,163.5644923109794,complete

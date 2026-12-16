@@ -1,0 +1,13 @@
+{
+  "experiment_id": "V2-MEM-01",
+  "persistent_data_root": "cache/datasets/v2_mem_01/closed_loop",
+  "raw_npz_count": 1186,
+  "raw_npz_total_bytes": 493760701,
+  "raw_npz_manifest_sha256": "29367025da57958bd4c8519fb0136c823d6101bf5292932408e252dcd492fe8e",
+  "episode_ledger_count": 9,
+  "detailed_local_manifest": "experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_01/local_only/LOCAL_ARTIFACT_MANIFEST_DETAILED.json",
+  "detailed_local_manifest_sha256": "ff95ef9bb2ac29b399e17ebdc5642f3ff1dec7287c7c1cf7eab8b2e8f47a1bcc",
+  "analysis_tables": 8,
+  "analysis_tables_total_bytes": 115466108,
+  "policy_arrays_and_large_tables_committed": false
+}

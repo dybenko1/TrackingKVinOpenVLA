@@ -1,0 +1,92 @@
+{
+  "experiment_id": "V2-MEM-01",
+  "protocol": "THESIS_EXPERIMENT_MANAGEMENT.md v1.1",
+  "parent_policy": "V2-E3-Gripper frozen parent; no selection/cache/model changes",
+  "parent_v2_source_commit": "0889080716028aa808af65c3321018e8d4939c57",
+  "publication_base_commit": "154cb2cc2b14c53f752e9fdba3e64f8eb204efa7",
+  "policy_checkpoint_revision": "962318cec55ac10993ff0f5f43eda9a270b4c873",
+  "e3_checkpoint_sha256": "7ee1fe84b9cec2220d5a7bd3d9c5e3eb2c3a05e9b54679d0e065e671ed8564b4",
+  "gripper_checkpoint_sha256": "89c1cda35d59f4bed720c63b76100c969df3650fee22c630a384c0cf07fb255f",
+  "scenarios": [
+    {
+      "task_id": 4,
+      "initial_state_id": 0
+    },
+    {
+      "task_id": 4,
+      "initial_state_id": 1
+    },
+    {
+      "task_id": 4,
+      "initial_state_id": 2
+    },
+    {
+      "task_id": 5,
+      "initial_state_id": 0
+    },
+    {
+      "task_id": 5,
+      "initial_state_id": 1
+    },
+    {
+      "task_id": 5,
+      "initial_state_id": 2
+    },
+    {
+      "task_id": 7,
+      "initial_state_id": 0
+    },
+    {
+      "task_id": 7,
+      "initial_state_id": 1
+    },
+    {
+      "task_id": 7,
+      "initial_state_id": 2
+    }
+  ],
+  "policy_seed": 7,
+  "settling_steps": 10,
+  "horizon": 220,
+  "decisions_completed": 1186,
+  "observer": "passive native DINO block-23 hook and decoder-layer position pre-hooks; no outputs modified",
+  "feature_geometry": [
+    256,
+    1024
+  ],
+  "llm_layers": 32,
+  "llm_positions": "BOS 0; visual patch p mapped to absolute Llama position p+1",
+  "analysis_split": "initial-state 0 calibration; initial-states 1 and 2 held out within the established regression matrix",
+  "mem01a_primary_change_cutoff_quantile": 0.95,
+  "mem01a_cutoff_from_summary": 0.05570436269044876,
+  "group_sizes": [
+    1,
+    2,
+    4
+  ],
+  "group_refresh_rule": "counterfactual: any finite-drift patch above calibration cutoff triggers tile-level refresh",
+  "runtime": {
+    "condition": "V2-E3-Gripper",
+    "checkpoint": "/opt/openvla/cache/datasets/vla_cache_semantic_fgbg/openvla_checkpoint_overlay",
+    "torch": "2.6.0",
+    "transformers": "4.47.0",
+    "cuda": "12.8",
+    "gpu": "Orin",
+    "source_files": {
+      "policy_get_action": "/opt/openvla/cache/references/vla-cache-a490988/src/openvla/experiments/robot/robot_utils.py",
+      "model": "/opt/openvla/cache/huggingface/modules/transformers_modules/openvla_checkpoint_overlay/modeling_prismatic.py",
+      "processor": "/opt/openvla/cache/huggingface/modules/transformers_modules/openvla/openvla-7b/47a0ec7fc4ec123775a391911046cf33cf9ed83f/processing_prismatic.py",
+      "decoder": "/opt/openvla/cache/references/transformers-2302fce58afa3a4f8461625b1394f9e9c8a7f1ea/src/transformers/models/llama/modeling_llama.py",
+      "attention": "/opt/openvla/cache/references/transformers-2302fce58afa3a4f8461625b1394f9e9c8a7f1ea/src/transformers/models/llama/modeling_llama.py"
+    },
+    "source_sha256": {
+      "policy_get_action": "41c57909cbc661181d0085db8cb7427553da6a016ed73b6d7df188d36430043d",
+      "model": "d99f23bbd9bd21bccbcdec681b1772d3bbd27cbbfb084bdfe5137dac55c7d680",
+      "processor": "06563586bbc73d36501a14a231a3174904ede830d33174d0c625ece8e931ef1e",
+      "decoder": "8ba89a545ade3f3ee3176fea6c68f61ba36fcf988b1a4b3dadd570fc011c3547",
+      "attention": "8ba89a545ade3f3ee3176fea6c68f61ba36fcf988b1a4b3dadd570fc011c3547"
+    },
+    "configured_attention": "sdpa",
+    "model_dtype": "torch.bfloat16"
+  }
+}

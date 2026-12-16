@@ -1,0 +1,206 @@
+{
+  "experiment_id": "V2-MEM-01",
+  "publication_note": "Compact reproducibility bundle. Full patch/layer CSVs and NPZ arrays remain local and are enumerated with hashes in the ignored local_only manifest.",
+  "files": [
+    {
+      "path": "experiments/kv_cache/experiments/vla_cache_semantic_fgbg/v2_mem_01/passive_runner.py",
+      "bytes": 20926,
+      "sha256": "61e4ea1c5ec38b123170df26ebe8a28a022d4ebe34a0f5de0cf9448c7477f3a1"
+    },
+    {
+      "path": "experiments/kv_cache/experiments/vla_cache_semantic_fgbg/v2_mem_01/passive_observer.py",
+      "bytes": 5969,
+      "sha256": "82d172e020df4a48eeeb90aed136c52b46778184bc21b09c6329aa326b263a99"
+    },
+    {
+      "path": "experiments/kv_cache/experiments/vla_cache_semantic_fgbg/v2_mem_01/test_analyze_mem01.py",
+      "bytes": 2938,
+      "sha256": "3c11239853f49baafa22bac6058ffdfddeec2b745beea602504c61c1f9e14325"
+    },
+    {
+      "path": "experiments/kv_cache/experiments/vla_cache_semantic_fgbg/v2_mem_01/analyze_mem01.py",
+      "bytes": 37119,
+      "sha256": "23b43999cebd7c611c67bb00c5a36be08702c9c51d5fdcb22a3c67630224687a"
+    },
+    {
+      "path": "experiments/kv_cache/experiments/vla_cache_semantic_fgbg/v2_mem_01/build_mem01_report.py",
+      "bytes": 15960,
+      "sha256": "5c58967fdd6cf8d70876d8a4d9c69675df0e682279f65acefbdb98845c48d8e2"
+    },
+    {
+      "path": "experiments/kv_cache/experiments/vla_cache_semantic_fgbg/v2_mem_01/persistent_supervisor.sh",
+      "bytes": 3383,
+      "sha256": "b682f211aba24ae05b39347ae11cec4fd13ec910a9029e361678fc304a05d41c"
+    },
+    {
+      "path": "experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_01/CONFIGURATION_LINEAGE.md",
+      "bytes": 1450,
+      "sha256": "e7add1b849adb63eddf6d2c5bf800b59ab22016dfce62c537dc60954ca4dac76"
+    },
+    {
+      "path": "experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_01/EXPERIMENT_DESIGN.md",
+      "bytes": 4235,
+      "sha256": "c43104d9a3cb4c531bde9e8be059e26a44e53a4bc3041b054cd63799ad646510"
+    },
+    {
+      "path": "experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_01/INSTRUMENTATION_VALIDATION.json",
+      "bytes": 4603,
+      "sha256": "f9f926198000cc2e9612b101b1ce109dcd9f330e378a5ec7d2836a26bff42da6"
+    },
+    {
+      "path": "experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_01/INSTRUMENTATION_VALIDATION.md",
+      "bytes": 1621,
+      "sha256": "6345c6680b82ad967436b8ca750deb531f0b3f3b071b7a2f34adef43999dae75"
+    },
+    {
+      "path": "experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_01/LOCAL_ARTIFACT_MANIFEST.json",
+      "bytes": 675,
+      "sha256": "43c097f2b959ee3f6671526640b6c241c62a4e80a7a01497d176c2a705517e2d"
+    },
+    {
+      "path": "experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_01/MEMORY_UPDATE_FREQUENCY_REPORT.md",
+      "bytes": 8857,
+      "sha256": "7071007e1c02081176d3ab84858a2730227be23763abcc3c14a301d6b022f0ae"
+    },
+    {
+      "path": "experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_01/README.md",
+      "bytes": 436,
+      "sha256": "09185a0258d043a586cf9d635aeef23ac6271c7a0df9ad0375e90740ddbcf657"
+    },
+    {
+      "path": "experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_01/RUNTIME_MANIFEST.json",
+      "bytes": 2081,
+      "sha256": "88c63539c52a7fb656df285eb2b36c626ca841f73d8d63495f78d4485ba332d6"
+    },
+    {
+      "path": "experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_01/RUN_HISTORY.jsonl",
+      "bytes": 746,
+      "sha256": "3077b751da85232978d4791251f69c05f415336549136b778a4709e498948080"
+    },
+    {
+      "path": "experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_01/RUN_STATUS.json",
+      "bytes": 1461,
+      "sha256": "4ec52a0dc88e26cae46af198b1cb02d136ef024581b7a76ea8bd656571cb9811"
+    },
+    {
+      "path": "experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_01/configuration.json",
+      "bytes": 3432,
+      "sha256": "7c1748811f2e2f429d1955ba0a25e312b7e9c9d77e0f7a618b0149c9a16fa606"
+    },
+    {
+      "path": "experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_01/mem01a_category_transitions.csv",
+      "bytes": 2169,
+      "sha256": "7dd1920721192edf51ac96123d59b4aa53b0751515545af309d4348efbce0fd6"
+    },
+    {
+      "path": "experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_01/mem01a_compact.csv",
+      "bytes": 748,
+      "sha256": "c75623691d8c37a7ee66c693fc9aebe231510d88e743c0dfce7f4eec0c46dd69"
+    },
+    {
+      "path": "experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_01/mem01b_compact.csv",
+      "bytes": 1842,
+      "sha256": "1a3eb4023c6aa10787be8ba889afbbb8c2c92e958cffce03ad9f1f333c5d807f"
+    },
+    {
+      "path": "experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_01/mem01c_category_summary.csv",
+      "bytes": 592,
+      "sha256": "d39ba64c88e289768a2fc976a6d18134e3a8c129f43cb4d9b6c73a41aeeef28e"
+    },
+    {
+      "path": "experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_01/mem01d_category_summary.csv",
+      "bytes": 667,
+      "sha256": "726bcd0698a4eaeabc533fbc454d93c77fae487f4d9844a712e69dd7be2f45a7"
+    },
+    {
+      "path": "experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_01/mem01e_compact.csv",
+      "bytes": 517,
+      "sha256": "ab9e50a1b9cf5aeccc8cbc40238b907cc936f02f5de3b1bb1865979d73bd9cac"
+    },
+    {
+      "path": "experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_01/mem01e_neighbor_compact.csv",
+      "bytes": 649,
+      "sha256": "6618f5fe14179e6fe4a9149dd2d999d028d9af40f11f346011d1aa5b2df1d90b"
+    },
+    {
+      "path": "experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_01/scenario_results.csv",
+      "bytes": 496,
+      "sha256": "d138f800361eab12b85ff51873a498f9f2acadabd72d8bb35805bf1582e02e08"
+    },
+    {
+      "path": "experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_01/summary.json",
+      "bytes": 14017,
+      "sha256": "4b9168786582d8502043951c42057d4e6e0dd79154b2caf11b2ab41529ec91fc"
+    },
+    {
+      "path": "experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_01/validation.json",
+      "bytes": 95,
+      "sha256": "523885a807f0ef881c3aa70c4eedd89dffadf836ce9f5ff278b61b8ec1b6ab20"
+    },
+    {
+      "path": "experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_01/runtime/V2-E3-Gripper.json",
+      "bytes": 1402,
+      "sha256": "1f8b9e46923e1b2bdd2ba6bcb163b57136a420d06a68386043e70b17bc25ad09"
+    },
+    {
+      "path": "experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_01/figures/mem01_spatial_kv_refresh_frequency_heldout.svg",
+      "bytes": 24386,
+      "sha256": "1745f952e67347884935c311f408c37ecf0e1c4dccccabeb6f4744e0c32850c3"
+    },
+    {
+      "path": "experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_01/figures/mem01_spatial_mean_consecutive_feature_drift_heldout.svg",
+      "bytes": 24389,
+      "sha256": "2e074d047bde61eb8c872b74af73a008d0abf200bda14d7276f64bf4ed19c9e2"
+    },
+    {
+      "path": "experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_01/figures/mem01_spatial_mean_kv_age_heldout.svg",
+      "bytes": 24368,
+      "sha256": "3c5fc37b2d8d10f98d5ee06c6a670d9291333325dcc898f2174b815189f61c02"
+    },
+    {
+      "path": "experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_01/figures/mem01_spatial_semantic_category_persistence_heldout.svg",
+      "bytes": 24360,
+      "sha256": "60f678e01cf668c471c56aac2c875a2aeab2a7a671e07b0d5c39e151ff2ae9bd"
+    },
+    {
+      "path": "experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_01/figures/mem01a_calibration.svg",
+      "bytes": 1239,
+      "sha256": "80364653a0e735ed51666a13b35674435e363864bcdb5df0332586736d6d91e1"
+    },
+    {
+      "path": "experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_01/figures/mem01a_heldout.svg",
+      "bytes": 1235,
+      "sha256": "bbedb6aa59a5ac7fce633820f5a0db2e58a9653a0c3868a7b8c722fab511f8f3"
+    },
+    {
+      "path": "experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_01/figures/mem01b_background_retention.svg",
+      "bytes": 1391,
+      "sha256": "c2f9f789ef9f1e0a61b5ef0b113cc4ac4e2cb95edfddd697e7566b72c8f051a2"
+    },
+    {
+      "path": "experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_01/figures/mem01b_persistence.svg",
+      "bytes": 1389,
+      "sha256": "7514f4e465e403d372ca0c825fe5b7a76883d42ced40dce56c77513910232567"
+    },
+    {
+      "path": "experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_01/figures/mem01c_age_by_layer.svg",
+      "bytes": 18313,
+      "sha256": "8fecf2126b732c67ba5b67771c1da33377f01a8cc6359ed0efd36e4b32035642"
+    },
+    {
+      "path": "experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_01/figures/mem01d_changed_recomputed.svg",
+      "bytes": 3059,
+      "sha256": "e73d8957164376e758b833d8d866bd9b4e14dd37ac812dfefda6d848e643a0ae"
+    },
+    {
+      "path": "experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_01/figures/mem01e_grouping.svg",
+      "bytes": 1036,
+      "sha256": "8220eadfd8dff0533673e648bd0d14dcfc08bb798df780fc4da95872ded714b9"
+    },
+    {
+      "path": "experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_01/figures/mem01e_neighbor_cooccurrence.svg",
+      "bytes": 1210,
+      "sha256": "4ca681ae3a9ac7aefee11c57688a74803ebc2076c3f979f2d813988ee57f58ab"
+    }
+  ]
+}
