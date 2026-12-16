@@ -1,0 +1,33 @@
+{
+  "checkpoint_rev": "962318cec55ac10993ff0f5f43eda9a270b4c873",
+  "overlay": "/opt/openvla/cache/datasets/vla_cache_semantic_fgbg/openvla_checkpoint_overlay",
+  "overlay_config_sha256": "0c14337b023e36172d39b458ba316b278d08367453f0a85f6661cbb0efebc067",
+  "openvla_weight_shards": {
+    "model-00001-of-00004.safetensors": {
+      "overlay_symlink": "/opt/openvla/cache/huggingface/transformers/models--openvla--openvla-7b-finetuned-libero-spatial/blobs/094ba8d798d0e13152230897e893d4d12ca3fe11ddb218f27545b1e6e7536134",
+      "matches_parent_blob_id": true
+    },
+    "model-00002-of-00004.safetensors": {
+      "overlay_symlink": "/opt/openvla/cache/huggingface/transformers/models--openvla--openvla-7b-finetuned-libero-spatial/blobs/086780bb21b61eee9fb54acc0b938017c599e9d741bcdda18da23c4617fa36d7",
+      "matches_parent_blob_id": true
+    },
+    "model-00003-of-00004.safetensors": {
+      "overlay_symlink": "/opt/openvla/cache/huggingface/transformers/models--openvla--openvla-7b-finetuned-libero-spatial/blobs/d696e042cf49abd0b5846e73cbd4931d75a5467ae44857bf8e54a90ed6588308",
+      "matches_parent_blob_id": true
+    },
+    "model-00004-of-00004.safetensors": {
+      "overlay_symlink": "/opt/openvla/cache/huggingface/transformers/models--openvla--openvla-7b-finetuned-libero-spatial/blobs/234f92229d4055749c17e904e4d3f1c9a9af3eb13f96f14eaaa4530c0c376473",
+      "matches_parent_blob_id": true
+    }
+  },
+  "e3_sha256_verified_at_load": "7ee1fe84b9cec2220d5a7bd3d9c5e3eb2c3a05e9b54679d0e065e671ed8564b4",
+  "gripper_sha256_verified_at_load": "89c1cda35d59f4bed720c63b76100c969df3650fee22c630a384c0cf07fb255f",
+  "inherited_source_sha256_equal_to_v2": {
+    "policy_get_action": true,
+    "model": true,
+    "processor": true,
+    "decoder": true,
+    "attention": true
+  },
+  "note": "OpenVLA weight identity verified by the exact reused content-addressed blob targets from the parent checkpoint manifest. E3 and detector payload digests checked by their runtime loaders."
+}
