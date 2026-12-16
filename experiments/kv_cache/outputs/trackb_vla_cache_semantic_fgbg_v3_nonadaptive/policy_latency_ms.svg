@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="190">
+<rect width="700" height="190" fill="white"/>
+<g font-family="sans-serif" fill="#182f42"><text x="12" y="21">Complete policy call (ms)</text>
+<text x="12" y="53">F0-Original</text>
+<rect x="183" y="36" width="331.56" height="23" fill="#316889"/>
+<text x="522.56" y="53">899.00</text>
+<text x="12" y="88">V0-Cache</text>
+<rect x="183" y="71" width="350.00" height="23" fill="#316889"/>
+<text x="541.00" y="88">949.00</text>
+<text x="12" y="123">V2-E3-Gripper</text>
+<rect x="183" y="106" width="343.29" height="23" fill="#316889"/>
+<text x="534.29" y="123">930.79</text>
+<text x="12" y="158">V3-NonAdaptive</text>
+<rect x="183" y="141" width="337.45" height="23" fill="#316889"/>
+<text x="528.45" y="158">914.97</text>
+</g></svg>

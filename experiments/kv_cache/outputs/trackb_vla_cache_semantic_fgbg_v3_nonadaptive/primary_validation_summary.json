@@ -1,0 +1,17 @@
+{
+  "all_decision_ledgers_verified": true,
+  "validated_checks": [
+    "full attention key-context width across all layers",
+    "uniform active hidden and Q/K/V rows across all layers",
+    "actual omitted K/V and hidden row arithmetic at each decision",
+    "seven Llama forwards in each decision"
+  ],
+  "counts": {
+    "episodes": 9,
+    "successes": 8,
+    "decisions": 1133,
+    "initial": 9,
+    "selective": 1079,
+    "fallback": 45
+  }
+}

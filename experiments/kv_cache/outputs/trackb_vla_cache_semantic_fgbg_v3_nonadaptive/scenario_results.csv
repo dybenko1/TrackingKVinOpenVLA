@@ -1,0 +1,37 @@
+condition,task_id,initial_state_id,success,episode_status,policy_decisions,episode_wall_seconds,control_hz,paper_action_hz,configured_attention,actual_attention
+F0-Original,4,0,True,complete,144,138.5409324259963,1.0394040048555306,1.1013411254064271,flash_attention_2,flash_attention_2 via LlamaAttention
+F0-Original,4,1,True,complete,137,131.6717828369583,1.0404658997413236,1.1037743111637859,flash_attention_2,flash_attention_2 via LlamaAttention
+F0-Original,4,2,True,complete,129,123.63142788899131,1.0434240079782071,1.1070064938498918,flash_attention_2,flash_attention_2 via LlamaAttention
+F0-Original,5,0,True,complete,100,96.13272435695399,1.0402285035498036,1.10170726883358,flash_attention_2,flash_attention_2 via LlamaAttention
+F0-Original,5,1,True,complete,94,89.92831732996274,1.045276980498785,1.1095416153949338,flash_attention_2,flash_attention_2 via LlamaAttention
+F0-Original,5,2,True,complete,89,85.11119275400415,1.0456909029254897,1.1098576017426052,flash_attention_2,flash_attention_2 via LlamaAttention
+F0-Original,7,0,True,complete,123,120.37099063303322,1.0218408883497658,1.085860130482401,flash_attention_2,flash_attention_2 via LlamaAttention
+F0-Original,7,1,True,complete,124,119.10331700899405,1.0411129019239336,1.1093711884413668,flash_attention_2,flash_attention_2 via LlamaAttention
+F0-Original,7,2,True,complete,199,191.13340374396648,1.0411576213364109,1.1068640568466503,flash_attention_2,flash_attention_2 via LlamaAttention
+V0-Cache,4,0,True,complete,140,144.19601893302752,0.9709005909866598,1.0260496389055513,sdpa,manual (attention output fallback)
+V0-Cache,4,1,True,complete,146,143.97385442903033,1.0140730105407327,1.0769529277604113,sdpa,manual (attention output fallback)
+V0-Cache,4,2,False,complete,220,216.89496426895494,1.014315849800896,1.0733596980244149,sdpa,manual (attention output fallback)
+V0-Cache,5,0,True,complete,103,102.24389979301486,1.0073950642387057,1.0675423020938504,sdpa,manual (attention output fallback)
+V0-Cache,5,1,True,complete,97,95.36938622099115,1.0170978743139898,1.0760264552914436,sdpa,manual (attention output fallback)
+V0-Cache,5,2,True,complete,86,84.57190032000653,1.0168862195905468,1.0780159107036802,sdpa,manual (attention output fallback)
+V0-Cache,7,0,True,complete,111,119.19004172203131,0.9312858557333867,0.9822402436359301,sdpa,manual (attention output fallback)
+V0-Cache,7,1,True,complete,149,148.47784226195654,1.003516738458,1.0672508220882098,sdpa,manual (attention output fallback)
+V0-Cache,7,2,False,complete,220,236.62838349398226,0.9297278574596477,0.9805897588910742,sdpa,manual (attention output fallback)
+V2-E3-Gripper,4,0,True,complete,138,138.37322524399497,0.9973027640041139,1.057233315545393,sdpa,manual (attention output fallback)
+V2-E3-Gripper,4,1,True,complete,158,156.6109033540124,1.0088697313931432,1.069197144708672,sdpa,manual (attention output fallback)
+V2-E3-Gripper,4,2,True,complete,127,125.14577030797955,1.01481655902119,1.0755559157795378,sdpa,manual (attention output fallback)
+V2-E3-Gripper,5,0,True,complete,107,104.2616326729767,1.0262643817943304,1.0881868206803704,sdpa,manual (attention output fallback)
+V2-E3-Gripper,5,1,True,complete,94,91.45671580999624,1.0278086105266178,1.0901741028995147,sdpa,manual (attention output fallback)
+V2-E3-Gripper,5,2,True,complete,88,85.65019400394522,1.0274349173797148,1.090745963951569,sdpa,manual (attention output fallback)
+V2-E3-Gripper,7,0,False,complete,220,222.4827687870129,0.9888406243748714,1.0514644989280446,sdpa,manual (attention output fallback)
+V2-E3-Gripper,7,1,True,complete,129,130.93182025902206,0.9852456014496679,1.0468615164424948,sdpa,manual (attention output fallback)
+V2-E3-Gripper,7,2,True,complete,125,128.27350773400394,0.974480250896451,1.0324533814653538,sdpa,manual (attention output fallback)
+V3-E3-Gripper-NonAdaptive,4,0,True,complete,132,138.74977538199164,0.9513528914666071,1.0050380438799638,sdpa,manual (attention output fallback)
+V3-E3-Gripper-NonAdaptive,4,1,False,complete,220,219.64659504895099,1.0016089707694775,1.0648706389559561,sdpa,manual (attention output fallback)
+V3-E3-Gripper-NonAdaptive,4,2,True,complete,124,122.21430434501963,1.0146111837280456,1.0751828614613357,sdpa,manual (attention output fallback)
+V3-E3-Gripper-NonAdaptive,5,0,True,complete,106,107.86044532194501,0.9827513662085123,1.0406931533862522,sdpa,manual (attention output fallback)
+V3-E3-Gripper-NonAdaptive,5,1,True,complete,99,93.55857629701495,1.0581606082344657,1.1242899164029878,sdpa,manual (attention output fallback)
+V3-E3-Gripper-NonAdaptive,5,2,True,complete,86,80.95174436504021,1.062361295294582,1.1269518383852741,sdpa,manual (attention output fallback)
+V3-E3-Gripper-NonAdaptive,7,0,True,complete,119,113.83449245995143,1.0453773494168814,1.1104531003925213,sdpa,manual (attention output fallback)
+V3-E3-Gripper-NonAdaptive,7,1,True,complete,119,113.91041179501917,1.0446806233493344,1.1125480797252032,sdpa,manual (attention output fallback)
+V3-E3-Gripper-NonAdaptive,7,2,True,complete,128,122.27323530596914,1.0468357991812398,1.1170629761469022,sdpa,manual (attention output fallback)

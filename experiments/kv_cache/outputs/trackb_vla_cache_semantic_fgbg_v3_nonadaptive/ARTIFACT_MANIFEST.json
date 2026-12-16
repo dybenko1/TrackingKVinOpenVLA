@@ -1,0 +1,171 @@
+{
+  "experiment": "V3-NONADAPTIVE-01",
+  "source": "cache/datasets/v3_nonadaptive_01",
+  "files": [
+    {
+      "path": "COMPARATIVE_LATENCY_REPORT.md",
+      "bytes": 3678,
+      "sha256": "caf78e408843a002b9abc09a2f1101c73e99e0d473ddefff32f26e024a82f01c"
+    },
+    {
+      "path": "CONFIGURATION_LINEAGE.md",
+      "bytes": 1368,
+      "sha256": "7ab260552e6efa23a99a3873da81c70188503195c000c9b938f0ccaed7f0adfb"
+    },
+    {
+      "path": "EXPERIMENT_DESIGN.md",
+      "bytes": 1196,
+      "sha256": "81b2cdad3fb0af0ca194b57cf9e750ded29bc3ea5daa0f77e033d4b1ed7293e8"
+    },
+    {
+      "path": "IMPLEMENTATION_DIFF.md",
+      "bytes": 2989,
+      "sha256": "62cce503e917027c7ecd7c7cf39c432ef418cbbc2028d6763972b079396c2d81"
+    },
+    {
+      "path": "INSTRUMENTATION_VALIDATION.md",
+      "bytes": 3694,
+      "sha256": "b34f97a0da60a1520c25bbeb6a13f50be522d6adca5cbee9bedbccda16f477ef"
+    },
+    {
+      "path": "RUN_HISTORY.jsonl",
+      "bytes": 17196,
+      "sha256": "bbcdb9cae6b7252c9bf20c257b65df3e022567f494dd15ab0c0764df8c1c07af"
+    },
+    {
+      "path": "RUN_STATUS.json",
+      "bytes": 188,
+      "sha256": "330e83277ac4f266e4d9a9303da3efd6037d2c2071d33c383241da54d156d4cc"
+    },
+    {
+      "path": "aggregate_parent.py",
+      "bytes": 6922,
+      "sha256": "dd6565e182e27b92ba1ecb05515b4378bd8ced3ce1899f64b0e6bd30731f5111"
+    },
+    {
+      "path": "checkpoint_manifest.json",
+      "bytes": 1987,
+      "sha256": "4727bcf452cad52f59f905243cd42ab1267872544861af4955a5848d3aca05ff"
+    },
+    {
+      "path": "collect_telemetry.py",
+      "bytes": 1831,
+      "sha256": "ce8fe376b050d0a3f85750bad240387aadaca2b8ac589e320f1b52c480389ddd"
+    },
+    {
+      "path": "comparative_summary.csv",
+      "bytes": 5771,
+      "sha256": "3bfc73eb8184570ebe63015c716a979fc4b5f22b9de7a2437753e9fc1d26419f"
+    },
+    {
+      "path": "computational_efficiency.csv",
+      "bytes": 2931,
+      "sha256": "e174ce0801bec078d0412304478b45c6e8acdd617c1f55426285953abb115a12"
+    },
+    {
+      "path": "decision_class_summary.csv",
+      "bytes": 4345,
+      "sha256": "00285ed19b35248222587626af8fdf5970a913f6e3e9adde703d193230252549"
+    },
+    {
+      "path": "episode_latency.py",
+      "bytes": 23771,
+      "sha256": "ba40d47a9a3cc512d13bfe368c927d38e5141d3eebeb50fd9eef9176a454263b"
+    },
+    {
+      "path": "experiment_runtime_config.json",
+      "bytes": 991,
+      "sha256": "3ade93f084a3424a9164de86380356bf67c1dc657d63998974602d4f7d561767"
+    },
+    {
+      "path": "paired_comparisons.csv",
+      "bytes": 3408,
+      "sha256": "65fa9dbca45cd2fdcc0dfd7a0f16028358ce83380c76f98d0dbab0cbe9ff375f"
+    },
+    {
+      "path": "paper_prefill_cuda_ms.svg",
+      "bytes": 794,
+      "sha256": "59031e36ad78a3cb60d66705bbdfda24f80c5451fc7576252f10890e71b1b912"
+    },
+    {
+      "path": "parent_runtime_config.json",
+      "bytes": 1302,
+      "sha256": "fbd1602c9dd5a0498654d4f0295218daa501e16773798722c19429c29279af47"
+    },
+    {
+      "path": "per_decision_latency.csv.gz",
+      "bytes": 831097,
+      "sha256": "3815814d3a304768c14d23e3cb320e0ef847cc54832f02f259da222812ce546e"
+    },
+    {
+      "path": "per_layer_reuse.svg",
+      "bytes": 1734,
+      "sha256": "0c702376525c261b0d20ae852b28ce30b757e38f698e1ce5e7ef3c27bf76cac9"
+    },
+    {
+      "path": "per_layer_reuse_summary.csv",
+      "bytes": 4210,
+      "sha256": "56b98ab0b2bf9b11a173bc5d427d0743d77ff4c0b7d03b74b91d0a7efe4d11cc"
+    },
+    {
+      "path": "policy_latency_ms.svg",
+      "bytes": 794,
+      "sha256": "db701c2648a0cc689fd55c705c8653fb487b12272627fc28c3f0c9c651dce60e"
+    },
+    {
+      "path": "primary_validation_summary.json",
+      "bytes": 447,
+      "sha256": "89edc1be59cb49b0cb54b7598b71e211eff9025fec6fb6eed970159cf53f93fd"
+    },
+    {
+      "path": "publish_completed.sh",
+      "bytes": 1742,
+      "sha256": "fda7c1e0ab6184255cdc5ef15af67fe30e3290a02391f973e14f0a96cc95b8a5"
+    },
+    {
+      "path": "publish_when_complete.sh",
+      "bytes": 568,
+      "sha256": "f6ce63e1d9287669a8e27579877d144484d374df117f0b890b2569f5d158f77e"
+    },
+    {
+      "path": "report_v3.py",
+      "bytes": 8123,
+      "sha256": "413525c27b4564b2de9372d98a5dd3c657d774992f5ec375736b7f894af05268"
+    },
+    {
+      "path": "run_latency_matrix.py",
+      "bytes": 3735,
+      "sha256": "57bff40de4a212c490c4c103d3253269c3a8990a22ccd498c1a7442a33fa4f3f"
+    },
+    {
+      "path": "runtime/V3-E3-Gripper-NonAdaptive.json",
+      "bytes": 2233,
+      "sha256": "98117345035b6e20b635f4dc3b33284a3e1d701dc8d79cfbea851ca124a52153"
+    },
+    {
+      "path": "scenario_results.csv",
+      "bytes": 5095,
+      "sha256": "9db52bdd3880fcf62858641e1c1fc7cb01e2c72bfb00a221c510fa6b3a8bc313"
+    },
+    {
+      "path": "subsequent_decode_cuda_ms.svg",
+      "bytes": 793,
+      "sha256": "1960ca06aa37f329256a6261693b13184a9e05b1b8858d143454e00d370c5aad"
+    },
+    {
+      "path": "telemetry.jsonl",
+      "bytes": 31947,
+      "sha256": "a9f7bf44ad273e8e557557d9dac997731ba3bdbba510af41eb041de568eebac5"
+    },
+    {
+      "path": "uniform_reuse.py",
+      "bytes": 1480,
+      "sha256": "c61c9de79589ed126d69647057b75369172ae568405f304b56c7d69373e1de61"
+    },
+    {
+      "path": "validation/V3-E3-Gripper-NonAdaptive.json",
+      "bytes": 5278,
+      "sha256": "c7beca490859ed1a5ff5341ba616d8e1053d49cbc60f215e15a957877f6ea814"
+    }
+  ]
+}

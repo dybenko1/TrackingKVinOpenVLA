@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="190">
+<rect width="700" height="190" fill="white"/>
+<g font-family="sans-serif" fill="#182f42"><text x="12" y="21">Subsequent decoding (ms)</text>
+<text x="12" y="53">F0-Original</text>
+<rect x="183" y="36" width="312.46" height="23" fill="#316889"/>
+<text x="503.46" y="53">566.86</text>
+<text x="12" y="88">V0-Cache</text>
+<rect x="183" y="71" width="347.43" height="23" fill="#316889"/>
+<text x="538.43" y="88">630.30</text>
+<text x="12" y="123">V2-E3-Gripper</text>
+<rect x="183" y="106" width="347.12" height="23" fill="#316889"/>
+<text x="538.12" y="123">629.74</text>
+<text x="12" y="158">V3-NonAdaptive</text>
+<rect x="183" y="141" width="350.00" height="23" fill="#316889"/>
+<text x="541.00" y="158">634.96</text>
+</g></svg>
