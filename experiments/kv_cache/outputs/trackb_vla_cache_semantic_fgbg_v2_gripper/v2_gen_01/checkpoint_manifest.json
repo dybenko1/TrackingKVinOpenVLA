@@ -1,0 +1,153 @@
+{
+  "models": {
+    "libero_10": {
+      "config_sha256": "f1119b0e0d6c93f10fbd0ad1996c3bff5a7bbb18040d8b2b828c69d302eacd4d",
+      "index_sha256": "ca8b53fed8133ee2afcd2fc483de8febf7f5bb0f6bcb09f91189772e59e8f659",
+      "norm_stats_keys": [
+        "libero_10"
+      ],
+      "processor_files": {
+        "preprocessor_config.json": "52ca6dd7fb31a2757658f94775b659553bc3532ab04babef02779387b3dec214",
+        "tokenizer_config.json": "0d9176185eb68a54a7be757961c1957b979920cc81339c4def0202dae5b602bc"
+      },
+      "repo_id": "openvla/openvla-7b-finetuned-libero-10",
+      "revision": "80970322773f81baa2e22fe495d0487b93a05cfa",
+      "selected_norm_key": "libero_10",
+      "shards": [
+        {
+          "path": "model-00001-of-00004.safetensors",
+          "sha256": "72f7196d8768c104073d7e9104ad8023cb27727191de1a490612886428b18c51",
+          "size_bytes": 4925122448
+        },
+        {
+          "path": "model-00002-of-00004.safetensors",
+          "sha256": "92a60a88c7dad2ba1fccc4acbebef98fc7a894891bc49f2e21cfbf1600daf413",
+          "size_bytes": 4947392496
+        },
+        {
+          "path": "model-00003-of-00004.safetensors",
+          "sha256": "12b45ae85535565148907e379d6f35bcba83b9497006ff3b66658fa412ffac85",
+          "size_bytes": 4947417456
+        },
+        {
+          "path": "model-00004-of-00004.safetensors",
+          "sha256": "d3b8e759db56b86709c56f8d156952415dd64e101feccfd01e701487041dd8c1",
+          "size_bytes": 262668432
+        }
+      ],
+      "snapshot_path": "/data/models/huggingface/models--openvla--openvla-7b-finetuned-libero-10/snapshots/80970322773f81baa2e22fe495d0487b93a05cfa"
+    },
+    "libero_goal": {
+      "config_sha256": "06135f79f1010f85837ec4b8373bdda3a9387ab4937bc959e91a0ef4208ed237",
+      "index_sha256": "ca8b53fed8133ee2afcd2fc483de8febf7f5bb0f6bcb09f91189772e59e8f659",
+      "norm_stats_keys": [
+        "libero_goal"
+      ],
+      "processor_files": {
+        "preprocessor_config.json": "52ca6dd7fb31a2757658f94775b659553bc3532ab04babef02779387b3dec214",
+        "tokenizer_config.json": "0d9176185eb68a54a7be757961c1957b979920cc81339c4def0202dae5b602bc"
+      },
+      "repo_id": "openvla/openvla-7b-finetuned-libero-goal",
+      "revision": "fa5ae1e7509348889295bba8e08621d8b55e9baf",
+      "selected_norm_key": "libero_goal",
+      "shards": [
+        {
+          "path": "model-00001-of-00004.safetensors",
+          "sha256": "aded5b398d491b5d69f2801e0f7bab358eb035f96efcf4e44c1ac2a25db65daf",
+          "size_bytes": 4925122448
+        },
+        {
+          "path": "model-00002-of-00004.safetensors",
+          "sha256": "ceccfcc5d5772af96ac45b1060a86d64ee3d4b2dbace8ad0a36997a74c92b8ab",
+          "size_bytes": 4947392496
+        },
+        {
+          "path": "model-00003-of-00004.safetensors",
+          "sha256": "f53f1760b83eb4a0587e15fd2b6b4448a56cb5aad578669c18be0df8ea6b01c6",
+          "size_bytes": 4947417456
+        },
+        {
+          "path": "model-00004-of-00004.safetensors",
+          "sha256": "4ef38bd0942ee946aaa7648ff48f60f85608d70f9f93acda06414ec7acf78b3f",
+          "size_bytes": 262668432
+        }
+      ],
+      "snapshot_path": "/data/models/huggingface/models--openvla--openvla-7b-finetuned-libero-goal/snapshots/fa5ae1e7509348889295bba8e08621d8b55e9baf"
+    },
+    "libero_object": {
+      "config_sha256": "ab54ca09d6bef3ece82d61793af5696ad454c690e16118bb012810a2a800f046",
+      "index_sha256": "ca8b53fed8133ee2afcd2fc483de8febf7f5bb0f6bcb09f91189772e59e8f659",
+      "norm_stats_keys": [
+        "libero_object"
+      ],
+      "processor_files": {
+        "preprocessor_config.json": "52ca6dd7fb31a2757658f94775b659553bc3532ab04babef02779387b3dec214",
+        "tokenizer_config.json": "0d9176185eb68a54a7be757961c1957b979920cc81339c4def0202dae5b602bc"
+      },
+      "repo_id": "openvla/openvla-7b-finetuned-libero-object",
+      "revision": "287d6cfdf12d07b1449505f66d9bf3550257e9b3",
+      "selected_norm_key": "libero_object",
+      "shards": [
+        {
+          "path": "model-00001-of-00004.safetensors",
+          "sha256": "1748e2921c82a8b80febb9a0d7f1659c556b0769ff54225c5f1905fcd47d5107",
+          "size_bytes": 4925122448
+        },
+        {
+          "path": "model-00002-of-00004.safetensors",
+          "sha256": "1a468feb31f2edbe8876c8571e5682406aeb169b80916d5952408a6fb20f017c",
+          "size_bytes": 4947392496
+        },
+        {
+          "path": "model-00003-of-00004.safetensors",
+          "sha256": "f4958ff679f5d7f600a2369b52ee81818e9992fb6584e40ba6f79e1f786f6e1d",
+          "size_bytes": 4947417456
+        },
+        {
+          "path": "model-00004-of-00004.safetensors",
+          "sha256": "eccbc0482e076cf5a502b51707e0581c19a111e376206febd5d0c4efe6f74b09",
+          "size_bytes": 262668432
+        }
+      ],
+      "snapshot_path": "/data/models/huggingface/models--openvla--openvla-7b-finetuned-libero-object/snapshots/287d6cfdf12d07b1449505f66d9bf3550257e9b3"
+    },
+    "libero_spatial": {
+      "config_sha256": "a2de1404c39c5608cc11917904ec610bf55a35b670b02db2ad71efb04a80b39e",
+      "index_sha256": "ca8b53fed8133ee2afcd2fc483de8febf7f5bb0f6bcb09f91189772e59e8f659",
+      "norm_stats_keys": [
+        "libero_spatial"
+      ],
+      "processor_files": {
+        "preprocessor_config.json": "52ca6dd7fb31a2757658f94775b659553bc3532ab04babef02779387b3dec214",
+        "tokenizer_config.json": "0d9176185eb68a54a7be757961c1957b979920cc81339c4def0202dae5b602bc"
+      },
+      "repo_id": "openvla/openvla-7b-finetuned-libero-spatial",
+      "revision": "962318cec55ac10993ff0f5f43eda9a270b4c873",
+      "selected_norm_key": "libero_spatial",
+      "shards": [
+        {
+          "path": "model-00001-of-00004.safetensors",
+          "sha256": "094ba8d798d0e13152230897e893d4d12ca3fe11ddb218f27545b1e6e7536134",
+          "size_bytes": 4925122448
+        },
+        {
+          "path": "model-00002-of-00004.safetensors",
+          "sha256": "086780bb21b61eee9fb54acc0b938017c599e9d741bcdda18da23c4617fa36d7",
+          "size_bytes": 4947392496
+        },
+        {
+          "path": "model-00003-of-00004.safetensors",
+          "sha256": "d696e042cf49abd0b5846e73cbd4931d75a5467ae44857bf8e54a90ed6588308",
+          "size_bytes": 4947417456
+        },
+        {
+          "path": "model-00004-of-00004.safetensors",
+          "sha256": "234f92229d4055749c17e904e4d3f1c9a9af3eb13f96f14eaaa4530c0c376473",
+          "size_bytes": 262668432
+        }
+      ],
+      "snapshot_path": "/data/models/huggingface/models--openvla--openvla-7b-finetuned-libero-spatial/snapshots/962318cec55ac10993ff0f5f43eda9a270b4c873"
+    }
+  },
+  "schema": 1
+}

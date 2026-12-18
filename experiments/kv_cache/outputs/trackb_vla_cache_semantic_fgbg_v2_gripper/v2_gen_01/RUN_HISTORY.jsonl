@@ -1,0 +1,130 @@
+{"time":"2026-12-16T01:24:00-08:00","stage":"F0","event":"started_campaign_review","detail":"Read V2-GEN-01/MEM-02 request and Box THESIS_EXPERIMENT_MANAGEMENT v1.1; three parallel CPU-only audit workstreams began."}
+{"time":"2026-12-16T01:24:00-08:00","stage":"F0","event":"resource_check","detail":"Jetson ubuntu/oscar; established Docker container running; 549 GB free; competing EdgeKernelBench process observed; one tegrastats sample showed GR3D 0%."}
+{"time":"2026-12-16T01:24:00-08:00","stage":"F0","event":"checkpoint_audit","detail":"Only Spatial suite checkpoint found locally. Official Object/Goal/Long revisions identified; HF mirror responds. Download/verification pending."}
+{"time": "2026-12-16T12:08:52.817929+00:00", "state": "waiting_for_checkpoints", "stage": "checkpoint_download", "note": "Detached host resource-gate tmux session will launch the serial campaign once checkpoints are complete and Jetson resources are idle."}
+{"time":"2026-12-16T12:22:59+00:00","state":"running","stage":"waiting_for_checkpoints","detail":"Waiting for pinned official suite checkpoints; GPU remains idle"}
+{"time":"2026-12-16T12:22:59+00:00","state":"running","stage":"checkpoint_download_resume","detail":"Restarting the pinned downloader; attempt=1 (HF cache resumes partial shards)"}
+{"time":"2026-12-16T12:23:59+00:00","state":"running","stage":"checkpoint_download_resume","detail":"Restarting the pinned downloader; attempt=2 (HF cache resumes partial shards)"}
+{"time":"2026-12-16T14:10:03+00:00","state":"running","stage":"waiting_for_checkpoints","detail":"Waiting for pinned official suite checkpoints; GPU remains idle"}
+{"time":"2026-12-16T14:10:04+00:00","state":"running","stage":"checkpoint_integrity","detail":"Hashing pinned shards, action stats and DINO state tensors"}
+{"time":"2026-12-16T14:10:10+00:00","state":"running","stage":"suite_dry_runs","detail":"Validating all four checkpoint/suite configs and 200 frozen scenarios"}
+{"time":"2026-12-16T14:10:10+00:00","state":"failed","stage":"supervisor","detail":""$PY" "$GEN/gen01_runner.py" --suite "$suite" --scenario 0:0 --arm F0-Original --checkpoint-map "$CHECKPOINT_MAP" --output "$OUT/preflight/dry_run" --dry-run --validate-libero > "$drylog" 2>&1 rc=1"}
+{"time":"2026-12-16T14:12:12+00:00","state":"running","stage":"waiting_for_checkpoints","detail":"Waiting for pinned official suite checkpoints; GPU remains idle"}
+{"time":"2026-12-16T14:12:12+00:00","state":"running","stage":"checkpoint_integrity","detail":"Hashing pinned shards, action stats and DINO state tensors"}
+{"time":"2026-12-16T14:12:18+00:00","state":"running","stage":"suite_dry_runs","detail":"Validating all four checkpoint/suite configs and 200 frozen scenarios"}
+{"time":"2026-12-16T14:12:29+00:00","state":"running","stage":"short_live_smokes","detail":"Serially running 2-step F0/V0 and instrumented V2 parity per suite"}
+{"time":"2026-12-16T14:12:57+00:00","state":"failed","stage":"supervisor","detail":""$PY" "$GEN/gen01_runner.py" --suite "$suite" --scenario 0:0 --arm "$arm" --checkpoint-map "$CHECKPOINT_MAP" --output "$OUT/preflight/live" --max-decisions 2 > "$LOGDIR/smoke_${suite}_${arm}.log" 2>&1 rc=1"}
+{"time":"2026-12-16T14:14:24+00:00","state":"running","stage":"waiting_for_checkpoints","detail":"Waiting for pinned official suite checkpoints; GPU remains idle"}
+{"time":"2026-12-16T14:14:24+00:00","state":"running","stage":"checkpoint_integrity","detail":"Hashing pinned shards, action stats and DINO state tensors"}
+{"time":"2026-12-16T14:14:29+00:00","state":"running","stage":"suite_dry_runs","detail":"Validating all four checkpoint/suite configs and 200 frozen scenarios"}
+{"time":"2026-12-16T14:14:40+00:00","state":"running","stage":"short_live_smokes","detail":"Serially running 2-step F0/V0 and instrumented V2 parity per suite"}
+{"time":"2026-12-16T14:15:52+00:00","state":"failed","stage":"supervisor","detail":""$PY" "$GEN/gen01_runner.py" --suite "$suite" --scenario 0:0 --arm "$arm" --checkpoint-map "$CHECKPOINT_MAP" --output "$OUT/preflight/live" --max-decisions 2 > "$LOGDIR/smoke_${suite}_${arm}.log" 2>&1 rc=1"}
+{"time":"2026-12-16T14:23:20+00:00","state":"running","stage":"waiting_for_checkpoints","detail":"Waiting for pinned official suite checkpoints; GPU remains idle"}
+{"time":"2026-12-16T14:23:21+00:00","state":"running","stage":"checkpoint_integrity","detail":"Hashing pinned shards, action stats and DINO state tensors"}
+{"time":"2026-12-16T14:23:26+00:00","state":"running","stage":"suite_dry_runs","detail":"Validating all four checkpoint/suite configs and 200 frozen scenarios"}
+{"time":"2026-12-16T14:23:37+00:00","state":"running","stage":"short_live_smokes","detail":"Serially running 2-step F0/V0 and instrumented V2 parity per suite"}
+{"time":"2026-12-16T14:24:24+00:00","state":"failed","stage":"supervisor","detail":""$PY" "$GEN/gen01_runner.py" --suite "$suite" --scenario 0:0 --arm "$arm" --checkpoint-map "$CHECKPOINT_MAP" --output "$OUT/preflight/live" --max-decisions 2 > "$LOGDIR/smoke_${suite}_${arm}.log" 2>&1 rc=1"}
+{"time":"2026-12-16T14:25:16+00:00","state":"running","stage":"waiting_for_checkpoints","detail":"Waiting for pinned official suite checkpoints; GPU remains idle"}
+{"time":"2026-12-16T14:25:16+00:00","state":"running","stage":"checkpoint_integrity","detail":"Hashing pinned shards, action stats and DINO state tensors"}
+{"time":"2026-12-16T14:25:22+00:00","state":"running","stage":"suite_dry_runs","detail":"Validating all four checkpoint/suite configs and 200 frozen scenarios"}
+{"time":"2026-12-16T14:25:33+00:00","state":"running","stage":"short_live_smokes","detail":"Serially running 2-step F0/V0 and instrumented V2 parity per suite"}
+{"time":"2026-12-16T14:27:13+00:00","state":"failed","stage":"supervisor","detail":""$PY" "$GEN/gen01_runner.py" --suite "$suite" --scenario 0:0 --arm "$arm" --checkpoint-map "$CHECKPOINT_MAP" --output "$OUT/preflight/live" --max-decisions 2 > "$LOGDIR/smoke_${suite}_${arm}.log" 2>&1 rc=1"}
+{"time":"2026-12-16T14:29:17+00:00","state":"running","stage":"waiting_for_checkpoints","detail":"Waiting for pinned official suite checkpoints; GPU remains idle"}
+{"time":"2026-12-16T14:29:17+00:00","state":"running","stage":"checkpoint_integrity","detail":"Hashing pinned shards, action stats and DINO state tensors"}
+{"time":"2026-12-16T14:29:22+00:00","state":"running","stage":"suite_dry_runs","detail":"Validating all four checkpoint/suite configs and 200 frozen scenarios"}
+{"time":"2026-12-16T14:29:33+00:00","state":"running","stage":"short_live_smokes","detail":"Serially running 2-step F0/V0 and instrumented V2 parity per suite"}
+{"time":"2026-12-16T14:31:09+00:00","state":"failed","stage":"supervisor","detail":""$PY" "$GEN/gen01_runner.py" --suite "$suite" --scenario 0:0 --arm "$arm" --checkpoint-map "$CHECKPOINT_MAP" --output "$OUT/preflight/live" --max-decisions 2 > "$LOGDIR/smoke_${suite}_${arm}.log" 2>&1 rc=1"}
+{"time":"2026-12-16T14:32:25+00:00","state":"running","stage":"waiting_for_checkpoints","detail":"Waiting for pinned official suite checkpoints; GPU remains idle"}
+{"time":"2026-12-16T14:32:25+00:00","state":"running","stage":"checkpoint_integrity","detail":"Hashing pinned shards, action stats and DINO state tensors"}
+{"time":"2026-12-16T14:32:31+00:00","state":"running","stage":"suite_dry_runs","detail":"Validating all four checkpoint/suite configs and 200 frozen scenarios"}
+{"time":"2026-12-16T14:32:42+00:00","state":"running","stage":"short_live_smokes","detail":"Serially running 2-step F0/V0 and instrumented V2 parity per suite"}
+{"time":"2026-12-16T14:33:30+00:00","state":"failed","stage":"supervisor","detail":""$PY" "$GEN/gen01_runner.py" --suite "$suite" --scenario 0:0 --arm "$arm" --checkpoint-map "$CHECKPOINT_MAP" --output "$OUT/preflight/live" --max-decisions 2 > "$LOGDIR/smoke_${suite}_${arm}.log" 2>&1 rc=1"}
+{"time":"2026-12-16T14:35:18+00:00","state":"running","stage":"waiting_for_checkpoints","detail":"Waiting for pinned official suite checkpoints; GPU remains idle"}
+{"time":"2026-12-16T14:35:19+00:00","state":"running","stage":"checkpoint_integrity","detail":"Hashing pinned shards, action stats and DINO state tensors"}
+{"time":"2026-12-16T14:35:26+00:00","state":"running","stage":"suite_dry_runs","detail":"Validating all four checkpoint/suite configs and 200 frozen scenarios"}
+{"time":"2026-12-16T14:35:37+00:00","state":"running","stage":"short_live_smokes","detail":"Serially running 2-step F0/V0 and instrumented V2 parity per suite"}
+{"time":"2026-12-16T14:36:31+00:00","state":"failed","stage":"supervisor","detail":""$PY" "$GEN/gen01_runner.py" --suite "$suite" --scenario 0:0 --arm "$arm" --checkpoint-map "$CHECKPOINT_MAP" --output "$OUT/preflight/live" --max-decisions 2 > "$LOGDIR/smoke_${suite}_${arm}.log" 2>&1 rc=1"}
+{"time":"2026-12-16T14:38:44+00:00","state":"running","stage":"waiting_for_checkpoints","detail":"Waiting for pinned official suite checkpoints; GPU remains idle"}
+{"time":"2026-12-16T14:38:44+00:00","state":"running","stage":"checkpoint_integrity","detail":"Hashing pinned shards, action stats and DINO state tensors"}
+{"time":"2026-12-16T14:38:50+00:00","state":"running","stage":"suite_dry_runs","detail":"Validating all four checkpoint/suite configs and 200 frozen scenarios"}
+{"time":"2026-12-16T14:39:00+00:00","state":"running","stage":"short_live_smokes","detail":"Serially running 2-step F0/V0 and instrumented V2 parity per suite"}
+{"time":"2026-12-16T14:39:46+00:00","state":"failed","stage":"supervisor","detail":""$PY" "$GEN/gen01_runner.py" --suite "$suite" --scenario 0:0 --arm "$arm" --checkpoint-map "$CHECKPOINT_MAP" --output "$OUT/preflight/live" --max-decisions 2 > "$LOGDIR/smoke_${suite}_${arm}.log" 2>&1 rc=1"}
+{"time":"2026-12-16T14:41:18+00:00","state":"running","stage":"waiting_for_checkpoints","detail":"Waiting for pinned official suite checkpoints; GPU remains idle"}
+{"time":"2026-12-16T14:41:18+00:00","state":"running","stage":"checkpoint_integrity","detail":"Hashing pinned shards, action stats and DINO state tensors"}
+{"time":"2026-12-16T14:41:24+00:00","state":"running","stage":"suite_dry_runs","detail":"Validating all four checkpoint/suite configs and 200 frozen scenarios"}
+{"time":"2026-12-16T14:41:35+00:00","state":"running","stage":"short_live_smokes","detail":"Serially running 2-step F0/V0 and instrumented V2 parity per suite"}
+{"time":"2026-12-16T14:42:25+00:00","state":"failed","stage":"supervisor","detail":""$PY" "$GEN/gen01_runner.py" --suite "$suite" --scenario 0:0 --arm "$arm" --checkpoint-map "$CHECKPOINT_MAP" --output "$OUT/preflight/live" --max-decisions 2 > "$LOGDIR/smoke_${suite}_${arm}.log" 2>&1 rc=1"}
+{"time":"2026-12-16T14:43:35+00:00","state":"running","stage":"waiting_for_checkpoints","detail":"Waiting for pinned official suite checkpoints; GPU remains idle"}
+{"time":"2026-12-16T14:43:36+00:00","state":"running","stage":"checkpoint_integrity","detail":"Hashing pinned shards, action stats and DINO state tensors"}
+{"time":"2026-12-16T14:43:41+00:00","state":"running","stage":"suite_dry_runs","detail":"Validating all four checkpoint/suite configs and 200 frozen scenarios"}
+{"time":"2026-12-16T14:43:52+00:00","state":"running","stage":"short_live_smokes","detail":"Serially running 2-step F0/V0 and instrumented V2 parity per suite"}
+{"time":"2026-12-16T14:44:39+00:00","state":"failed","stage":"supervisor","detail":""$PY" "$GEN/gen01_runner.py" --suite "$suite" --scenario 0:0 --arm "$arm" --checkpoint-map "$CHECKPOINT_MAP" --output "$OUT/preflight/live" --max-decisions 2 > "$LOGDIR/smoke_${suite}_${arm}.log" 2>&1 rc=1"}
+{"time":"2026-12-16T14:46:48+00:00","state":"running","stage":"waiting_for_checkpoints","detail":"Waiting for pinned official suite checkpoints; GPU remains idle"}
+{"time":"2026-12-16T14:46:48+00:00","state":"running","stage":"checkpoint_integrity","detail":"Hashing pinned shards, action stats and DINO state tensors"}
+{"time":"2026-12-16T14:46:53+00:00","state":"running","stage":"suite_dry_runs","detail":"Validating all four checkpoint/suite configs and 200 frozen scenarios"}
+{"time":"2026-12-16T14:47:05+00:00","state":"running","stage":"short_live_smokes","detail":"Serially running 2-step F0/V0 and instrumented V2 parity per suite"}
+{"time":"2026-12-16T14:57:17+00:00","state":"running","stage":"campaign_preflight_passed","detail":"All suite smoke and V2 two-decision parity gates passed"}
+{"time":"2026-12-16T14:57:17+00:00","state":"running","stage":"campaign","detail":"call=1/12 suite=libero_spatial arm=F0-Original completed=0/600"}
+{"time":"2026-12-16T16:50:08+00:00","state":"running","stage":"campaign","detail":"call=1/12 complete; counted=50/600"}
+{"time":"2026-12-16T16:50:08+00:00","state":"running","stage":"campaign","detail":"call=2/12 suite=libero_spatial arm=V0-Cache completed=50/600"}
+{"time":"2026-12-16T18:37:50+00:00","state":"running","stage":"campaign","detail":"call=2/12 complete; counted=100/600"}
+{"time":"2026-12-16T18:37:51+00:00","state":"running","stage":"campaign","detail":"call=3/12 suite=libero_spatial arm=V2-E3-Gripper completed=100/600"}
+{"time":"2026-12-16T21:03:58+00:00","state":"running","stage":"campaign","detail":"call=3/12 complete; counted=150/600"}
+{"time":"2026-12-16T21:03:58+00:00","state":"running","stage":"campaign","detail":"call=4/12 suite=libero_object arm=V0-Cache completed=150/600"}
+{"time":"2026-12-16T23:30:33+00:00","state":"running","stage":"campaign","detail":"call=4/12 complete; counted=200/600"}
+{"time":"2026-12-16T23:30:33+00:00","state":"running","stage":"campaign","detail":"call=5/12 suite=libero_object arm=V2-E3-Gripper completed=200/600"}
+{"time":"2026-12-17T07:51:20+00:00","state":"running","stage":"waiting_for_checkpoints","detail":"Waiting for pinned official suite checkpoints; GPU remains idle"}
+{"time":"2026-12-17T07:51:20+00:00","state":"running","stage":"checkpoint_integrity","detail":"Hashing pinned shards, action stats and DINO state tensors"}
+{"time":"2026-12-17T07:51:27+00:00","state":"running","stage":"suite_dry_runs","detail":"Validating all four checkpoint/suite configs and 200 frozen scenarios"}
+{"time":"2026-12-17T07:51:37+00:00","state":"running","stage":"short_live_smokes","detail":"Serially running 2-step F0/V0 and instrumented V2 parity per suite"}
+{"time":"2026-12-17T07:51:39+00:00","state":"running","stage":"campaign_preflight_passed","detail":"All suite smoke and V2 two-decision parity gates passed"}
+{"time":"2026-12-17T07:51:39+00:00","state":"running","stage":"campaign","detail":"call=1/12 suite=libero_spatial arm=F0-Original completed=0/600"}
+{"time":"2026-12-17T07:52:26+00:00","state":"running","stage":"campaign","detail":"call=1/12 complete; counted=240/600"}
+{"time":"2026-12-17T07:52:27+00:00","state":"running","stage":"campaign","detail":"call=2/12 suite=libero_spatial arm=V0-Cache completed=240/600"}
+{"time":"2026-12-17T07:53:04+00:00","state":"running","stage":"campaign","detail":"call=2/12 complete; counted=240/600"}
+{"time":"2026-12-17T07:53:04+00:00","state":"running","stage":"campaign","detail":"call=3/12 suite=libero_spatial arm=V2-E3-Gripper completed=240/600"}
+{"time":"2026-12-17T07:53:43+00:00","state":"running","stage":"campaign","detail":"call=3/12 complete; counted=240/600"}
+{"time":"2026-12-17T07:53:43+00:00","state":"running","stage":"campaign","detail":"call=4/12 suite=libero_object arm=V0-Cache completed=240/600"}
+{"time":"2026-12-17T07:54:25+00:00","state":"running","stage":"campaign","detail":"call=4/12 complete; counted=240/600"}
+{"time":"2026-12-17T07:54:25+00:00","state":"running","stage":"campaign","detail":"call=5/12 suite=libero_object arm=V2-E3-Gripper completed=240/600"}
+{"time":"2026-12-17T08:27:02+00:00","state":"running","stage":"campaign","detail":"call=5/12 complete; counted=250/600"}
+{"time":"2026-12-17T08:27:03+00:00","state":"running","stage":"campaign","detail":"call=6/12 suite=libero_object arm=F0-Original completed=250/600"}
+{"time":"2026-12-17T10:49:10+00:00","state":"running","stage":"campaign","detail":"call=6/12 complete; counted=300/600"}
+{"time":"2026-12-17T10:49:10+00:00","state":"running","stage":"campaign","detail":"call=7/12 suite=libero_goal arm=V2-E3-Gripper completed=300/600"}
+{"time":"2026-12-17T13:39:29+00:00","state":"running","stage":"campaign","detail":"call=7/12 complete; counted=350/600"}
+{"time":"2026-12-17T13:39:29+00:00","state":"running","stage":"campaign","detail":"call=8/12 suite=libero_goal arm=F0-Original completed=350/600"}
+{"time":"2026-12-17T15:38:12+00:00","state":"running","stage":"campaign","detail":"call=8/12 complete; counted=400/600"}
+{"time":"2026-12-17T15:38:13+00:00","state":"running","stage":"campaign","detail":"call=9/12 suite=libero_goal arm=V0-Cache completed=400/600"}
+{"time":"2026-12-17T17:48:18+00:00","state":"running","stage":"campaign","detail":"call=9/12 complete; counted=450/600"}
+{"time":"2026-12-17T17:48:18+00:00","state":"running","stage":"campaign","detail":"call=10/12 suite=libero_10 arm=F0-Original completed=450/600"}
+{"time":"2026-12-17T23:21:20+00:00","state":"running","stage":"campaign","detail":"call=10/12 complete; counted=500/600"}
+{"time":"2026-12-17T23:21:21+00:00","state":"running","stage":"campaign","detail":"call=11/12 suite=libero_10 arm=V2-E3-Gripper completed=500/600"}
+{"time":"2026-12-18T06:08:07+00:00","state":"running","stage":"campaign","detail":"call=11/12 complete; counted=550/600"}
+{"time":"2026-12-18T06:08:07+00:00","state":"running","stage":"campaign","detail":"call=12/12 suite=libero_10 arm=V0-Cache completed=550/600"}
+{"time":"2026-12-18T11:43:11+00:00","state":"running","stage":"campaign","detail":"call=12/12 complete; counted=600/600"}
+{"time":"2026-12-18T11:43:11+00:00","state":"running","stage":"analysis","detail":"Running generalization and all MEM-02 analysis families"}
+{"time":"2026-12-18T11:59:22+00:00","state":"failed","stage":"supervisor","detail":""$PY" "$MEM/analyze_mem02_temporal.py" --memory-root "$OUT/closed_loop" --episode-root "$OUT/closed_loop" --out "$MEMOUT/temporal" --default-suite libero_spatial rc=137"}
+{"time":"2026-12-18T12:17:35+00:00","state":"running","stage":"analysis_mem02_temporal_by_suite","detail":"600 episodes complete; temporal analysis resumed per suite after OOM"}
+{"time": "2026-12-18T12:21:08.753448+00:00", "state": "running", "stage": "analysis_mem02_temporal_by_suite", "detail": "Waiting for four-suite temporal analysis to finish in bounded-memory chunks"}
+{"time": "2026-12-18T14:11:12.983042+00:00", "state": "running", "stage": "analysis_mem02_temporal_by_suite", "detail": "Waiting for four-suite temporal analysis to finish in bounded-memory chunks"}
+{"time": "2026-12-18T14:11:13.089192+00:00", "state": "running", "stage": "analysis_mem02_spatial_by_suite", "detail": "Computing MEM-02H/I one suite at a time using a pooled calibration cutoff"}
+{"time": "2026-12-18T14:11:16.314375+00:00", "state": "running", "stage": "failed", "detail": "postprocessing failed at \"$PY\" -u \"$MEM/run_spatial_by_suite.py\" --analyzer \"$MEM/analyze_mem02_spatial.py\" --memory-root \"$OUT/closed_loop\" --episode-root \"$OUT/closed_loop\" --out \"$MEMOUT/spatial\" rc=1"}
+{"time": "2026-12-18T14:12:43.145863+00:00", "state": "running", "stage": "analysis_mem02_temporal_by_suite", "detail": "Waiting for four-suite temporal analysis to finish in bounded-memory chunks"}
+{"time": "2026-12-18T14:12:43.245683+00:00", "state": "running", "stage": "analysis_mem02_spatial_by_suite", "detail": "Computing MEM-02H/I one suite at a time using a pooled calibration cutoff"}
+{"time": "2026-12-18T14:12:49.043909+00:00", "state": "running", "stage": "failed", "detail": "postprocessing failed at \"$PY\" -u \"$MEM/run_spatial_by_suite.py\" --analyzer \"$MEM/analyze_mem02_spatial.py\" --memory-root \"$OUT/closed_loop\" --episode-root \"$OUT/closed_loop\" --out \"$MEMOUT/spatial\" rc=1"}
+{"time": "2026-12-18T14:13:56.729701+00:00", "state": "running", "stage": "analysis_mem02_temporal_by_suite", "detail": "Waiting for four-suite temporal analysis to finish in bounded-memory chunks"}
+{"time": "2026-12-18T14:13:56.836802+00:00", "state": "running", "stage": "analysis_mem02_spatial_by_suite", "detail": "Computing MEM-02H/I one suite at a time using a pooled calibration cutoff"}
+{"time": "2026-12-18T14:35:59.384185+00:00", "state": "running", "stage": "failed", "detail": "postprocessing failed at \"$PY\" -u \"$MEM/run_spatial_by_suite.py\" --analyzer \"$MEM/analyze_mem02_spatial.py\" --memory-root \"$OUT/closed_loop\" --episode-root \"$OUT/closed_loop\" --out \"$MEMOUT/spatial\" rc=137"}
+{"time": "2026-12-18T14:36:31.006722+00:00", "state": "running", "stage": "analysis_mem02_temporal_by_suite", "detail": "Waiting for four-suite temporal analysis to finish in bounded-memory chunks"}
+{"time": "2026-12-18T14:36:31.120157+00:00", "state": "running", "stage": "analysis_mem02_spatial_by_suite", "detail": "Computing MEM-02H/I one suite at a time using a pooled calibration cutoff"}
+{"time": "2026-12-18T14:57:46.501387+00:00", "state": "running", "stage": "analysis_mem02_references", "detail": "Computing matched fresh-reference K/V and action deviation analysis"}
+{"time": "2026-12-18T15:07:03.041019+00:00", "state": "running", "stage": "failed", "detail": "postprocessing failed at \"$PY\" -u \"$MEM/analyze_mem02_references.py\" --reference-root \"$OUT/closed_loop\" --output \"$MEMOUT/references\" rc=1"}
+{"time": "2026-12-18T15:08:56.906301+00:00", "state": "running", "stage": "analysis_mem02_temporal_by_suite", "detail": "Waiting for four-suite temporal analysis to finish in bounded-memory chunks"}
+{"time": "2026-12-18T15:08:57.018612+00:00", "state": "running", "stage": "analysis_mem02_spatial_by_suite", "detail": "Computing MEM-02H/I one suite at a time using a pooled calibration cutoff"}
+{"time": "2026-12-18T15:13:09.323998+00:00", "state": "running", "stage": "analysis_mem02_references", "detail": "Computing matched fresh-reference K/V and action deviation analysis"}
+{"time": "2026-12-18T15:13:36.720245+00:00", "state": "running", "stage": "final_reports", "detail": "Building final generalization and memory-update reports and figures"}
+{"time": "2026-12-18T15:15:08.008761+00:00", "state": "completed", "stage": "analysis_complete", "detail": "final reports and required artifacts validated"}
+{"time": "2026-12-18T15:15:11.772518+00:00", "state": "running", "stage": "failed", "detail": "postprocessing failed at \"$PY\" - \"$MEMOUT/REPORT_VALIDATION.json\" \"$OUT/scenario_results.csv\" \"$OUT/summary.json\" <<'PY'\nimport csv,json,sys\nv=json.load(open(sys.argv[1])); assert v.get('valid') and v.get('episodes_observed')==600 and v.get('matched_scenarios_observed')==200,v\nrows=list(csv.DictReader(open(sys.argv[2]))); assert len(rows)==600,len(rows)\ns=json.load(open(sys.argv[3])); assert s.get('episodes_complete',s.get('episodes',600))==600,s\nPY\n rc=1"}
+{"time": "2026-12-18T15:17:47.116063+00:00", "state": "completed", "stage": "analysis_complete", "detail": "final reports and required artifacts validated"}
+{"time": "2026-12-18T15:24:18.676821+00:00", "state": "completed", "stage": "analysis_complete", "detail": "final reports and required artifacts validated"}
+{"time": "2026-12-18T15:28:29.948085+00:00", "state": "completed", "stage": "analysis_complete", "detail": "final reports and required artifacts validated"}

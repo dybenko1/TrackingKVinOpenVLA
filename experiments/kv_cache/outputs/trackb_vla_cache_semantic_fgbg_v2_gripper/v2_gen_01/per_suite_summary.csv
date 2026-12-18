@@ -1,0 +1,6 @@
+suite,F0-Original_successes,F0-Original_n,F0-Original_rate,V0-Cache_successes,V0-Cache_n,V0-Cache_rate,V2-E3-Gripper_successes,V2-E3-Gripper_n,V2-E3-Gripper_rate
+libero_spatial,43,50,0.86,42,50,0.84,41,50,0.82
+libero_object,42,50,0.84,43,50,0.86,44,50,0.88
+libero_goal,43,50,0.86,40,50,0.8,39,50,0.78
+libero_10,27,50,0.54,23,50,0.46,25,50,0.5
+overall,155,200,0.775,148,200,0.74,149,200,0.745

@@ -1,0 +1,84 @@
+{
+  "complete_episodes": 600,
+  "unique_scenarios": 200,
+  "planned_episodes": 600,
+  "paired_comparisons": [
+    {
+      "treatment": "V2-E3-Gripper",
+      "control": "F0-Original",
+      "matched_scenarios": 200,
+      "mean_paired_difference": -0.03,
+      "wins": 19,
+      "losses": 25,
+      "both_succeed": 130,
+      "both_fail": 26,
+      "noninferiority_margin": -0.05,
+      "one_sided_95_lower_bound": -0.09,
+      "noninferiority_pass": false,
+      "bootstrap_low_95": -0.09,
+      "bootstrap_high_95": 0.029999999999999992,
+      "bootstrap_two_sided_low_95": -0.09999999999999999,
+      "bootstrap_two_sided_high_95": 0.04
+    },
+    {
+      "treatment": "V2-E3-Gripper",
+      "control": "V0-Cache",
+      "matched_scenarios": 200,
+      "mean_paired_difference": 0.005,
+      "wins": 23,
+      "losses": 22,
+      "both_succeed": 126,
+      "both_fail": 29,
+      "noninferiority_margin": -0.05,
+      "one_sided_95_lower_bound": -0.05000000000000001,
+      "noninferiority_pass": false,
+      "bootstrap_low_95": -0.05000000000000001,
+      "bootstrap_high_95": 0.06000000000000001,
+      "bootstrap_two_sided_low_95": -0.06000000000000001,
+      "bootstrap_two_sided_high_95": 0.07499999999999998
+    },
+    {
+      "treatment": "V0-Cache",
+      "control": "F0-Original",
+      "matched_scenarios": 200,
+      "mean_paired_difference": -0.035,
+      "wins": 20,
+      "losses": 27,
+      "both_succeed": 128,
+      "both_fail": 25,
+      "noninferiority_margin": -0.05,
+      "one_sided_95_lower_bound": -0.08000000000000002,
+      "noninferiority_pass": false,
+      "bootstrap_low_95": -0.08000000000000002,
+      "bootstrap_high_95": 0.010000000000000002,
+      "bootstrap_two_sided_low_95": -0.09000000000000001,
+      "bootstrap_two_sided_high_95": 0.020000000000000004
+    }
+  ],
+  "sensitivity_excluding_prior_spatial_regression_tasks": [
+    {
+      "treatment": "V2-E3-Gripper",
+      "control": "F0-Original",
+      "scenario_count": 185,
+      "paired_success_difference": -0.032432432432432434,
+      "exclusion": "LIBERO-Spatial tasks 4,5,7 (all sampled initial states)"
+    },
+    {
+      "treatment": "V2-E3-Gripper",
+      "control": "V0-Cache",
+      "scenario_count": 185,
+      "paired_success_difference": 0.010810810810810811,
+      "exclusion": "LIBERO-Spatial tasks 4,5,7 (all sampled initial states)"
+    },
+    {
+      "treatment": "V0-Cache",
+      "control": "F0-Original",
+      "scenario_count": 185,
+      "paired_success_difference": -0.043243243243243246,
+      "exclusion": "LIBERO-Spatial tasks 4,5,7 (all sampled initial states)"
+    }
+  ],
+  "bootstrap": "20,000 resamples; resample task clusters within suite, keep matched initial states together; suite-equal overall average",
+  "noninferiority_margin_absolute_percentage_points": 5,
+  "incomplete_scenarios_allowed": false
+}

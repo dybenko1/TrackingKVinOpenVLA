@@ -1,0 +1,14 @@
+{
+  "blockers": [],
+  "experiment_id": "V2-MEM-02",
+  "fresh_reference_calls_max": 800,
+  "next_action": "review MEM-02A\u2013I reports and evidence boundaries",
+  "output_root": "experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_02",
+  "parent_mem01_commit": "b4c19b5087d206094f67196fadecc0f52f2f4603",
+  "protocol_version": "THESIS_EXPERIMENT_MANAGEMENT.md v1.1",
+  "stage": "analysis_complete",
+  "state": "completed",
+  "updated_at": "2026-12-18T15:28:29.948389+00:00",
+  "v2_episodes_complete": 200,
+  "v2_episodes_planned": 200
+}

@@ -1,0 +1,12 @@
+{
+  "protocol_version": "THESIS_EXPERIMENT_MANAGEMENT.md v1.1",
+  "assignments": [
+    {"role":"Lead/integration","owner":"Codex lead","files":"campaign integration, manifests, report, publication","dependencies":[],"concurrency":"coordinates; serial GPU owner"},
+    {"role":"Cross-suite benchmark harness","owner":"mem_runner_audit agent","files":"v2_gen_01/gen01_runner.py only","dependencies":["scenario manifest","checkpoint manifest"],"concurrency":"CPU/source work only"},
+    {"role":"MEM-02 temporal analysis","owner":"mem_analysis agent","files":"v2_mem_02/analyze_mem02_temporal.py and tests only","dependencies":["MEM-02 record schema"],"concurrency":"CPU only"},
+    {"role":"MEM-02 spatial/relevance analysis","owner":"mem_spatial agent","files":"v2_mem_02/analyze_mem02_spatial.py and tests only","dependencies":["MEM-02 record schema"],"concurrency":"CPU only"},
+    {"role":"Independent validation","owner":"ceo_v2_validator agent","files":"read-only audit","dependencies":["design and manifests"],"concurrency":"completed read-only; no GPU"}
+  ],
+  "shared_file_owner":"Codex lead",
+  "gpu_policy":"One model-loading or GPU benchmark process at a time; agents do not run GPU tasks. Check host/container processes and tegrastats before launch/resume."
+}

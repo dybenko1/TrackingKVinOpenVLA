@@ -1,0 +1,6 @@
+{"time":"2026-12-16T01:24:00-08:00","stage":"F0","event":"started_campaign_review","detail":"MEM-01 schema/source audit; same 200 V2 episodes must instrument full relevance and direct K/V/action samples."}
+{"time":"2026-12-16T01:24:00-08:00","stage":"F0","event":"data_gap_confirmed","detail":"MEM-01 has features/categories/age/drift and layer masks; lacks incoming K/V values, policy action tokens and complete global top-120 relevance mask."}
+{"time": "2026-12-18T15:15:08.008761+00:00", "state": "completed", "stage": "analysis_complete", "detail": "final reports and required artifacts validated"}
+{"time": "2026-12-18T15:17:47.116063+00:00", "state": "completed", "stage": "analysis_complete", "detail": "final reports and required artifacts validated"}
+{"time": "2026-12-18T15:24:18.676821+00:00", "state": "completed", "stage": "analysis_complete", "detail": "final reports and required artifacts validated"}
+{"time": "2026-12-18T15:28:29.948085+00:00", "state": "completed", "stage": "analysis_complete", "detail": "final reports and required artifacts validated"}

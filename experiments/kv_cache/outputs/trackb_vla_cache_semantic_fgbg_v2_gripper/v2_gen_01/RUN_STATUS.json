@@ -1,0 +1,27 @@
+{
+  "blockers": [],
+  "container": "trackb-v1-coco-object-20261126",
+  "dataset_root": "/opt/LIBERO",
+  "detail": "postprocessing failed at \"$PY\" - \"$MEMOUT/REPORT_VALIDATION.json\" \"$OUT/scenario_results.csv\" \"$OUT/summary.json\" <<'PY'\nimport csv,json,sys\nv=json.load(open(sys.argv[1])); assert v.get('valid') and v.get('episodes_observed')==600 and v.get('matched_scenarios_observed')==200,v\nrows=list(csv.DictReader(open(sys.argv[2]))); assert len(rows)==600,len(rows)\ns=json.load(open(sys.argv[3])); assert s.get('episodes_complete',s.get('episodes',600))==600,s\nPY\n rc=1",
+  "episodes_complete": 600,
+  "episodes_planned": 600,
+  "experiment_id": "V2-GEN-01",
+  "gpu_owner": null,
+  "next_action": "review published reports; no additional rollout was performed",
+  "output_root": "experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01",
+  "parent_mem01_commit": "b4c19b5087d206094f67196fadecc0f52f2f4603",
+  "protocol_version": "THESIS_EXPERIMENT_MANAGEMENT.md v1.1",
+  "resource_observation": {
+    "container_running": true,
+    "free_disk_gb": 549,
+    "host": "ubuntu",
+    "other_lab_process_observed": "EdgeKernelBench agent process; latest tegrastats sample GR3D_FREQ 0%; recheck before model load",
+    "user": "oscar"
+  },
+  "stage": "analysis_complete",
+  "state": "completed",
+  "status_writer_pid": 5889,
+  "supervisor_pid": null,
+  "updated_at": "2026-12-18T15:28:29.948085+00:00",
+  "worker_pid": 55
+}

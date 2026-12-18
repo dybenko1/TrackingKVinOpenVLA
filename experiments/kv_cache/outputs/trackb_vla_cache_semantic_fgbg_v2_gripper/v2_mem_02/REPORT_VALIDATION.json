@@ -1,0 +1,19 @@
+{
+  "valid": true,
+  "episodes_expected": 600,
+  "episodes_observed": 600,
+  "matched_scenarios_expected": 200,
+  "matched_scenarios_observed": 200,
+  "mem02_v2_episodes_expected": 200,
+  "mem02_v2_episodes_observed": 200,
+  "direct_reference_samples": 603,
+  "reports": [
+    "experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/GENERALIZATION_REPORT.md",
+    "experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_02/MEMORY_ANALYSIS_REPORT.md"
+  ],
+  "sha256": {
+    "scenario_manifest": "07b1b0298840e5da37b2ffca59ed7dff48c1026cd8ec1287ab06cb612b64824b",
+    "generalization_report": "53367bf4011d195fda96f6a410419ef7e336771e918d1fb8d7b065d76621f37c",
+    "mem02_report": "0a108b7c0dfa39de4ba2feb3df059f848c2a9ebc2d8672a20cdc47224b4619d5"
+  }
+}

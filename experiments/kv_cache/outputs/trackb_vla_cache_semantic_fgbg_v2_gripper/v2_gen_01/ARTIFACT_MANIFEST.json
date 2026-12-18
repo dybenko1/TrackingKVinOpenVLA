@@ -1,0 +1,711 @@
+{
+  "episode_root": "experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/closed_loop",
+  "files": [
+    {
+      "bytes": 839,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/CONFIGURATION_LINEAGE.md",
+      "sha256": "5fcf65ce47b1b51d8ec39034a9750c7766262e05db37f46982eb8cfbdc74869c"
+    },
+    {
+      "bytes": 2836,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/summary.json",
+      "sha256": "e067eecf08c148d0929ff7b3f1336dbcebaaf6fa042d2cf28672d7b8507f7a41"
+    },
+    {
+      "bytes": 1271,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/AGENT_ASSIGNMENTS.json",
+      "sha256": "9509154d89f4c8954a6a347ffb326c5d0c4891c76ac81ad81968d91fb990b682"
+    },
+    {
+      "bytes": 19724,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/dino_checkpoint_compatibility.json",
+      "sha256": "b42fb6b8765e3874b2c11a9274da39395aa2655314f5657798305b58198b12a1"
+    },
+    {
+      "bytes": 1594,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/DELIVERABLE_VALIDATION.json",
+      "sha256": "9b84c4a90afe29109c4457a052c6b43c77027e2398e3fbaa0666ef81a97bae09"
+    },
+    {
+      "bytes": 40618,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/paired_success_analysis.csv",
+      "sha256": "44e8b89a612fee5de5456235e3b2280be80f92f7653c3e28fd2c06a393415f6c"
+    },
+    {
+      "bytes": 27241,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/data_overlap_audit.json",
+      "sha256": "69e571e3fa02cc21273aaa017a296eecf7572aa48d4d36bd61eeb35f58df71f5"
+    },
+    {
+      "bytes": 1720,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/per_task_summary.csv",
+      "sha256": "5a05000de45b626e3e1c6eb98cf4a1941ba5c438f5e9812c7572225295d96d4a"
+    },
+    {
+      "bytes": 5,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/checkpoint_download.pid",
+      "sha256": "d826f75cac2a7ac26d651ef9d8e1b6742a3c14800c2ccc4188fcfde56a4eebb1"
+    },
+    {
+      "bytes": 5572,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/EXECUTION_PLAN.md",
+      "sha256": "0bc301e44064e4765896e09b039444518ebce11e82f675e007383d24ca0e29bb"
+    },
+    {
+      "bytes": 666,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/INSTRUMENTATION_VALIDATION.md",
+      "sha256": "e624d3c93a2c3b1714492772f2046dcc8617f2d61225088b223d4d868363e582"
+    },
+    {
+      "bytes": 1461,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/RUN_STATUS.json",
+      "sha256": "1d592edb5dae4d60a0bb843f3f2cb970b4cf9dec365bb5c43360d6102779585c"
+    },
+    {
+      "bytes": 23302,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/RUN_HISTORY.jsonl",
+      "sha256": "6f4bb5cc56bfa7ac7ac315f976a6e1a88eb5af2eaae8904222d1b4fbef40f7e5"
+    },
+    {
+      "bytes": 895,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/README.md",
+      "sha256": "59870dbe6a4123681db4bde7edc2148c6d600d00d867f8e068fb3fc3afee05d0"
+    },
+    {
+      "bytes": 592,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/checkpoint_map.json",
+      "sha256": "0d46aa72ec131ce76277ca54bcd7021a3c332448b401f940118e94216a46fa7c"
+    },
+    {
+      "bytes": 2447,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/EXPERIMENT_DESIGN.md",
+      "sha256": "9aea425da7ea3f3190421c7bf486a8cd083471b1907f65c14695fc1aa9ec807d"
+    },
+    {
+      "bytes": 211,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/checkpoint_download_status.json",
+      "sha256": "292d749bfb23716df86885aa367eca6486078df665443985cc2b72e8c7b8dfd1"
+    },
+    {
+      "bytes": 7484,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/RUNTIME_MANIFEST.json",
+      "sha256": "f701186f8bba135d3979e30c77e9d560eeb9de73ab3dcce7f703fb8510d14f80"
+    },
+    {
+      "bytes": 132022,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/scenario_results.csv",
+      "sha256": "6fbab40886e888432c23149a192508eea9b7e40dff466f93a446e01d3b046192"
+    },
+    {
+      "bytes": 4658,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/DECISION_SYNTHESIS.md",
+      "sha256": "52dd48ec2b1ba20fc42afd200c0c4635903a6d78776ab0b77494217d19ab2213"
+    },
+    {
+      "bytes": 20247,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/campaign_plan.json",
+      "sha256": "7a70138a941f17556bc3dd8199232f160993b3e0582d470de6b1e44b03ec6e7e"
+    },
+    {
+      "bytes": 1125,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/IMPLEMENTATION_VALIDATION.json",
+      "sha256": "bbfc3673f21de25b26b7a1a58da01bf08940a65e2aa959fc76d33bb98f46697d"
+    },
+    {
+      "bytes": 2635,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/GENERALIZATION_REPORT.md",
+      "sha256": "201ab3c3e4c83944bbff90b79a0507628836c2cd7fe9625638064609ced20f6d"
+    },
+    {
+      "bytes": 6611,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/checkpoint_manifest.json",
+      "sha256": "a63e33cca7a5e19b98f9d35aee1cd1095d42e7d15d3491e0490d34991943aab3"
+    },
+    {
+      "bytes": 2313,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/experiment_configuration.json",
+      "sha256": "f215755a0327d575d3a5ff66d9947a238d5143c4076e067cfb434bb51db6d292"
+    },
+    {
+      "bytes": 392,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/per_suite_summary.csv",
+      "sha256": "303810e06ac853f6d3b2644e52a9a038e521f18ab21be26c5a0cdbf85dc326ba"
+    },
+    {
+      "bytes": 114479,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/scenario_manifest.json",
+      "sha256": "07b1b0298840e5da37b2ffca59ed7dff48c1026cd8ec1287ab06cb612b64824b"
+    },
+    {
+      "bytes": 1183,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/preflight/dry_run_libero_10.json",
+      "sha256": "de8c36c4350ff616f393055575ae3f109df5cddb63a66a42e73f0e5a9508eee0"
+    },
+    {
+      "bytes": 1417,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/preflight/config_only_libero_object.json",
+      "sha256": "0340e896a07a2ec7ec167229a15411229e4af6bb6e0f6b19d4874022139d597d"
+    },
+    {
+      "bytes": 1203,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/preflight/dry_run_libero_object.json",
+      "sha256": "e07b07996dba9a7b3ea5720d32b9d6ce32ffebad0e68943421ed1ddaa561e8cf"
+    },
+    {
+      "bytes": 1208,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/preflight/dry_run_libero_spatial.json",
+      "sha256": "8bbedc0cd8c857ef0d98b37ae40df08f05a1c22fb61193a5d91bfd5d7df9e594"
+    },
+    {
+      "bytes": 1193,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/preflight/dry_run_libero_goal.json",
+      "sha256": "96939b0bca2cc406375a1c81a5cea7be47ddd9d418f0d691b061c3c32d9fa29a"
+    },
+    {
+      "bytes": 1422,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/preflight/config_only_libero_spatial.json",
+      "sha256": "5eecc69b0cf51d6f80ec8ccb1d6d0614caa7ea1e38d3a30fda1397b48cb5edc1"
+    },
+    {
+      "bytes": 2836,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/generalization_analysis/summary.json",
+      "sha256": "e067eecf08c148d0929ff7b3f1336dbcebaaf6fa042d2cf28672d7b8507f7a41"
+    },
+    {
+      "bytes": 392,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/generalization_analysis/suite_summary.csv",
+      "sha256": "303810e06ac853f6d3b2644e52a9a038e521f18ab21be26c5a0cdbf85dc326ba"
+    },
+    {
+      "bytes": 40618,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/generalization_analysis/paired_success_analysis.csv",
+      "sha256": "44e8b89a612fee5de5456235e3b2280be80f92f7653c3e28fd2c06a393415f6c"
+    },
+    {
+      "bytes": 1720,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/generalization_analysis/task_summary.csv",
+      "sha256": "5a05000de45b626e3e1c6eb98cf4a1941ba5c438f5e9812c7572225295d96d4a"
+    },
+    {
+      "bytes": 132022,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/generalization_analysis/scenario_results.csv",
+      "sha256": "6fbab40886e888432c23149a192508eea9b7e40dff466f93a446e01d3b046192"
+    },
+    {
+      "bytes": 758,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/closed_loop/libero_10/V2-E3-Gripper/RUN_STATUS.json",
+      "sha256": "a68698c7f90df41ab3a42c4d012d735caa278e769c2c93e16acabb6a8c7cae74"
+    },
+    {
+      "bytes": 7443,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/closed_loop/libero_10/V2-E3-Gripper/RUNTIME_MANIFEST.json",
+      "sha256": "c7b4b7ba0e18a9db7e5e4eb36edb18377f6da98b3a12a768151be68201387f1d"
+    },
+    {
+      "bytes": 758,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/closed_loop/libero_10/V0-Cache/RUN_STATUS.json",
+      "sha256": "0079d4aa773a23a5cf934840b68c3c8a4048b84f8b4cc3b2ec7ee06d33bce340"
+    },
+    {
+      "bytes": 6800,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/closed_loop/libero_10/V0-Cache/RUNTIME_MANIFEST.json",
+      "sha256": "b0d15a272512284e2999717bf6297092371def74ad4b690bd2f7677926969be7"
+    },
+    {
+      "bytes": 758,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/closed_loop/libero_10/F0-Original/RUN_STATUS.json",
+      "sha256": "cdc95314250b9cb51082f0cf72c8a02337aa0d862832817f3ce90edff0bab782"
+    },
+    {
+      "bytes": 6803,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/closed_loop/libero_10/F0-Original/RUNTIME_MANIFEST.json",
+      "sha256": "2188765ba6081ded333177f9ff262e32e13611880ad761a112b46692a498bfe5"
+    },
+    {
+      "bytes": 762,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/closed_loop/libero_goal/V2-E3-Gripper/RUN_STATUS.json",
+      "sha256": "723da30473e162bcd74d1a2cd336378564734d423cbafb551d6c706979ff42a2"
+    },
+    {
+      "bytes": 7459,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/closed_loop/libero_goal/V2-E3-Gripper/RUNTIME_MANIFEST.json",
+      "sha256": "ce4063ff0f8efadd00c7a2eac7bef1108977c961b28734730921562e6ebb9a5b"
+    },
+    {
+      "bytes": 762,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/closed_loop/libero_goal/V0-Cache/RUN_STATUS.json",
+      "sha256": "bc8d00d7a1e6109769ab5d3ed247c7672444f70af1f38d2f6f0aed1c5b53b238"
+    },
+    {
+      "bytes": 6816,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/closed_loop/libero_goal/V0-Cache/RUNTIME_MANIFEST.json",
+      "sha256": "2086b100d5d5bdedc69f53fc88f145a1f71dfa3fe32b065c7e528787789ac61d"
+    },
+    {
+      "bytes": 762,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/closed_loop/libero_goal/F0-Original/RUN_STATUS.json",
+      "sha256": "91e86789ae61ddcfe978a6564ad5c0e85b56f81670e4d4cce3fb72e8be229b40"
+    },
+    {
+      "bytes": 6819,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/closed_loop/libero_goal/F0-Original/RUNTIME_MANIFEST.json",
+      "sha256": "66136c127fe57d363a6dafb2c5545f490c36a773fd2fc5b6c1f7a27cc7a0016e"
+    },
+    {
+      "bytes": 762,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/closed_loop/libero_object/V2-E3-Gripper/RUN_STATUS.json",
+      "sha256": "3b48bec21171cc714706798db53a23b2c878ed6b17c805ab509304ae707d1808"
+    },
+    {
+      "bytes": 7471,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/closed_loop/libero_object/V2-E3-Gripper/RUNTIME_MANIFEST.json",
+      "sha256": "7d556b17d13f9e5d64df4bdd48c665bff277280e064a9bc0dfd17b06e5f70f01"
+    },
+    {
+      "bytes": 710,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/closed_loop/libero_object/V0-Cache/RUN_STATUS.json",
+      "sha256": "d822730027f2b5ded9828f3e9491ead17b182c4f27c79362e53f5e0e16627bc9"
+    },
+    {
+      "bytes": 6828,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/closed_loop/libero_object/V0-Cache/RUNTIME_MANIFEST.json",
+      "sha256": "2f0b3e30609ceb5686ad76462a7acc0829cef8c369b3cbf7030e7d43c29e7b47"
+    },
+    {
+      "bytes": 762,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/closed_loop/libero_object/F0-Original/RUN_STATUS.json",
+      "sha256": "28b3fe69d03e7f5e448c91bfb4ca3c39cc21d12f75d5d75f128ae6f02b63c5d2"
+    },
+    {
+      "bytes": 6831,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/closed_loop/libero_object/F0-Original/RUNTIME_MANIFEST.json",
+      "sha256": "0b1c06f09d2130f71044e3ae4f113608409ce8d278cc8fcf290a3b3f99703c71"
+    },
+    {
+      "bytes": 712,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/closed_loop/libero_spatial/V2-E3-Gripper/RUN_STATUS.json",
+      "sha256": "dd8f267da1cbc4f6414e9f7ac08b05bd252e9eb4d2d221023d86a1efe995f554"
+    },
+    {
+      "bytes": 7479,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/closed_loop/libero_spatial/V2-E3-Gripper/RUNTIME_MANIFEST.json",
+      "sha256": "9b9f18db5ca40f6542cce167b99525ba5a9f928ed921470a4b6dfc6c98efc201"
+    },
+    {
+      "bytes": 712,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/closed_loop/libero_spatial/V0-Cache/RUN_STATUS.json",
+      "sha256": "dd8f267da1cbc4f6414e9f7ac08b05bd252e9eb4d2d221023d86a1efe995f554"
+    },
+    {
+      "bytes": 6836,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/closed_loop/libero_spatial/V0-Cache/RUNTIME_MANIFEST.json",
+      "sha256": "d6b879dd9e96236ac1c951b1fbd46aa3466e66bd7f22c98b5b7aaadbc12ebcfe"
+    },
+    {
+      "bytes": 712,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/closed_loop/libero_spatial/F0-Original/RUN_STATUS.json",
+      "sha256": "dd8f267da1cbc4f6414e9f7ac08b05bd252e9eb4d2d221023d86a1efe995f554"
+    },
+    {
+      "bytes": 6839,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/closed_loop/libero_spatial/F0-Original/RUNTIME_MANIFEST.json",
+      "sha256": "0c08722b1978fe37bebf420feeab0b337f860363a72906a0f2b97a795dd00fd8"
+    },
+    {
+      "bytes": 140,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/preflight/live/libero_10/V2-E3-Gripper/RUN_STATUS.json",
+      "sha256": "cdf6a59796c6a68db586886bd9c56f569a8fbf0e076543881b99127dbefffa9e"
+    },
+    {
+      "bytes": 4024,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/preflight/live/libero_10/V2-E3-Gripper/RUNTIME_MANIFEST.json",
+      "sha256": "83b622b4720dc8aca7c255533c12eecaddb3ce669cabef554a9a4505e0cc5373"
+    },
+    {
+      "bytes": 181,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/preflight/live/libero_10/V0-Cache/RUN_STATUS.json",
+      "sha256": "698cf2612a325b566fe28b40b319ef420bab69137627399bd25d689c973fd9a4"
+    },
+    {
+      "bytes": 3381,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/preflight/live/libero_10/V0-Cache/RUNTIME_MANIFEST.json",
+      "sha256": "1c924c5f34a4329e66866a321dd026ef387f078ad93aecf1c95fbac23cc0aaf3"
+    },
+    {
+      "bytes": 181,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/preflight/live/libero_10/F0-Original/RUN_STATUS.json",
+      "sha256": "d945432afd5a4480f624d4fd649907e0fc599fc0a3618ac71e050d7d2f0deea1"
+    },
+    {
+      "bytes": 3384,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/preflight/live/libero_10/F0-Original/RUNTIME_MANIFEST.json",
+      "sha256": "e951cddbf93a4a2c5163d9c96067cea4fca9e150d17cf73a87b402998871ac19"
+    },
+    {
+      "bytes": 18168,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/preflight/live/validation/libero_10/0_0.json",
+      "sha256": "105fa3fed83fe3e9b23268f61bd89996a485bc28f9ee38d67dbb8de87dbf95fe"
+    },
+    {
+      "bytes": 18170,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/preflight/live/validation/libero_goal/0_0.json",
+      "sha256": "1d187fd5c3717e586c6c0687bd30c699f4c67c43bc156916982e7edb8bfdceb7"
+    },
+    {
+      "bytes": 18172,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/preflight/live/validation/libero_object/0_0.json",
+      "sha256": "00660d21039acc506a7bfb9f17eeb83a9cd9d419d4beb3ce95de8b095c207cb5"
+    },
+    {
+      "bytes": 18173,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/preflight/live/validation/libero_spatial/0_0.json",
+      "sha256": "98d50bea850c93f56d78c0ffab4bc9fddccfc27b9afa2d206c8816d7446bceb2"
+    },
+    {
+      "bytes": 140,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/preflight/live/libero_goal/V2-E3-Gripper/RUN_STATUS.json",
+      "sha256": "cdf6a59796c6a68db586886bd9c56f569a8fbf0e076543881b99127dbefffa9e"
+    },
+    {
+      "bytes": 4036,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/preflight/live/libero_goal/V2-E3-Gripper/RUNTIME_MANIFEST.json",
+      "sha256": "535acdbb33c970dd089a492cbf5799f9daffdaaac87c0df149e8aec79c5c6ed1"
+    },
+    {
+      "bytes": 181,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/preflight/live/libero_goal/V0-Cache/RUN_STATUS.json",
+      "sha256": "eaac2b145bf7a9bc0014af291c8dac568a15ce5869e063a9f58fe4649bc271bf"
+    },
+    {
+      "bytes": 3393,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/preflight/live/libero_goal/V0-Cache/RUNTIME_MANIFEST.json",
+      "sha256": "eda30580140307efb971a4c718e0b7c37bd48c1a7bdd5d644b81cc1d0ab0395b"
+    },
+    {
+      "bytes": 181,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/preflight/live/libero_goal/F0-Original/RUN_STATUS.json",
+      "sha256": "d17df23eaf2593f1aeb541ee3fd3e8082a45d69afe09a75cc6669bf85ae001ac"
+    },
+    {
+      "bytes": 3396,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/preflight/live/libero_goal/F0-Original/RUNTIME_MANIFEST.json",
+      "sha256": "b66308f4746aafc1251db35e1f078e447d2b620e699c55a9e4aa486d99311af2"
+    },
+    {
+      "bytes": 140,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/preflight/live/libero_object/V2-E3-Gripper/RUN_STATUS.json",
+      "sha256": "cdf6a59796c6a68db586886bd9c56f569a8fbf0e076543881b99127dbefffa9e"
+    },
+    {
+      "bytes": 4048,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/preflight/live/libero_object/V2-E3-Gripper/RUNTIME_MANIFEST.json",
+      "sha256": "6fd248b57bc67522fb1b606758bc72902e1c12289bc40694e95bca1c936391d9"
+    },
+    {
+      "bytes": 181,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/preflight/live/libero_object/V0-Cache/RUN_STATUS.json",
+      "sha256": "a03a418d736dbe08bb6eac5eb65be9d730f9582ff218dc6351672bb45975ab16"
+    },
+    {
+      "bytes": 3405,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/preflight/live/libero_object/V0-Cache/RUNTIME_MANIFEST.json",
+      "sha256": "145ce9e14f0aa1c1d3af8b438a64831c8959abc07c58524257710516fd2c0a14"
+    },
+    {
+      "bytes": 181,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/preflight/live/libero_object/F0-Original/RUN_STATUS.json",
+      "sha256": "7a5c770e77e569c1937f488131c77ce2867f56debe9b6143d303229bcdee1fe8"
+    },
+    {
+      "bytes": 3408,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/preflight/live/libero_object/F0-Original/RUNTIME_MANIFEST.json",
+      "sha256": "e41d9ceeb2194c44c293a46b0161948f45b97a110555099ca36c34358b1d0f2d"
+    },
+    {
+      "bytes": 140,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/preflight/live/libero_spatial/V2-E3-Gripper/RUN_STATUS.json",
+      "sha256": "cdf6a59796c6a68db586886bd9c56f569a8fbf0e076543881b99127dbefffa9e"
+    },
+    {
+      "bytes": 4054,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/preflight/live/libero_spatial/V2-E3-Gripper/RUNTIME_MANIFEST.json",
+      "sha256": "c3a94fd4e170d65548e3b8497c6fac5fb2d1c69bd24f92b8415c8f4c7e386dc1"
+    },
+    {
+      "bytes": 181,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/preflight/live/libero_spatial/V0-Cache/RUN_STATUS.json",
+      "sha256": "0774d50ae16d088e17c2f25b24fa4f189216f61f8f553a2997559cc35d84e27a"
+    },
+    {
+      "bytes": 3411,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/preflight/live/libero_spatial/V0-Cache/RUNTIME_MANIFEST.json",
+      "sha256": "bb8bdf4943c4fe0f335a3f1775e6f3b8b21e9768aba59ca70a5a32f4c128c07a"
+    },
+    {
+      "bytes": 129,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/preflight/live/libero_spatial/F0-Original/RUN_STATUS.json",
+      "sha256": "b4da9c0b2fa9a84ec656ea7968a3307ca7779121266644700f595d0f76452ea6"
+    },
+    {
+      "bytes": 60399,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/preflight/live/libero_spatial/F0-Original/RUNTIME_MANIFEST.json",
+      "sha256": "df40d027bbce5bbb2de8f88acbaf64a6071b745735ed3ee035eace3cdf37b491"
+    },
+    {
+      "bytes": 712,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_02/combined_summary.json",
+      "sha256": "f59db495e79e45da27110f5447ba1d00a2fd9063c0bfa46fa18024b4895b9d16"
+    },
+    {
+      "bytes": 2723,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_02/mem02_results_index.json",
+      "sha256": "f3d92f37b08720fd8e853f36afa1d0f287e6b6bf57b95e5cb2850ca93fa4fc8f"
+    },
+    {
+      "bytes": 801,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_02/REPORT_VALIDATION.json",
+      "sha256": "35c5cc90023e51e106dba2d2eb02a72d385803f9d675eb585260215770a680ab"
+    },
+    {
+      "bytes": 421,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_02/LAYER_REUSE_OPPORTUNITY.md",
+      "sha256": "5d4ae7ec91e7c3e0d2cc018a4d54b61d20818d05580ba0575ad2b628b46e2f0c"
+    },
+    {
+      "bytes": 847,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_02/MEMORY_UPDATE_FREQUENCY_REPORT_V2.md",
+      "sha256": "ec08ba4a8d2f6bbbe03d467dceda3cb413be360f9d3e81750c3d94005903b951"
+    },
+    {
+      "bytes": 564,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_02/RUN_STATUS.json",
+      "sha256": "762c69062c4fdd5eecb8944d7c721e98f860add6229417c49b3e96da99789f0c"
+    },
+    {
+      "bytes": 537,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_02/KV_ERROR_ANALYSIS.md",
+      "sha256": "8c1e08bd01766fe82d3c098d3c8bbdb63b761cea37525697a6bc144ec2436027"
+    },
+    {
+      "bytes": 1074,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_02/RUN_HISTORY.jsonl",
+      "sha256": "ef03a76ca13aadea36302911c397c5ae7f0c8dbcb13c8fc55a12f4eb364c9218"
+    },
+    {
+      "bytes": 811,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_02/README.md",
+      "sha256": "3b2187c472154306e21ef0145f041fcee5dda84bf2f1c13e640d54af6578b8da"
+    },
+    {
+      "bytes": 408,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_02/ACTION_DEVIATION_REPORT.md",
+      "sha256": "6b400488cc843cda0e37efcfd56d93597a0b8464a2f3922c4bb70dd719d83d6b"
+    },
+    {
+      "bytes": 3321,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_02/MEMORY_ANALYSIS_REPORT.md",
+      "sha256": "7bf0bc0a575ff8d568d5a833b84bacd2124b2984b0d34e0ced45d877fd0278e5"
+    },
+    {
+      "bytes": 987,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_02/KEEP_DESIGN_RECOMMENDATIONS.md",
+      "sha256": "feb07d4523755c3ff3e1fc6baa5c65d79772152d484386fa97eb147bd5d10101"
+    },
+    {
+      "bytes": 916,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_02/spatial/summary.json",
+      "sha256": "ca0b302b3ab81f9f863370c28d54e0d4736ad34f65771a2be2f56db55a706e82"
+    },
+    {
+      "bytes": 2205,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_02/spatial/mem02h_group_summary.csv",
+      "sha256": "18b51ae92569537ee086fe6f33711569ac27f670b7e72372613b3eeba78ed73b"
+    },
+    {
+      "bytes": 5639,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_02/spatial/mem02i_refresh_interval_summary.csv",
+      "sha256": "ffc704005433760007ed23469b506ef632cfdf3d2b83b76b3d662dda4b0b053f"
+    },
+    {
+      "bytes": 865795101,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_02/spatial/mem02h_group_counterfactual.csv",
+      "sha256": "84f12dbf3158ba5be6e23844512b0ba4bd0a3d1508d19f5cad297c58e5356a38"
+    },
+    {
+      "bytes": 29344099,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_02/spatial/mem02i_refresh_intervals.csv",
+      "sha256": "9857e28350c3eb34b5d23af7782457747fb14234a201b37d60674c5f1d0561d3"
+    },
+    {
+      "bytes": 9717049,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_02/spatial/mem02h_group_stable_lifetimes.csv",
+      "sha256": "d8b6747726fe74baeb8e151194926272fc8b6f9c928c526b76633ea2526122db"
+    },
+    {
+      "bytes": 114507,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_02/figures/mem02h_spatial_granularity.png",
+      "sha256": "f74bf66bfa261846bd21582a081ab1d76b0c29a6c36c0a32f09c85ab583b06ad"
+    },
+    {
+      "bytes": 66027,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_02/figures/gen01_paired_wins_losses.png",
+      "sha256": "ed487932e6d63b370f8eb5c1d37cfcbbcd4b3cabe5e376fc8ef2851c138205ec"
+    },
+    {
+      "bytes": 155622,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_02/figures/mem02f_reuse_opportunity.png",
+      "sha256": "f891fefff8a9db5e4738d182ca2b76ee988acaaf2248cd1b90bdbc72624cb068"
+    },
+    {
+      "bytes": 58183,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_02/figures/mem02i_relevance_persistence.png",
+      "sha256": "295d52aa8b967031d85f38155bf88cd6e3e9e03f9e1d2ad41d05b0c2f7419db5"
+    },
+    {
+      "bytes": 132490,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_02/figures/mem02a_update_frequency.png",
+      "sha256": "7eeff4d3511e02254d023d81184c488d40a4ba0162647d65d3671c7d418e4d33"
+    },
+    {
+      "bytes": 367738,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_02/figures/mem02d_feature_drift_vs_kv_error.png",
+      "sha256": "c871df100ac09a369197d2c93a63f7d64831b81aa76b5a87902ff0ce73c10b62"
+    },
+    {
+      "bytes": 43214,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_02/figures/gen01_success_by_suite.png",
+      "sha256": "c546a9e507661d3bf7973972913bdb7f78f9865b7b4b5e48dfb210b2093f2725"
+    },
+    {
+      "bytes": 54405,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_02/figures/mem02i_schedule_persistence.png",
+      "sha256": "f5cd81654c3cc415e5419187af150f87c4d6753e04568f42180fd4ed01216644"
+    },
+    {
+      "bytes": 112339,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_02/figures/gen01_40_task_heatmap.png",
+      "sha256": "c3d6970c1e9a173f5de21cb4f2e57a383d18e842e30cde8db6f7c0c80e218cc6"
+    },
+    {
+      "bytes": 119644,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_02/figures/mem02i_refresh_interval_drift.png",
+      "sha256": "a0c43175f9f0ffd3549215df59aa89be2fd69330f95f306691adffa8d9119a30"
+    },
+    {
+      "bytes": 87135,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_02/figures/mem02c_source_drift_by_layer.png",
+      "sha256": "d4a0e8628dc186e746a2e731f79cd51622f56d0035810b8932a8a47d8c003440"
+    },
+    {
+      "bytes": 71539,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_02/figures/mem02e_action_vs_cache_error.png",
+      "sha256": "6437340888aefc0627fa82b22bd36d923570c6595ac9717845f3b70ff8861334"
+    },
+    {
+      "bytes": 101244,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_02/figures/mem02c_age_feature_drift.png",
+      "sha256": "864b1795563106a30767a64657161b7c123c9eecb1698e89b4b643b3ffc7ef2f"
+    },
+    {
+      "bytes": 126422,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_02/figures/mem02f_layer_reuse_opportunity.png",
+      "sha256": "0daee4b850e872bbd4a58078784c3de3d79d385168a7b773a4737008c8cb982e"
+    },
+    {
+      "bytes": 83033,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_02/figures/mem02g_semantic_transitions.png",
+      "sha256": "887c815f4ac58620064637de54bfc7360c4070e4522413ca5e5a95821a648c36"
+    },
+    {
+      "bytes": 120145,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_02/figures/mem02b_background_persistence.png",
+      "sha256": "a1afa4ec8552d7b865ac2d6e01816445a79b950fccf4378d7191e1c5f5cb6c80"
+    },
+    {
+      "bytes": 205139,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_02/figures/mem02d_age_vs_kv_error.png",
+      "sha256": "99df6702513ebaa048f6e2481529da964b5e48577f2d64e92485ec2dd945b349"
+    },
+    {
+      "bytes": 126425,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_02/figures/mem02h_group_counterfactual.png",
+      "sha256": "ef46681fe5dd73258247a7957a02bcaa24eb7b19ff3ca144795fa59ad280ea01"
+    },
+    {
+      "bytes": 760,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_02/references/mem02d_evidence_summary.json",
+      "sha256": "51fd48739d398a29b8c27b6da03da97bf63165323f4333436a07e2381efa97f7"
+    },
+    {
+      "bytes": 5028,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_02/references/mem02f_layer_reuse_opportunity.csv",
+      "sha256": "3963a1217c7a809ee9a1ce20ecbaea95cceab02c6a8a407913b9e044a5e8b40b"
+    },
+    {
+      "bytes": 149475514,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_02/references/mem02d_kv_error_by_layer_category_age.csv",
+      "sha256": "96fe6d2d3de27402f3e99faacaabab14e0bfe073f78f9c5d5114afbd9380770f"
+    },
+    {
+      "bytes": 26861,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_02/references/mem02d_samples.csv",
+      "sha256": "b3982ea1ab63255f59441c22b0e398c826981e395e78cf777b8aa82c7ef3727b"
+    },
+    {
+      "bytes": 108159,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_02/references/mem02e_action_deviations.csv",
+      "sha256": "ac050a72aa0740baa354a7692683ec1472e75c286455e3dde30783f478c5f5b2"
+    },
+    {
+      "bytes": 21603412,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_02/temporal/mem02b_background_persistence.csv",
+      "sha256": "90767c87f36af46905cf96a682a64f0cb30f4c51e2cedf3c9f72e1ac5c04aaec"
+    },
+    {
+      "bytes": 678795855,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_02/temporal/mem02g_semantic_transitions.csv",
+      "sha256": "636427fb4496ce8aaf9775c938556bdea6b17875a3d2f5af05330f0d5d7d03e9"
+    },
+    {
+      "bytes": 1323,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_02/temporal/summary.json",
+      "sha256": "8b12659b22da227779885f391ed77c41570a0951ef60dfd36558a38a707e7b1b"
+    },
+    {
+      "bytes": 57813,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_02/temporal/mem02c_age_feature_drift.csv",
+      "sha256": "1bce11c657764fe2c8db0da4661b15abb05f56847ac5b74fc100669996679378"
+    },
+    {
+      "bytes": 4273,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_02/temporal/mem02g_semantic_transition_summary.csv",
+      "sha256": "4bf71c566ff29bcac7077a93d4ee1e1a8d1fde2d3a24760852806ae40cd64973"
+    },
+    {
+      "bytes": 2870,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_02/temporal/mem02a_update_frequency.csv",
+      "sha256": "20d3cc2a4e551b259943c7cf33b360040fc2f89f1410f03b3d169cea7a04a069"
+    },
+    {
+      "bytes": 570,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_02/temporal/validation.json",
+      "sha256": "aa854153f6f8853792ca4ce3a6f6ad974d00c8e15bbc01370a73c722d0a18fe0"
+    },
+    {
+      "bytes": 1066633,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_02/temporal/mem02c_age_bins.csv",
+      "sha256": "e565652a94365589fde3eff8097213e6617ac370620fae547fe707177f88f2f5"
+    },
+    {
+      "bytes": 5491,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_02/temporal/mem02a_category_transitions.csv",
+      "sha256": "9d4d180864f5b118cf3a993fe9ce892b66701e71cc72f9675baa04dcb13c7b1d"
+    },
+    {
+      "bytes": 14726,
+      "path": "trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_02/temporal/mem02b_task_cluster_summary.csv",
+      "sha256": "8e85fed4ed7f8848a98e5d20475f9365dcb43d780b10310b73e12fd5f462b97a"
+    }
+  ],
+  "instructions": "Large per-decision NPZs and episode ledgers are local under episode_root and intentionally excluded from Git. Compact reports/CSVs/figures are listed with SHA-256. Retrieve the full local tree from the NVIDIA Origin cache worktree; preserve the run ID and checksums."
+}

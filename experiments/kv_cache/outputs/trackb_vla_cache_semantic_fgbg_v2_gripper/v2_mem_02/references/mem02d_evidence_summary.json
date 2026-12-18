@@ -1,0 +1,22 @@
+{
+  "reference_samples": 603,
+  "fixed_samples": 592,
+  "aged_drift_event_samples": 200,
+  "maximum_per_episode": 4,
+  "layers_analyzed": [
+    0,
+    2,
+    6,
+    9,
+    11,
+    15,
+    31
+  ],
+  "action_score_margins_available": false,
+  "error_semantics": "Incoming K/V is compared before current overwrite; outgoing retained K/V is compared after current decision. Current recomputation outgoing error is never labeled as hypothetical skip error.",
+  "limitations": [
+    "Observational matched-input cache error is not causal evidence of task failure.",
+    "No threshold for safe reuse is asserted; 0.05 appears only as a descriptive bin.",
+    "Sampled reference decisions are deliberately separated into fixed-index and event-triggered groups."
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "bash_n_all_orchestrators": "passed",
+  "cpu_unit_tests": {
+    "failed": 0,
+    "passed": 9,
+    "tests": [
+      "test_analyze_generalization.py:1",
+      "test_passive_reference.py:2",
+      "test_analyze_mem02_temporal.py:1",
+      "test_analyze_mem02_spatial.py:4",
+      "test_analyze_mem02_references.py:1"
+    ]
+  },
+  "episodes_started": 0,
+  "known_environment_note": "LIBERO prints that its optional datasets directory is absent; task metadata and initial states load, and no demonstrations are required by this evaluation.",
+  "libero_metadata_dry_run": {
+    "libero_10": "pending pinned checkpoint download",
+    "libero_goal": "pending pinned checkpoint download",
+    "libero_object": "passed; selected norm_stats key libero_object; task initial states=50",
+    "libero_spatial": "passed; selected norm_stats key libero_spatial; task initial states=50"
+  },
+  "live_cuda_smoke": "pending; must pass before full 600-episode launch",
+  "py_compile_all_v2_sources": "passed",
+  "report_plot_smoke": "passed with synthetic CPU rows; matplotlib 3.10.0",
+  "timestamp_utc": "2026-12-16T12:33:08.032863+00:00"
+}

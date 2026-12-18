@@ -1,0 +1,23 @@
+{
+  "gen01_complete_episodes": 600,
+  "gen01_overall": {
+    "F0-Original_n": "200",
+    "F0-Original_rate": "0.775",
+    "F0-Original_successes": "155",
+    "V0-Cache_n": "200",
+    "V0-Cache_rate": "0.74",
+    "V0-Cache_successes": "148",
+    "V2-E3-Gripper_n": "200",
+    "V2-E3-Gripper_rate": "0.745",
+    "V2-E3-Gripper_successes": "149",
+    "suite": "overall"
+  },
+  "gen01_unique_scenarios": 200,
+  "limitation": "No action-token score margins; observational comparisons are not a KV-safety claim.",
+  "mem02_actions_compared": 603,
+  "mem02_decisions": 42376,
+  "mem02_direct_reference_samples": 603,
+  "mem02_interval_rows": 211880,
+  "mem02_spatial_group_rows": 14171136,
+  "mem02_v2_episodes": 200
+}

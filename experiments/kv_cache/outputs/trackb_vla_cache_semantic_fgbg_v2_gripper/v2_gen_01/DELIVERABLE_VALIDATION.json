@@ -1,0 +1,53 @@
+{
+  "direct_reference_samples": 603,
+  "episodes": 600,
+  "gen_required_files": [
+    "EXPERIMENT_DESIGN.md",
+    "EXECUTION_PLAN.md",
+    "AGENT_ASSIGNMENTS.json",
+    "CONFIGURATION_LINEAGE.md",
+    "RUNTIME_MANIFEST.json",
+    "INSTRUMENTATION_VALIDATION.md",
+    "RUN_STATUS.json",
+    "RUN_HISTORY.jsonl",
+    "GENERALIZATION_REPORT.md",
+    "scenario_results.csv",
+    "paired_success_analysis.csv",
+    "per_task_summary.csv",
+    "per_suite_summary.csv",
+    "DECISION_SYNTHESIS.md",
+    "ARTIFACT_MANIFEST.json"
+  ],
+  "mem02_required_files": [
+    "MEMORY_UPDATE_FREQUENCY_REPORT_V2.md",
+    "KV_ERROR_ANALYSIS.md",
+    "ACTION_DEVIATION_REPORT.md",
+    "LAYER_REUSE_OPPORTUNITY.md",
+    "KEEP_DESIGN_RECOMMENDATIONS.md",
+    "mem02_results_index.json",
+    "temporal/summary.json",
+    "spatial/summary.json",
+    "spatial/mem02h_group_summary.csv",
+    "spatial/mem02i_refresh_interval_summary.csv",
+    "references/mem02d_evidence_summary.json"
+  ],
+  "mem02_v2_episodes": 200,
+  "missing_or_empty": [],
+  "required_figures": [
+    "gen01_success_by_suite.png",
+    "gen01_40_task_heatmap.png",
+    "gen01_paired_wins_losses.png",
+    "mem02a_update_frequency.png",
+    "mem02b_background_persistence.png",
+    "mem02c_age_feature_drift.png",
+    "mem02d_age_vs_kv_error.png",
+    "mem02d_feature_drift_vs_kv_error.png",
+    "mem02e_action_vs_cache_error.png",
+    "mem02f_layer_reuse_opportunity.png",
+    "mem02g_semantic_transitions.png",
+    "mem02h_spatial_granularity.png",
+    "mem02i_relevance_persistence.png",
+    "mem02i_schedule_persistence.png"
+  ],
+  "valid": true
+}

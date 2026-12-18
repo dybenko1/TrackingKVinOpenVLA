@@ -1,0 +1,32 @@
+{
+  "valid": true,
+  "warnings": [],
+  "records": 42376,
+  "episodes": 200,
+  "suite_validations": {
+    "libero_spatial": {
+      "valid": true,
+      "warnings": [],
+      "records": 6476,
+      "episodes": 50
+    },
+    "libero_object": {
+      "valid": true,
+      "warnings": [],
+      "records": 7867,
+      "episodes": 50
+    },
+    "libero_goal": {
+      "valid": true,
+      "warnings": [],
+      "records": 7806,
+      "episodes": 50
+    },
+    "libero_10": {
+      "valid": true,
+      "warnings": [],
+      "records": 20227,
+      "episodes": 50
+    }
+  }
+}

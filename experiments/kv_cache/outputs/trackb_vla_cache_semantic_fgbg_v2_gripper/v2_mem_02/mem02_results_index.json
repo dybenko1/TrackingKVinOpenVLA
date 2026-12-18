@@ -1,0 +1,82 @@
+{
+  "analyses": {
+    "MEM-02A": "temporal/mem02a_update_frequency.csv and temporal/mem02a_category_transitions.csv",
+    "MEM-02B": "temporal/mem02b_background_persistence.csv and temporal/mem02b_task_cluster_summary.csv",
+    "MEM-02C": "temporal/mem02c_age_feature_drift.csv and temporal/mem02c_age_bins.csv",
+    "MEM-02D": "references/mem02d_kv_error_by_layer_category_age.csv",
+    "MEM-02E": "references/mem02e_action_deviations.csv; action score margins unavailable by design",
+    "MEM-02F": "references/mem02f_layer_reuse_opportunity.csv",
+    "MEM-02G": "temporal/mem02g_semantic_transition_summary.csv (compact published summary; full patch transitions retained locally)",
+    "MEM-02H": "spatial/mem02h_group_summary.csv (compact) and local event table spatial/mem02h_group_counterfactual.csv",
+    "MEM-02I": "spatial/mem02i_refresh_interval_summary.csv (compact) and local event table spatial/mem02i_refresh_intervals.csv"
+  },
+  "experiment_id": "V2-MEM-02",
+  "reference_samples": 603,
+  "spatial_summary": {
+    "decision_count": 42376,
+    "episodes": 200,
+    "experiment": "V2-MEM-02H/I spatial counterfactual scaffold",
+    "group_sizes": [
+      1,
+      2,
+      4
+    ],
+    "intervals": [
+      1,
+      2,
+      3,
+      5,
+      10
+    ],
+    "limitations": [
+      "Offline counterfactual only; does not establish KV safety or latency benefit.",
+      "Group trigger is any changed member above the frozen feature-drift cutoff.",
+      "Interval refresh is a periodic all-token counterfactual; actual selector/cache behavior remains unchanged."
+    ],
+    "task_relevance_top120": {
+      "available": true,
+      "field": "task_relevance_top120",
+      "interpretation": "Unavailable in MEM01 records; MEM01 task_relevant_background is not substituted because it is post-filtered.",
+      "missing_examples": [],
+      "missing_npz_count": 0
+    },
+    "threshold": {
+      "cosine_distance": 0.028942670673131943,
+      "source": "pooled state-0 95th percentile"
+    }
+  },
+  "temporal_decisions": 42376,
+  "temporal_episodes": 200,
+  "temporal_validation": {
+    "episodes": 200,
+    "records": 42376,
+    "suite_validations": {
+      "libero_10": {
+        "episodes": 50,
+        "records": 20227,
+        "valid": true,
+        "warnings": []
+      },
+      "libero_goal": {
+        "episodes": 50,
+        "records": 7806,
+        "valid": true,
+        "warnings": []
+      },
+      "libero_object": {
+        "episodes": 50,
+        "records": 7867,
+        "valid": true,
+        "warnings": []
+      },
+      "libero_spatial": {
+        "episodes": 50,
+        "records": 6476,
+        "valid": true,
+        "warnings": []
+      }
+    },
+    "valid": true,
+    "warnings": []
+  }
+}
