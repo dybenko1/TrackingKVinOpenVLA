@@ -101,7 +101,11 @@ def main():
         "unavailable_metrics": summaries[0]["unavailable_metrics"],
         "warnings": [x for s in summaries for x in s.get("warnings", [])],
         "cluster_uncertainty": summaries[0]["cluster_uncertainty"],
-        "limitations": list(dict.fromkeys(x for s in summaries for x in s["limitations"])),
+        "limitations": [
+            "The four-suite temporal analysis is complete for the 200 observed V2 episodes; interpretation is limited to the saved records.",
+            "Semantic category persistence is not segmentation accuracy.",
+            "Action-token score margins are unavailable because generation was left unchanged.",
+        ],
         "execution_note": "Analyzed sequentially by suite to bound peak memory after the all-suite process was OOM-killed.",
     }
     validation = {"valid": not merged["warnings"], "warnings": merged["warnings"],

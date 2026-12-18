@@ -32,7 +32,8 @@
   "warnings": [],
   "cluster_uncertainty": "task-cluster bootstrap of within-task means; patch/decision pairs are not treated as independent tasks",
   "limitations": [
-    "Cross-suite estimates remain incomplete until the 200 V2 suite episodes exist.",
+    "Temporal analysis contains 200 observed V2 episodes across 4 suite(s); interpretation is limited to the saved records.",
+    "Semantic category persistence is not segmentation accuracy.",
     "Action-token score margins are unavailable because generation was left unchanged."
   ],
   "execution_note": "Analyzed sequentially by suite to bound peak memory after the all-suite process was OOM-killed."

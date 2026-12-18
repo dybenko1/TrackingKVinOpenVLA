@@ -296,7 +296,7 @@ def analyze(records, outdir, warnings, availability):
       "suites":suites,"k_v_error_analysis":"reported separately in mem02d_* outputs","action_deviation_analysis":"reported separately in mem02e_action_deviations.csv",
       "available_npz_fields":sorted(availability),"unavailable_metrics":{"MEM-02E_action_score_margins":"not requested by the validated generation call; action/token comparisons are available without altering generation."},
       "warnings":warnings,"cluster_uncertainty":"task-cluster bootstrap of within-task means; patch/decision pairs are not treated as independent tasks",
-      "limitations":["Cross-suite estimates remain incomplete until the 200 V2 suite episodes exist.","Action-token score margins are unavailable because generation was left unchanged."]}
+      "limitations":[f"Temporal analysis contains {len(byep)} observed V2 episodes across {len(suites)} suite(s); interpretation is limited to the saved records.","Semantic category persistence is not segmentation accuracy.","Action-token score margins are unavailable because generation was left unchanged."]}
     (out/"summary.json").write_text(json.dumps(summary,indent=2)+"\n")
     (out/"validation.json").write_text(json.dumps({"valid":not warnings,"warnings":warnings,"records":len(records),"episodes":len(byep)},indent=2)+"\n")
     return summary
