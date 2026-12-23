@@ -136,7 +136,25 @@ def make_parser() -> argparse.ArgumentParser:
     p.add_argument("--parity-check", action="store_true", help="replay each bounded V2 decision from a cloned incoming cache and require exact parity")
     p.add_argument("--e3-checkpoint", default=DEFAULT_E3)
     p.add_argument("--gripper-checkpoint", default=DEFAULT_GRIPPER)
+    p.add_argument("--keep-a-streak", type=int, choices=(1, 3),
+                   help="Enable KEEP-A persistence ordering at S=1 or S=3; default preserves V2 exactly")
     return p
+
+
+def exact_nested_equal(left, right):
+    """Exact recursive equality for KEEP-A parity snapshots."""
+    if isinstance(left, np.ndarray) or isinstance(right, np.ndarray):
+        try:
+            return np.array_equal(np.asarray(left), np.asarray(right))
+        except Exception:
+            return False
+    if isinstance(left, dict) or isinstance(right, dict):
+        return (isinstance(left, dict) and isinstance(right, dict) and left.keys() == right.keys()
+                and all(exact_nested_equal(left[key], right[key]) for key in left))
+    if isinstance(left, (list, tuple)) or isinstance(right, (list, tuple)):
+        return (type(left) is type(right) and len(left) == len(right)
+                and all(exact_nested_equal(a, b) for a, b in zip(left, right)))
+    return bool(left == right)
 
 
 def validate_scenarios(suite: str, scenarios: list[tuple[int, int]], *, live: bool = False) -> dict:
@@ -207,13 +225,18 @@ def main() -> int:
         raise SystemExit("max decisions must be >0")
     if args.parity_check and (args.arm != "V2-E3-Gripper" or (args.max_decisions or 0) < 2):
         raise SystemExit("--parity-check requires V2-E3-Gripper and --max-decisions >= 2")
+    if args.keep_a_streak is not None and args.arm != "V2-E3-Gripper":
+        raise SystemExit("--keep-a-streak is only valid with the frozen V2-E3-Gripper parent selector")
     checkpoint = resolve_checkpoint(args)
     checkpoint_suite = validate_checkpoint_suite(checkpoint, args.suite)
     scenarios = args.scenario
     suite_meta = validate_scenarios(args.suite, scenarios, live=args.validate_libero or args.dry_run)
     horizon = args.horizon or SUITE_HORIZONS[args.suite]
     run_manifest = {
-        "experiment_id": "V2-GEN-01-MEM-02", "suite": args.suite, "arm": args.arm,
+        "experiment_id": "KEEP-A-01" if args.keep_a_streak is not None else "V2-GEN-01-MEM-02",
+        "configuration_id": f"keep_a_s{args.keep_a_streak}" if args.keep_a_streak is not None else "v2_e3_gripper",
+        "keep_a_streak_threshold": args.keep_a_streak,
+        "suite": args.suite, "arm": args.arm,
         "checkpoint": str(checkpoint), "checkpoint_norm_stats": checkpoint_suite, "checkpoint_config_sha256": sha256_file(checkpoint / "config.json") if (checkpoint / "config.json").is_file() else None,
         "checkpoint_model_index_sha256": sha256_file(checkpoint / "model.safetensors.index.json") if (checkpoint / "model.safetensors.index.json").is_file() else None,
         "e3_checkpoint": args.e3_checkpoint if args.arm == "V2-E3-Gripper" else None,
@@ -271,6 +294,9 @@ def main() -> int:
             maybe_capture_decision, snapshot_patch_kv,
         )
         from experiments.kv_cache.experiments.vla_cache_semantic_fgbg import integration as e3_integration
+        from experiments.kv_cache.experiments.vla_cache_semantic_fgbg.keep_a_01.persistence_selector import (
+            PersistenceOrdering, set_active_state, reset_active_state,
+        )
         cfg.e3_runtime = load_e3_runtime(model)
         cfg.gripper_detector, gripper_manifest = load_gripper_detector()
         cfg.gripper_confidence_threshold = float(gripper_manifest["confidence_threshold"])
@@ -390,6 +416,8 @@ def main() -> int:
         "gripper_checkpoint_sha256": cfg.gripper_manifest.get("sha256") if cfg.e3_semantic_selector else None,
         "semantic_threshold": 0.475 if cfg.e3_semantic_selector else None,
         "gripper_confidence_threshold": getattr(cfg, "gripper_confidence_threshold", None),
+        "selector_strategy": f"keep_a_s{args.keep_a_streak}" if args.keep_a_streak is not None else "v2_e3_gripper",
+        "keep_a_streak_threshold": args.keep_a_streak,
         "vla_cache_runtime_methods": {
             "enabled": True,
             "methods": list(installed_vla_cache_methods),
@@ -416,6 +444,8 @@ def main() -> int:
                     pass
             robot_utils.set_seed_everywhere(args.seed)
             env, task = get_libero_env(suite.get_task(task_id), cfg.model_family, resolution=256)
+            keepa_state = PersistenceOrdering(args.keep_a_streak) if args.keep_a_streak is not None else None
+            keepa_context_token = set_active_state(keepa_state) if cfg.e3_semantic_selector else None
             try:
                 env.reset()
                 observation = env.set_init_state(suite.get_task_init_states(task_id)[state_id])
@@ -450,6 +480,7 @@ def main() -> int:
                     meter.reset()
                     before = float(getattr(meter.decoder, "total_cuda_time", 0.0))
                     validation_incoming = copy.deepcopy(cache) if args.parity_check else None
+                    keepa_state_before_call = keepa_state.snapshot_state() if args.parity_check and keepa_state is not None else None
                     rng_before = None
                     if args.parity_check:
                         rng_before = (__import__("random").getstate(), np.random.get_state(),
@@ -488,6 +519,21 @@ def main() -> int:
                             active_trace_for_record.gripper_confidence if active_trace_for_record.gripper_confidence is not None else np.nan,
                             dtype=np.float32)
                         mem_record["full_refresh_fallback"] = np.asarray(bool(active_trace_for_record.full_refresh_fallback))
+                        if active_trace_for_record.keepa_ordering is not None:
+                            keepa = active_trace_for_record.keepa_ordering
+                            for source_key, target_key in (
+                                ("eligible_mask", "keepa_eligible_mask"),
+                                ("streak_before", "keepa_streak_before"),
+                                ("streak_after", "keepa_streak_after"),
+                                ("persistent_mask", "keepa_persistent_mask"),
+                                ("v2_positions", "keepa_v2_reusable_positions"),
+                                ("ordered_positions", "keepa_ordered_positions"),
+                            ):
+                                mem_record[target_key] = np.asarray(keepa[source_key])
+                            mem_record["keepa_boundary_prefixes_json"] = np.asarray(
+                                [json.dumps(active_trace_for_record.keepa_boundary_prefixes or {}, sort_keys=True)], dtype="U8192")
+                            mem_record["keepa_candidate_exclusion_counts_json"] = np.asarray(
+                                [json.dumps(active_trace_for_record.keepa_candidate_exclusion_counts or {}, sort_keys=True)], dtype="U512")
                     metrics = meter.metrics(before, args.arm)
                     selection = selector_state(cfg, model)
                     active_trace = getattr(cfg, "e3_last_trace", None)
@@ -499,7 +545,10 @@ def main() -> int:
                             "background_candidates": list(active_trace.background_candidates),
                             "reusable_lm_positions": list(active_trace.reusable_lm_positions or ()),
                             "gripper_mask": None if active_trace.gripper_mask is None else np.array(active_trace.gripper_mask, copy=True),
+                            "keepa_ordering": copy.deepcopy(active_trace.keepa_ordering),
+                            "keepa_boundary_prefixes": copy.deepcopy(active_trace.keepa_boundary_prefixes),
                         }
+                        active_keepa_state = keepa_state.snapshot_state() if keepa_state is not None else None
                         active_cache_state = cache_state(cache)
                         active_tokens = None if token_state.get("generated_tokens") is None else token_state["generated_tokens"].copy()
                         active_rng = (__import__("random").getstate(), np.random.get_state(),
@@ -523,6 +572,8 @@ def main() -> int:
                             cfg._mem02_pending_sample = None
                             cfg._mem02_replay_top120 = np.zeros(256, dtype=bool)
                             cfg._mem02_parity_replay = True
+                        if keepa_state is not None:
+                            keepa_state.restore_state(keepa_state_before_call)
                             token_state["active"] = False
                         __import__("random").setstate(rng_before[0]); np.random.set_state(rng_before[1])
                         torch.random.set_rng_state(rng_before[2]); torch.cuda.set_rng_state_all(rng_before[3])
@@ -535,6 +586,7 @@ def main() -> int:
                         )[:2]
                         validation_metrics = meter.metrics(validation_before, args.arm)
                         reference_trace = getattr(cfg, "e3_last_trace", None)
+                        reference_keepa_state = keepa_state.snapshot_state() if keepa_state is not None else None
                         reference_selection = selector_state(cfg, model)
                         reference_top120 = cfg._mem02_replay_top120.copy() if mem02_enabled else None
                         reference_positions = [None if x is None else np.array(x, copy=True) for x in observer.layer_positions] if mem02_enabled else None
@@ -544,6 +596,8 @@ def main() -> int:
                             and reference_trace.background_candidates == active_trace_snapshot["background_candidates"]
                             and (reference_trace.reusable_lm_positions or []) == active_trace_snapshot["reusable_lm_positions"]
                             and np.array_equal(reference_trace.gripper_mask, active_trace_snapshot["gripper_mask"])
+                            and exact_nested_equal(reference_trace.keepa_ordering, active_trace_snapshot["keepa_ordering"])
+                            and exact_nested_equal(reference_trace.keepa_boundary_prefixes, active_trace_snapshot["keepa_boundary_prefixes"])
                         )
                         parity = {
                             "action_exact": bool(np.array_equal(reference_action, action)),
@@ -554,6 +608,16 @@ def main() -> int:
                             "outgoing_kv_and_previous_attention_exact": bool(cache_state(reference_cache) == active_cache_state),
                             "per_layer_projection_rows_exact": bool(validation_metrics["prefill_k_rows"] == metrics["prefill_k_rows"] and validation_metrics["prefill_v_rows"] == metrics["prefill_v_rows"] and validation_metrics["prefill_q_rows"] == metrics["prefill_q_rows"]),
                             "absolute_layer_rows_exact": bool(validation_metrics["prefill_hidden_rows"] == metrics["prefill_hidden_rows"]),
+                            "keepa_state_exact": bool(
+                                keepa_state is None or (
+                                    np.array_equal(reference_keepa_state[0], active_keepa_state[0])
+                                    and reference_keepa_state[1] == active_keepa_state[1]
+                                    and exact_nested_equal(
+                                        None if reference_keepa_state[2] is None else reference_keepa_state[2].compact(),
+                                        None if active_keepa_state[2] is None else active_keepa_state[2].compact(),
+                                    )
+                                )
+                            ),
                         }
                         parity_rows.append({"decision": step, "parity": parity, "projection_rows": metrics["prefill_k_rows"],
                                             "hidden_rows": metrics["prefill_hidden_rows"], "cache": active_cache_state})
@@ -571,6 +635,8 @@ def main() -> int:
                             cfg._mem02_parity_replay = False
                             cfg._mem02_current_decision = step; cfg._mem02_current_incoming = cache
                             cfg._mem02_top120 = active_top120
+                        if keepa_state is not None:
+                            keepa_state.restore_state(active_keepa_state)
                         meter.active = False
                         if not all(parity.values()):
                             raise RuntimeError(f"Instrumented V2 parity failed at decision {step}: {parity}")
@@ -584,6 +650,14 @@ def main() -> int:
                         mem_record["full_refresh_fallback_reason"] = np.asarray([fallback_reason], dtype="U32")
                         mem_record["action_token_ids"] = np.asarray(
                             token_state.get("generated_tokens") if token_state.get("generated_tokens") is not None else np.empty((0, 0), np.int64), dtype=np.int64)
+                        mem_record["action_vector"] = np.asarray(action, dtype=np.float32)
+                        mem_record["runtime_reusable_positions"] = np.asarray(
+                            active_trace_for_record.reusable_lm_positions or (), dtype=np.int16)
+                        schedule_value = getattr(model.language_model.config, "proportion_attn_var", None)
+                        mem_record["runtime_layer_schedule"] = (
+                            schedule_value.detach().to(device="cpu", dtype=torch.float32).numpy().copy()
+                            if schedule_value is not None else np.empty((0,), dtype=np.float32)
+                        )
                         mem_dir = run_dir / "memory" / f"{task_id}_{state_id}"
                         mem_path = mem_dir / f"{step:04d}.npz"
                         _save_npz_atomic(mem_path, mem_record)
@@ -597,6 +671,12 @@ def main() -> int:
                             sample["source_age_after"] = mem_record["age_after"].copy()
                             sample["consecutive_cosine_distance"] = mem_record["consecutive_cosine_distance"].copy()
                             sample["source_relative_cosine_distance"] = mem_record["source_relative_cosine_distance"].copy()
+                            for key in ("keepa_eligible_mask", "keepa_streak_before", "keepa_streak_after",
+                                        "keepa_persistent_mask", "keepa_v2_reusable_positions",
+                                        "keepa_ordered_positions", "keepa_boundary_prefixes_json",
+                                        "keepa_candidate_exclusion_counts_json"):
+                                if key in mem_record:
+                                    sample[key] = mem_record[key].copy()
                             from experiments.kv_cache.experiments.vla_cache_semantic_fgbg.v2_mem_02.passive_reference import (
                                 compare_patch_kv, compare_snapshot_to_reference,
                             )
@@ -652,8 +732,26 @@ def main() -> int:
                     action_sim = robot_utils.invert_gripper_action(action_sim)
                     observation, _, done, _ = env.step(action_sim.tolist())
                     cycle_s = time.perf_counter() - cycle_start
+                    decision_trace = getattr(cfg, "e3_last_trace", None)
+                    if decision_trace is not None and decision_trace.keepa_ordering is not None:
+                        k = decision_trace.keepa_ordering
+                        metrics.update({
+                            "keepa_threshold": int(decision_trace.keepa_threshold),
+                            "keepa_selector_overhead_ms": float(decision_trace.keepa_selector_ms),
+                            "keepa_eligible_candidates": int(k["eligible_count"]),
+                            "keepa_persistent_candidates": int(k["persistent_count"]),
+                            "keepa_order_changed_positions": int(np.count_nonzero(np.asarray(k["v2_positions"]) != np.asarray(k["ordered_positions"]))),
+                            "keepa_semantic_fg_count": int(decision_trace.foreground.sum()),
+                            "keepa_gripper_protected_count": int(decision_trace.gripper_protected_tokens),
+                            "keepa_v2_background_candidates": int(len(decision_trace.background_candidates or [])),
+                            "keepa_task_relevance_excluded": int((decision_trace.keepa_candidate_exclusion_counts or {}).get("task_relevance_excluded_from_v2_background", 0)),
+                            "keepa_boundary_selected_counts": {layer: len(pos) for layer, pos in (decision_trace.keepa_boundary_prefixes or {}).items()},
+                        })
                     rows.append({"policy_decision": step, "policy_latency_ms": elapsed_ms,
                         "control_cycle_seconds": cycle_s, "full_refresh_decision": not had_cache or metrics["kv_projection_rows_omitted"] == 0,
+                        "action_vector": np.asarray(action, dtype=np.float32).tolist(),
+                        "action_token_ids": (np.asarray(token_state.get("generated_tokens"), dtype=np.int64).tolist()
+                                             if token_state.get("generated_tokens") is not None else None),
                         **metrics, **selection})
                     prev_image = image
                     if done:
@@ -685,6 +783,8 @@ def main() -> int:
                 atomic_json(status_path, status)
             finally:
                 env.close()
+                if cfg.e3_semantic_selector:
+                    reset_active_state(keepa_context_token)
         status["state"] = "complete"
         atomic_json(status_path, status)
     except Exception as exc:

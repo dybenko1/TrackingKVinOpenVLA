@@ -1,0 +1,136 @@
+{
+  "valid": true,
+  "status": "passed",
+  "scenario": {
+    "suite": "libero_spatial",
+    "task_id": 0,
+    "initial_state_id": 28,
+    "seed": 7,
+    "steps": 2
+  },
+  "per_configuration_uninstrumented_replay_parity": {
+    "v2": {
+      "passed": true,
+      "decisions": 2,
+      "checks": [
+        {
+          "absolute_layer_rows_exact": true,
+          "action_exact": true,
+          "action_tokens_exact": true,
+          "keepa_state_exact": true,
+          "layer_schedule_and_positions_exact": true,
+          "outgoing_kv_and_previous_attention_exact": true,
+          "per_layer_projection_rows_exact": true,
+          "semantic_and_selector_masks_exact": true,
+          "task_relevance_top120_exact": true
+        },
+        {
+          "absolute_layer_rows_exact": true,
+          "action_exact": true,
+          "action_tokens_exact": true,
+          "keepa_state_exact": true,
+          "layer_schedule_and_positions_exact": true,
+          "outgoing_kv_and_previous_attention_exact": true,
+          "per_layer_projection_rows_exact": true,
+          "semantic_and_selector_masks_exact": true,
+          "task_relevance_top120_exact": true
+        }
+      ]
+    },
+    "s1": {
+      "passed": true,
+      "decisions": 2,
+      "checks": [
+        {
+          "absolute_layer_rows_exact": true,
+          "action_exact": true,
+          "action_tokens_exact": true,
+          "keepa_state_exact": true,
+          "layer_schedule_and_positions_exact": true,
+          "outgoing_kv_and_previous_attention_exact": true,
+          "per_layer_projection_rows_exact": true,
+          "semantic_and_selector_masks_exact": true,
+          "task_relevance_top120_exact": true
+        },
+        {
+          "absolute_layer_rows_exact": true,
+          "action_exact": true,
+          "action_tokens_exact": true,
+          "keepa_state_exact": true,
+          "layer_schedule_and_positions_exact": true,
+          "outgoing_kv_and_previous_attention_exact": true,
+          "per_layer_projection_rows_exact": true,
+          "semantic_and_selector_masks_exact": true,
+          "task_relevance_top120_exact": true
+        }
+      ]
+    },
+    "s3": {
+      "passed": true,
+      "decisions": 2,
+      "checks": [
+        {
+          "absolute_layer_rows_exact": true,
+          "action_exact": true,
+          "action_tokens_exact": true,
+          "keepa_state_exact": true,
+          "layer_schedule_and_positions_exact": true,
+          "outgoing_kv_and_previous_attention_exact": true,
+          "per_layer_projection_rows_exact": true,
+          "semantic_and_selector_masks_exact": true,
+          "task_relevance_top120_exact": true
+        },
+        {
+          "absolute_layer_rows_exact": true,
+          "action_exact": true,
+          "action_tokens_exact": true,
+          "keepa_state_exact": true,
+          "layer_schedule_and_positions_exact": true,
+          "outgoing_kv_and_previous_attention_exact": true,
+          "per_layer_projection_rows_exact": true,
+          "semantic_and_selector_masks_exact": true,
+          "task_relevance_top120_exact": true
+        }
+      ]
+    }
+  },
+  "cross_configuration_identical_prefix_parity": {
+    "s1": {
+      "0": {
+        "full_refresh_arrays_exact": true,
+        "outgoing_cache_hash_exact": true,
+        "eligible_population_exact": true,
+        "policy_action_exact": true
+      },
+      "1": {
+        "input_and_semantic_selection_exact": true,
+        "eligible_population_exact": true,
+        "reuse_budget_and_projection_rows_exact": true,
+        "adaptive_schedule_exact": true,
+        "persistent_ordering_rule_exact": true,
+        "action_or_outgoing_cache_equality_required": false,
+        "observed_action_exact": true,
+        "observed_outgoing_cache_hash_exact": true
+      }
+    },
+    "s3": {
+      "0": {
+        "full_refresh_arrays_exact": true,
+        "outgoing_cache_hash_exact": true,
+        "eligible_population_exact": true,
+        "policy_action_exact": true
+      },
+      "1": {
+        "input_and_semantic_selection_exact": true,
+        "eligible_population_exact": true,
+        "reuse_budget_and_projection_rows_exact": true,
+        "adaptive_schedule_exact": true,
+        "persistent_ordering_rule_exact": true,
+        "action_or_outgoing_cache_equality_required": false,
+        "observed_action_exact": true,
+        "observed_outgoing_cache_hash_exact": true
+      }
+    }
+  },
+  "interpretation": "The independent full refresh must match V2 exactly. The first selective decision keeps the same candidate population, layer schedule, and projection-row budget; it may intentionally choose a different prefix membership, so K/V values and actions are compared as observations rather than parity gates."
+}

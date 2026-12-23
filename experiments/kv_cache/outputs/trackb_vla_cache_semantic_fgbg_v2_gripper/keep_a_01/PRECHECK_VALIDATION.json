@@ -1,0 +1,81 @@
+{
+  "valid": true,
+  "suite_checks": [
+    {
+      "suite": "libero_spatial",
+      "scenarios": 9,
+      "task_count": 3,
+      "initial_state_counts": {
+        "9": 50,
+        "0": 50,
+        "7": 50
+      },
+      "checkpoint": "/data/models/huggingface/models--openvla--openvla-7b-finetuned-libero-spatial/snapshots/962318cec55ac10993ff0f5f43eda9a270b4c873",
+      "checkpoint_norm_stats": {
+        "norm_stats_keys": [
+          "libero_spatial"
+        ],
+        "selected_key": "libero_spatial"
+      }
+    },
+    {
+      "suite": "libero_object",
+      "scenarios": 9,
+      "task_count": 3,
+      "initial_state_counts": {
+        "3": 50,
+        "5": 50,
+        "2": 50
+      },
+      "checkpoint": "/data/models/huggingface/models--openvla--openvla-7b-finetuned-libero-object/snapshots/287d6cfdf12d07b1449505f66d9bf3550257e9b3",
+      "checkpoint_norm_stats": {
+        "norm_stats_keys": [
+          "libero_object"
+        ],
+        "selected_key": "libero_object"
+      }
+    },
+    {
+      "suite": "libero_goal",
+      "scenarios": 9,
+      "task_count": 3,
+      "initial_state_counts": {
+        "4": 50,
+        "5": 50,
+        "8": 50
+      },
+      "checkpoint": "/data/models/huggingface/models--openvla--openvla-7b-finetuned-libero-goal/snapshots/fa5ae1e7509348889295bba8e08621d8b55e9baf",
+      "checkpoint_norm_stats": {
+        "norm_stats_keys": [
+          "libero_goal"
+        ],
+        "selected_key": "libero_goal"
+      }
+    },
+    {
+      "suite": "libero_10",
+      "scenarios": 9,
+      "task_count": 3,
+      "initial_state_counts": {
+        "1": 50,
+        "7": 50,
+        "0": 50
+      },
+      "checkpoint": "/data/models/huggingface/models--openvla--openvla-7b-finetuned-libero-10/snapshots/80970322773f81baa2e22fe495d0487b93a05cfa",
+      "checkpoint_norm_stats": {
+        "norm_stats_keys": [
+          "libero_10"
+        ],
+        "selected_key": "libero_10"
+      }
+    }
+  ],
+  "total_scenarios": 36,
+  "historical_v2_references": 36,
+  "e3_checkpoint_sha256": "7ee1fe84b9cec2220d5a7bd3d9c5e3eb2c3a05e9b54679d0e065e671ed8564b4",
+  "gripper_checkpoint_sha256": "89c1cda35d59f4bed720c63b76100c969df3650fee22c630a384c0cf07fb255f",
+  "torch": "2.6.0",
+  "transformers": "4.47.0",
+  "cuda": "12.8",
+  "cuda_available": true
+}

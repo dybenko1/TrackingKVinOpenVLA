@@ -1,0 +1,67 @@
+{
+  "experiment": "KEEP-A-01",
+  "parent_architecture": "V2-E3-Gripper",
+  "frozen_parent_commit": "6f4465c52a9c30d0ddd2fcdc1c17a098d41fc73d",
+  "configuration_ids": [
+    "v2_e3_gripper",
+    "keep_a_s1",
+    "keep_a_s3"
+  ],
+  "primary_configuration": "keep_a_s1",
+  "ablation_configuration": "keep_a_s3",
+  "intervention": "Reorder only the final V2 reusable LM-position list. Persistent eligible-background positions are first by descending consecutive eligible streak, ties by row-major patch ID. All other candidates retain their original V2 order.",
+  "thresholds": {
+    "keep_a_s1": 1,
+    "keep_a_s3": 3
+  },
+  "frozen_v2": {
+    "e3_global_threshold": 0.475,
+    "gripper_confidence_threshold_source": "frozen detector manifest",
+    "task_relevance": "pinned VLA-Cache layer-15 text-query-to-visual-key attention; top-120 protected patches",
+    "pruning_layers": [
+      2,
+      6,
+      9,
+      11
+    ],
+    "layer_schedule": "unchanged entropy-adaptive schedule",
+    "cache_lifecycle": "unchanged V2 rolling KV source/update behavior",
+    "model_architecture": "unchanged OpenVLA / VLA-Cache model and attention implementation",
+    "action_decoding": "unchanged"
+  },
+  "campaign": {
+    "suite_tasks": 3,
+    "states_per_task": 3,
+    "scenarios_per_configuration": 36,
+    "historical_v2_references": 36,
+    "new_episodes": 72,
+    "seed": 7,
+    "settling_steps": 10,
+    "horizons": {
+      "libero_spatial": 220,
+      "libero_object": 280,
+      "libero_goal": 300,
+      "libero_10": 520
+    },
+    "benchmark_expansion": false
+  },
+  "model_identity": {
+    "e3_checkpoint_sha256": "7ee1fe84b9cec2220d5a7bd3d9c5e3eb2c3a05e9b54679d0e065e671ed8564b4",
+    "gripper_checkpoint_sha256": "89c1cda35d59f4bed720c63b76100c969df3650fee22c630a384c0cf07fb255f",
+    "openvla_suite_checkpoint_manifest": "../v2_gen_01/checkpoint_manifest.json"
+  },
+  "runtime": {
+    "container": "trackb-v1-coco-object-20261126",
+    "container_image": "openvla-talk2dino-siglip:20261116",
+    "container_id": "fa16de88ad800d17738e62085534184e3cb0babac86b98070808e38c236aa11d",
+    "torch": "2.6.0",
+    "transformers": "4.47.0",
+    "cuda": "12.8",
+    "gpu": "Jetson AGX Orin"
+  },
+  "lineage": {
+    "v2_gen_01": "Existing 600-episode four-suite campaign; V2-E3-Gripper arm is the historical control.",
+    "v2_mem_03": "Offline analysis commit 6f4465c52a9c30d0ddd2fcdc1c17a098d41fc73d; KEEP-A selection rationale used only to freeze S=1 and S=3 comparisons.",
+    "new_experiment_branch": "thesis/trackb-keep-a-01"
+  }
+}

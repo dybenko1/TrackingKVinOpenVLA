@@ -13,6 +13,7 @@ from typing import Any, Callable
 import numpy as np
 
 from .e3_selector import E3_THRESHOLD, NUM_PATCHES, predict
+from .keep_a_01.persistence_selector import boundary_prefixes, get_active_state
 
 
 @dataclass
@@ -32,6 +33,12 @@ class E3SelectionTrace:
     full_refresh_fallback: bool = False
     scoring_ms: float = 0.0
     task_relevance_ms: float = 0.0
+    keepa_enabled: bool = False
+    keepa_threshold: int | None = None
+    keepa_selector_ms: float = 0.0
+    keepa_ordering: Any | None = None
+    keepa_boundary_prefixes: dict[str, list[int]] | None = None
+    keepa_candidate_exclusion_counts: dict[str, int] | None = None
 
 
 def find_dino_featurizer(vla: Any) -> Any:
@@ -86,6 +93,9 @@ def install_e3_selection_hook(
         if trace.calls != 0:
             raise RuntimeError("Expected exactly one native DINO block-24 forward per policy observation")
         trace.calls += 1
+        keepa_state = get_active_state()
+        trace.keepa_enabled = keepa_state is not None
+        trace.keepa_threshold = None if keepa_state is None else int(keepa_state.threshold)
         sequence = output[0] if isinstance(output, (tuple, list)) else output
         if not isinstance(sequence, torch.Tensor) or sequence.ndim != 3:
             raise RuntimeError(f"Unexpected block-24 DINO output: {type(sequence)} / {getattr(sequence, 'shape', None)}")
@@ -142,6 +152,20 @@ def install_e3_selection_hook(
 
         if not allow_reuse:
             trace.reusable_lm_positions = []
+            if keepa_state is not None:
+                keepa_started = time.perf_counter()
+                keepa_state.order([])  # bootstrap/full refresh cannot create reusable streak
+                trace.keepa_ordering = keepa_state.last.compact()
+                gripper_bg = (int(np.count_nonzero((~foreground_np) & trace.gripper_mask))
+                              if trace.gripper_mask is not None else 0)
+                trace.keepa_candidate_exclusion_counts = {
+                    "semantic_foreground": int(np.count_nonzero(foreground_np)),
+                    "gripper_protected_background": gripper_bg,
+                    "task_relevance_excluded_from_v2_background": 0,
+                    "initial_full_refresh_not_eligible": int(np.count_nonzero(~foreground_np)) - gripper_bg,
+                    "final_eligible_background": 0,
+                }
+                trace.keepa_selector_ms = (time.perf_counter() - keepa_started) * 1000.0
             return
         if previous_attentions is None:
             raise RuntimeError("VLA-Cache reuse requested without previous-step attention")
@@ -152,6 +176,23 @@ def install_e3_selection_hook(
             previous_attentions, image, trace.background_candidates
         )
         trace.task_relevance_ms = (time.perf_counter() - task_started) * 1000.0
+        if keepa_state is not None:
+            # Preserve V2 membership and its exact ordering as the fallback;
+            # only order the final V2-eligible set before the pinned layer
+            # pruner consumes its existing per-layer prefixes.
+            keepa_started = time.perf_counter()
+            reusable_positions = keepa_state.order(reusable_positions).astype(int).tolist()
+            if keepa_state.last is None:
+                raise RuntimeError("KEEP-A state failed to record its latest selector decision")
+            trace.keepa_ordering = keepa_state.last.compact()
+            v2_patch_ids = set(int(p) for p in trace.background_candidates)
+            final_patch_ids = set(int(p) - 1 for p in reusable_positions)
+            trace.keepa_candidate_exclusion_counts = {
+                "semantic_foreground": int(np.count_nonzero(foreground_np)),
+                "gripper_protected_background": int(np.count_nonzero((~foreground_np) & trace.gripper_mask)) if trace.gripper_mask is not None else 0,
+                "task_relevance_excluded_from_v2_background": int(len(v2_patch_ids - final_patch_ids)),
+                "final_eligible_background": int(len(final_patch_ids)),
+            }
         if reusable_positions:
             vla.language_model.config.reusable_patches = torch.tensor(
                 reusable_positions,
@@ -159,6 +200,18 @@ def install_e3_selection_hook(
                 device=next(vla.language_model.parameters()).device,
             )
             vla.language_model.config.proportion_attn_var = layer_mask_schedule(previous_attentions)
+            if keepa_state is not None:
+                # Mirror the pinned Llama pruning consumer: each boundary takes
+                # a prefix of this list using max(1, int(schedule[layer] * N));
+                # selected prefixes only grow. This records the exact positions
+                # prioritized at each existing boundary without altering it.
+                schedule = vla.language_model.config.proportion_attn_var
+                trace.keepa_boundary_prefixes = boundary_prefixes(reusable_positions, schedule)
+                trace.keepa_selector_ms = (time.perf_counter() - keepa_started) * 1000.0
+        elif keepa_state is not None:
+            # Empty eligible sets take the inherited full-refresh fallback.
+            trace.keepa_boundary_prefixes = {}
+            trace.keepa_selector_ms = (time.perf_counter() - keepa_started) * 1000.0
         else:
             # VLA-Cache's patched Llama layers require the reuse schedule and
             # token list to be enabled together. An empty candidate set is an
