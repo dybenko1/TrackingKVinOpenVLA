@@ -1,160 +1,63 @@
 {
   "experiment": "V2-MEM-03",
-  "status": "analysis_validated_publication_pending",
-  "parent_commit": "ca137163972a2f09eaf6bd36233c6df89b2fd494",
-  "branch": "codex-v2genmem02",
-  "scope": "Offline analyses only; no policy rollouts, neural inference, training, or runtime architecture changes.",
+  "status": "complete_published",
+  "branch": "thesis/trackb-vla-cache-semantic-fgbg",
+  "parent_campaign_commit": "ca137163972a2f09eaf6bd36233c6df89b2fd494",
+  "results_publication_commit": "5ab21e82b000c49c7d890ecb03f1cebdbd16c268",
+  "scope": "Offline analyses of existing V2-GEN-01 artifacts only; no policy rollouts, model inference, training, or runtime architecture changes.",
   "source_integrity": {
     "episodes": 200,
-    "decision_artifacts": 42376,
-    "fresh_reference_artifacts": 603,
+    "source_decision_artifacts": 42376,
     "partition_tasks": 40,
-    "partition_episodes": 200,
     "calibration_tasks": 20,
     "assessment_tasks": 20,
+    "five_tasks_per_suite_per_partition": true,
     "partition_source_hashes_verified": true,
-    "full_per_record_source_content_validation": "incomplete"
+    "derived_source_exact_parity": true,
+    "parity_fields": 17,
+    "exact_array_elements_compared": 12932561936,
+    "mismatches": 0
   },
   "workstreams": {
     "MEM03A_static_dynamic": {
       "status": "complete",
-      "artifacts": [
-        "static_episode.csv",
-        "static_summary.csv/static_threshold_summary.csv",
-        "static_summary.csv/static_pareto.csv",
-        "static_summary.csv/static_cluster_uncertainty.csv",
-        "STATIC_DYNAMIC_CLASSIFICATION.md"
-      ]
+      "summary_rows": 180,
+      "calibration_selected_streak": 1
     },
-    "MEM03B_granularity": {
+    "MEM03B_spatial_granularity": {
       "status": "complete",
-      "rows": 7200,
-      "validation": "grouping_validation.json; valid=true"
+      "grouping_records": 7200,
+      "validation": "valid",
+      "one_by_one_collateral_invalidations": 0
     },
-    "MEM03C_early_layer": {
+    "MEM03C_early_layer_reuse": {
       "status": "complete",
-      "pid": 3,
-      "command": [
-        "/usr/bin/python3",
-        "-u",
-        "/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/experiments/vla_cache_semantic_fgbg/v2_mem_03/analyze_early.py",
-        "--derived",
-        "/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_03/derived",
-        "--ledger-root",
-        "/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/closed_loop",
-        "--partition",
-        "/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_03/partition_manifest.json",
-        "--out",
-        "/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_03/mem03c",
-        "--streak",
-        "1"
-      ],
-      "log": "/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_03/mem03c_early_layer.log",
-      "started_utc": "2026-12-22T10:11:13.875653+00:00",
       "episodes": 200,
       "decisions": 42376,
-      "counterfactual_policy_rows": 296632,
-      "retained_row_quantile_replay_valid": true,
-      "keep_b_selected": "B50",
-      "assessment_leakage": false
-    },
-    "MEM03D_recycling": {
-      "status": "complete",
-      "pid": 4,
-      "command": [
-        "/usr/bin/python3",
-        "-u",
-        "/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/experiments/vla_cache_semantic_fgbg/v2_mem_03/analyze_recycling.py",
-        "--derived",
-        "/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_03/derived",
-        "--ledger-root",
-        "/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/closed_loop",
-        "--partition",
-        "/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_03/partition_manifest.json",
-        "--output",
-        "/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_03/mem03d_corrected"
-      ],
-      "log": "/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_03/mem03d_recycling.log",
-      "started_utc": "2026-12-22T10:11:13.881801+00:00",
-      "exit_code": 0,
-      "finished_utc": "2026-12-22T10:14:59.061003+00:00",
-      "rows": 627960,
-      "n1_reconstruction_mismatches": 0,
-      "scheduleless_initial": 200,
-      "scheduleless_recorded_fallback": 312
-    },
-    "MEM03C_early_layer_initial": {
-      "status": "stopped_audit_only",
-      "session_id": 59758,
-      "valid_for_policy_comparison": false,
-      "reason": "Stopped after identifying per-policy append indentation defect; preserve the partial output only as an implementation audit."
-    },
-    "MEM03C_early_layer_corrected": {
-      "status": "running",
-      "session_id": 7899,
-      "completed_episodes": 179,
-      "completed_decisions": 41114,
-      "partial_csv": "mem03c_smoke2/mem03c_counterfactual_rows.partial.csv",
-      "progress_json": "mem03c_smoke2/mem03c_validation.progress.json",
+      "retained_policy_rows": 296632,
+      "quantile_row_vectors_validated": 296632,
       "invariant_failures": 0,
-      "output_rows": 124523,
-      "expected_rows_per_decision": 7,
-      "expected_rows": 124523,
-      "log": "mem03c_corrected.log",
-      "resume_command": "/usr/bin/python3 -u experiments/kv_cache/experiments/vla_cache_semantic_fgbg/v2_mem_03/analyze_early.py --derived experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_03/derived --ledger-root experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/closed_loop --partition experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_03/partition_manifest.json --out experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_03/mem03c_smoke2 --streak 1 --resume",
-      "last_exit_code": null,
-      "resume": true,
-      "resume_start_episodes": 173,
-      "completed_decisions_total": 39196,
-      "missing_segment_decisions": 1089,
-      "resume_key": "suite/episode"
+      "calibration_selected_KEEP_B": "B50",
+      "assessment_used_for_selection": false
     },
-    "MEM03D_relevance_entropy_recycling": {
+    "MEM03D_relevance_recycling": {
       "status": "complete",
-      "n1_exact": true,
-      "scheduled_decisions": 41864,
-      "unexplained_missing_schedules": 0,
-      "outputs": "mem03d_corrected/"
+      "rows": 627960,
+      "N1_exact_reconstruction_mismatches": 0,
+      "scheduleless_initial": 200,
+      "scheduleless_fallback": 312,
+      "scheduleless_other": 0
     }
   },
   "validation": {
-    "derived_source_parity": "one decision exactly matched across 17 retained fields; corpus-wide parity not yet checked",
-    "N1_recycling": "pending corrected full validation",
-    "KEEP_A_KEEP_B_invariants": "pending full validation",
-    "grouping_invariants": "pending",
-    "assessment_interpretation": "frozen parameter rules; no assessment retuning",
-    "C_corrected_progress": {
-      "episodes": 179,
-      "completed_decisions_total": 39196,
-      "missing_segment_decisions": 1089,
-      "failures": 0
-    },
-    "D_causal_indexing": "Reviewed against gen01_runner record semantics; saved top120 is the ranking consumed at current decision. N=2 state machine uses D1 output at D2/D3 and D3 output at D4; focused tests pass. Existing N>1 metrics are provisional until final report cross-check.",
-    "C_drift_quantile": "Episode-level P95 over all retained layer-patch rows will be recomputed in a separate deterministic postpass and row-vector checked before calibration selection."
+    "analysis_validation_json_valid": true,
+    "focused_cpu_tests_passed": 17,
+    "publication_scope": "82 compact report, metrics, figure, source, test and provenance files; large raw event arrays remain local-only"
   },
-  "next_steps": [
-    "Generate final checksums/retrieval manifest",
-    "Publish compact source, reports, metrics and figures",
-    "Verify remote branch SHA and report URLs"
+  "limitations": [
+    "Counterfactual offline analysis does not establish closed-loop success, actual KV errors, or end-to-end latency improvement.",
+    "Assessment split is retrospective rather than an untouched prospective test set.",
+    "Keep results are architectural recommendations only; no KEEP mechanism was implemented."
   ],
-  "supervisor": {
-    "pid": 2,
-    "started_utc": "2026-12-22T10:11:13.874627+00:00",
-    "state": "running",
-    "mode": "CPU-only; no inference/rollouts/training"
-  },
-  "target_publication_branch": "thesis/trackb-vla-cache-semantic-fgbg",
-  "final_audit": {
-    "status": "complete_locally",
-    "started_utc": "2026-12-23T03:33:07.250239+00:00",
-    "finished_utc": "2026-12-23T05:29:32.142981+00:00",
-    "parity_checkpoint_reused": true,
-    "parity_validation": "derived_exact_parity.json: valid, 200 episodes, 42,376 source rows, 12,932,561,936 exact elements, zero mismatches",
-    "quantile_validation": "mem03c_smoke2/mem03c_episode_drift_quantiles.validation.json: valid, 200 episodes, 296,632 row vectors, zero mismatches",
-    "focused_cpu_tests": 17,
-    "report_generation": "complete after correcting unmatched closing bracket; reporting-only repair",
-    "cross_workstream_validation": "ANALYSIS_VALIDATION.json valid=true after suite-qualified task aggregation correction",
-    "artifact_manifest": "ARTIFACT_MANIFEST.json generated; 47 compact artifacts, 200 derived episode checksums; large event data documented local-only",
-    "publication": "pending GitHub"
-  }
+  "active_worker": false
 }

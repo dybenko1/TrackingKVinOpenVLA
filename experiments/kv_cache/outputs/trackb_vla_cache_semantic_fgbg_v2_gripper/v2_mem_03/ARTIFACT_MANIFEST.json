@@ -1105,14 +1105,14 @@
     },
     {
       "path": "/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_03/RUN_STATUS.json",
-      "bytes": 8923,
-      "sha256": "03f4d78dac5166eab59a2bb0481eaa7ddceb625f0d1caf1aefe7513ff095a147",
+      "bytes": 2325,
+      "sha256": "d73d6b356ecb679ebcc4bcb1e453a7a0a5b2c66d2daf3d5851c25828247d4f91",
       "publication": "compact artifact"
     },
     {
       "path": "/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_03/RUN_HISTORY.jsonl",
-      "bytes": 27696,
-      "sha256": "7fd5e5778e1bb5f3328b833e6f614dbd2bf2c82a5e47e1eef1443b215461226f",
+      "bytes": 27906,
+      "sha256": "f76a2411062475953c63b0bf2ba0c07dc855d71be68cd84702238cccd01e863a",
       "publication": "compact artifact"
     },
     {
