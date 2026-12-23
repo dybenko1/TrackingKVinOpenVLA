@@ -92,6 +92,8 @@ def write_completion_ledger() -> None:
 
 def status(stage: str, **values) -> None:
     old = json.loads(STATUS.read_text()) if STATUS.exists() else {}
+    if stage != "failed_recoverable":
+        old.pop("error", None)
     completed = {config: len(complete_episodes(config)) for config in ("keep_a_s1", "keep_a_s3")}
     old.update({"experiment": "KEEP-A-01", "state": stage, "stage": stage,
                 "updated_at_utc": now(), "completed_new_episodes": sum(completed.values()),
