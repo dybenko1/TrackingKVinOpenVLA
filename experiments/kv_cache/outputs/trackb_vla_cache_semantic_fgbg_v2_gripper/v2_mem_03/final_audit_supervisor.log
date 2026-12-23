@@ -1,0 +1,24 @@
+Traceback (most recent call last):
+  File "/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/experiments/vla_cache_semantic_fgbg/v2_mem_03/audit_finalize_mem03.py", line 101, in <module>
+    main()
+  File "/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/experiments/vla_cache_semantic_fgbg/v2_mem_03/audit_finalize_mem03.py", line 67, in main
+    command("retained_row_drift_quantiles", [sys.executable, "-u", SRC/"compute_early_drift_quantiles.py",
+  File "/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/experiments/vla_cache_semantic_fgbg/v2_mem_03/audit_finalize_mem03.py", line 45, in command
+    rc = subprocess.call([str(x) for x in args], cwd=ROOT, stdout=f, stderr=subprocess.STDOUT)
+  File "/usr/lib/python3.10/subprocess.py", line 347, in call
+    return p.wait(timeout=timeout)
+  File "/usr/lib/python3.10/subprocess.py", line 1209, in wait
+    return self._wait(timeout=timeout)
+  File "/usr/lib/python3.10/subprocess.py", line 1959, in _wait
+    (pid, sts) = self._try_wait(0)
+  File "/usr/lib/python3.10/subprocess.py", line 1917, in _try_wait
+    (pid, sts) = os.waitpid(self.pid, wait_flags)
+KeyboardInterrupt
+Traceback (most recent call last):
+  File "/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/experiments/vla_cache_semantic_fgbg/v2_mem_03/audit_finalize_mem03.py", line 145, in <module>
+    main()
+  File "/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/experiments/vla_cache_semantic_fgbg/v2_mem_03/audit_finalize_mem03.py", line 126, in main
+    command("generate_reports", [sys.executable, SRC/"finalize_reports.py", "--root", OUT], state)
+  File "/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/experiments/vla_cache_semantic_fgbg/v2_mem_03/audit_finalize_mem03.py", line 84, in command
+    raise RuntimeError(f"{name} exited {rc}; see {LOG}")
+RuntimeError: generate_reports exited 1; see /home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_03/final_audit_pipeline.log

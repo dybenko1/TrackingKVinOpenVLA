@@ -1,0 +1,131 @@
+{
+  "selection_rule": "Select largest B in {0,25,50,75,100} whose calibration task-equal mean of per-episode retained-row P95 feature drift is <= KEEP-A; require all exact invariants. If no B>0 qualifies, choose B0.",
+  "partition": "calibration only",
+  "calibration_tasks": 20,
+  "task_equal_mean_of_episode_p95": {
+    "KEEP_A": 0.5041917031109331,
+    "B0": 0.5041917031109331,
+    "B25": 0.5025500879585745,
+    "B50": 0.5015813416838647,
+    "B75": 0.5047916952967647,
+    "B100": 0.6068710591495036
+  },
+  "candidate_minus_keep_a_task_cluster_bootstrap": {
+    "B0": {
+      "mean_delta_vs_keep_a": 0.0,
+      "suite_stratified_task_bootstrap_95ci": [
+        0.0,
+        0.0
+      ],
+      "replicates": 2000,
+      "seed": 123
+    },
+    "B25": {
+      "mean_delta_vs_keep_a": -0.0016416151523587718,
+      "suite_stratified_task_bootstrap_95ci": [
+        -0.0019741867817937267,
+        -0.0012899859264489456
+      ],
+      "replicates": 2000,
+      "seed": 123
+    },
+    "B50": {
+      "mean_delta_vs_keep_a": -0.0026103614270685804,
+      "suite_stratified_task_bootstrap_95ci": [
+        -0.003219451923668374,
+        -0.0019471532531081606
+      ],
+      "replicates": 2000,
+      "seed": 123
+    },
+    "B75": {
+      "mean_delta_vs_keep_a": 0.0005999921858314605,
+      "suite_stratified_task_bootstrap_95ci": [
+        -0.000593688749521623,
+        0.0018118545152248783
+      ],
+      "replicates": 2000,
+      "seed": 123
+    },
+    "B100": {
+      "mean_delta_vs_keep_a": 0.10267935603857044,
+      "suite_stratified_task_bootstrap_95ci": [
+        0.09047545166984208,
+        0.11438502721041457
+      ],
+      "replicates": 2000,
+      "seed": 123
+    }
+  },
+  "qualifying_nonzero_admissions": [
+    "B0",
+    "B25",
+    "B50"
+  ],
+  "selected": "B50",
+  "assessment_was_used_for_selection": false,
+  "assessment_results": null,
+  "counterfactual_validation_sha256": "5774a4540529fd7d1b46d2a3dde5d23cbf270ffe6a8f42ad488a84960ac07beb",
+  "drift_quantile_validation": {
+    "episodes_processed": 200,
+    "expected_episodes": 200,
+    "episode_policy_rows": 1400,
+    "expected_episode_policy_rows": 1400,
+    "counterfactual_row_vectors_checked": 296632,
+    "expected_row_vectors": 296632,
+    "errors": [],
+    "error_count": 0,
+    "valid": true,
+    "quantile_definition": "Each episode/policy percentile is over retained layer-patch rows with known simulated source; identical source-step/token feature distances are calculated once and weighted by exact layer-row multiplicity; NumPy linear percentile semantics are preserved.",
+    "source_mem03c_validation": {
+      "baseline_processed_mismatch": 0,
+      "keep_a_count_mismatch": 0,
+      "keep_b_zero_mismatch": 0,
+      "nesting_failures": 0,
+      "protected_omission": 0,
+      "source_age_mismatch_rows": 0,
+      "source_step_mismatch_rows": 0,
+      "b100_admission_mismatch": 0,
+      "nonmonotonic_b_rows": 0,
+      "invalid_steps": 0,
+      "episodes": 200,
+      "decisions": 42376,
+      "source_age_checked_rows": 345505792,
+      "source_step_checked_rows": 347144192,
+      "tau": 0.05570436269044876,
+      "static_streak": 1,
+      "output_rows": 296632,
+      "expected_output_rows_for_processed_decisions": 296632,
+      "output_rows_per_policy_check": true,
+      "valid": true,
+      "resume_repair_applied": true,
+      "resume_repair_note": "The earlier basename-only resume double-counted episodes. Validation now uses full (suite, episode, decision, policy) keys, counts exact source NPZ decisions, and combines the previously validated 173-episode audit with the missing suite-qualified episode audit.",
+      "errors": []
+    },
+    "deduplicated_pair_calculation": true
+  },
+  "summary_validation": {
+    "input_rows": 296632,
+    "expected_rows": 296632,
+    "distinct_decisions": 42376,
+    "policy_counts": {
+      "V2": 42376,
+      "KEEP_A": 42376,
+      "B0": 42376,
+      "B25": 42376,
+      "B50": 42376,
+      "B75": 42376,
+      "B100": 42376
+    },
+    "partition_layer_count_rows": 448,
+    "per_layer_count_rows": 448,
+    "errors": [],
+    "valid": true,
+    "limitations": [
+      "Projection-row differences count K and V rows separately but are not hidden-state FLOPs.",
+      "No counterfactual K/V tensors, measured latency or episode success are produced.",
+      "Hardware dimensions are sequence-length diagnostics; they do not establish Jetson speedup."
+    ]
+  },
+  "interpretation": "Feature drift is diagnostic only, not actual K/V error, a safety guarantee, measured acceleration, or success."
+}

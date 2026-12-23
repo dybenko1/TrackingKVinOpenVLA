@@ -1,0 +1,22 @@
+{
+  "rows": 627960,
+  "expected_rows": 627960,
+  "n1_rows": 125592,
+  "expected_n1_rows": 125592,
+  "n1_any_reconstruction_mismatches": 0,
+  "n1_sample_mismatches": [],
+  "intervals": [
+    1,
+    2,
+    3,
+    5,
+    10
+  ],
+  "mechanisms": [
+    "combined",
+    "relevance",
+    "schedule"
+  ],
+  "valid": true,
+  "scope": "Saved statistics under frozen recorded observations; not actual attention savings, KV errors, latency, or closed-loop behavior."
+}

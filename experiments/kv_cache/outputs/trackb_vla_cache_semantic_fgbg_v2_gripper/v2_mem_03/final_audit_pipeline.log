@@ -1,0 +1,906 @@
+
+[2026-12-23T02:17:58.401142+00:00] START full_exact_source_derived_parity: ['/usr/bin/python3', '-u', PosixPath('/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/experiments/vla_cache_semantic_fgbg/v2_mem_03/validate_derived.py'), '--closed-loop', PosixPath('/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/closed_loop'), '--partition', PosixPath('/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_03/partition_manifest.json'), '--derived', PosixPath('/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_03/derived'), '--out', PosixPath('/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_03/derived_exact_parity.json')]
+
+[2026-12-23T02:31:10.326126+00:00] INTERRUPTED exit=130 for validator efficiency repair; no output emitted
+
+[2026-12-23T02:31:34.114630+00:00] START full_exact_source_derived_parity: ['/usr/bin/python3', '-u', PosixPath('/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/experiments/vla_cache_semantic_fgbg/v2_mem_03/validate_derived.py'), '--closed-loop', PosixPath('/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/closed_loop'), '--partition', PosixPath('/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_03/partition_manifest.json'), '--derived', PosixPath('/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_03/derived'), '--out', PosixPath('/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_03/derived_exact_parity.json'), '--resume']
+validated 5/200 episodes; source rows 2487; errors 5
+validated 10/200 episodes; source rows 3854; errors 10
+validated 15/200 episodes; source rows 5441; errors 15
+validated 20/200 episodes; source rows 7531; errors 20
+
+[2026-12-23T02:34:23.638110+00:00] INTERRUPTED exit=130 for NaN parity comparison repair; 17 episode checkpoints preserved for resume
+
+[2026-12-23T02:34:28.730238+00:00] START full_exact_source_derived_parity: ['/usr/bin/python3', '-u', PosixPath('/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/experiments/vla_cache_semantic_fgbg/v2_mem_03/validate_derived.py'), '--closed-loop', PosixPath('/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/closed_loop'), '--partition', PosixPath('/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_03/partition_manifest.json'), '--derived', PosixPath('/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_03/derived'), '--out', PosixPath('/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_03/derived_exact_parity.json'), '--resume']
+validated 22/200 episodes; source rows 8571; errors 17
+validated 22/200 episodes; source rows 8571; errors 12
+validated 22/200 episodes; source rows 8571; errors 7
+validated 22/200 episodes; source rows 8571; errors 2
+validated 25/200 episodes; source rows 9914; errors 0
+validated 30/200 episodes; source rows 11857; errors 0
+validated 35/200 episodes; source rows 13875; errors 0
+validated 40/200 episodes; source rows 15709; errors 0
+validated 45/200 episodes; source rows 18309; errors 0
+validated 50/200 episodes; source rows 20227; errors 0
+validated 55/200 episodes; source rows 21290; errors 0
+validated 60/200 episodes; source rows 21775; errors 0
+validated 65/200 episodes; source rows 22496; errors 0
+validated 70/200 episodes; source rows 23686; errors 0
+validated 75/200 episodes; source rows 24138; errors 0
+validated 80/200 episodes; source rows 25131; errors 0
+validated 85/200 episodes; source rows 26144; errors 0
+validated 90/200 episodes; source rows 26545; errors 0
+validated 95/200 episodes; source rows 26966; errors 0
+validated 100/200 episodes; source rows 28033; errors 0
+validated 105/200 episodes; source rows 28895; errors 0
+
+[2026-12-23T02:43:42.655102+00:00] START full_exact_source_derived_parity: ['/usr/bin/python3', '-u', PosixPath('/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/experiments/vla_cache_semantic_fgbg/v2_mem_03/validate_derived.py'), '--closed-loop', PosixPath('/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/closed_loop'), '--partition', PosixPath('/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_03/partition_manifest.json'), '--derived', PosixPath('/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_03/derived'), '--out', PosixPath('/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_03/derived_exact_parity.json'), '--resume']
+resumed verified checkpoint 1/200: libero_10/0_17
+resumed verified checkpoint 2/200: libero_10/0_25
+resumed verified checkpoint 3/200: libero_10/0_33
+resumed verified checkpoint 4/200: libero_10/0_43
+resumed verified checkpoint 5/200: libero_10/0_45
+resumed verified checkpoint 6/200: libero_10/1_2
+resumed verified checkpoint 7/200: libero_10/1_12
+resumed verified checkpoint 8/200: libero_10/1_18
+resumed verified checkpoint 9/200: libero_10/1_25
+resumed verified checkpoint 10/200: libero_10/1_33
+resumed verified checkpoint 11/200: libero_10/2_1
+resumed verified checkpoint 12/200: libero_10/2_2
+resumed verified checkpoint 13/200: libero_10/2_5
+resumed verified checkpoint 14/200: libero_10/2_26
+resumed verified checkpoint 15/200: libero_10/2_38
+resumed verified checkpoint 16/200: libero_10/3_1
+resumed verified checkpoint 17/200: libero_10/3_12
+resumed verified checkpoint 18/200: libero_10/3_22
+resumed verified checkpoint 19/200: libero_10/3_25
+resumed verified checkpoint 20/200: libero_10/3_32
+resumed verified checkpoint 21/200: libero_10/4_6
+resumed verified checkpoint 22/200: libero_10/4_14
+resumed verified checkpoint 23/200: libero_10/4_19
+resumed verified checkpoint 24/200: libero_10/4_28
+resumed verified checkpoint 25/200: libero_10/4_34
+resumed verified checkpoint 26/200: libero_10/5_2
+resumed verified checkpoint 27/200: libero_10/5_7
+resumed verified checkpoint 28/200: libero_10/5_25
+resumed verified checkpoint 29/200: libero_10/5_28
+resumed verified checkpoint 30/200: libero_10/5_32
+resumed verified checkpoint 31/200: libero_10/6_0
+resumed verified checkpoint 32/200: libero_10/6_4
+resumed verified checkpoint 33/200: libero_10/6_8
+resumed verified checkpoint 34/200: libero_10/6_23
+resumed verified checkpoint 35/200: libero_10/6_37
+resumed verified checkpoint 36/200: libero_10/7_7
+resumed verified checkpoint 37/200: libero_10/7_19
+resumed verified checkpoint 38/200: libero_10/7_38
+resumed verified checkpoint 39/200: libero_10/7_40
+resumed verified checkpoint 40/200: libero_10/7_46
+resumed verified checkpoint 41/200: libero_10/8_4
+resumed verified checkpoint 42/200: libero_10/8_13
+resumed verified checkpoint 43/200: libero_10/8_29
+resumed verified checkpoint 44/200: libero_10/8_31
+resumed verified checkpoint 45/200: libero_10/8_43
+resumed verified checkpoint 46/200: libero_10/9_32
+resumed verified checkpoint 47/200: libero_10/9_38
+resumed verified checkpoint 48/200: libero_10/9_42
+resumed verified checkpoint 49/200: libero_10/9_44
+resumed verified checkpoint 50/200: libero_10/9_45
+resumed verified checkpoint 51/200: libero_goal/0_7
+resumed verified checkpoint 52/200: libero_goal/0_12
+resumed verified checkpoint 53/200: libero_goal/0_13
+resumed verified checkpoint 54/200: libero_goal/0_21
+resumed verified checkpoint 55/200: libero_goal/0_49
+resumed verified checkpoint 56/200: libero_goal/1_5
+resumed verified checkpoint 57/200: libero_goal/1_9
+resumed verified checkpoint 58/200: libero_goal/1_14
+resumed verified checkpoint 59/200: libero_goal/1_24
+resumed verified checkpoint 60/200: libero_goal/1_25
+resumed verified checkpoint 61/200: libero_goal/2_9
+resumed verified checkpoint 62/200: libero_goal/2_16
+resumed verified checkpoint 63/200: libero_goal/2_20
+resumed verified checkpoint 64/200: libero_goal/2_30
+resumed verified checkpoint 65/200: libero_goal/2_42
+resumed verified checkpoint 66/200: libero_goal/3_6
+resumed verified checkpoint 67/200: libero_goal/3_13
+resumed verified checkpoint 68/200: libero_goal/3_34
+resumed verified checkpoint 69/200: libero_goal/3_42
+resumed verified checkpoint 70/200: libero_goal/3_48
+resumed verified checkpoint 71/200: libero_goal/4_4
+resumed verified checkpoint 72/200: libero_goal/4_16
+resumed verified checkpoint 73/200: libero_goal/4_23
+resumed verified checkpoint 74/200: libero_goal/4_28
+resumed verified checkpoint 75/200: libero_goal/4_47
+resumed verified checkpoint 76/200: libero_goal/5_10
+resumed verified checkpoint 77/200: libero_goal/5_26
+resumed verified checkpoint 78/200: libero_goal/5_28
+resumed verified checkpoint 79/200: libero_goal/5_30
+resumed verified checkpoint 80/200: libero_goal/5_47
+resumed verified checkpoint 81/200: libero_goal/6_8
+resumed verified checkpoint 82/200: libero_goal/6_13
+resumed verified checkpoint 83/200: libero_goal/6_17
+resumed verified checkpoint 84/200: libero_goal/6_27
+resumed verified checkpoint 85/200: libero_goal/6_34
+resumed verified checkpoint 86/200: libero_goal/7_18
+resumed verified checkpoint 87/200: libero_goal/7_23
+resumed verified checkpoint 88/200: libero_goal/7_27
+resumed verified checkpoint 89/200: libero_goal/7_32
+resumed verified checkpoint 90/200: libero_goal/7_47
+resumed verified checkpoint 91/200: libero_goal/8_15
+resumed verified checkpoint 92/200: libero_goal/8_36
+resumed verified checkpoint 93/200: libero_goal/8_44
+resumed verified checkpoint 94/200: libero_goal/8_47
+resumed verified checkpoint 95/200: libero_goal/8_48
+resumed verified checkpoint 96/200: libero_goal/9_3
+resumed verified checkpoint 97/200: libero_goal/9_5
+resumed verified checkpoint 98/200: libero_goal/9_10
+resumed verified checkpoint 99/200: libero_goal/9_11
+resumed verified checkpoint 100/200: libero_goal/9_23
+resumed verified checkpoint 101/200: libero_object/0_5
+resumed verified checkpoint 102/200: libero_object/0_12
+resumed verified checkpoint 103/200: libero_object/0_36
+resumed verified checkpoint 104/200: libero_object/0_40
+resumed verified checkpoint 105/200: libero_object/0_42
+resumed verified checkpoint 106/200: libero_object/1_2
+resumed verified checkpoint 107/200: libero_object/1_6
+resumed verified checkpoint 108/200: libero_object/1_30
+validated 110/200 episodes; source rows 29751; errors 0
+validated 115/200 episodes; source rows 30345; errors 0
+validated 120/200 episodes; source rows 31316; errors 0
+validated 125/200 episodes; source rows 32031; errors 0
+validated 130/200 episodes; source rows 32740; errors 0
+validated 135/200 episodes; source rows 33637; errors 0
+validated 140/200 episodes; source rows 34272; errors 0
+validated 145/200 episodes; source rows 35077; errors 0
+validated 150/200 episodes; source rows 35900; errors 0
+validated 155/200 episodes; source rows 36370; errors 0
+validated 160/200 episodes; source rows 36949; errors 0
+validated 165/200 episodes; source rows 37592; errors 0
+validated 170/200 episodes; source rows 38281; errors 0
+validated 175/200 episodes; source rows 39117; errors 0
+validated 180/200 episodes; source rows 39716; errors 0
+validated 185/200 episodes; source rows 40310; errors 0
+validated 190/200 episodes; source rows 41028; errors 0
+validated 195/200 episodes; source rows 41652; errors 0
+validated 200/200 episodes; source rows 42376; errors 0
+{
+  "episodes_validated": 200,
+  "expected_episodes": 200,
+  "source_npz_rows_checked": 42376,
+  "expected_source_npz_rows": 42376,
+  "array_elements_compared": 12932561936,
+  "error_count": 0,
+  "valid": true
+}
+[2026-12-23T02:47:09.506669+00:00] END full_exact_source_derived_parity: exit=0
+
+[2026-12-23T02:47:09.508402+00:00] START retained_row_drift_quantiles: ['/usr/bin/python3', '-u', PosixPath('/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/experiments/vla_cache_semantic_fgbg/v2_mem_03/compute_early_drift_quantiles.py'), '--derived', PosixPath('/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_03/derived'), '--ledger-root', PosixPath('/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/closed_loop'), '--partition', PosixPath('/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_03/partition_manifest.json'), '--counterfactual-csv', PosixPath('/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_03/mem03c_smoke2/mem03c_counterfactual_rows.csv'), '--out', PosixPath('/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_03/mem03c_smoke2/mem03c_episode_drift_quantiles.csv')]
+
+[2026-12-23T03:01:04.272468+00:00] START full_exact_source_derived_parity: ['/usr/bin/python3', '-u', PosixPath('/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/experiments/vla_cache_semantic_fgbg/v2_mem_03/validate_derived.py'), '--closed-loop', PosixPath('/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/closed_loop'), '--partition', PosixPath('/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_03/partition_manifest.json'), '--derived', PosixPath('/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_03/derived'), '--out', PosixPath('/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_03/derived_exact_parity.json'), '--resume']
+resumed verified checkpoint 1/200: libero_10/0_17
+resumed verified checkpoint 2/200: libero_10/0_25
+resumed verified checkpoint 3/200: libero_10/0_33
+resumed verified checkpoint 4/200: libero_10/0_43
+resumed verified checkpoint 5/200: libero_10/0_45
+resumed verified checkpoint 6/200: libero_10/1_2
+resumed verified checkpoint 7/200: libero_10/1_12
+resumed verified checkpoint 8/200: libero_10/1_18
+resumed verified checkpoint 9/200: libero_10/1_25
+resumed verified checkpoint 10/200: libero_10/1_33
+resumed verified checkpoint 11/200: libero_10/2_1
+resumed verified checkpoint 12/200: libero_10/2_2
+resumed verified checkpoint 13/200: libero_10/2_5
+resumed verified checkpoint 14/200: libero_10/2_26
+resumed verified checkpoint 15/200: libero_10/2_38
+resumed verified checkpoint 16/200: libero_10/3_1
+resumed verified checkpoint 17/200: libero_10/3_12
+resumed verified checkpoint 18/200: libero_10/3_22
+resumed verified checkpoint 19/200: libero_10/3_25
+resumed verified checkpoint 20/200: libero_10/3_32
+resumed verified checkpoint 21/200: libero_10/4_6
+resumed verified checkpoint 22/200: libero_10/4_14
+resumed verified checkpoint 23/200: libero_10/4_19
+resumed verified checkpoint 24/200: libero_10/4_28
+resumed verified checkpoint 25/200: libero_10/4_34
+resumed verified checkpoint 26/200: libero_10/5_2
+resumed verified checkpoint 27/200: libero_10/5_7
+resumed verified checkpoint 28/200: libero_10/5_25
+resumed verified checkpoint 29/200: libero_10/5_28
+resumed verified checkpoint 30/200: libero_10/5_32
+resumed verified checkpoint 31/200: libero_10/6_0
+resumed verified checkpoint 32/200: libero_10/6_4
+resumed verified checkpoint 33/200: libero_10/6_8
+resumed verified checkpoint 34/200: libero_10/6_23
+resumed verified checkpoint 35/200: libero_10/6_37
+resumed verified checkpoint 36/200: libero_10/7_7
+resumed verified checkpoint 37/200: libero_10/7_19
+resumed verified checkpoint 38/200: libero_10/7_38
+resumed verified checkpoint 39/200: libero_10/7_40
+resumed verified checkpoint 40/200: libero_10/7_46
+resumed verified checkpoint 41/200: libero_10/8_4
+resumed verified checkpoint 42/200: libero_10/8_13
+resumed verified checkpoint 43/200: libero_10/8_29
+resumed verified checkpoint 44/200: libero_10/8_31
+resumed verified checkpoint 45/200: libero_10/8_43
+resumed verified checkpoint 46/200: libero_10/9_32
+resumed verified checkpoint 47/200: libero_10/9_38
+resumed verified checkpoint 48/200: libero_10/9_42
+resumed verified checkpoint 49/200: libero_10/9_44
+resumed verified checkpoint 50/200: libero_10/9_45
+resumed verified checkpoint 51/200: libero_goal/0_7
+resumed verified checkpoint 52/200: libero_goal/0_12
+resumed verified checkpoint 53/200: libero_goal/0_13
+resumed verified checkpoint 54/200: libero_goal/0_21
+resumed verified checkpoint 55/200: libero_goal/0_49
+resumed verified checkpoint 56/200: libero_goal/1_5
+resumed verified checkpoint 57/200: libero_goal/1_9
+resumed verified checkpoint 58/200: libero_goal/1_14
+resumed verified checkpoint 59/200: libero_goal/1_24
+resumed verified checkpoint 60/200: libero_goal/1_25
+resumed verified checkpoint 61/200: libero_goal/2_9
+resumed verified checkpoint 62/200: libero_goal/2_16
+resumed verified checkpoint 63/200: libero_goal/2_20
+resumed verified checkpoint 64/200: libero_goal/2_30
+resumed verified checkpoint 65/200: libero_goal/2_42
+resumed verified checkpoint 66/200: libero_goal/3_6
+resumed verified checkpoint 67/200: libero_goal/3_13
+resumed verified checkpoint 68/200: libero_goal/3_34
+resumed verified checkpoint 69/200: libero_goal/3_42
+resumed verified checkpoint 70/200: libero_goal/3_48
+resumed verified checkpoint 71/200: libero_goal/4_4
+resumed verified checkpoint 72/200: libero_goal/4_16
+resumed verified checkpoint 73/200: libero_goal/4_23
+resumed verified checkpoint 74/200: libero_goal/4_28
+resumed verified checkpoint 75/200: libero_goal/4_47
+resumed verified checkpoint 76/200: libero_goal/5_10
+resumed verified checkpoint 77/200: libero_goal/5_26
+resumed verified checkpoint 78/200: libero_goal/5_28
+resumed verified checkpoint 79/200: libero_goal/5_30
+resumed verified checkpoint 80/200: libero_goal/5_47
+resumed verified checkpoint 81/200: libero_goal/6_8
+resumed verified checkpoint 82/200: libero_goal/6_13
+resumed verified checkpoint 83/200: libero_goal/6_17
+resumed verified checkpoint 84/200: libero_goal/6_27
+resumed verified checkpoint 85/200: libero_goal/6_34
+resumed verified checkpoint 86/200: libero_goal/7_18
+resumed verified checkpoint 87/200: libero_goal/7_23
+resumed verified checkpoint 88/200: libero_goal/7_27
+resumed verified checkpoint 89/200: libero_goal/7_32
+resumed verified checkpoint 90/200: libero_goal/7_47
+resumed verified checkpoint 91/200: libero_goal/8_15
+resumed verified checkpoint 92/200: libero_goal/8_36
+resumed verified checkpoint 93/200: libero_goal/8_44
+resumed verified checkpoint 94/200: libero_goal/8_47
+resumed verified checkpoint 95/200: libero_goal/8_48
+resumed verified checkpoint 96/200: libero_goal/9_3
+resumed verified checkpoint 97/200: libero_goal/9_5
+resumed verified checkpoint 98/200: libero_goal/9_10
+resumed verified checkpoint 99/200: libero_goal/9_11
+resumed verified checkpoint 100/200: libero_goal/9_23
+resumed verified checkpoint 101/200: libero_object/0_5
+resumed verified checkpoint 102/200: libero_object/0_12
+resumed verified checkpoint 103/200: libero_object/0_36
+resumed verified checkpoint 104/200: libero_object/0_40
+resumed verified checkpoint 105/200: libero_object/0_42
+resumed verified checkpoint 106/200: libero_object/1_2
+resumed verified checkpoint 107/200: libero_object/1_6
+resumed verified checkpoint 108/200: libero_object/1_30
+resumed verified checkpoint 109/200: libero_object/1_35
+resumed verified checkpoint 110/200: libero_object/1_38
+resumed verified checkpoint 111/200: libero_object/2_31
+resumed verified checkpoint 112/200: libero_object/2_35
+resumed verified checkpoint 113/200: libero_object/2_37
+resumed verified checkpoint 114/200: libero_object/2_43
+resumed verified checkpoint 115/200: libero_object/2_46
+resumed verified checkpoint 116/200: libero_object/3_10
+resumed verified checkpoint 117/200: libero_object/3_24
+resumed verified checkpoint 118/200: libero_object/3_26
+resumed verified checkpoint 119/200: libero_object/3_27
+resumed verified checkpoint 120/200: libero_object/3_48
+resumed verified checkpoint 121/200: libero_object/4_4
+resumed verified checkpoint 122/200: libero_object/4_35
+resumed verified checkpoint 123/200: libero_object/4_39
+resumed verified checkpoint 124/200: libero_object/4_43
+resumed verified checkpoint 125/200: libero_object/4_49
+resumed verified checkpoint 126/200: libero_object/5_5
+resumed verified checkpoint 127/200: libero_object/5_6
+resumed verified checkpoint 128/200: libero_object/5_25
+resumed verified checkpoint 129/200: libero_object/5_34
+resumed verified checkpoint 130/200: libero_object/5_48
+resumed verified checkpoint 131/200: libero_object/6_8
+resumed verified checkpoint 132/200: libero_object/6_9
+resumed verified checkpoint 133/200: libero_object/6_19
+resumed verified checkpoint 134/200: libero_object/6_47
+resumed verified checkpoint 135/200: libero_object/6_48
+resumed verified checkpoint 136/200: libero_object/7_5
+resumed verified checkpoint 137/200: libero_object/7_11
+resumed verified checkpoint 138/200: libero_object/7_14
+resumed verified checkpoint 139/200: libero_object/7_33
+resumed verified checkpoint 140/200: libero_object/7_45
+resumed verified checkpoint 141/200: libero_object/8_10
+resumed verified checkpoint 142/200: libero_object/8_12
+resumed verified checkpoint 143/200: libero_object/8_30
+resumed verified checkpoint 144/200: libero_object/8_31
+resumed verified checkpoint 145/200: libero_object/8_46
+resumed verified checkpoint 146/200: libero_object/9_10
+resumed verified checkpoint 147/200: libero_object/9_18
+resumed verified checkpoint 148/200: libero_object/9_42
+resumed verified checkpoint 149/200: libero_object/9_47
+resumed verified checkpoint 150/200: libero_object/9_49
+resumed verified checkpoint 151/200: libero_spatial/0_28
+resumed verified checkpoint 152/200: libero_spatial/0_29
+resumed verified checkpoint 153/200: libero_spatial/0_32
+resumed verified checkpoint 154/200: libero_spatial/0_43
+resumed verified checkpoint 155/200: libero_spatial/0_48
+resumed verified checkpoint 156/200: libero_spatial/1_23
+resumed verified checkpoint 157/200: libero_spatial/1_33
+resumed verified checkpoint 158/200: libero_spatial/1_37
+resumed verified checkpoint 159/200: libero_spatial/1_38
+resumed verified checkpoint 160/200: libero_spatial/1_39
+resumed verified checkpoint 161/200: libero_spatial/2_1
+resumed verified checkpoint 162/200: libero_spatial/2_11
+resumed verified checkpoint 163/200: libero_spatial/2_16
+resumed verified checkpoint 164/200: libero_spatial/2_27
+resumed verified checkpoint 165/200: libero_spatial/2_44
+resumed verified checkpoint 166/200: libero_spatial/3_19
+resumed verified checkpoint 167/200: libero_spatial/3_21
+resumed verified checkpoint 168/200: libero_spatial/3_27
+resumed verified checkpoint 169/200: libero_spatial/3_36
+resumed verified checkpoint 170/200: libero_spatial/3_48
+resumed verified checkpoint 171/200: libero_spatial/4_10
+resumed verified checkpoint 172/200: libero_spatial/4_20
+resumed verified checkpoint 173/200: libero_spatial/4_37
+resumed verified checkpoint 174/200: libero_spatial/4_44
+resumed verified checkpoint 175/200: libero_spatial/4_47
+resumed verified checkpoint 176/200: libero_spatial/5_15
+resumed verified checkpoint 177/200: libero_spatial/5_23
+resumed verified checkpoint 178/200: libero_spatial/5_29
+resumed verified checkpoint 179/200: libero_spatial/5_30
+resumed verified checkpoint 180/200: libero_spatial/5_33
+resumed verified checkpoint 181/200: libero_spatial/6_3
+resumed verified checkpoint 182/200: libero_spatial/6_5
+resumed verified checkpoint 183/200: libero_spatial/6_17
+resumed verified checkpoint 184/200: libero_spatial/6_19
+resumed verified checkpoint 185/200: libero_spatial/6_21
+resumed verified checkpoint 186/200: libero_spatial/7_5
+resumed verified checkpoint 187/200: libero_spatial/7_10
+resumed verified checkpoint 188/200: libero_spatial/7_24
+resumed verified checkpoint 189/200: libero_spatial/7_26
+resumed verified checkpoint 190/200: libero_spatial/7_48
+resumed verified checkpoint 191/200: libero_spatial/8_2
+resumed verified checkpoint 192/200: libero_spatial/8_6
+resumed verified checkpoint 193/200: libero_spatial/8_7
+resumed verified checkpoint 194/200: libero_spatial/8_12
+resumed verified checkpoint 195/200: libero_spatial/8_24
+resumed verified checkpoint 196/200: libero_spatial/9_13
+resumed verified checkpoint 197/200: libero_spatial/9_27
+resumed verified checkpoint 198/200: libero_spatial/9_34
+resumed verified checkpoint 199/200: libero_spatial/9_44
+resumed verified checkpoint 200/200: libero_spatial/9_46
+{
+  "episodes_validated": 200,
+  "expected_episodes": 200,
+  "source_npz_rows_checked": 42376,
+  "expected_source_npz_rows": 42376,
+  "array_elements_compared": 12932561936,
+  "error_count": 0,
+  "valid": true
+}
+[2026-12-23T03:03:20.178325+00:00] END full_exact_source_derived_parity: exit=0
+
+[2026-12-23T03:03:20.179978+00:00] START retained_row_drift_quantiles: ['/usr/bin/python3', '-u', PosixPath('/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/experiments/vla_cache_semantic_fgbg/v2_mem_03/compute_early_drift_quantiles.py'), '--derived', PosixPath('/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_03/derived'), '--ledger-root', PosixPath('/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/closed_loop'), '--partition', PosixPath('/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_03/partition_manifest.json'), '--counterfactual-csv', PosixPath('/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_03/mem03c_smoke2/mem03c_counterfactual_rows.csv'), '--out', PosixPath('/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_03/mem03c_smoke2/mem03c_episode_drift_quantiles.csv'), '--resume']
+quantile episodes 1/200; vectors checked 3171; elapsed 13.7s
+
+[2026-12-23T03:30:40.994312+00:00] START full_exact_source_derived_parity: ['/usr/bin/python3', '-u', PosixPath('/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/experiments/vla_cache_semantic_fgbg/v2_mem_03/validate_derived.py'), '--closed-loop', PosixPath('/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/closed_loop'), '--partition', PosixPath('/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_03/partition_manifest.json'), '--derived', PosixPath('/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_03/derived'), '--out', PosixPath('/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_03/derived_exact_parity.json'), '--resume']
+resumed verified checkpoint 1/200: libero_10/0_17
+resumed verified checkpoint 2/200: libero_10/0_25
+resumed verified checkpoint 3/200: libero_10/0_33
+resumed verified checkpoint 4/200: libero_10/0_43
+resumed verified checkpoint 5/200: libero_10/0_45
+resumed verified checkpoint 6/200: libero_10/1_2
+resumed verified checkpoint 7/200: libero_10/1_12
+resumed verified checkpoint 8/200: libero_10/1_18
+resumed verified checkpoint 9/200: libero_10/1_25
+resumed verified checkpoint 10/200: libero_10/1_33
+resumed verified checkpoint 11/200: libero_10/2_1
+resumed verified checkpoint 12/200: libero_10/2_2
+resumed verified checkpoint 13/200: libero_10/2_5
+resumed verified checkpoint 14/200: libero_10/2_26
+resumed verified checkpoint 15/200: libero_10/2_38
+resumed verified checkpoint 16/200: libero_10/3_1
+resumed verified checkpoint 17/200: libero_10/3_12
+resumed verified checkpoint 18/200: libero_10/3_22
+resumed verified checkpoint 19/200: libero_10/3_25
+resumed verified checkpoint 20/200: libero_10/3_32
+resumed verified checkpoint 21/200: libero_10/4_6
+resumed verified checkpoint 22/200: libero_10/4_14
+resumed verified checkpoint 23/200: libero_10/4_19
+resumed verified checkpoint 24/200: libero_10/4_28
+resumed verified checkpoint 25/200: libero_10/4_34
+resumed verified checkpoint 26/200: libero_10/5_2
+resumed verified checkpoint 27/200: libero_10/5_7
+resumed verified checkpoint 28/200: libero_10/5_25
+resumed verified checkpoint 29/200: libero_10/5_28
+resumed verified checkpoint 30/200: libero_10/5_32
+resumed verified checkpoint 31/200: libero_10/6_0
+resumed verified checkpoint 32/200: libero_10/6_4
+resumed verified checkpoint 33/200: libero_10/6_8
+resumed verified checkpoint 34/200: libero_10/6_23
+resumed verified checkpoint 35/200: libero_10/6_37
+resumed verified checkpoint 36/200: libero_10/7_7
+resumed verified checkpoint 37/200: libero_10/7_19
+resumed verified checkpoint 38/200: libero_10/7_38
+resumed verified checkpoint 39/200: libero_10/7_40
+resumed verified checkpoint 40/200: libero_10/7_46
+resumed verified checkpoint 41/200: libero_10/8_4
+resumed verified checkpoint 42/200: libero_10/8_13
+resumed verified checkpoint 43/200: libero_10/8_29
+resumed verified checkpoint 44/200: libero_10/8_31
+resumed verified checkpoint 45/200: libero_10/8_43
+resumed verified checkpoint 46/200: libero_10/9_32
+resumed verified checkpoint 47/200: libero_10/9_38
+resumed verified checkpoint 48/200: libero_10/9_42
+resumed verified checkpoint 49/200: libero_10/9_44
+resumed verified checkpoint 50/200: libero_10/9_45
+resumed verified checkpoint 51/200: libero_goal/0_7
+resumed verified checkpoint 52/200: libero_goal/0_12
+resumed verified checkpoint 53/200: libero_goal/0_13
+resumed verified checkpoint 54/200: libero_goal/0_21
+resumed verified checkpoint 55/200: libero_goal/0_49
+resumed verified checkpoint 56/200: libero_goal/1_5
+resumed verified checkpoint 57/200: libero_goal/1_9
+resumed verified checkpoint 58/200: libero_goal/1_14
+resumed verified checkpoint 59/200: libero_goal/1_24
+resumed verified checkpoint 60/200: libero_goal/1_25
+resumed verified checkpoint 61/200: libero_goal/2_9
+resumed verified checkpoint 62/200: libero_goal/2_16
+resumed verified checkpoint 63/200: libero_goal/2_20
+resumed verified checkpoint 64/200: libero_goal/2_30
+resumed verified checkpoint 65/200: libero_goal/2_42
+resumed verified checkpoint 66/200: libero_goal/3_6
+resumed verified checkpoint 67/200: libero_goal/3_13
+resumed verified checkpoint 68/200: libero_goal/3_34
+resumed verified checkpoint 69/200: libero_goal/3_42
+resumed verified checkpoint 70/200: libero_goal/3_48
+resumed verified checkpoint 71/200: libero_goal/4_4
+resumed verified checkpoint 72/200: libero_goal/4_16
+resumed verified checkpoint 73/200: libero_goal/4_23
+resumed verified checkpoint 74/200: libero_goal/4_28
+resumed verified checkpoint 75/200: libero_goal/4_47
+resumed verified checkpoint 76/200: libero_goal/5_10
+resumed verified checkpoint 77/200: libero_goal/5_26
+resumed verified checkpoint 78/200: libero_goal/5_28
+resumed verified checkpoint 79/200: libero_goal/5_30
+resumed verified checkpoint 80/200: libero_goal/5_47
+resumed verified checkpoint 81/200: libero_goal/6_8
+resumed verified checkpoint 82/200: libero_goal/6_13
+resumed verified checkpoint 83/200: libero_goal/6_17
+resumed verified checkpoint 84/200: libero_goal/6_27
+resumed verified checkpoint 85/200: libero_goal/6_34
+resumed verified checkpoint 86/200: libero_goal/7_18
+resumed verified checkpoint 87/200: libero_goal/7_23
+resumed verified checkpoint 88/200: libero_goal/7_27
+resumed verified checkpoint 89/200: libero_goal/7_32
+resumed verified checkpoint 90/200: libero_goal/7_47
+resumed verified checkpoint 91/200: libero_goal/8_15
+resumed verified checkpoint 92/200: libero_goal/8_36
+resumed verified checkpoint 93/200: libero_goal/8_44
+resumed verified checkpoint 94/200: libero_goal/8_47
+resumed verified checkpoint 95/200: libero_goal/8_48
+resumed verified checkpoint 96/200: libero_goal/9_3
+resumed verified checkpoint 97/200: libero_goal/9_5
+resumed verified checkpoint 98/200: libero_goal/9_10
+resumed verified checkpoint 99/200: libero_goal/9_11
+resumed verified checkpoint 100/200: libero_goal/9_23
+resumed verified checkpoint 101/200: libero_object/0_5
+resumed verified checkpoint 102/200: libero_object/0_12
+resumed verified checkpoint 103/200: libero_object/0_36
+resumed verified checkpoint 104/200: libero_object/0_40
+resumed verified checkpoint 105/200: libero_object/0_42
+resumed verified checkpoint 106/200: libero_object/1_2
+resumed verified checkpoint 107/200: libero_object/1_6
+resumed verified checkpoint 108/200: libero_object/1_30
+resumed verified checkpoint 109/200: libero_object/1_35
+resumed verified checkpoint 110/200: libero_object/1_38
+resumed verified checkpoint 111/200: libero_object/2_31
+resumed verified checkpoint 112/200: libero_object/2_35
+resumed verified checkpoint 113/200: libero_object/2_37
+resumed verified checkpoint 114/200: libero_object/2_43
+resumed verified checkpoint 115/200: libero_object/2_46
+resumed verified checkpoint 116/200: libero_object/3_10
+resumed verified checkpoint 117/200: libero_object/3_24
+resumed verified checkpoint 118/200: libero_object/3_26
+resumed verified checkpoint 119/200: libero_object/3_27
+resumed verified checkpoint 120/200: libero_object/3_48
+resumed verified checkpoint 121/200: libero_object/4_4
+resumed verified checkpoint 122/200: libero_object/4_35
+resumed verified checkpoint 123/200: libero_object/4_39
+resumed verified checkpoint 124/200: libero_object/4_43
+resumed verified checkpoint 125/200: libero_object/4_49
+resumed verified checkpoint 126/200: libero_object/5_5
+resumed verified checkpoint 127/200: libero_object/5_6
+resumed verified checkpoint 128/200: libero_object/5_25
+resumed verified checkpoint 129/200: libero_object/5_34
+resumed verified checkpoint 130/200: libero_object/5_48
+resumed verified checkpoint 131/200: libero_object/6_8
+resumed verified checkpoint 132/200: libero_object/6_9
+resumed verified checkpoint 133/200: libero_object/6_19
+resumed verified checkpoint 134/200: libero_object/6_47
+resumed verified checkpoint 135/200: libero_object/6_48
+resumed verified checkpoint 136/200: libero_object/7_5
+resumed verified checkpoint 137/200: libero_object/7_11
+resumed verified checkpoint 138/200: libero_object/7_14
+resumed verified checkpoint 139/200: libero_object/7_33
+resumed verified checkpoint 140/200: libero_object/7_45
+resumed verified checkpoint 141/200: libero_object/8_10
+resumed verified checkpoint 142/200: libero_object/8_12
+resumed verified checkpoint 143/200: libero_object/8_30
+resumed verified checkpoint 144/200: libero_object/8_31
+resumed verified checkpoint 145/200: libero_object/8_46
+resumed verified checkpoint 146/200: libero_object/9_10
+resumed verified checkpoint 147/200: libero_object/9_18
+resumed verified checkpoint 148/200: libero_object/9_42
+resumed verified checkpoint 149/200: libero_object/9_47
+resumed verified checkpoint 150/200: libero_object/9_49
+resumed verified checkpoint 151/200: libero_spatial/0_28
+resumed verified checkpoint 152/200: libero_spatial/0_29
+resumed verified checkpoint 153/200: libero_spatial/0_32
+resumed verified checkpoint 154/200: libero_spatial/0_43
+resumed verified checkpoint 155/200: libero_spatial/0_48
+resumed verified checkpoint 156/200: libero_spatial/1_23
+resumed verified checkpoint 157/200: libero_spatial/1_33
+resumed verified checkpoint 158/200: libero_spatial/1_37
+resumed verified checkpoint 159/200: libero_spatial/1_38
+resumed verified checkpoint 160/200: libero_spatial/1_39
+resumed verified checkpoint 161/200: libero_spatial/2_1
+resumed verified checkpoint 162/200: libero_spatial/2_11
+resumed verified checkpoint 163/200: libero_spatial/2_16
+resumed verified checkpoint 164/200: libero_spatial/2_27
+resumed verified checkpoint 165/200: libero_spatial/2_44
+resumed verified checkpoint 166/200: libero_spatial/3_19
+resumed verified checkpoint 167/200: libero_spatial/3_21
+resumed verified checkpoint 168/200: libero_spatial/3_27
+resumed verified checkpoint 169/200: libero_spatial/3_36
+resumed verified checkpoint 170/200: libero_spatial/3_48
+resumed verified checkpoint 171/200: libero_spatial/4_10
+resumed verified checkpoint 172/200: libero_spatial/4_20
+resumed verified checkpoint 173/200: libero_spatial/4_37
+resumed verified checkpoint 174/200: libero_spatial/4_44
+resumed verified checkpoint 175/200: libero_spatial/4_47
+resumed verified checkpoint 176/200: libero_spatial/5_15
+resumed verified checkpoint 177/200: libero_spatial/5_23
+resumed verified checkpoint 178/200: libero_spatial/5_29
+resumed verified checkpoint 179/200: libero_spatial/5_30
+resumed verified checkpoint 180/200: libero_spatial/5_33
+resumed verified checkpoint 181/200: libero_spatial/6_3
+resumed verified checkpoint 182/200: libero_spatial/6_5
+resumed verified checkpoint 183/200: libero_spatial/6_17
+resumed verified checkpoint 184/200: libero_spatial/6_19
+resumed verified checkpoint 185/200: libero_spatial/6_21
+resumed verified checkpoint 186/200: libero_spatial/7_5
+resumed verified checkpoint 187/200: libero_spatial/7_10
+resumed verified checkpoint 188/200: libero_spatial/7_24
+resumed verified checkpoint 189/200: libero_spatial/7_26
+resumed verified checkpoint 190/200: libero_spatial/7_48
+resumed verified checkpoint 191/200: libero_spatial/8_2
+resumed verified checkpoint 192/200: libero_spatial/8_6
+resumed verified checkpoint 193/200: libero_spatial/8_7
+resumed verified checkpoint 194/200: libero_spatial/8_12
+resumed verified checkpoint 195/200: libero_spatial/8_24
+resumed verified checkpoint 196/200: libero_spatial/9_13
+resumed verified checkpoint 197/200: libero_spatial/9_27
+resumed verified checkpoint 198/200: libero_spatial/9_34
+resumed verified checkpoint 199/200: libero_spatial/9_44
+resumed verified checkpoint 200/200: libero_spatial/9_46
+{
+  "episodes_validated": 200,
+  "expected_episodes": 200,
+  "source_npz_rows_checked": 42376,
+  "expected_source_npz_rows": 42376,
+  "array_elements_compared": 12932561936,
+  "error_count": 0,
+  "valid": true
+}
+[2026-12-23T03:31:11.517720+00:00] END full_exact_source_derived_parity: exit=0
+
+[2026-12-23T03:31:11.519285+00:00] START retained_row_drift_quantiles: ['/usr/bin/python3', '-u', PosixPath('/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/experiments/vla_cache_semantic_fgbg/v2_mem_03/compute_early_drift_quantiles.py'), '--derived', PosixPath('/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_03/derived'), '--ledger-root', PosixPath('/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/closed_loop'), '--partition', PosixPath('/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_03/partition_manifest.json'), '--counterfactual-csv', PosixPath('/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_03/mem03c_smoke2/mem03c_counterfactual_rows.csv'), '--out', PosixPath('/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_03/mem03c_smoke2/mem03c_episode_drift_quantiles.csv'), '--resume']
+quantile episodes 2/200; vectors checked 3318; elapsed 15.1s
+quantile episodes 3/200; vectors checked 6958; elapsed 29.4s
+quantile episodes 4/200; vectors checked 10598; elapsed 42.9s
+Traceback (most recent call last):
+  File "/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/experiments/vla_cache_semantic_fgbg/v2_mem_03/compute_early_drift_quantiles.py", line 254, in <module>
+    main()
+  File "/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/experiments/vla_cache_semantic_fgbg/v2_mem_03/compute_early_drift_quantiles.py", line 171, in main
+    want = expected.get(counterfactual_key(suite, episode, step, policy))
+KeyboardInterrupt
+
+[2026-12-23T03:33:07.301797+00:00] REUSE full_exact_source_derived_parity: validated 200 episodes / 42,376 rows; matching partition and derived digest metadata
+
+[2026-12-23T03:33:07.302409+00:00] START retained_row_drift_quantiles: ['/usr/bin/python3', '-u', PosixPath('/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/experiments/vla_cache_semantic_fgbg/v2_mem_03/compute_early_drift_quantiles.py'), '--derived', PosixPath('/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_03/derived'), '--ledger-root', PosixPath('/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/closed_loop'), '--partition', PosixPath('/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_03/partition_manifest.json'), '--counterfactual-csv', PosixPath('/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_03/mem03c_smoke2/mem03c_counterfactual_rows.csv'), '--out', PosixPath('/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_03/mem03c_smoke2/mem03c_episode_drift_quantiles.csv'), '--resume']
+quantile episodes 5/200; vectors checked 3640; elapsed 16.5s
+quantile episodes 6/200; vectors checked 5516; elapsed 23.4s
+quantile episodes 7/200; vectors checked 7280; elapsed 29.7s
+quantile episodes 8/200; vectors checked 9408; elapsed 37.1s
+quantile episodes 9/200; vectors checked 11137; elapsed 43.4s
+quantile episodes 10/200; vectors checked 13209; elapsed 50.9s
+quantile episodes 11/200; vectors checked 15106; elapsed 58.5s
+quantile episodes 12/200; vectors checked 16933; elapsed 65.9s
+quantile episodes 13/200; vectors checked 18837; elapsed 73.1s
+quantile episodes 14/200; vectors checked 22477; elapsed 87.3s
+quantile episodes 15/200; vectors checked 24318; elapsed 94.9s
+quantile episodes 16/200; vectors checked 26334; elapsed 101.9s
+quantile episodes 17/200; vectors checked 29974; elapsed 114.1s
+quantile episodes 18/200; vectors checked 33614; elapsed 126.3s
+quantile episodes 19/200; vectors checked 37254; elapsed 138.1s
+quantile episodes 20/200; vectors checked 38948; elapsed 143.7s
+quantile episodes 21/200; vectors checked 42588; elapsed 158.4s
+quantile episodes 22/200; vectors checked 44709; elapsed 167.0s
+quantile episodes 23/200; vectors checked 48349; elapsed 180.6s
+quantile episodes 24/200; vectors checked 51989; elapsed 195.6s
+quantile episodes 25/200; vectors checked 55629; elapsed 210.1s
+quantile episodes 26/200; vectors checked 56994; elapsed 215.0s
+quantile episodes 27/200; vectors checked 60634; elapsed 227.5s
+quantile episodes 28/200; vectors checked 64274; elapsed 241.0s
+quantile episodes 29/200; vectors checked 67914; elapsed 254.0s
+quantile episodes 30/200; vectors checked 69230; elapsed 258.5s
+quantile episodes 31/200; vectors checked 72870; elapsed 272.6s
+quantile episodes 32/200; vectors checked 76510; elapsed 286.7s
+quantile episodes 33/200; vectors checked 80150; elapsed 300.3s
+quantile episodes 34/200; vectors checked 81760; elapsed 306.4s
+quantile episodes 35/200; vectors checked 83356; elapsed 312.6s
+quantile episodes 36/200; vectors checked 86996; elapsed 326.7s
+quantile episodes 37/200; vectors checked 88970; elapsed 334.4s
+quantile episodes 38/200; vectors checked 92610; elapsed 348.9s
+quantile episodes 39/200; vectors checked 94423; elapsed 356.3s
+quantile episodes 40/200; vectors checked 96194; elapsed 363.5s
+quantile episodes 41/200; vectors checked 99834; elapsed 377.8s
+quantile episodes 42/200; vectors checked 103474; elapsed 392.0s
+quantile episodes 43/200; vectors checked 107114; elapsed 406.9s
+quantile episodes 44/200; vectors checked 110754; elapsed 421.5s
+quantile episodes 45/200; vectors checked 114394; elapsed 436.1s
+quantile episodes 46/200; vectors checked 116725; elapsed 444.3s
+quantile episodes 47/200; vectors checked 118860; elapsed 452.1s
+quantile episodes 48/200; vectors checked 122500; elapsed 464.6s
+quantile episodes 49/200; vectors checked 124999; elapsed 473.4s
+quantile episodes 50/200; vectors checked 127820; elapsed 483.6s
+quantile episodes 51/200; vectors checked 128709; elapsed 486.3s
+quantile episodes 52/200; vectors checked 129864; elapsed 489.3s
+quantile episodes 53/200; vectors checked 131061; elapsed 493.0s
+quantile episodes 54/200; vectors checked 133161; elapsed 500.4s
+quantile episodes 55/200; vectors checked 135261; elapsed 505.6s
+quantile episodes 56/200; vectors checked 135842; elapsed 507.8s
+quantile episodes 57/200; vectors checked 136451; elapsed 510.1s
+quantile episodes 58/200; vectors checked 137396; elapsed 513.9s
+quantile episodes 59/200; vectors checked 138019; elapsed 516.3s
+quantile episodes 60/200; vectors checked 138656; elapsed 518.7s
+quantile episodes 61/200; vectors checked 139510; elapsed 521.6s
+quantile episodes 62/200; vectors checked 140098; elapsed 523.5s
+quantile episodes 63/200; vectors checked 142198; elapsed 530.5s
+quantile episodes 64/200; vectors checked 143080; elapsed 533.5s
+quantile episodes 65/200; vectors checked 143703; elapsed 535.6s
+quantile episodes 66/200; vectors checked 144977; elapsed 540.0s
+quantile episodes 67/200; vectors checked 146461; elapsed 545.1s
+quantile episodes 68/200; vectors checked 148561; elapsed 552.1s
+quantile episodes 69/200; vectors checked 150661; elapsed 559.2s
+quantile episodes 70/200; vectors checked 152033; elapsed 563.9s
+quantile episodes 71/200; vectors checked 152614; elapsed 565.8s
+quantile episodes 72/200; vectors checked 153195; elapsed 567.7s
+quantile episodes 73/200; vectors checked 153958; elapsed 570.3s
+quantile episodes 74/200; vectors checked 154567; elapsed 572.3s
+quantile episodes 75/200; vectors checked 155197; elapsed 574.4s
+quantile episodes 76/200; vectors checked 157297; elapsed 581.1s
+quantile episodes 77/200; vectors checked 159397; elapsed 587.7s
+quantile episodes 78/200; vectors checked 160349; elapsed 590.8s
+quantile episodes 79/200; vectors checked 161175; elapsed 593.7s
+quantile episodes 80/200; vectors checked 162148; elapsed 597.2s
+quantile episodes 81/200; vectors checked 162848; elapsed 600.2s
+quantile episodes 82/200; vectors checked 164948; elapsed 609.0s
+quantile episodes 83/200; vectors checked 166355; elapsed 614.9s
+quantile episodes 84/200; vectors checked 167139; elapsed 618.3s
+quantile episodes 85/200; vectors checked 169239; elapsed 627.1s
+quantile episodes 86/200; vectors checked 169827; elapsed 629.7s
+quantile episodes 87/200; vectors checked 170324; elapsed 631.9s
+quantile episodes 88/200; vectors checked 170905; elapsed 634.3s
+quantile episodes 89/200; vectors checked 171458; elapsed 636.7s
+quantile episodes 90/200; vectors checked 172046; elapsed 639.1s
+quantile episodes 91/200; vectors checked 172571; elapsed 641.5s
+quantile episodes 92/200; vectors checked 173138; elapsed 644.2s
+quantile episodes 93/200; vectors checked 173649; elapsed 646.9s
+quantile episodes 94/200; vectors checked 174433; elapsed 650.4s
+quantile episodes 95/200; vectors checked 174993; elapsed 653.0s
+quantile episodes 96/200; vectors checked 176036; elapsed 657.3s
+quantile episodes 97/200; vectors checked 178136; elapsed 665.9s
+quantile episodes 98/200; vectors checked 179235; elapsed 670.2s
+quantile episodes 99/200; vectors checked 180362; elapsed 674.7s
+quantile episodes 100/200; vectors checked 182462; elapsed 683.3s
+quantile episodes 101/200; vectors checked 184422; elapsed 691.5s
+quantile episodes 102/200; vectors checked 185444; elapsed 695.7s
+quantile episodes 103/200; vectors checked 186494; elapsed 700.1s
+quantile episodes 104/200; vectors checked 187481; elapsed 704.2s
+quantile episodes 105/200; vectors checked 188496; elapsed 708.3s
+quantile episodes 106/200; vectors checked 189399; elapsed 712.1s
+quantile episodes 107/200; vectors checked 190365; elapsed 716.2s
+quantile episodes 108/200; vectors checked 191674; elapsed 721.7s
+quantile episodes 109/200; vectors checked 192528; elapsed 725.3s
+quantile episodes 110/200; vectors checked 194488; elapsed 733.5s
+quantile episodes 111/200; vectors checked 195377; elapsed 737.3s
+quantile episodes 112/200; vectors checked 196203; elapsed 740.7s
+quantile episodes 113/200; vectors checked 196987; elapsed 744.0s
+quantile episodes 114/200; vectors checked 197841; elapsed 747.6s
+quantile episodes 115/200; vectors checked 198646; elapsed 751.0s
+quantile episodes 116/200; vectors checked 200606; elapsed 759.2s
+quantile episodes 117/200; vectors checked 201474; elapsed 762.8s
+quantile episodes 118/200; vectors checked 202503; elapsed 767.2s
+quantile episodes 119/200; vectors checked 203483; elapsed 771.3s
+quantile episodes 120/200; vectors checked 205443; elapsed 779.3s
+quantile episodes 121/200; vectors checked 206360; elapsed 783.1s
+quantile episodes 122/200; vectors checked 207403; elapsed 787.3s
+quantile episodes 123/200; vectors checked 208488; elapsed 791.7s
+quantile episodes 124/200; vectors checked 209503; elapsed 795.9s
+quantile episodes 125/200; vectors checked 210448; elapsed 799.7s
+quantile episodes 126/200; vectors checked 211519; elapsed 804.1s
+quantile episodes 127/200; vectors checked 212429; elapsed 808.4s
+quantile episodes 128/200; vectors checked 213381; elapsed 812.4s
+quantile episodes 129/200; vectors checked 214242; elapsed 816.0s
+quantile episodes 130/200; vectors checked 215411; elapsed 821.0s
+quantile episodes 131/200; vectors checked 216531; elapsed 825.6s
+quantile episodes 132/200; vectors checked 217616; elapsed 830.1s
+quantile episodes 133/200; vectors checked 218624; elapsed 834.3s
+quantile episodes 134/200; vectors checked 219730; elapsed 838.8s
+quantile episodes 135/200; vectors checked 221690; elapsed 847.1s
+quantile episodes 136/200; vectors checked 222579; elapsed 850.8s
+quantile episodes 137/200; vectors checked 223475; elapsed 854.5s
+quantile episodes 138/200; vectors checked 224322; elapsed 858.1s
+quantile episodes 139/200; vectors checked 225239; elapsed 861.9s
+quantile episodes 140/200; vectors checked 226135; elapsed 865.6s
+quantile episodes 141/200; vectors checked 227283; elapsed 871.7s
+quantile episodes 142/200; vectors checked 228396; elapsed 876.3s
+quantile episodes 143/200; vectors checked 229628; elapsed 881.4s
+quantile episodes 144/200; vectors checked 230846; elapsed 886.5s
+quantile episodes 145/200; vectors checked 231770; elapsed 890.2s
+quantile episodes 146/200; vectors checked 233730; elapsed 898.6s
+quantile episodes 147/200; vectors checked 234661; elapsed 902.5s
+quantile episodes 148/200; vectors checked 235669; elapsed 906.8s
+quantile episodes 149/200; vectors checked 236565; elapsed 910.5s
+quantile episodes 150/200; vectors checked 237531; elapsed 914.6s
+quantile episodes 151/200; vectors checked 238091; elapsed 916.9s
+quantile episodes 152/200; vectors checked 239036; elapsed 920.8s
+quantile episodes 153/200; vectors checked 239694; elapsed 923.5s
+quantile episodes 154/200; vectors checked 240289; elapsed 926.0s
+quantile episodes 155/200; vectors checked 240821; elapsed 928.2s
+quantile episodes 156/200; vectors checked 241661; elapsed 931.7s
+quantile episodes 157/200; vectors checked 242459; elapsed 935.0s
+quantile episodes 158/200; vectors checked 243404; elapsed 939.0s
+quantile episodes 159/200; vectors checked 244069; elapsed 941.8s
+quantile episodes 160/200; vectors checked 244874; elapsed 945.1s
+quantile episodes 161/200; vectors checked 245679; elapsed 948.5s
+quantile episodes 162/200; vectors checked 247219; elapsed 955.0s
+quantile episodes 163/200; vectors checked 247856; elapsed 957.6s
+quantile episodes 164/200; vectors checked 248528; elapsed 960.5s
+quantile episodes 165/200; vectors checked 249375; elapsed 964.0s
+quantile episodes 166/200; vectors checked 250915; elapsed 970.2s
+quantile episodes 167/200; vectors checked 251468; elapsed 972.4s
+quantile episodes 168/200; vectors checked 253008; elapsed 978.6s
+quantile episodes 169/200; vectors checked 253624; elapsed 981.1s
+quantile episodes 170/200; vectors checked 254198; elapsed 983.5s
+quantile episodes 171/200; vectors checked 255045; elapsed 986.9s
+quantile episodes 172/200; vectors checked 256585; elapsed 993.2s
+quantile episodes 173/200; vectors checked 257572; elapsed 997.2s
+quantile episodes 174/200; vectors checked 258510; elapsed 1000.9s
+quantile episodes 175/200; vectors checked 260050; elapsed 1007.0s
+quantile episodes 176/200; vectors checked 260673; elapsed 1009.5s
+quantile episodes 177/200; vectors checked 261282; elapsed 1012.0s
+quantile episodes 178/200; vectors checked 261933; elapsed 1014.7s
+quantile episodes 179/200; vectors checked 263473; elapsed 1021.0s
+quantile episodes 180/200; vectors checked 264243; elapsed 1024.2s
+quantile episodes 181/200; vectors checked 265293; elapsed 1028.6s
+quantile episodes 182/200; vectors checked 266035; elapsed 1031.6s
+quantile episodes 183/200; vectors checked 266882; elapsed 1035.1s
+quantile episodes 184/200; vectors checked 267540; elapsed 1037.9s
+quantile episodes 185/200; vectors checked 268401; elapsed 1041.4s
+quantile episodes 186/200; vectors checked 269941; elapsed 1046.9s
+quantile episodes 187/200; vectors checked 270823; elapsed 1050.1s
+quantile episodes 188/200; vectors checked 271726; elapsed 1053.5s
+quantile episodes 189/200; vectors checked 272573; elapsed 1056.6s
+quantile episodes 190/200; vectors checked 273427; elapsed 1059.8s
+quantile episodes 191/200; vectors checked 274134; elapsed 1062.7s
+quantile episodes 192/200; vectors checked 275674; elapsed 1069.1s
+quantile episodes 193/200; vectors checked 276416; elapsed 1072.2s
+quantile episodes 194/200; vectors checked 277060; elapsed 1074.9s
+quantile episodes 195/200; vectors checked 277795; elapsed 1078.0s
+quantile episodes 196/200; vectors checked 279335; elapsed 1083.1s
+quantile episodes 197/200; vectors checked 280308; elapsed 1086.6s
+quantile episodes 198/200; vectors checked 281211; elapsed 1089.8s
+quantile episodes 199/200; vectors checked 282016; elapsed 1092.6s
+quantile episodes 200/200; vectors checked 282863; elapsed 1095.5s
+{
+  "episodes_processed": 200,
+  "expected_episodes": 200,
+  "episode_policy_rows": 1400,
+  "expected_episode_policy_rows": 1400,
+  "counterfactual_row_vectors_checked": 296632,
+  "expected_row_vectors": 296632,
+  "errors": [],
+  "error_count": 0,
+  "valid": true,
+  "quantile_definition": "Each episode/policy percentile is over retained layer-patch rows with known simulated source; identical source-step/token feature distances are calculated once and weighted by exact layer-row multiplicity; NumPy linear percentile semantics are preserved.",
+  "source_mem03c_validation": {
+    "baseline_processed_mismatch": 0,
+    "keep_a_count_mismatch": 0,
+    "keep_b_zero_mismatch": 0,
+    "nesting_failures": 0,
+    "protected_omission": 0,
+    "source_age_mismatch_rows": 0,
+    "source_step_mismatch_rows": 0,
+    "b100_admission_mismatch": 0,
+    "nonmonotonic_b_rows": 0,
+    "invalid_steps": 0,
+    "episodes": 200,
+    "decisions": 42376,
+    "source_age_checked_rows": 345505792,
+    "source_step_checked_rows": 347144192,
+    "tau": 0.05570436269044876,
+    "static_streak": 1,
+    "output_rows": 296632,
+    "expected_output_rows_for_processed_decisions": 296632,
+    "output_rows_per_policy_check": true,
+    "valid": true,
+    "resume_repair_applied": true,
+    "resume_repair_note": "The earlier basename-only resume double-counted episodes. Validation now uses full (suite, episode, decision, policy) keys, counts exact source NPZ decisions, and combines the previously validated 173-episode audit with the missing suite-qualified episode audit.",
+    "errors": []
+  },
+  "deduplicated_pair_calculation": true
+}
+[2026-12-23T03:51:23.196250+00:00] END retained_row_drift_quantiles: exit=0
+
+[2026-12-23T03:51:23.203471+00:00] START freeze_keep_b_admission: ['/usr/bin/python3', PosixPath('/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/experiments/vla_cache_semantic_fgbg/v2_mem_03/select_keepb_admission.py'), '--drift-quantiles', PosixPath('/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_03/mem03c_smoke2/mem03c_episode_drift_quantiles.csv'), '--summary', PosixPath('/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_03/mem03c_smoke2/mem03c_summary_validation.json'), '--validation', PosixPath('/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_03/mem03c_smoke2/mem03c_episode_drift_quantiles.validation.json'), '--out', PosixPath('/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_03/mem03c_smoke2/mem03c_admission_selection.json')]
+{
+  "selected": "B50",
+  "calibration_task_equal_mean_of_episode_p95": {
+    "KEEP_A": 0.5041917031109331,
+    "B0": 0.5041917031109331,
+    "B25": 0.5025500879585745,
+    "B50": 0.5015813416838647,
+    "B75": 0.5047916952967647,
+    "B100": 0.6068710591495036
+  },
+  "qualifying": [
+    "B0",
+    "B25",
+    "B50"
+  ]
+}
+[2026-12-23T03:51:23.984606+00:00] END freeze_keep_b_admission: exit=0
+
+[2026-12-23T03:51:23.991822+00:00] START generate_mem03c_figures: ['/usr/bin/python3', PosixPath('/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/experiments/vla_cache_semantic_fgbg/v2_mem_03/plot_early.py'), '--summary-dir', PosixPath('/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_03/mem03c_smoke2'), '--out', PosixPath('/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_03/figures_mem03')]
+[2026-12-23T03:51:24.152500+00:00] END generate_mem03c_figures: exit=0
+
+[2026-12-23T03:51:24.153986+00:00] START focused_cpu_tests: ['/usr/bin/python3', '-m', 'unittest', 'experiments.kv_cache.experiments.vla_cache_semantic_fgbg.v2_mem_03.test_mem03_invariants', 'experiments.kv_cache.experiments.vla_cache_semantic_fgbg.v2_mem_03.test_static_invariants', 'experiments.kv_cache.experiments.vla_cache_semantic_fgbg.v2_mem_03.test_recycling', 'experiments.kv_cache.experiments.vla_cache_semantic_fgbg.v2_mem_03.test_early_summary', '-v']
+test_adaptive_groups_are_nonoverlapping_and_total (experiments.kv_cache.experiments.vla_cache_semantic_fgbg.v2_mem_03.test_mem03_invariants.TestMem03) ... ok
+test_exact_array_parity_handles_nan_by_bits (experiments.kv_cache.experiments.vla_cache_semantic_fgbg.v2_mem_03.test_mem03_invariants.TestMem03) ... ok
+test_fp32_schedule_rounding_matches_runtime (experiments.kv_cache.experiments.vla_cache_semantic_fgbg.v2_mem_03.test_mem03_invariants.TestMem03) ... ok
+test_group_shapes_cover_row_major_grid_exactly (experiments.kv_cache.experiments.vla_cache_semantic_fgbg.v2_mem_03.test_mem03_invariants.TestMem03) ... ok
+test_reuse_masks_are_nested (experiments.kv_cache.experiments.vla_cache_semantic_fgbg.v2_mem_03.test_mem03_invariants.TestMem03) ... ok
+test_streaks_survive_refresh_and_unknown_selector_invalidates (experiments.kv_cache.experiments.vla_cache_semantic_fgbg.v2_mem_03.test_static_invariants.StaticInvariantTests) ... ok
+test_interval_one_consumes_each_current_recorded_ranking (experiments.kv_cache.experiments.vla_cache_semantic_fgbg.v2_mem_03.test_recycling.RecyclingInvariantTests) ... ok
+test_interval_two_respects_previous_decision_attention (experiments.kv_cache.experiments.vla_cache_semantic_fgbg.v2_mem_03.test_recycling.RecyclingInvariantTests) ... ok
+test_prefix_nested_and_dense_earliest_layers (experiments.kv_cache.experiments.vla_cache_semantic_fgbg.v2_mem_03.test_recycling.RecyclingInvariantTests) ... ok
+test_runtime_float32_boundary (experiments.kv_cache.experiments.vla_cache_semantic_fgbg.v2_mem_03.test_recycling.RecyclingInvariantTests) ... ok
+test_drift_dedup_preserves_layer_row_multiplicity (experiments.kv_cache.experiments.vla_cache_semantic_fgbg.v2_mem_03.test_early_summary.EarlySummaryTests) ... ok
+test_drift_replay_uses_longest_eligible_streak_before_spatial_tie_break (experiments.kv_cache.experiments.vla_cache_semantic_fgbg.v2_mem_03.test_early_summary.EarlySummaryTests) ... ok
+test_incremental_rows_are_summed_only_until_budget_converges (experiments.kv_cache.experiments.vla_cache_semantic_fgbg.v2_mem_03.test_early_summary.EarlySummaryTests) ... ok
+test_no_hidden_compute_double_count_from_k_and_v (experiments.kv_cache.experiments.vla_cache_semantic_fgbg.v2_mem_03.test_early_summary.EarlySummaryTests) ... ok
+test_resume_identity_includes_suite (experiments.kv_cache.experiments.vla_cache_semantic_fgbg.v2_mem_03.test_early_summary.EarlySummaryTests) ... ok
+test_weighted_percentile_matches_expanded_numpy_population (experiments.kv_cache.experiments.vla_cache_semantic_fgbg.v2_mem_03.test_early_summary.EarlySummaryTests) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.198s
+
+OK
+[2026-12-23T03:51:24.521061+00:00] END focused_cpu_tests: exit=0
+
+[2026-12-23T03:51:24.522434+00:00] START generate_reports: ['/usr/bin/python3', PosixPath('/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/experiments/vla_cache_semantic_fgbg/v2_mem_03/finalize_reports.py'), '--root', PosixPath('/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_03')]
+  File "/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-vla-cache-semantic-fgbg-v2genmem02/experiments/kv_cache/experiments/vla_cache_semantic_fgbg/v2_mem_03/finalize_reports.py", line 173
+    ]
+    ^
+SyntaxError: unmatched ']'
+[2026-12-23T03:51:24.645027+00:00] END generate_reports: exit=1

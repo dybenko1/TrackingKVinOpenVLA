@@ -1,0 +1,14 @@
+{
+  "episodes": 200,
+  "decisions": 42376,
+  "initial_without_schedule": 200,
+  "fallback_without_schedule": 312,
+  "other_missing_schedule": 0,
+  "n1_candidate_mismatch": 0,
+  "n1_selector_mismatch": 0,
+  "protected_omission": 0,
+  "n1_processed_mismatch": 0,
+  "unsupported_relevance": 0,
+  "scope": "N=1 candidate and pruning reconstruction checked against recorded processed rows; interval counterfactuals use saved schedules and frozen recorded observations, not counterfactual neural outputs. N>1 assumes saved consumed rankings can serve as frozen counterfactual collection outcomes.",
+  "valid_candidate_checks": true
+}

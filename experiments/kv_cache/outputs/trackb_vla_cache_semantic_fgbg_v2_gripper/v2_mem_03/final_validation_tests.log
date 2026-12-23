@@ -1,0 +1,22 @@
+test_adaptive_groups_are_nonoverlapping_and_total (experiments.kv_cache.experiments.vla_cache_semantic_fgbg.v2_mem_03.test_mem03_invariants.TestMem03) ... ok
+test_exact_array_parity_handles_nan_by_bits (experiments.kv_cache.experiments.vla_cache_semantic_fgbg.v2_mem_03.test_mem03_invariants.TestMem03) ... ok
+test_fp32_schedule_rounding_matches_runtime (experiments.kv_cache.experiments.vla_cache_semantic_fgbg.v2_mem_03.test_mem03_invariants.TestMem03) ... ok
+test_group_shapes_cover_row_major_grid_exactly (experiments.kv_cache.experiments.vla_cache_semantic_fgbg.v2_mem_03.test_mem03_invariants.TestMem03) ... ok
+test_reuse_masks_are_nested (experiments.kv_cache.experiments.vla_cache_semantic_fgbg.v2_mem_03.test_mem03_invariants.TestMem03) ... ok
+test_streaks_survive_refresh_and_unknown_selector_invalidates (experiments.kv_cache.experiments.vla_cache_semantic_fgbg.v2_mem_03.test_static_invariants.StaticInvariantTests) ... ok
+test_interval_one_consumes_each_current_recorded_ranking (experiments.kv_cache.experiments.vla_cache_semantic_fgbg.v2_mem_03.test_recycling.RecyclingInvariantTests) ... ok
+test_interval_two_respects_previous_decision_attention (experiments.kv_cache.experiments.vla_cache_semantic_fgbg.v2_mem_03.test_recycling.RecyclingInvariantTests) ... ok
+test_prefix_nested_and_dense_earliest_layers (experiments.kv_cache.experiments.vla_cache_semantic_fgbg.v2_mem_03.test_recycling.RecyclingInvariantTests) ... ok
+test_runtime_float32_boundary (experiments.kv_cache.experiments.vla_cache_semantic_fgbg.v2_mem_03.test_recycling.RecyclingInvariantTests) ... ok
+test_drift_dedup_preserves_layer_row_multiplicity (experiments.kv_cache.experiments.vla_cache_semantic_fgbg.v2_mem_03.test_early_summary.EarlySummaryTests) ... ok
+test_drift_replay_uses_longest_eligible_streak_before_spatial_tie_break (experiments.kv_cache.experiments.vla_cache_semantic_fgbg.v2_mem_03.test_early_summary.EarlySummaryTests) ... ok
+test_incremental_rows_are_summed_only_until_budget_converges (experiments.kv_cache.experiments.vla_cache_semantic_fgbg.v2_mem_03.test_early_summary.EarlySummaryTests) ... ok
+test_no_hidden_compute_double_count_from_k_and_v (experiments.kv_cache.experiments.vla_cache_semantic_fgbg.v2_mem_03.test_early_summary.EarlySummaryTests) ... ok
+test_resume_identity_includes_suite (experiments.kv_cache.experiments.vla_cache_semantic_fgbg.v2_mem_03.test_early_summary.EarlySummaryTests) ... ok
+test_task_equal_p95_aggregation_keeps_suite_identity (experiments.kv_cache.experiments.vla_cache_semantic_fgbg.v2_mem_03.test_early_summary.EarlySummaryTests) ... ok
+test_weighted_percentile_matches_expanded_numpy_population (experiments.kv_cache.experiments.vla_cache_semantic_fgbg.v2_mem_03.test_early_summary.EarlySummaryTests) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.195s
+
+OK

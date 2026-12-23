@@ -1,0 +1,23 @@
+{
+  "input_rows": 296632,
+  "expected_rows": 296632,
+  "distinct_decisions": 42376,
+  "policy_counts": {
+    "V2": 42376,
+    "KEEP_A": 42376,
+    "B0": 42376,
+    "B25": 42376,
+    "B50": 42376,
+    "B75": 42376,
+    "B100": 42376
+  },
+  "partition_layer_count_rows": 448,
+  "per_layer_count_rows": 448,
+  "errors": [],
+  "valid": true,
+  "limitations": [
+    "Projection-row differences count K and V rows separately but are not hidden-state FLOPs.",
+    "No counterfactual K/V tensors, measured latency or episode success are produced.",
+    "Hardware dimensions are sequence-length diagnostics; they do not establish Jetson speedup."
+  ]
+}

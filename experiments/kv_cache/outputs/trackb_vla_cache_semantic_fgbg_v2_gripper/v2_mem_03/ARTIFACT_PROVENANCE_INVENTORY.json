@@ -1,0 +1,265 @@
+{
+  "checksum_scope": "SHA-256 computed for compact provenance files listed; raw NPZ corpus not individually hashed in this quick inventory. Previous artifact manifest is retained under GEN-01.",
+  "counts": {
+    "complete_schedule": 41864,
+    "episodes": 200,
+    "initial_without_schedule": 200,
+    "later_missing_fallback": 312,
+    "later_missing_full_refresh": 312,
+    "later_without_schedule": 312
+  },
+  "derived_episode_files_present_at_audit": 200,
+  "limits": [
+    "Counts do not prove schema or content integrity for all NPZ files.",
+    "A 32-entry recorded schedule does not alone establish baseline reconstruction.",
+    "Direct K/V comparisons apply to saved sampled reference decisions."
+  ],
+  "mem02_root": "experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_02",
+  "partition_validation": {
+    "counts": {
+      "libero_10/assessment": 5,
+      "libero_10/calibration": 5,
+      "libero_goal/assessment": 5,
+      "libero_goal/calibration": 5,
+      "libero_object/assessment": 5,
+      "libero_object/calibration": 5,
+      "libero_spatial/assessment": 5,
+      "libero_spatial/calibration": 5
+    },
+    "episode_count": 200,
+    "overlap_sha256_match": true,
+    "scenario_results_sha256_match": true,
+    "unique_episodes": true,
+    "unique_tasks": true
+  },
+  "sample_schema": {
+    "fields": {
+      "action_token_ids": {
+        "dtype": "int64",
+        "shape": [
+          1,
+          7
+        ]
+      },
+      "age_after": {
+        "dtype": "int32",
+        "shape": [
+          32,
+          256
+        ]
+      },
+      "age_before": {
+        "dtype": "int32",
+        "shape": [
+          32,
+          256
+        ]
+      },
+      "background_candidates": {
+        "dtype": "bool",
+        "shape": [
+          256
+        ]
+      },
+      "categories": {
+        "dtype": "uint8",
+        "shape": [
+          256
+        ]
+      },
+      "consecutive_cosine_distance": {
+        "dtype": "float32",
+        "shape": [
+          256
+        ]
+      },
+      "features": {
+        "dtype": "float16",
+        "shape": [
+          256,
+          1024
+        ]
+      },
+      "foreground": {
+        "dtype": "bool",
+        "shape": [
+          256
+        ]
+      },
+      "full_refresh_fallback": {
+        "dtype": "bool",
+        "shape": []
+      },
+      "full_refresh_fallback_reason": {
+        "dtype": "<U32",
+        "shape": [
+          1
+        ]
+      },
+      "gripper": {
+        "dtype": "bool",
+        "shape": [
+          256
+        ]
+      },
+      "gripper_center_xy": {
+        "dtype": "float32",
+        "shape": [
+          2
+        ]
+      },
+      "gripper_confidence": {
+        "dtype": "float32",
+        "shape": []
+      },
+      "kv_source_step": {
+        "dtype": "int32",
+        "shape": [
+          32,
+          256
+        ]
+      },
+      "layer_hidden_rows": {
+        "dtype": "int32",
+        "shape": [
+          32
+        ]
+      },
+      "previous_categories": {
+        "dtype": "uint8",
+        "shape": [
+          256
+        ]
+      },
+      "processed_by_layer": {
+        "dtype": "bool",
+        "shape": [
+          32,
+          256
+        ]
+      },
+      "rgb_policy_input": {
+        "dtype": "uint8",
+        "shape": [
+          224,
+          224,
+          3
+        ]
+      },
+      "rgb_previous_input": {
+        "dtype": "uint8",
+        "shape": [
+          224,
+          224,
+          3
+        ]
+      },
+      "robot_state": {
+        "dtype": "float32",
+        "shape": [
+          8
+        ]
+      },
+      "scores": {
+        "dtype": "float32",
+        "shape": [
+          6,
+          256
+        ]
+      },
+      "selector_reusable": {
+        "dtype": "bool",
+        "shape": [
+          256
+        ]
+      },
+      "source_relative_cosine_distance": {
+        "dtype": "float32",
+        "shape": [
+          32,
+          256
+        ]
+      },
+      "task_relevance_top120": {
+        "dtype": "bool",
+        "shape": [
+          256
+        ]
+      },
+      "task_relevance_valid": {
+        "dtype": "bool",
+        "shape": []
+      },
+      "task_relevant_background": {
+        "dtype": "bool",
+        "shape": [
+          256
+        ]
+      }
+    },
+    "note": "One representative NPZ inspected; does not establish every record schema or numerical correctness.",
+    "path": "experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/closed_loop/libero_10/V2-E3-Gripper/memory/2_26/0030.npz"
+  },
+  "source_checksums": [
+    {
+      "bytes": 132022,
+      "name": "experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/scenario_results.csv",
+      "sha256": "6fbab40886e888432c23149a192508eea9b7e40dff466f93a446e01d3b046192"
+    },
+    {
+      "bytes": 114479,
+      "name": "experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/scenario_manifest.json",
+      "sha256": "07b1b0298840e5da37b2ffca59ed7dff48c1026cd8ec1287ab06cb612b64824b"
+    },
+    {
+      "bytes": 27241,
+      "name": "experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/data_overlap_audit.json",
+      "sha256": "69e571e3fa02cc21273aaa017a296eecf7572aa48d4d36bd61eeb35f58df71f5"
+    },
+    {
+      "bytes": 2313,
+      "name": "experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/experiment_configuration.json",
+      "sha256": "f215755a0327d575d3a5ff66d9947a238d5143c4076e067cfb434bb51db6d292"
+    },
+    {
+      "bytes": 6611,
+      "name": "experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/checkpoint_manifest.json",
+      "sha256": "a63e33cca7a5e19b98f9d35aee1cd1095d42e7d15d3491e0490d34991943aab3"
+    },
+    {
+      "bytes": 13501,
+      "name": "experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_mem_03/partition_manifest.json",
+      "sha256": "a619542f886f013df6f2a49c02d137d0d7d05861fb547585a079e31bae973a27"
+    }
+  ],
+  "source_parent_commit": "ca137163972a2f09eaf6bd36233c6df89b2fd494",
+  "source_root": "experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01",
+  "suites": {
+    "libero_10": {
+      "decision_records": 20227,
+      "episodes": 50,
+      "npz_count": 20227,
+      "reference_npz_count": 154
+    },
+    "libero_goal": {
+      "decision_records": 7806,
+      "episodes": 50,
+      "npz_count": 7806,
+      "reference_npz_count": 150
+    },
+    "libero_object": {
+      "decision_records": 7867,
+      "episodes": 50,
+      "npz_count": 7867,
+      "reference_npz_count": 151
+    },
+    "libero_spatial": {
+      "decision_records": 6476,
+      "episodes": 50,
+      "npz_count": 6476,
+      "reference_npz_count": 148
+    }
+  },
+  "total_decision_npz": 42376,
+  "total_reference_npz": 603
+}

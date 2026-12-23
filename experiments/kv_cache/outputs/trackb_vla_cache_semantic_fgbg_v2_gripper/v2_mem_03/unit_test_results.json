@@ -1,0 +1,8 @@
+{
+  "valid": true,
+  "test_count": 17,
+  "duration_seconds": 0.195,
+  "command": "python3 -m unittest experiments.kv_cache.experiments.vla_cache_semantic_fgbg.v2_mem_03.test_mem03_invariants experiments.kv_cache.experiments.vla_cache_semantic_fgbg.v2_mem_03.test_static_invariants experiments.kv_cache.experiments.vla_cache_semantic_fgbg.v2_mem_03.test_recycling experiments.kv_cache.experiments.vla_cache_semantic_fgbg.v2_mem_03.test_early_summary -v",
+  "evidence_log": "final_validation_tests.log",
+  "execution": "All focused tests passed after report aggregation fix."
+}

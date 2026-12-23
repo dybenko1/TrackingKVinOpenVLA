@@ -1,0 +1,72 @@
+{
+  "experiment": "V2-MEM-03",
+  "source_parent": "ca137163972a2f09eaf6bd36233c6df89b2fd494",
+  "checks": {
+    "partition": {
+      "task_count": 40,
+      "episode_count": 200,
+      "calibration_tasks": 20,
+      "assessment_tasks": 20,
+      "no_task_overlap": true,
+      "five_per_suite_each": true,
+      "scenario_results_sha256_match": true,
+      "overlap_sha256_match": true
+    },
+    "A": {
+      "summary_rows": 180,
+      "selected_streak": 1,
+      "calibration_selection_frozen": true
+    },
+    "B": {
+      "valid": true,
+      "rows": 7200,
+      "expected_rows": 7200,
+      "one_by_one_collateral_zero": true
+    },
+    "C": {
+      "valid": true,
+      "episodes": 200,
+      "decisions": 42376,
+      "rows": 296632,
+      "expected_rows": 296632,
+      "invariant_failures": 0,
+      "summary_valid": true,
+      "summary_errors": [],
+      "retained_row_p95_valid": true,
+      "retained_row_vectors_checked": 296632,
+      "keep_b_selected": "B50",
+      "selection_assessment_leakage": false
+    },
+    "D": {
+      "valid": true,
+      "rows": 627960,
+      "expected_rows": 627960,
+      "n1_mismatches": 0,
+      "scheduleless_classification": {
+        "initial": 200,
+        "fallback": 312,
+        "other": 0
+      }
+    },
+    "derived_exact_parity": {
+      "valid": true,
+      "episodes": 200,
+      "source_npz_rows": 42376,
+      "array_elements": 12932561936
+    },
+    "unit_tests": {
+      "valid": true,
+      "test_count": 17,
+      "duration_seconds": 0.195,
+      "command": "python3 -m unittest experiments.kv_cache.experiments.vla_cache_semantic_fgbg.v2_mem_03.test_mem03_invariants experiments.kv_cache.experiments.vla_cache_semantic_fgbg.v2_mem_03.test_static_invariants experiments.kv_cache.experiments.vla_cache_semantic_fgbg.v2_mem_03.test_recycling experiments.kv_cache.experiments.vla_cache_semantic_fgbg.v2_mem_03.test_early_summary -v",
+      "evidence_log": "final_validation_tests.log",
+      "execution": "All focused tests passed after report aggregation fix."
+    },
+    "limits": [
+      "No neural inference, actual counterfactual KV tensors/errors, measured GPU latency, or closed-loop success is produced.",
+      "Assessment is retrospective, not untouched validation."
+    ]
+  },
+  "errors": [],
+  "valid": true
+}

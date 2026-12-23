@@ -1,0 +1,568 @@
+{
+  "seed": 123,
+  "method": "Per suite choose five tasks minimizing total absolute E3 and gripper overlap imbalance; seeded shuffle resolves ties.",
+  "source_scenario_sha256": "6fbab40886e888432c23149a192508eea9b7e40dff466f93a446e01d3b046192",
+  "source_overlap_sha256": "69e571e3fa02cc21273aaa017a296eecf7572aa48d4d36bd61eeb35f58df71f5",
+  "tasks": [
+    {
+      "suite": "libero_10",
+      "task_id": 0,
+      "partition": "assessment",
+      "e3_overlap": false,
+      "gripper_overlap": false,
+      "episode_ids": [
+        "libero_10/0_17",
+        "libero_10/0_25",
+        "libero_10/0_33",
+        "libero_10/0_43",
+        "libero_10/0_45"
+      ]
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 1,
+      "partition": "calibration",
+      "e3_overlap": false,
+      "gripper_overlap": false,
+      "episode_ids": [
+        "libero_10/1_2",
+        "libero_10/1_12",
+        "libero_10/1_18",
+        "libero_10/1_25",
+        "libero_10/1_33"
+      ]
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 2,
+      "partition": "assessment",
+      "e3_overlap": false,
+      "gripper_overlap": false,
+      "episode_ids": [
+        "libero_10/2_1",
+        "libero_10/2_2",
+        "libero_10/2_5",
+        "libero_10/2_26",
+        "libero_10/2_38"
+      ]
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 3,
+      "partition": "calibration",
+      "e3_overlap": true,
+      "gripper_overlap": true,
+      "episode_ids": [
+        "libero_10/3_1",
+        "libero_10/3_12",
+        "libero_10/3_22",
+        "libero_10/3_25",
+        "libero_10/3_32"
+      ]
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 4,
+      "partition": "calibration",
+      "e3_overlap": false,
+      "gripper_overlap": false,
+      "episode_ids": [
+        "libero_10/4_6",
+        "libero_10/4_14",
+        "libero_10/4_19",
+        "libero_10/4_28",
+        "libero_10/4_34"
+      ]
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 5,
+      "partition": "assessment",
+      "e3_overlap": true,
+      "gripper_overlap": true,
+      "episode_ids": [
+        "libero_10/5_2",
+        "libero_10/5_7",
+        "libero_10/5_25",
+        "libero_10/5_28",
+        "libero_10/5_32"
+      ]
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 6,
+      "partition": "calibration",
+      "e3_overlap": false,
+      "gripper_overlap": false,
+      "episode_ids": [
+        "libero_10/6_0",
+        "libero_10/6_4",
+        "libero_10/6_8",
+        "libero_10/6_23",
+        "libero_10/6_37"
+      ]
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 7,
+      "partition": "assessment",
+      "e3_overlap": true,
+      "gripper_overlap": true,
+      "episode_ids": [
+        "libero_10/7_7",
+        "libero_10/7_19",
+        "libero_10/7_38",
+        "libero_10/7_40",
+        "libero_10/7_46"
+      ]
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 8,
+      "partition": "assessment",
+      "e3_overlap": false,
+      "gripper_overlap": false,
+      "episode_ids": [
+        "libero_10/8_4",
+        "libero_10/8_13",
+        "libero_10/8_29",
+        "libero_10/8_31",
+        "libero_10/8_43"
+      ]
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 9,
+      "partition": "calibration",
+      "e3_overlap": true,
+      "gripper_overlap": true,
+      "episode_ids": [
+        "libero_10/9_32",
+        "libero_10/9_38",
+        "libero_10/9_42",
+        "libero_10/9_44",
+        "libero_10/9_45"
+      ]
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 0,
+      "partition": "assessment",
+      "e3_overlap": true,
+      "gripper_overlap": false,
+      "episode_ids": [
+        "libero_goal/0_7",
+        "libero_goal/0_12",
+        "libero_goal/0_13",
+        "libero_goal/0_21",
+        "libero_goal/0_49"
+      ]
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 1,
+      "partition": "calibration",
+      "e3_overlap": false,
+      "gripper_overlap": false,
+      "episode_ids": [
+        "libero_goal/1_5",
+        "libero_goal/1_9",
+        "libero_goal/1_14",
+        "libero_goal/1_24",
+        "libero_goal/1_25"
+      ]
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 2,
+      "partition": "assessment",
+      "e3_overlap": false,
+      "gripper_overlap": false,
+      "episode_ids": [
+        "libero_goal/2_9",
+        "libero_goal/2_16",
+        "libero_goal/2_20",
+        "libero_goal/2_30",
+        "libero_goal/2_42"
+      ]
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 3,
+      "partition": "calibration",
+      "e3_overlap": true,
+      "gripper_overlap": false,
+      "episode_ids": [
+        "libero_goal/3_6",
+        "libero_goal/3_13",
+        "libero_goal/3_34",
+        "libero_goal/3_42",
+        "libero_goal/3_48"
+      ]
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 4,
+      "partition": "calibration",
+      "e3_overlap": false,
+      "gripper_overlap": false,
+      "episode_ids": [
+        "libero_goal/4_4",
+        "libero_goal/4_16",
+        "libero_goal/4_23",
+        "libero_goal/4_28",
+        "libero_goal/4_47"
+      ]
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 5,
+      "partition": "assessment",
+      "e3_overlap": false,
+      "gripper_overlap": false,
+      "episode_ids": [
+        "libero_goal/5_10",
+        "libero_goal/5_26",
+        "libero_goal/5_28",
+        "libero_goal/5_30",
+        "libero_goal/5_47"
+      ]
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 6,
+      "partition": "assessment",
+      "e3_overlap": false,
+      "gripper_overlap": false,
+      "episode_ids": [
+        "libero_goal/6_8",
+        "libero_goal/6_13",
+        "libero_goal/6_17",
+        "libero_goal/6_27",
+        "libero_goal/6_34"
+      ]
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 7,
+      "partition": "calibration",
+      "e3_overlap": false,
+      "gripper_overlap": false,
+      "episode_ids": [
+        "libero_goal/7_18",
+        "libero_goal/7_23",
+        "libero_goal/7_27",
+        "libero_goal/7_32",
+        "libero_goal/7_47"
+      ]
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 8,
+      "partition": "assessment",
+      "e3_overlap": true,
+      "gripper_overlap": false,
+      "episode_ids": [
+        "libero_goal/8_15",
+        "libero_goal/8_36",
+        "libero_goal/8_44",
+        "libero_goal/8_47",
+        "libero_goal/8_48"
+      ]
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 9,
+      "partition": "calibration",
+      "e3_overlap": true,
+      "gripper_overlap": false,
+      "episode_ids": [
+        "libero_goal/9_3",
+        "libero_goal/9_5",
+        "libero_goal/9_10",
+        "libero_goal/9_11",
+        "libero_goal/9_23"
+      ]
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 0,
+      "partition": "assessment",
+      "e3_overlap": true,
+      "gripper_overlap": false,
+      "episode_ids": [
+        "libero_object/0_5",
+        "libero_object/0_12",
+        "libero_object/0_36",
+        "libero_object/0_40",
+        "libero_object/0_42"
+      ]
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 1,
+      "partition": "assessment",
+      "e3_overlap": false,
+      "gripper_overlap": false,
+      "episode_ids": [
+        "libero_object/1_2",
+        "libero_object/1_6",
+        "libero_object/1_30",
+        "libero_object/1_35",
+        "libero_object/1_38"
+      ]
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 2,
+      "partition": "assessment",
+      "e3_overlap": true,
+      "gripper_overlap": false,
+      "episode_ids": [
+        "libero_object/2_31",
+        "libero_object/2_35",
+        "libero_object/2_37",
+        "libero_object/2_43",
+        "libero_object/2_46"
+      ]
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 3,
+      "partition": "calibration",
+      "e3_overlap": false,
+      "gripper_overlap": false,
+      "episode_ids": [
+        "libero_object/3_10",
+        "libero_object/3_24",
+        "libero_object/3_26",
+        "libero_object/3_27",
+        "libero_object/3_48"
+      ]
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 4,
+      "partition": "calibration",
+      "e3_overlap": false,
+      "gripper_overlap": false,
+      "episode_ids": [
+        "libero_object/4_4",
+        "libero_object/4_35",
+        "libero_object/4_39",
+        "libero_object/4_43",
+        "libero_object/4_49"
+      ]
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 5,
+      "partition": "calibration",
+      "e3_overlap": true,
+      "gripper_overlap": false,
+      "episode_ids": [
+        "libero_object/5_5",
+        "libero_object/5_6",
+        "libero_object/5_25",
+        "libero_object/5_34",
+        "libero_object/5_48"
+      ]
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 6,
+      "partition": "calibration",
+      "e3_overlap": true,
+      "gripper_overlap": false,
+      "episode_ids": [
+        "libero_object/6_8",
+        "libero_object/6_9",
+        "libero_object/6_19",
+        "libero_object/6_47",
+        "libero_object/6_48"
+      ]
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 7,
+      "partition": "assessment",
+      "e3_overlap": false,
+      "gripper_overlap": false,
+      "episode_ids": [
+        "libero_object/7_5",
+        "libero_object/7_11",
+        "libero_object/7_14",
+        "libero_object/7_33",
+        "libero_object/7_45"
+      ]
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 8,
+      "partition": "calibration",
+      "e3_overlap": false,
+      "gripper_overlap": false,
+      "episode_ids": [
+        "libero_object/8_10",
+        "libero_object/8_12",
+        "libero_object/8_30",
+        "libero_object/8_31",
+        "libero_object/8_46"
+      ]
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 9,
+      "partition": "assessment",
+      "e3_overlap": false,
+      "gripper_overlap": false,
+      "episode_ids": [
+        "libero_object/9_10",
+        "libero_object/9_18",
+        "libero_object/9_42",
+        "libero_object/9_47",
+        "libero_object/9_49"
+      ]
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 0,
+      "partition": "assessment",
+      "e3_overlap": true,
+      "gripper_overlap": false,
+      "episode_ids": [
+        "libero_spatial/0_28",
+        "libero_spatial/0_29",
+        "libero_spatial/0_32",
+        "libero_spatial/0_43",
+        "libero_spatial/0_48"
+      ]
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 1,
+      "partition": "assessment",
+      "e3_overlap": false,
+      "gripper_overlap": false,
+      "episode_ids": [
+        "libero_spatial/1_23",
+        "libero_spatial/1_33",
+        "libero_spatial/1_37",
+        "libero_spatial/1_38",
+        "libero_spatial/1_39"
+      ]
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 2,
+      "partition": "calibration",
+      "e3_overlap": true,
+      "gripper_overlap": false,
+      "episode_ids": [
+        "libero_spatial/2_1",
+        "libero_spatial/2_11",
+        "libero_spatial/2_16",
+        "libero_spatial/2_27",
+        "libero_spatial/2_44"
+      ]
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 3,
+      "partition": "calibration",
+      "e3_overlap": false,
+      "gripper_overlap": false,
+      "episode_ids": [
+        "libero_spatial/3_19",
+        "libero_spatial/3_21",
+        "libero_spatial/3_27",
+        "libero_spatial/3_36",
+        "libero_spatial/3_48"
+      ]
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 4,
+      "partition": "assessment",
+      "e3_overlap": true,
+      "gripper_overlap": false,
+      "episode_ids": [
+        "libero_spatial/4_10",
+        "libero_spatial/4_20",
+        "libero_spatial/4_37",
+        "libero_spatial/4_44",
+        "libero_spatial/4_47"
+      ]
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 5,
+      "partition": "assessment",
+      "e3_overlap": false,
+      "gripper_overlap": false,
+      "episode_ids": [
+        "libero_spatial/5_15",
+        "libero_spatial/5_23",
+        "libero_spatial/5_29",
+        "libero_spatial/5_30",
+        "libero_spatial/5_33"
+      ]
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 6,
+      "partition": "calibration",
+      "e3_overlap": false,
+      "gripper_overlap": false,
+      "episode_ids": [
+        "libero_spatial/6_3",
+        "libero_spatial/6_5",
+        "libero_spatial/6_17",
+        "libero_spatial/6_19",
+        "libero_spatial/6_21"
+      ]
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 7,
+      "partition": "calibration",
+      "e3_overlap": true,
+      "gripper_overlap": false,
+      "episode_ids": [
+        "libero_spatial/7_5",
+        "libero_spatial/7_10",
+        "libero_spatial/7_24",
+        "libero_spatial/7_26",
+        "libero_spatial/7_48"
+      ]
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 8,
+      "partition": "assessment",
+      "e3_overlap": false,
+      "gripper_overlap": false,
+      "episode_ids": [
+        "libero_spatial/8_2",
+        "libero_spatial/8_6",
+        "libero_spatial/8_7",
+        "libero_spatial/8_12",
+        "libero_spatial/8_24"
+      ]
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 9,
+      "partition": "calibration",
+      "e3_overlap": false,
+      "gripper_overlap": false,
+      "episode_ids": [
+        "libero_spatial/9_13",
+        "libero_spatial/9_27",
+        "libero_spatial/9_34",
+        "libero_spatial/9_44",
+        "libero_spatial/9_46"
+      ]
+    }
+  ]
+}

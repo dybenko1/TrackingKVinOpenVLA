@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="700" viewBox="0 0 1050 700">
+<rect width="100%" height="100%" fill="white"/>
+<text x="525.0" y="32" font-family="Arial,sans-serif" font-size="22" text-anchor="middle" fill="#222">MEM-03B: granularity trade-off at S=1</text>
+<text x="525.0" y="56" font-family="Arial,sans-serif" font-size="13" text-anchor="middle" fill="#555">Points report mean units and fully static patch coverage per known transition pair; text gives stable members invalidated per pair.</text>
+<line x1="120" y1="570" x2="920" y2="570" stroke="#333" stroke-width="1"/>
+<line x1="120" y1="570" x2="120" y2="110" stroke="#333" stroke-width="1"/>
+<line x1="120.0" y1="570" x2="120.0" y2="110" stroke="#e5e5e5" stroke-width="1"/>
+<text x="120.0" y="594" font-family="Arial,sans-serif" font-size="12" text-anchor="middle" fill="#222">0</text>
+<line x1="208.88888888888889" y1="570" x2="208.88888888888889" y2="110" stroke="#e5e5e5" stroke-width="1"/>
+<text x="208.88888888888889" y="594" font-family="Arial,sans-serif" font-size="12" text-anchor="middle" fill="#222">30</text>
+<line x1="297.77777777777777" y1="570" x2="297.77777777777777" y2="110" stroke="#e5e5e5" stroke-width="1"/>
+<text x="297.77777777777777" y="594" font-family="Arial,sans-serif" font-size="12" text-anchor="middle" fill="#222">60</text>
+<line x1="386.6666666666667" y1="570" x2="386.6666666666667" y2="110" stroke="#e5e5e5" stroke-width="1"/>
+<text x="386.6666666666667" y="594" font-family="Arial,sans-serif" font-size="12" text-anchor="middle" fill="#222">90</text>
+<line x1="475.55555555555554" y1="570" x2="475.55555555555554" y2="110" stroke="#e5e5e5" stroke-width="1"/>
+<text x="475.55555555555554" y="594" font-family="Arial,sans-serif" font-size="12" text-anchor="middle" fill="#222">120</text>
+<line x1="564.4444444444445" y1="570" x2="564.4444444444445" y2="110" stroke="#e5e5e5" stroke-width="1"/>
+<text x="564.4444444444445" y="594" font-family="Arial,sans-serif" font-size="12" text-anchor="middle" fill="#222">150</text>
+<line x1="653.3333333333334" y1="570" x2="653.3333333333334" y2="110" stroke="#e5e5e5" stroke-width="1"/>
+<text x="653.3333333333334" y="594" font-family="Arial,sans-serif" font-size="12" text-anchor="middle" fill="#222">180</text>
+<line x1="742.2222222222222" y1="570" x2="742.2222222222222" y2="110" stroke="#e5e5e5" stroke-width="1"/>
+<text x="742.2222222222222" y="594" font-family="Arial,sans-serif" font-size="12" text-anchor="middle" fill="#222">210</text>
+<line x1="831.1111111111111" y1="570" x2="831.1111111111111" y2="110" stroke="#e5e5e5" stroke-width="1"/>
+<text x="831.1111111111111" y="594" font-family="Arial,sans-serif" font-size="12" text-anchor="middle" fill="#222">240</text>
+<line x1="920.0" y1="570" x2="920.0" y2="110" stroke="#e5e5e5" stroke-width="1"/>
+<text x="920.0" y="594" font-family="Arial,sans-serif" font-size="12" text-anchor="middle" fill="#222">270</text>
+<line x1="120" y1="570.0" x2="920" y2="570.0" stroke="#e5e5e5" stroke-width="1"/>
+<text x="106" y="574.0" font-family="Arial,sans-serif" font-size="12" text-anchor="end" fill="#222">0</text>
+<line x1="120" y1="504.2857142857143" x2="920" y2="504.2857142857143" stroke="#e5e5e5" stroke-width="1"/>
+<text x="106" y="508.2857142857143" font-family="Arial,sans-serif" font-size="12" text-anchor="end" fill="#222">20</text>
+<line x1="120" y1="438.57142857142856" x2="920" y2="438.57142857142856" stroke="#e5e5e5" stroke-width="1"/>
+<text x="106" y="442.57142857142856" font-family="Arial,sans-serif" font-size="12" text-anchor="end" fill="#222">40</text>
+<line x1="120" y1="372.8571428571429" x2="920" y2="372.8571428571429" stroke="#e5e5e5" stroke-width="1"/>
+<text x="106" y="376.8571428571429" font-family="Arial,sans-serif" font-size="12" text-anchor="end" fill="#222">60</text>
+<line x1="120" y1="307.14285714285717" x2="920" y2="307.14285714285717" stroke="#e5e5e5" stroke-width="1"/>
+<text x="106" y="311.14285714285717" font-family="Arial,sans-serif" font-size="12" text-anchor="end" fill="#222">80</text>
+<line x1="120" y1="241.42857142857144" x2="920" y2="241.42857142857144" stroke="#e5e5e5" stroke-width="1"/>
+<text x="106" y="245.42857142857144" font-family="Arial,sans-serif" font-size="12" text-anchor="end" fill="#222">100</text>
+<line x1="120" y1="175.71428571428572" x2="920" y2="175.71428571428572" stroke="#e5e5e5" stroke-width="1"/>
+<text x="106" y="179.71428571428572" font-family="Arial,sans-serif" font-size="12" text-anchor="end" fill="#222">120</text>
+<line x1="120" y1="110.0" x2="920" y2="110.0" stroke="#e5e5e5" stroke-width="1"/>
+<text x="106" y="114.0" font-family="Arial,sans-serif" font-size="12" text-anchor="end" fill="#222">140</text>
+<text x="520.0" y="635" font-family="Arial,sans-serif" font-size="15" text-anchor="middle" fill="#222">Management units per pair (lower uses fewer logical units)</text>
+<text transform="translate(30 340) rotate(-90)" font-family="Arial" font-size="15" text-anchor="middle">Fully static patch coverage per pair (higher)</text>
+<circle cx="878.5" cy="187.0" r="8" fill="#2878b5" stroke="#222"/>
+<text x="898.5185185185185" y="177.02873893391842" font-family="Arial,sans-serif" font-size="11" text-anchor="start" fill="#222">1x1: 0.0</text>
+<circle cx="499.3" cy="309.2" r="8" fill="#f28e2b" stroke="#222"/>
+<text x="519.2592592592592" y="299.18888650474486" font-family="Arial,sans-serif" font-size="11" text-anchor="start" fill="#222">1x2: 36.7</text>
+<circle cx="309.6" cy="446.0" r="8" fill="#59a14f" stroke="#222"/>
+<text x="329.6296296296296" y="436.00539893267256" font-family="Arial,sans-serif" font-size="11" text-anchor="start" fill="#222">1x4: 77.5</text>
+<circle cx="309.6" cy="415.4" r="8" fill="#e15759" stroke="#222"/>
+<text x="329.6296296296296" y="405.42385082333726" font-family="Arial,sans-serif" font-size="11" text-anchor="start" fill="#222">2x2: 68.6</text>
+<circle cx="167.4" cy="562.6" r="8" fill="#af7aa1" stroke="#222"/>
+<text x="187.4074074074074" y="552.5698504218782" font-family="Arial,sans-serif" font-size="11" text-anchor="start" fill="#222">4x4: 112.3</text>
+<circle cx="772.7" cy="187.0" r="8" fill="#4e79a7" stroke="#222"/>
+<text x="792.7179575524942" y="177.02873893391842" font-family="Arial,sans-serif" font-size="11" text-anchor="start" fill="#222">adaptive: 1.5</text>
+<rect x="871.5" y="170.5" width="14" height="14" fill="#2878b5" stroke="#222"/>
+<text x="898.5185185185185" y="167.53617364967192" font-family="Arial,sans-serif" font-size="11" text-anchor="start" fill="#222">1x1: 0.0</text>
+<rect x="492.3" y="298.0" width="14" height="14" fill="#f28e2b" stroke="#222"/>
+<text x="519.2592592592592" y="294.9616691906445" font-family="Arial,sans-serif" font-size="11" text-anchor="start" fill="#222">1x2: 38.5</text>
+<rect x="302.6" y="437.7" width="14" height="14" fill="#59a14f" stroke="#222"/>
+<text x="329.6296296296296" y="434.720861517752" font-family="Arial,sans-serif" font-size="11" text-anchor="start" fill="#222">1x4: 80.2</text>
+<rect x="302.6" y="406.0" width="14" height="14" fill="#e15759" stroke="#222"/>
+<text x="329.6296296296296" y="403.01329294968866" font-family="Arial,sans-serif" font-size="11" text-anchor="start" fill="#222">2x2: 70.9</text>
+<rect x="160.4" y="560.4" width="14" height="14" fill="#af7aa1" stroke="#222"/>
+<text x="187.4074074074074" y="557.3745246508497" font-family="Arial,sans-serif" font-size="11" text-anchor="start" fill="#222">4x4: 116.8</text>
+<rect x="764.9" y="170.5" width="14" height="14" fill="#4e79a7" stroke="#222"/>
+<text x="791.9000130872922" y="167.53617364967192" font-family="Arial,sans-serif" font-size="11" text-anchor="start" fill="#222">adaptive: 1.5</text>
+<rect x="150" y="653" width="12" height="12" fill="#2878b5"/>
+<text x="168" y="665" font-family="Arial,sans-serif" font-size="12" text-anchor="start" fill="#222">1x1</text>
+<rect x="380" y="653" width="12" height="12" fill="#f28e2b"/>
+<text x="398" y="665" font-family="Arial,sans-serif" font-size="12" text-anchor="start" fill="#222">1x2</text>
+<rect x="610" y="653" width="12" height="12" fill="#59a14f"/>
+<text x="628" y="665" font-family="Arial,sans-serif" font-size="12" text-anchor="start" fill="#222">1x4</text>
+<rect x="150" y="673" width="12" height="12" fill="#e15759"/>
+<text x="168" y="685" font-family="Arial,sans-serif" font-size="12" text-anchor="start" fill="#222">2x2</text>
+<rect x="380" y="673" width="12" height="12" fill="#af7aa1"/>
+<text x="398" y="685" font-family="Arial,sans-serif" font-size="12" text-anchor="start" fill="#222">4x4</text>
+<rect x="610" y="673" width="12" height="12" fill="#4e79a7"/>
+<text x="628" y="685" font-family="Arial,sans-serif" font-size="12" text-anchor="start" fill="#222">adaptive</text>
+<circle cx="850" cy="650" r="7" fill="#777" stroke="#222"/>
+<text x="865" y="654" font-family="Arial,sans-serif" font-size="12" text-anchor="start" fill="#222">Calibration</text>
+<rect x="940" y="643" width="14" height="14" fill="#777" stroke="#222"/>
+<text x="960" y="654" font-family="Arial,sans-serif" font-size="12" text-anchor="start" fill="#222">Assessment</text>
+</svg>

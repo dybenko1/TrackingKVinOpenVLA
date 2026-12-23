@@ -1,0 +1,21 @@
+{
+  "rows": 7200,
+  "expected_rows": 7200,
+  "partition_task_episode_pairs": 200,
+  "tau": 0.05570436269044876,
+  "fixed_units_per_pair": {
+    "1x1": 256,
+    "1x2": 128,
+    "1x4": 64,
+    "2x2": 64,
+    "4x4": 16
+  },
+  "adaptive_unit_range": [
+    201.68208092485548,
+    251.5801526717557
+  ],
+  "one_by_one_collateral_invalidation_zero": true,
+  "errors": [],
+  "valid": true,
+  "interpretation": "Frozen-input logical invalidation opportunities, not measured physical allocation or GPU acceleration."
+}

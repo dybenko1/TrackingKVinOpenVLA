@@ -1,0 +1,1034 @@
+{
+  "episodes_validated": 200,
+  "expected_episodes": 200,
+  "source_npz_rows_checked": 42376,
+  "expected_source_npz_rows": 42376,
+  "fields": [
+    "features",
+    "foreground",
+    "gripper",
+    "categories",
+    "background_candidates",
+    "task_relevant_background",
+    "task_relevance_top120",
+    "task_relevance_valid",
+    "selector_reusable",
+    "processed_by_layer",
+    "age_before",
+    "age_after",
+    "kv_source_step",
+    "consecutive_cosine_distance",
+    "source_relative_cosine_distance",
+    "layer_hidden_rows",
+    "full_refresh_fallback"
+  ],
+  "array_elements_compared": 12932561936,
+  "field_arrays_compared": 720392,
+  "exact_value_dtype_shape_parity": true,
+  "errors": [],
+  "error_count": 0,
+  "derived_episode_checksums": [
+    {
+      "episode": "libero_10/0_17",
+      "derived_bytes": 301931996,
+      "derived_sha256": "8d762808fa7bbbd3758129136fdc763d4f601f205a999f9bf441b40e729d22e2"
+    },
+    {
+      "episode": "libero_10/0_25",
+      "derived_bytes": 315928622,
+      "derived_sha256": "a8663307695f6305c29fc6004887f25696eef8c12526e0c14f2793218f7143c0"
+    },
+    {
+      "episode": "libero_10/0_33",
+      "derived_bytes": 346587898,
+      "derived_sha256": "fd789989551b212f47e54e44c4e36b332791404e73bb81c45faca4bd3bc6a571"
+    },
+    {
+      "episode": "libero_10/0_43",
+      "derived_bytes": 346587898,
+      "derived_sha256": "423f3f09b1045c982daf00d37e020e258d0af768818a3982eed2210b9e3af691"
+    },
+    {
+      "episode": "libero_10/0_45",
+      "derived_bytes": 346587898,
+      "derived_sha256": "ec6a8466de8e840eb7749ca75fe42a5bb1a255c5500df2e705ba154ae23f375c"
+    },
+    {
+      "episode": "libero_10/1_2",
+      "derived_bytes": 202622602,
+      "derived_sha256": "b11e6b163ccc52983839806bf004d87252efd52acaa6dea77cafe143d52c170a"
+    },
+    {
+      "episode": "libero_10/1_12",
+      "derived_bytes": 178628386,
+      "derived_sha256": "5057ea73733ec5c6e4563e273426592650d2f02887ca660f23fd04731ba6baf0"
+    },
+    {
+      "episode": "libero_10/1_18",
+      "derived_bytes": 167964290,
+      "derived_sha256": "bb992770caea5a3900a1047384155677d63c0db73f3bec837a926362e76da02e"
+    },
+    {
+      "episode": "libero_10/1_25",
+      "derived_bytes": 164631760,
+      "derived_sha256": "d3e58816f23e8b13e64ed20250e847f1a1d9cc83b1f9cd709d9e61d3c70d3e9f"
+    },
+    {
+      "episode": "libero_10/1_33",
+      "derived_bytes": 197290554,
+      "derived_sha256": "d10b702f66a4098233adfd256312bb811d808eaa76b8d009c060e50a06e86d26"
+    },
+    {
+      "episode": "libero_10/2_1",
+      "derived_bytes": 180627904,
+      "derived_sha256": "c545a51ac34f95ef8b62ef3297632efedde5db8090a1d08cc07d0481d582d850"
+    },
+    {
+      "episode": "libero_10/2_2",
+      "derived_bytes": 173962844,
+      "derived_sha256": "5eb853ebcc2746df9d1ca747119d3647c976b978ff975d0ea74dffb79cd73098"
+    },
+    {
+      "episode": "libero_10/2_5",
+      "derived_bytes": 175295856,
+      "derived_sha256": "e2df0f0fedf8a89f3728f16dd1f5efbeb9f3346fb3b1898bbe041d9da9e95bf7"
+    },
+    {
+      "episode": "libero_10/2_26",
+      "derived_bytes": 181294410,
+      "derived_sha256": "ca3d5ad37ee43d825f3011cdd9b1d8227c25be37d7809242968c583f0357f2a1"
+    },
+    {
+      "episode": "libero_10/2_38",
+      "derived_bytes": 346587898,
+      "derived_sha256": "9cb052c14bf7cea35c8b204bb3cc312dba29d3a673dc6e2dee34a97ab935eb26"
+    },
+    {
+      "episode": "libero_10/3_1",
+      "derived_bytes": 191958506,
+      "derived_sha256": "c8be2c4d35cbe81a471fb23ccbbb6f2c6b621beed86ad8e8161363199442f5d9"
+    },
+    {
+      "episode": "libero_10/3_12",
+      "derived_bytes": 346587898,
+      "derived_sha256": "4e809745592a17c5ed09342e97f00347d69bbaa36556069f16508ad637e3c0e8"
+    },
+    {
+      "episode": "libero_10/3_22",
+      "derived_bytes": 346587898,
+      "derived_sha256": "cae5044d8f5ceec20e5326608653630853124308891403ebf2dc0e1424f3ade7"
+    },
+    {
+      "episode": "libero_10/3_25",
+      "derived_bytes": 346587898,
+      "derived_sha256": "b5ab52d80e7b84858494c5cebbf110e11d6c24c1a217c38c06297fe45a6fc0f5"
+    },
+    {
+      "episode": "libero_10/3_32",
+      "derived_bytes": 161299230,
+      "derived_sha256": "8bc984b905abd1230892d16ce67b94bcdfd837f1a905be65f7db1b96058c9afd"
+    },
+    {
+      "episode": "libero_10/4_6",
+      "derived_bytes": 346587898,
+      "derived_sha256": "7486f1a6aa401e200eb96235c9ec4572ee1d9e48f9570cce43b890873eb4bdea"
+    },
+    {
+      "episode": "libero_10/4_14",
+      "derived_bytes": 346587898,
+      "derived_sha256": "e32882cd32cc0f09368487185d4f8f554ac26ea97b774d896dce5970265f216d"
+    },
+    {
+      "episode": "libero_10/4_19",
+      "derived_bytes": 201956096,
+      "derived_sha256": "7b9337365a1c7f4c15ca2629a9ecf6e88b305ac5b26084443aea15aea31958b3"
+    },
+    {
+      "episode": "libero_10/4_28",
+      "derived_bytes": 346587898,
+      "derived_sha256": "2462e8ab96111c0610a943d1a16fa49814936f40b09a254ba11112437496bebd"
+    },
+    {
+      "episode": "libero_10/4_34",
+      "derived_bytes": 346587898,
+      "derived_sha256": "f6e7390c2a653456f390bd4deff90afd354f55a3f2fa418640455507e01e52cc"
+    },
+    {
+      "episode": "libero_10/5_2",
+      "derived_bytes": 129973448,
+      "derived_sha256": "102fba7b1957a4277d3ddfbf48dc1a014ae474681532b67832d84d9394073b99"
+    },
+    {
+      "episode": "libero_10/5_7",
+      "derived_bytes": 125307906,
+      "derived_sha256": "3ceee8322d91561910024a898f3fd273c8dda50d3eda86ff525944f912353315"
+    },
+    {
+      "episode": "libero_10/5_25",
+      "derived_bytes": 346587898,
+      "derived_sha256": "c9602b0cc86ee073ac3621e5b0278e41c26f06f608f1bae7a2edf162e89850fc"
+    },
+    {
+      "episode": "libero_10/5_28",
+      "derived_bytes": 346587898,
+      "derived_sha256": "917764fabe843a1e9371cbbbade83928f1a482e3a9e15efad90d583e3b59a8fc"
+    },
+    {
+      "episode": "libero_10/5_32",
+      "derived_bytes": 346587898,
+      "derived_sha256": "12cff862cc1cd8bcef2ced9bd84a0755fc59e0ffecc0da033622e002a8b452a7"
+    },
+    {
+      "episode": "libero_10/6_0",
+      "derived_bytes": 346587898,
+      "derived_sha256": "ae1816c1569ab944b1174c55e012a1b669639f40066257551190c0bd346c7b17"
+    },
+    {
+      "episode": "libero_10/6_4",
+      "derived_bytes": 153301158,
+      "derived_sha256": "1f63a6ec8636490620082e0e80e9c3250e20f4102b5cb912a47a3d1a3ca2e668"
+    },
+    {
+      "episode": "libero_10/6_8",
+      "derived_bytes": 151968146,
+      "derived_sha256": "c86ef571123efa99defaaec5d33787253025478bd08d912b4dc9b1d1f4989135"
+    },
+    {
+      "episode": "libero_10/6_23",
+      "derived_bytes": 346587898,
+      "derived_sha256": "076fb84b53d9847dde8c4dfdc3f8e1a19e791337a12da68e5e1a7ae9639f01b9"
+    },
+    {
+      "episode": "libero_10/6_37",
+      "derived_bytes": 346587898,
+      "derived_sha256": "65f070f44a9c5f24198e498655bde2fd13299b77ba0dc334935fd0c2277115cd"
+    },
+    {
+      "episode": "libero_10/7_7",
+      "derived_bytes": 168630796,
+      "derived_sha256": "b13736b26bf56f7d532172fa46e882e92d6d859eb17a5b16c2a706289f8c100f"
+    },
+    {
+      "episode": "libero_10/7_19",
+      "derived_bytes": 346587898,
+      "derived_sha256": "66bfc4de670686f2040f12360a23475008fa3ea4694def1e61103c191b9a09d7"
+    },
+    {
+      "episode": "libero_10/7_38",
+      "derived_bytes": 187959470,
+      "derived_sha256": "6c1947302858c81632dad439b3b270cff89054c369392596ad43848d64638e1a"
+    },
+    {
+      "episode": "libero_10/7_40",
+      "derived_bytes": 346587898,
+      "derived_sha256": "ed084225446096fc37bdc3ff80fa776322a6d5d354c4785de101c570e5d22552"
+    },
+    {
+      "episode": "libero_10/7_46",
+      "derived_bytes": 172629832,
+      "derived_sha256": "89ecad488264e0640a5cf847bb538577f93b59b47af4c96e86faf0ecee9a71a8"
+    },
+    {
+      "episode": "libero_10/8_4",
+      "derived_bytes": 346587898,
+      "derived_sha256": "96a853f78e271d13b3fb6f7cc6ae06b70a125941322ce2fa2bb2bde875ad446d"
+    },
+    {
+      "episode": "libero_10/8_13",
+      "derived_bytes": 346587898,
+      "derived_sha256": "de4aabc574b643fd7a082f04e99d3ecab99ee1349b15cf8a4b1548ae21cf9b6c"
+    },
+    {
+      "episode": "libero_10/8_29",
+      "derived_bytes": 346587898,
+      "derived_sha256": "4b1d544e064b37788557f90837b57b1f9e4165d85653b92f95e3e8128fb95c22"
+    },
+    {
+      "episode": "libero_10/8_31",
+      "derived_bytes": 346587898,
+      "derived_sha256": "fd0a95d12333d554b28f252c2d32205d839bb42f2115ad60269a91246c0c4971"
+    },
+    {
+      "episode": "libero_10/8_43",
+      "derived_bytes": 346587898,
+      "derived_sha256": "2d61fdf08a104f3572bbe64fd55e30a43b7760f95ec97406a164e450f4580daf"
+    },
+    {
+      "episode": "libero_10/9_32",
+      "derived_bytes": 221951276,
+      "derived_sha256": "405ec3ad80c4eff9ffa9ff96034353aa94c2196d58cf10c9890f479f839eea33"
+    },
+    {
+      "episode": "libero_10/9_38",
+      "derived_bytes": 203289108,
+      "derived_sha256": "74da5b23d4c800e4517cb124550a7b5f27800bbcafc1b954aa16f226525de110"
+    },
+    {
+      "episode": "libero_10/9_42",
+      "derived_bytes": 346587898,
+      "derived_sha256": "9c7564e1da80c40ff15c1e50c91c98da66a08721112e92977ede1f8158000086"
+    },
+    {
+      "episode": "libero_10/9_44",
+      "derived_bytes": 237947420,
+      "derived_sha256": "85ab88a4689e2b3bea2d14ded93e4921444bd7ac3ca792f5ac4e66c16f1af98f"
+    },
+    {
+      "episode": "libero_10/9_45",
+      "derived_bytes": 268606696,
+      "derived_sha256": "995b48517706086bd64cdc8ef98a3631815e0f156346edd5c54c3a185bf17162"
+    },
+    {
+      "episode": "libero_goal/0_7",
+      "derived_bytes": 199956578,
+      "derived_sha256": "798943bfdacafc905f5396dd576336d217b000cb4b5015cf0e2c8534b98f9377"
+    },
+    {
+      "episode": "libero_goal/0_12",
+      "derived_bytes": 84651040,
+      "derived_sha256": "159702871f281ec063efee02345e55e688eae4579542e3e3b18f71e63eef4d24"
+    },
+    {
+      "episode": "libero_goal/0_13",
+      "derived_bytes": 109978268,
+      "derived_sha256": "d4c95a13bbb95203020705982865ca5474aec7be64266573874559be75684e2e"
+    },
+    {
+      "episode": "libero_goal/0_21",
+      "derived_bytes": 113977304,
+      "derived_sha256": "c90f55b637917d5a3868347a5d97a268b9a9a8f5e874ba81f6de73cb149aea7e"
+    },
+    {
+      "episode": "libero_goal/0_49",
+      "derived_bytes": 199956578,
+      "derived_sha256": "7c7b24edaf13c0aa6a98a69fb4083e2312494b0999d57f86f9c1c5ae751c4399"
+    },
+    {
+      "episode": "libero_goal/1_5",
+      "derived_bytes": 59323812,
+      "derived_sha256": "3ca195df2f09bbfbe1262f1a390912319369d0755ea849bb9467c6eeb1abb7b8"
+    },
+    {
+      "episode": "libero_goal/1_9",
+      "derived_bytes": 60656824,
+      "derived_sha256": "26847dc6b97b785d6aa8987add7f304e32d332a81e18cded880600c7d5fdccab"
+    },
+    {
+      "episode": "libero_goal/1_14",
+      "derived_bytes": 55324776,
+      "derived_sha256": "b0187be7269bd0555ec1c4ae4b626eea762eb8d30357209e05d23e350a037d21"
+    },
+    {
+      "episode": "libero_goal/1_24",
+      "derived_bytes": 57990800,
+      "derived_sha256": "5f1d6a4ced50657b1391fe363b2f2f17934f3860c6621deefbd0ecc1d8e2c444"
+    },
+    {
+      "episode": "libero_goal/1_25",
+      "derived_bytes": 89983088,
+      "derived_sha256": "8186897984c45cd3fe27354933e610a79a570b616bccb0af8daaad53fd83dbc1"
+    },
+    {
+      "episode": "libero_goal/2_9",
+      "derived_bytes": 59323812,
+      "derived_sha256": "043569cd35902fe6f2221c2a58fa163b673caa1006dea609f96d3c6254d688d7"
+    },
+    {
+      "episode": "libero_goal/2_16",
+      "derived_bytes": 81318510,
+      "derived_sha256": "d55767b0df5f416a85bca6ad4c87a64b30a627a105f2ab528220d404c840e80f"
+    },
+    {
+      "episode": "libero_goal/2_20",
+      "derived_bytes": 55991282,
+      "derived_sha256": "00489be3c9dafb5b383ab685efceec6a8993fcc8f2c3432bcc7e9b5a97e6d886"
+    },
+    {
+      "episode": "libero_goal/2_30",
+      "derived_bytes": 199956578,
+      "derived_sha256": "8065c9c36a485b66be33d86e08e886398afe2bbdc134ea9956a691b0f1705235"
+    },
+    {
+      "episode": "libero_goal/2_42",
+      "derived_bytes": 83984534,
+      "derived_sha256": "6ec98b1293a6c86675d098e111b9be08f498f3667ae581018d9f771e5c229f47"
+    },
+    {
+      "episode": "libero_goal/3_6",
+      "derived_bytes": 130639954,
+      "derived_sha256": "4f5e2c72d95ebf318cbfb962b74a20a92af78718b7cdf7f72046d1ef9e3fec62"
+    },
+    {
+      "episode": "libero_goal/3_13",
+      "derived_bytes": 121308870,
+      "derived_sha256": "6f87e3a5cce16ad2a0050cf50da712788487d3ac9c9591658142a63a5164f3ff"
+    },
+    {
+      "episode": "libero_goal/3_34",
+      "derived_bytes": 141304050,
+      "derived_sha256": "53d5b02f0a52816cb8a26da6f0ea543d5d2262ae0bcf60085acf51cb9a4e7568"
+    },
+    {
+      "episode": "libero_goal/3_42",
+      "derived_bytes": 199956578,
+      "derived_sha256": "1fe1c770d1cfb08862994fb047051333de5118b592e8d32733d2caff46d59905"
+    },
+    {
+      "episode": "libero_goal/3_48",
+      "derived_bytes": 199956578,
+      "derived_sha256": "2a62b7beecd84c884e44e12d4b2064f5d8e6af045c3306ebd4543e64d00c104c"
+    },
+    {
+      "episode": "libero_goal/4_4",
+      "derived_bytes": 57990800,
+      "derived_sha256": "12ac9f5a8057bbb142b578163697ed5459987e9035a599af338a4a18601cd82a"
+    },
+    {
+      "episode": "libero_goal/4_16",
+      "derived_bytes": 55324776,
+      "derived_sha256": "a3cf944415bdc0146bf6eb516bb2fc698dba4745aab223cf041c35e888fdcb36"
+    },
+    {
+      "episode": "libero_goal/4_23",
+      "derived_bytes": 55324776,
+      "derived_sha256": "0c2d107f3c048b154dd662484c6ee8cb15292c6c6eff98cd10fc281b4283a86b"
+    },
+    {
+      "episode": "libero_goal/4_28",
+      "derived_bytes": 72653932,
+      "derived_sha256": "9b2c617c26c2bfe8b140818162824d15864ce47eebb7495e2e9e42dd5e25402f"
+    },
+    {
+      "episode": "libero_goal/4_47",
+      "derived_bytes": 59990318,
+      "derived_sha256": "b51904a1143822a7a7843ca67b05b0c45796b66930551c417e5b9f713ef23515"
+    },
+    {
+      "episode": "libero_goal/5_10",
+      "derived_bytes": 199956578,
+      "derived_sha256": "11b1d950272098bbfed8162a1bed58911955e5eb16fefb309b359fed1fdcbee8"
+    },
+    {
+      "episode": "libero_goal/5_26",
+      "derived_bytes": 199956578,
+      "derived_sha256": "8dfa17ca5dfd30bfdd01fd978c9956ac8bc062349e2811717fbf602ef62fc467"
+    },
+    {
+      "episode": "libero_goal/5_28",
+      "derived_bytes": 90649594,
+      "derived_sha256": "fc7498e46a0ddbcb9bbae7659512d5fbfbd9b2c20146489ba9638d8837d627af"
+    },
+    {
+      "episode": "libero_goal/5_30",
+      "derived_bytes": 78652486,
+      "derived_sha256": "ac2362262eddfbdab6bbd469dac549e6557f02bacf9f24b3ac85ff9efba32b85"
+    },
+    {
+      "episode": "libero_goal/5_47",
+      "derived_bytes": 92649112,
+      "derived_sha256": "535d39041eaff48d8ace74c8934bacdee9a707cbb70938e2c7c1be9362248f80"
+    },
+    {
+      "episode": "libero_goal/6_8",
+      "derived_bytes": 199956578,
+      "derived_sha256": "10db3dfabb0c9911134efb33e4d3b357ed4887b6b2bf97c8782aec67305cde27"
+    },
+    {
+      "episode": "libero_goal/6_13",
+      "derived_bytes": 66655378,
+      "derived_sha256": "2e770c57fb7bb66a7919c1fdfd558de3738d216af9646f0f97a7e62cc8680da5"
+    },
+    {
+      "episode": "libero_goal/6_17",
+      "derived_bytes": 199956578,
+      "derived_sha256": "e097cb1a66734d6e2037356b0cd9b85cf546dfd6382cffca2d189daa28158624"
+    },
+    {
+      "episode": "libero_goal/6_27",
+      "derived_bytes": 133972484,
+      "derived_sha256": "a1a86fe66d61d9d466ee1e238d658237205f7b77f8d29ff1b493c6d46d52bce8"
+    },
+    {
+      "episode": "libero_goal/6_34",
+      "derived_bytes": 74653450,
+      "derived_sha256": "4c155cc23573ee5bf7b7c1ffedffea5ce40105c3336faac479f0c911085a0cee"
+    },
+    {
+      "episode": "libero_goal/7_18",
+      "derived_bytes": 55991282,
+      "derived_sha256": "5af91fccd408c2c95e5e2c36bfa89461e8bcc1141abb4a94379b886360386748"
+    },
+    {
+      "episode": "libero_goal/7_23",
+      "derived_bytes": 47326704,
+      "derived_sha256": "3f228e468d96a61f82994ae91c3960e62b06b1e132fe36dcd91bcee1741458aa"
+    },
+    {
+      "episode": "libero_goal/7_27",
+      "derived_bytes": 55324776,
+      "derived_sha256": "114c7c1ac5a2ff413ec958daae4dfea482d644957b7b3490281fca5cc1759a41"
+    },
+    {
+      "episode": "libero_goal/7_32",
+      "derived_bytes": 52658752,
+      "derived_sha256": "370c4763bf78365664d1251737b1645361d81b4652fff1a35c9235a199777f58"
+    },
+    {
+      "episode": "libero_goal/7_47",
+      "derived_bytes": 55991282,
+      "derived_sha256": "585e2080b86e1d8453d505cfa0ba11ab45ba50b23a2de341e9c4c355d8e1334a"
+    },
+    {
+      "episode": "libero_goal/8_15",
+      "derived_bytes": 49992728,
+      "derived_sha256": "567816805a924903e1786ede356b07bbde9aef01a62786462f740210a954ebd7"
+    },
+    {
+      "episode": "libero_goal/8_36",
+      "derived_bytes": 53991764,
+      "derived_sha256": "7ef9cb4be5ecbec65eb8ff3b1c0bf06f779c6afd6c6781fc3bafeb66d3e07584"
+    },
+    {
+      "episode": "libero_goal/8_44",
+      "derived_bytes": 48659716,
+      "derived_sha256": "b51528f2f77b4cab9c8ee73bb1d218b9eec406dd840b04ef96e8b9c68d6722d5"
+    },
+    {
+      "episode": "libero_goal/8_47",
+      "derived_bytes": 74653450,
+      "derived_sha256": "7ff1b8a768ffe6360c7b198e06e3efd32df98f4a9e9670123b808a7af8631c02"
+    },
+    {
+      "episode": "libero_goal/8_48",
+      "derived_bytes": 53325258,
+      "derived_sha256": "212d6b71e715a8e283da78afd74c354b51a6b7429f7e38bcd148d2dbd5a5b9cf"
+    },
+    {
+      "episode": "libero_goal/9_3",
+      "derived_bytes": 107312244,
+      "derived_sha256": "e19eb80cc480591fe9840fe50853773d405f6f33fd8ccc7016496e24a64a287e"
+    },
+    {
+      "episode": "libero_goal/9_5",
+      "derived_bytes": 199956578,
+      "derived_sha256": "be5140109ead8df5b30068f816831ae2f3a79ca7c8c956725e1269240e54adfb"
+    },
+    {
+      "episode": "libero_goal/9_10",
+      "derived_bytes": 99314172,
+      "derived_sha256": "9fd84448d247cf568ec3d467142eff26e214b8e76da953b43b8d65c8a3800797"
+    },
+    {
+      "episode": "libero_goal/9_11",
+      "derived_bytes": 199956578,
+      "derived_sha256": "f96d2f74ef10f4f1e38f52b2027c1fbdc64c1783b1907fc8128088e38e095ee0"
+    },
+    {
+      "episode": "libero_goal/9_23",
+      "derived_bytes": 104646220,
+      "derived_sha256": "aa21153451ba4c1b70c52aa853849e2bfdcf066e4d51b8a6a62bb5e8105633bd"
+    },
+    {
+      "episode": "libero_object/0_5",
+      "derived_bytes": 96648148,
+      "derived_sha256": "fc73993a90e2bdbba7afb2b40cf4cd911d0676fee7b7ec7f05af93143cafcba0"
+    },
+    {
+      "episode": "libero_object/0_12",
+      "derived_bytes": 186626458,
+      "derived_sha256": "f9406b26d78f6b6a54ea3172aa630e268b80af64ca98e193221e3e0308d5e637"
+    },
+    {
+      "episode": "libero_object/0_36",
+      "derived_bytes": 97314654,
+      "derived_sha256": "cd7509e252c80ffada6be1966ecf1f0c69c8c29bff9dc3007d74c724123d5044"
+    },
+    {
+      "episode": "libero_object/0_40",
+      "derived_bytes": 99980678,
+      "derived_sha256": "2adc085b6f651a7ead15e815b913b0b1e3a5a512a5b1cb7aa596092196aeb281"
+    },
+    {
+      "episode": "libero_object/0_42",
+      "derived_bytes": 93982124,
+      "derived_sha256": "799b63ed5c40dc539559e0178e085e0b7454ab3c5508853cd446566da181809c"
+    },
+    {
+      "episode": "libero_object/1_2",
+      "derived_bytes": 85984052,
+      "derived_sha256": "eedaabadf5e2d31ede17a99b574448e53424fee5f48078de3af288084f0a6d93"
+    },
+    {
+      "episode": "libero_object/1_6",
+      "derived_bytes": 186626458,
+      "derived_sha256": "35240377d88edd873a3cf24df91201abfbcfb2bc02a743c9837b68d186d9ca29"
+    },
+    {
+      "episode": "libero_object/1_30",
+      "derived_bytes": 91982606,
+      "derived_sha256": "80d2084a3dec6f0afef746e4f6bf0e81e0b9d4e298c129e1d76bfb2270aa7277"
+    },
+    {
+      "episode": "libero_object/1_35",
+      "derived_bytes": 124641400,
+      "derived_sha256": "0a76a2b255ca27da6655d5b624eeb2e9d8cb0fe5a2e02c3d861d107341cd6459"
+    },
+    {
+      "episode": "libero_object/1_38",
+      "derived_bytes": 81318510,
+      "derived_sha256": "31e3ca961b9c50ee937566bd07b6b3645526322e940a63080091eccb366a3a53"
+    },
+    {
+      "episode": "libero_object/2_31",
+      "derived_bytes": 84651040,
+      "derived_sha256": "7d8dc31261fde3b4a2997637e8b80422fb1cadb16893d1d4e6c34b6afd61e1bb"
+    },
+    {
+      "episode": "libero_object/2_35",
+      "derived_bytes": 78652486,
+      "derived_sha256": "e5fce67d2477ee890685ed20f94e5eecae94ca951af1b0bd13f635cc1e84e6e2"
+    },
+    {
+      "episode": "libero_object/2_37",
+      "derived_bytes": 74653450,
+      "derived_sha256": "fbcf8aa47e0f9e8153c17036b63c4de48edc8c9d0b3c93b9817c6dfb5cd526fb"
+    },
+    {
+      "episode": "libero_object/2_43",
+      "derived_bytes": 81318510,
+      "derived_sha256": "0d60252b3231fb50458d7e787044e468a4136e0a837cf1773d486b19fe6e11c4"
+    },
+    {
+      "episode": "libero_object/2_46",
+      "derived_bytes": 76652968,
+      "derived_sha256": "d1860986e9fc2f60aec05aac2eaf25f9e6f08bb9f9dc49d176bee00d6d74d6fe"
+    },
+    {
+      "episode": "libero_object/3_10",
+      "derived_bytes": 186626458,
+      "derived_sha256": "51a3fd8c05b2ca593fc9f6a617d86c7196b66cb4666f29fdc18ce224640775a0"
+    },
+    {
+      "episode": "libero_object/3_24",
+      "derived_bytes": 82651522,
+      "derived_sha256": "ed3f0c4b94fec9519a328753d805a78eb3ee8e4ecbc373e52c8f97c843f11deb"
+    },
+    {
+      "episode": "libero_object/3_26",
+      "derived_bytes": 97981160,
+      "derived_sha256": "868ac75620b3d368fa5761c7df18aa195099c2d3a05077420ff5a8b13b9a379f"
+    },
+    {
+      "episode": "libero_object/3_27",
+      "derived_bytes": 93315618,
+      "derived_sha256": "a94d72d54f2203cdffb4316fcc2240e6e3ad93bb99c7295547a69a8bfc083335"
+    },
+    {
+      "episode": "libero_object/3_48",
+      "derived_bytes": 186626458,
+      "derived_sha256": "5ce2f39ad4192aa58474bc2bb8c592ffeba2bb00ef7c0cbee1648b59d43c44ac"
+    },
+    {
+      "episode": "libero_object/4_4",
+      "derived_bytes": 103313208,
+      "derived_sha256": "f23bfd2028d190e96e2a3a84f88b866af9356468304eecc858a55d969e7daadf"
+    },
+    {
+      "episode": "libero_object/4_35",
+      "derived_bytes": 87317064,
+      "derived_sha256": "4267addc7b7577503de9a0be4e040bb2c2975620f75a96a8403aecde439172d3"
+    },
+    {
+      "episode": "libero_object/4_39",
+      "derived_bytes": 99314172,
+      "derived_sha256": "32afc8f61f64be04c42e0effb01cf1ae78b3e01e1db5d07b73d608a98d34d293"
+    },
+    {
+      "episode": "libero_object/4_43",
+      "derived_bytes": 96648148,
+      "derived_sha256": "515177b278d71d798fefd6c8a7a4ddbf9ca20935e570fd2b5535a0605cc62bbc"
+    },
+    {
+      "episode": "libero_object/4_49",
+      "derived_bytes": 89983088,
+      "derived_sha256": "68d19e308b2ff4664e75ca9dc1abcc8273ba63ad6eddcaa7eb1496a49460ea1c"
+    },
+    {
+      "episode": "libero_object/5_5",
+      "derived_bytes": 81985016,
+      "derived_sha256": "f8aa8dbab3f9558e95a966de2c60d9bc8b8806e431b29a30653251ab480bb2fc"
+    },
+    {
+      "episode": "libero_object/5_6",
+      "derived_bytes": 111311280,
+      "derived_sha256": "9cdf5f76c61b43681ec5d62a12ecb4d330107b1c956de2308fc260f8289096bb"
+    },
+    {
+      "episode": "libero_object/5_25",
+      "derived_bytes": 101980196,
+      "derived_sha256": "8b58836de3f59c73bb6e9dc52d280b946bb2dd3ee3396b9c40ca996998c8bbce"
+    },
+    {
+      "episode": "libero_object/5_34",
+      "derived_bytes": 86650558,
+      "derived_sha256": "50de664936efabd820df0be7e7090d830eec691168465b906c67cee81e641887"
+    },
+    {
+      "episode": "libero_object/5_48",
+      "derived_bytes": 90649594,
+      "derived_sha256": "067695e07565ce851c90dee3be8eb1b78cfdc5fba0d4716f391fcbae5476037c"
+    },
+    {
+      "episode": "libero_object/6_8",
+      "derived_bytes": 105312726,
+      "derived_sha256": "a9f41cea244a934c0dc5c5dd0bb0e24d7f8c3cc3ca7d88d36a0fe90f21dbbc60"
+    },
+    {
+      "episode": "libero_object/6_9",
+      "derived_bytes": 186626458,
+      "derived_sha256": "d507f10f0af87757e635f45da048d42a7e191322860b1b243be1e2ebe5164a27"
+    },
+    {
+      "episode": "libero_object/6_19",
+      "derived_bytes": 106645738,
+      "derived_sha256": "cea876da8b547d519fea2003010e68253b0fd33ba1e58d0e39be02b57309f7cd"
+    },
+    {
+      "episode": "libero_object/6_47",
+      "derived_bytes": 103313208,
+      "derived_sha256": "56804fc77ae97387a00d0abd6a55ac9519e6f19e5173a7ff4dafb525f4a189eb"
+    },
+    {
+      "episode": "libero_object/6_48",
+      "derived_bytes": 95981642,
+      "derived_sha256": "7474fb5ca2b3bd75bebee9d3eeba83a95d469f001cf85e16260d434aefb591de"
+    },
+    {
+      "episode": "libero_object/7_5",
+      "derived_bytes": 85317546,
+      "derived_sha256": "7317d9273401d9975f7684ea20ac7f55c59eb3d87f9395ec294f3a3c12ba880d"
+    },
+    {
+      "episode": "libero_object/7_11",
+      "derived_bytes": 84651040,
+      "derived_sha256": "7150f49a555b5cd1499d63b97524d7393316f4f077ee35afe2a06810b6066730"
+    },
+    {
+      "episode": "libero_object/7_14",
+      "derived_bytes": 85317546,
+      "derived_sha256": "a110bc81305f152d03535a31b720ddb7918f1212ab02b00e0648d495b0ac3ca0"
+    },
+    {
+      "episode": "libero_object/7_33",
+      "derived_bytes": 80652004,
+      "derived_sha256": "a1a123e5e52ae3241e276f921c34a750ce431094008e5a46b48f8e44a047c551"
+    },
+    {
+      "episode": "libero_object/7_45",
+      "derived_bytes": 87317064,
+      "derived_sha256": "4c35292e94a11d404d5103ca88cf1ee441e06daa4d459c1a712cbee4d65ef378"
+    },
+    {
+      "episode": "libero_object/8_10",
+      "derived_bytes": 109311762,
+      "derived_sha256": "05bb03cfe03e84945471af4213ba8bf7d634b3fefa93eb1b2a8e12e7404ec5ee"
+    },
+    {
+      "episode": "libero_object/8_12",
+      "derived_bytes": 105979232,
+      "derived_sha256": "641478c4bc502d625a681260e90e031734bfc179b9f9f4b8e6a820a7f1162ea7"
+    },
+    {
+      "episode": "libero_object/8_30",
+      "derived_bytes": 117309834,
+      "derived_sha256": "423df12843deaecbe101b4849cc1b5fb6f501a037f503c694c2714da60e846ee"
+    },
+    {
+      "episode": "libero_object/8_31",
+      "derived_bytes": 115976822,
+      "derived_sha256": "ef5379ae5e98f57992ac5853923878ec247c74ffcff2e891639f2bfd6b7b569e"
+    },
+    {
+      "episode": "libero_object/8_46",
+      "derived_bytes": 87983570,
+      "derived_sha256": "5c3bac54a2cda0ddddb6caa9ad70a67f2b1a63f1efdd2460c277be6cbcf21a64"
+    },
+    {
+      "episode": "libero_object/9_10",
+      "derived_bytes": 186626458,
+      "derived_sha256": "535076bdac6e65ff029744637dd062bc5a4737f47ef02d53f4942217e559d3b7"
+    },
+    {
+      "episode": "libero_object/9_18",
+      "derived_bytes": 88650076,
+      "derived_sha256": "a1c22e735226b89734a24c8e8244cc92993d93fe2da4646ac2a36b344137a635"
+    },
+    {
+      "episode": "libero_object/9_42",
+      "derived_bytes": 95981642,
+      "derived_sha256": "8ad1ce4e250ecea3bacf93dd52dc6565d57c0d310d841047f8ce4d7a1f7ed880"
+    },
+    {
+      "episode": "libero_object/9_47",
+      "derived_bytes": 85317546,
+      "derived_sha256": "99893bdb034007d8cadf97451d2221dbe915e48536d57b3457f4f7dd1dcae742"
+    },
+    {
+      "episode": "libero_object/9_49",
+      "derived_bytes": 91982606,
+      "derived_sha256": "ef8c115edc2969b0cd2378f24cbdbc397442b004eae53b6ee2171c7f2da4975d"
+    },
+    {
+      "episode": "libero_spatial/0_28",
+      "derived_bytes": 53325258,
+      "derived_sha256": "9b963246e66adc628c8768795e17d39636639a0b46c8b745dd81e97b1b700122"
+    },
+    {
+      "episode": "libero_spatial/0_29",
+      "derived_bytes": 89983088,
+      "derived_sha256": "0ef4757894e1569523516813fba3ad41d8e44134678662f02dc2b7c524282dd5"
+    },
+    {
+      "episode": "libero_spatial/0_32",
+      "derived_bytes": 62656342,
+      "derived_sha256": "6e4d2f4ed8f8d056471b0ddb8b9a39ebe6d6a7abdecd0416d657bd58b66fcb47"
+    },
+    {
+      "episode": "libero_spatial/0_43",
+      "derived_bytes": 56657788,
+      "derived_sha256": "751c7dccd33bad6a1925da438e6d37c15f3ac9ea6ebdef5a0bfc422e354779af"
+    },
+    {
+      "episode": "libero_spatial/0_48",
+      "derived_bytes": 50659234,
+      "derived_sha256": "204a7814af0d8512da10d17c1e8bbd7c8142425c4598f4f3b73731ff89e069d7"
+    },
+    {
+      "episode": "libero_spatial/1_23",
+      "derived_bytes": 79985498,
+      "derived_sha256": "df14734392ef020eb12520b407bf316741a7413b5889ec47b3a9e821f08f6bad"
+    },
+    {
+      "episode": "libero_spatial/1_33",
+      "derived_bytes": 75986462,
+      "derived_sha256": "8922d2586783c43eb91a7cfb2400ee9ff0cc51633b3406b1957bc67126dc24d2"
+    },
+    {
+      "episode": "libero_spatial/1_37",
+      "derived_bytes": 89983088,
+      "derived_sha256": "57da570c251b344d925806620fdbcc6ff5b2dfcf34852203ce2c201206a9ea34"
+    },
+    {
+      "episode": "libero_spatial/1_38",
+      "derived_bytes": 63322848,
+      "derived_sha256": "7a5833f8642c6cf3853180071c9209f072e6fa6c500404febea5a3507c2446bb"
+    },
+    {
+      "episode": "libero_spatial/1_39",
+      "derived_bytes": 76652968,
+      "derived_sha256": "17c77fc8c1ef688c8568abbd84badff2f13624d3c85580a39f73e5c0419cbc09"
+    },
+    {
+      "episode": "libero_spatial/2_1",
+      "derived_bytes": 76652968,
+      "derived_sha256": "815031b9bb875691b549e04600233bf75f390a97dcb985417f55338496c7e599"
+    },
+    {
+      "episode": "libero_spatial/2_11",
+      "derived_bytes": 146636098,
+      "derived_sha256": "4a57e8b78d3d08bbed114f6d3630ca7f6b392ee68b2eb89d307b977dacc3a57a"
+    },
+    {
+      "episode": "libero_spatial/2_16",
+      "derived_bytes": 60656824,
+      "derived_sha256": "978e3d5537281a5d22855c7cca6ff3b6877fc4e0c8492af398aa5a3b6f6435dc"
+    },
+    {
+      "episode": "libero_spatial/2_27",
+      "derived_bytes": 63989354,
+      "derived_sha256": "aa8d1180a912de00626dc2bb68a5c0b982ae37a1d8982f5e63bb4801a617b554"
+    },
+    {
+      "episode": "libero_spatial/2_44",
+      "derived_bytes": 80652004,
+      "derived_sha256": "bb29858c17b4472b4ffd2f06ced337c23e7310206484acdc896fdde8a758837a"
+    },
+    {
+      "episode": "libero_spatial/3_19",
+      "derived_bytes": 146636098,
+      "derived_sha256": "ef18ab07ef00248ae1168cc62a681824cf68ac094985cfcf45838f1d5ef963c3"
+    },
+    {
+      "episode": "libero_spatial/3_21",
+      "derived_bytes": 52658752,
+      "derived_sha256": "94cc42cc49988605f651ef75e4cc60a2f0ae2aa933752a5c074ac97e00db4881"
+    },
+    {
+      "episode": "libero_spatial/3_27",
+      "derived_bytes": 146636098,
+      "derived_sha256": "529f17be05f7548ebd7113ed3f2e94299eaba68f4da2c415284b345ead30a8a9"
+    },
+    {
+      "episode": "libero_spatial/3_36",
+      "derived_bytes": 58657306,
+      "derived_sha256": "62726cbd256f55fb33aea482f180cec85c7d80fc8eb55062f39ffed25e11a66a"
+    },
+    {
+      "episode": "libero_spatial/3_48",
+      "derived_bytes": 54658270,
+      "derived_sha256": "4fce96dfee5ce8f14ccd2b4ba563d3e239303a8146943bb557602ef5c0e889bc"
+    },
+    {
+      "episode": "libero_spatial/4_10",
+      "derived_bytes": 80652004,
+      "derived_sha256": "61fc9539d87abc9cc8835f9f0cbbedef954911960097a5486f3b0c20ee31a68f"
+    },
+    {
+      "episode": "libero_spatial/4_20",
+      "derived_bytes": 146636098,
+      "derived_sha256": "5b860f3f147397738119dde142b133412f2ec2f1e58ff395e20e977ebecf293e"
+    },
+    {
+      "episode": "libero_spatial/4_37",
+      "derived_bytes": 93982124,
+      "derived_sha256": "a68889ae3c4ab6cf84b8644737338751b29ebe0ff24481f2c50f2930f956c363"
+    },
+    {
+      "episode": "libero_spatial/4_44",
+      "derived_bytes": 89316582,
+      "derived_sha256": "c5f83d8e3086a4e5d4a80f98868f31b1735c9cc3525ea6bebaf8d2b0df0c75ac"
+    },
+    {
+      "episode": "libero_spatial/4_47",
+      "derived_bytes": 146636098,
+      "derived_sha256": "11b98d8cdd99eb85223816c2780cedd3aaee1bb85b63e8fce25f44e34ecec3bf"
+    },
+    {
+      "episode": "libero_spatial/5_15",
+      "derived_bytes": 59323812,
+      "derived_sha256": "a5fa3ffb9b301e47e945e2e146ec947fbe6cb3afe6593b69229c3484eea537db"
+    },
+    {
+      "episode": "libero_spatial/5_23",
+      "derived_bytes": 57990800,
+      "derived_sha256": "0881d625e81194d45be3c60ccd0934c2b65c576dc73299ef92d741491b803234"
+    },
+    {
+      "episode": "libero_spatial/5_29",
+      "derived_bytes": 61989836,
+      "derived_sha256": "e22f1377ce6b89b49e86993cb6cc0f6b4f6d77df3baea8fd850155b3d7976c41"
+    },
+    {
+      "episode": "libero_spatial/5_30",
+      "derived_bytes": 146636098,
+      "derived_sha256": "73d7e37c2c6260425139ea9f58b086f30745c6ae3f751df46992fe294cd7da60"
+    },
+    {
+      "episode": "libero_spatial/5_33",
+      "derived_bytes": 73320438,
+      "derived_sha256": "2f3b7cf19fbcb1ebee28e32213d2305a88983a82ae9bdfdaca6c4d4d21c6725b"
+    },
+    {
+      "episode": "libero_spatial/6_3",
+      "derived_bytes": 62656342,
+      "derived_sha256": "240b1b46bb4b867acf06fb5430f0651ac16d0338de73b4a2b3d07ce6cf12ffae"
+    },
+    {
+      "episode": "libero_spatial/6_5",
+      "derived_bytes": 81985016,
+      "derived_sha256": "1ebdd2c3de814cf64054b98140a81db04527d0e3661020651357c16bcb45cfaa"
+    },
+    {
+      "episode": "libero_spatial/6_17",
+      "derived_bytes": 99980678,
+      "derived_sha256": "e0f34262d3347094facd41a051308c0250029510b7f1fb71990cecb4d1ed9b84"
+    },
+    {
+      "episode": "libero_spatial/6_19",
+      "derived_bytes": 70654414,
+      "derived_sha256": "e3a5c21fc3d0684768d4e672c2625e0c8b9d3f8221484de3659e1d9694d13d36"
+    },
+    {
+      "episode": "libero_spatial/6_21",
+      "derived_bytes": 80652004,
+      "derived_sha256": "8d28853590ce9539596ff8fa2ef7570a7164f2be9c3d7be1a74ff72fc8f9131f"
+    },
+    {
+      "episode": "libero_spatial/7_5",
+      "derived_bytes": 81318510,
+      "derived_sha256": "47f6caf16b7feca2012f4f61afc04157f7ca50224733955cfde73bf01eda302b"
+    },
+    {
+      "episode": "libero_spatial/7_10",
+      "derived_bytes": 146636098,
+      "derived_sha256": "3a8285dd260659059d89993ed8b70e5a823f5b11e6d564235642258a9275eacc"
+    },
+    {
+      "episode": "libero_spatial/7_24",
+      "derived_bytes": 83984534,
+      "derived_sha256": "757b911b74930856e1643ab7fef175cb02e0b619cc5754bbbf56fc290795f50f"
+    },
+    {
+      "episode": "libero_spatial/7_26",
+      "derived_bytes": 85984052,
+      "derived_sha256": "0ab4fa1570a5cfb9b1affca259286c35d8bb1d50b6a01935c0e8327b9fb1a30d"
+    },
+    {
+      "episode": "libero_spatial/7_48",
+      "derived_bytes": 80652004,
+      "derived_sha256": "ba6c416f4e41c438bc178cbb554ac2cbda8c1fb900308e40f701bd92ef0d5e3d"
+    },
+    {
+      "episode": "libero_spatial/8_2",
+      "derived_bytes": 146636098,
+      "derived_sha256": "32a6d21f249272216fef3224fbf8e97789f397ca1641d3c0bd0658f959aba520"
+    },
+    {
+      "episode": "libero_spatial/8_6",
+      "derived_bytes": 61323330,
+      "derived_sha256": "883cee5509126a479e760a4e752db8dce516190089d8166843411716ac972a3f"
+    },
+    {
+      "episode": "libero_spatial/8_7",
+      "derived_bytes": 69987908,
+      "derived_sha256": "160cb98a4df38043f9182f3fca826d8b1acbf4f4ae5660c0f20d130e41a0261c"
+    },
+    {
+      "episode": "libero_spatial/8_12",
+      "derived_bytes": 67321884,
+      "derived_sha256": "d537e9bbb4c2a814034ab3293c11a8364889b6076967633f158883f85083582a"
+    },
+    {
+      "episode": "libero_spatial/8_24",
+      "derived_bytes": 70654414,
+      "derived_sha256": "5ef3b43f33907f8e6d16ec1c0a4e1f088ba773f3c92c64eee24fb05a2efe09bf"
+    },
+    {
+      "episode": "libero_spatial/9_13",
+      "derived_bytes": 146636098,
+      "derived_sha256": "d0dc6758cc8f7e1e375cdfbc7ad9144f0181dfee6604b1b54ebcdede4d7bab82"
+    },
+    {
+      "episode": "libero_spatial/9_27",
+      "derived_bytes": 92649112,
+      "derived_sha256": "5cec410e4f171c6068dcde40b221a7738d5d9dd3de120b71961f77f8e7099b38"
+    },
+    {
+      "episode": "libero_spatial/9_34",
+      "derived_bytes": 85984052,
+      "derived_sha256": "17a8a740fe0f5e32c43f69b720505402013ee912bdda25d88cd38c103732476a"
+    },
+    {
+      "episode": "libero_spatial/9_44",
+      "derived_bytes": 76652968,
+      "derived_sha256": "eb63e8fb14977b9c7a19665dec5bbbd205c1284a9ed09885c7e80d4a967b383e"
+    },
+    {
+      "episode": "libero_spatial/9_46",
+      "derived_bytes": 80652004,
+      "derived_sha256": "24f013c3c9aff6628f168e06b87212224e4db1fbbf6d85118a119e085c00e68e"
+    }
+  ],
+  "valid": true,
+  "scope": "Exact array equality at every saved source decision and every retained field. Does not verify the raw source against model execution."
+}

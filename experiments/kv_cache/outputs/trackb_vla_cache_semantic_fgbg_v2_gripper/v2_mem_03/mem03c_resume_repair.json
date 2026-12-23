@@ -1,0 +1,142 @@
+{
+  "cause": "resume used episode basename only; 27 repeated basenames in different suites were treated as completed.",
+  "before_counters": {
+    "episodes": 346,
+    "decisions": 76214,
+    "baseline_processed_mismatch": 0,
+    "keep_a_count_mismatch": 0,
+    "keep_b_zero_mismatch": 0,
+    "nesting_failures": 0,
+    "protected_omission": 0,
+    "source_age_mismatch_rows": 0,
+    "source_age_checked_rows": 621510656,
+    "source_step_mismatch_rows": 0,
+    "source_step_checked_rows": 624345088,
+    "b100_admission_mismatch": 0,
+    "nonmonotonic_b_rows": 0,
+    "invalid_steps": 0,
+    "output_rows_per_policy_check": true,
+    "tau": 0.05570436269044876,
+    "static_streak": 1,
+    "output_rows": 533498,
+    "expected_output_rows_for_processed_decisions": 533498,
+    "valid": true
+  },
+  "retained_episode_count": 173,
+  "retained_decision_count": 38107,
+  "retained_row_count": 266749,
+  "missing_suite_episode_count": 27,
+  "missing_suite_episodes": [
+    {
+      "suite": "libero_goal",
+      "episode": "1_25"
+    },
+    {
+      "suite": "libero_goal",
+      "episode": "4_28"
+    },
+    {
+      "suite": "libero_goal",
+      "episode": "5_28"
+    },
+    {
+      "suite": "libero_goal",
+      "episode": "6_8"
+    },
+    {
+      "suite": "libero_object",
+      "episode": "0_12"
+    },
+    {
+      "suite": "libero_object",
+      "episode": "1_2"
+    },
+    {
+      "suite": "libero_object",
+      "episode": "3_48"
+    },
+    {
+      "suite": "libero_object",
+      "episode": "4_4"
+    },
+    {
+      "suite": "libero_object",
+      "episode": "5_25"
+    },
+    {
+      "suite": "libero_object",
+      "episode": "6_8"
+    },
+    {
+      "suite": "libero_object",
+      "episode": "8_31"
+    },
+    {
+      "suite": "libero_object",
+      "episode": "9_10"
+    },
+    {
+      "suite": "libero_object",
+      "episode": "9_42"
+    },
+    {
+      "suite": "libero_spatial",
+      "episode": "0_43"
+    },
+    {
+      "suite": "libero_spatial",
+      "episode": "1_33"
+    },
+    {
+      "suite": "libero_spatial",
+      "episode": "1_38"
+    },
+    {
+      "suite": "libero_spatial",
+      "episode": "2_1"
+    },
+    {
+      "suite": "libero_spatial",
+      "episode": "2_16"
+    },
+    {
+      "suite": "libero_spatial",
+      "episode": "3_27"
+    },
+    {
+      "suite": "libero_spatial",
+      "episode": "3_48"
+    },
+    {
+      "suite": "libero_spatial",
+      "episode": "4_47"
+    },
+    {
+      "suite": "libero_spatial",
+      "episode": "5_30"
+    },
+    {
+      "suite": "libero_spatial",
+      "episode": "6_17"
+    },
+    {
+      "suite": "libero_spatial",
+      "episode": "6_19"
+    },
+    {
+      "suite": "libero_spatial",
+      "episode": "7_5"
+    },
+    {
+      "suite": "libero_spatial",
+      "episode": "8_12"
+    },
+    {
+      "suite": "libero_spatial",
+      "episode": "9_44"
+    }
+  ],
+  "row_identity_check": true,
+  "prior_invariant_failures": 0,
+  "action": "resume with suite-qualified identity and append only missing suite/episode rows"
+}

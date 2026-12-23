@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="700" viewBox="0 0 1050 700">
+<rect width="100%" height="100%" fill="white"/>
+<text x="525" y="30" font-family="Arial,sans-serif" font-size="21" text-anchor="middle" fill="#222">MEM-03C: additional omitted rows versus retained-row drift</text>
+<text x="525" y="53" font-family="Arial,sans-serif" font-size="13" text-anchor="middle" fill="#555">Task-equal values; per-episode P95 is over all retained layer-patch rows. Frozen-input analysis only.</text>
+<line x1="125" y1="565" x2="900" y2="565" stroke="#333" stroke-width="1"/>
+<line x1="125" y1="565" x2="125" y2="110" stroke="#333" stroke-width="1"/>
+<line x1="125.0" y1="565" x2="125.0" y2="110" stroke="#eee" stroke-width="1"/>
+<text x="125.0" y="585" font-family="Arial,sans-serif" font-size="10" text-anchor="middle" fill="#222">0</text>
+<line x1="125" y1="565.0" x2="900" y2="565.0" stroke="#eee" stroke-width="1"/>
+<text x="116" y="569.0" font-family="Arial,sans-serif" font-size="10" text-anchor="end" fill="#222">0.0000</text>
+<line x1="280.0" y1="565" x2="280.0" y2="110" stroke="#eee" stroke-width="1"/>
+<text x="280.0" y="585" font-family="Arial,sans-serif" font-size="10" text-anchor="middle" fill="#222">89</text>
+<line x1="125" y1="474.0" x2="900" y2="474.0" stroke="#eee" stroke-width="1"/>
+<text x="116" y="478.0" font-family="Arial,sans-serif" font-size="10" text-anchor="end" fill="#222">0.1389</text>
+<line x1="435.0" y1="565" x2="435.0" y2="110" stroke="#eee" stroke-width="1"/>
+<text x="435.0" y="585" font-family="Arial,sans-serif" font-size="10" text-anchor="middle" fill="#222">179</text>
+<line x1="125" y1="383.0" x2="900" y2="383.0" stroke="#eee" stroke-width="1"/>
+<text x="116" y="387.0" font-family="Arial,sans-serif" font-size="10" text-anchor="end" fill="#222">0.2778</text>
+<line x1="590.0" y1="565" x2="590.0" y2="110" stroke="#eee" stroke-width="1"/>
+<text x="590.0" y="585" font-family="Arial,sans-serif" font-size="10" text-anchor="middle" fill="#222">268</text>
+<line x1="125" y1="292.0" x2="900" y2="292.0" stroke="#eee" stroke-width="1"/>
+<text x="116" y="296.0" font-family="Arial,sans-serif" font-size="10" text-anchor="end" fill="#222">0.4167</text>
+<line x1="745.0" y1="565" x2="745.0" y2="110" stroke="#eee" stroke-width="1"/>
+<text x="745.0" y="585" font-family="Arial,sans-serif" font-size="10" text-anchor="middle" fill="#222">357</text>
+<line x1="125" y1="201.0" x2="900" y2="201.0" stroke="#eee" stroke-width="1"/>
+<text x="116" y="205.0" font-family="Arial,sans-serif" font-size="10" text-anchor="end" fill="#222">0.5556</text>
+<line x1="900.0" y1="565" x2="900.0" y2="110" stroke="#eee" stroke-width="1"/>
+<text x="900.0" y="585" font-family="Arial,sans-serif" font-size="10" text-anchor="middle" fill="#222">447</text>
+<line x1="125" y1="110.0" x2="900" y2="110.0" stroke="#eee" stroke-width="1"/>
+<text x="116" y="114.0" font-family="Arial,sans-serif" font-size="10" text-anchor="end" fill="#222">0.6945</text>
+<text x="512.5" y="620" font-family="Arial,sans-serif" font-size="13" text-anchor="middle" fill="#222">Additional omitted hidden-state rows per decision vs V2</text>
+<text transform="translate(45 340) rotate(-90)" font-family="Arial" font-size="13" text-anchor="middle">Task-equal mean of episode retained-row P95 drift</text>
+<circle cx="125.0" cy="242.7" r="7" fill="#2878b5"/>
+<text x="133.0" y="234.65073711791888" font-family="Arial,sans-serif" font-size="10" text-anchor="start" fill="#2878b5">KEEP_A</text>
+<circle cx="125.0" cy="242.7" r="7" fill="#2878b5"/>
+<text x="133.0" y="234.65073711791888" font-family="Arial,sans-serif" font-size="10" text-anchor="start" fill="#2878b5">B0</text>
+<circle cx="209.0" cy="243.8" r="7" fill="#2878b5"/>
+<text x="217.00286421293146" y="235.79414434177414" font-family="Arial,sans-serif" font-size="10" text-anchor="start" fill="#2878b5">B25</text>
+<circle cx="296.6" cy="244.3" r="7" fill="#2878b5"/>
+<text x="304.57413832362766" y="236.33615774783158" font-family="Arial,sans-serif" font-size="10" text-anchor="start" fill="#2878b5">B50</text>
+<circle cx="382.3" cy="242.2" r="7" fill="#2878b5"/>
+<text x="390.34013570907274" y="234.1696836780735" font-family="Arial,sans-serif" font-size="10" text-anchor="start" fill="#2878b5">B75</text>
+<circle cx="809.1" cy="172.2" r="7" fill="#2878b5"/>
+<text x="817.057584566897" y="164.24696847213062" font-family="Arial,sans-serif" font-size="10" text-anchor="start" fill="#2878b5">B100</text>
+<rect x="119.0" y="228.3" width="12" height="12" fill="#e15759"/>
+<text x="133.0" y="226.2896863765293" font-family="Arial,sans-serif" font-size="10" text-anchor="start" fill="#e15759">KEEP_A</text>
+<rect x="119.0" y="228.3" width="12" height="12" fill="#e15759"/>
+<text x="133.0" y="226.2896863765293" font-family="Arial,sans-serif" font-size="10" text-anchor="start" fill="#e15759">B0</text>
+<rect x="204.8" y="229.3" width="12" height="12" fill="#e15759"/>
+<text x="218.82144768899363" y="227.31690003607184" font-family="Arial,sans-serif" font-size="10" text-anchor="start" fill="#e15759">B25</text>
+<rect x="294.0" y="229.4" width="12" height="12" fill="#e15759"/>
+<text x="308.0092693214692" y="227.35885081602635" font-family="Arial,sans-serif" font-size="10" text-anchor="start" fill="#e15759">B50</text>
+<rect x="381.5" y="227.6" width="12" height="12" fill="#e15759"/>
+<text x="395.4568337817422" y="225.56163001088845" font-family="Arial,sans-serif" font-size="10" text-anchor="start" fill="#e15759">B75</text>
+<rect x="823.5" y="163.3" width="12" height="12" fill="#e15759"/>
+<text x="837.5454545454544" y="161.34782608695645" font-family="Arial,sans-serif" font-size="10" text-anchor="start" fill="#e15759">B100</text>
+<circle cx="400" cy="665" r="7" fill="#2878b5"/>
+<text x="416" y="669" font-family="Arial,sans-serif" font-size="12" text-anchor="start" fill="#222">Calibration</text>
+<rect x="530" y="659" width="12" height="12" fill="#e15759"/>
+<text x="550" y="669" font-family="Arial,sans-serif" font-size="12" text-anchor="start" fill="#222">Assessment</text>
+</svg>

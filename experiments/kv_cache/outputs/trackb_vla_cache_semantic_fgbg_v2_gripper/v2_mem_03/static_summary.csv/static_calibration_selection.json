@@ -1,0 +1,13 @@
+{
+  "rule": "eligibility loss <= 0.02 and feature change <= 0.05, then smallest threshold within 0.01 absolute coverage of best feasible",
+  "selected_threshold": 1,
+  "feasible_thresholds": [
+    1,
+    2,
+    3,
+    5,
+    10,
+    20
+  ],
+  "warning": "engineering criteria are not established safety bounds"
+}
