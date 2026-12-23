@@ -205,9 +205,20 @@ def main():
     for cfg in ("KEEP-A1","KEEP-A3"):
         rows=[x for x in pairs if x["comparison"]==cfg+" vs V2"]
         deltas=[float(x["paired_mean_policy_call_delta_ms"]) for x in rows]
+        by_task=defaultdict(list)
+        for x in rows: by_task[(x["suite"],int(x["task_id"]))].append(float(x["paired_mean_policy_call_delta_ms"]))
+        boot=[]
+        for _ in range(10000):
+            draw=[]
+            for suite in SUITES:
+                tasks=sorted(t for s,t in by_task if s==suite)
+                draw.extend(v for task in (rng.choice(tasks) for _ in tasks) for v in by_task[(suite,task)])
+            boot.append(mean(draw))
         latency_paired.append({"configuration":cfg,"matched_scenarios":len(deltas),"mean_scenario_latency_delta_ms":mean(deltas),
             "median_scenario_latency_delta_ms":statistics.median(deltas) if deltas else None,"p95_scenario_latency_delta_ms":quant(deltas,.95),
-            "faster_scenarios":sum(x<0 for x in deltas),"slower_scenarios":sum(x>0 for x in deltas)})
+            "faster_scenarios":sum(x<0 for x in deltas),"slower_scenarios":sum(x>0 for x in deltas),
+            "task_cluster_bootstrap_95_ms":[quant(boot,.025),quant(boot,.975)],
+            "resampling":"10,000 bootstrap draws; resample task identities with replacement within each suite"})
     writecsv(root/"paired_latency_analysis.csv",latency_paired)
     writecsv(root/"scenario_results.csv",scenarios)
     writecsv(root/"paired_success_analysis.csv",pairs)
