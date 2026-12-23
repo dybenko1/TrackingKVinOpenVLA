@@ -1,15 +1,29 @@
 from __future__ import annotations
 
 import unittest
+from types import SimpleNamespace
 
 import numpy as np
 
 from experiments.kv_cache.experiments.vla_cache_semantic_fgbg.keep_a_01.persistence_selector import (
     PersistenceOrdering, boundary_prefixes,
 )
+from experiments.kv_cache.experiments.vla_cache_semantic_fgbg.integration import (
+    E3SelectionTrace, force_full_refresh_for_empty_reuse,
+)
 
 
 class PersistenceOrderingTests(unittest.TestCase):
+    def test_empty_keepa_population_discards_incoming_cache_and_resets_controls(self):
+        config = SimpleNamespace(reusable_patches=[1, 5], proportion_attn_var=[0.0] * 32)
+        vla = SimpleNamespace(language_model=SimpleNamespace(config=config))
+        trace = E3SelectionTrace()
+        force_full_refresh_for_empty_reuse(vla, trace)
+        self.assertIsNone(config.reusable_patches)
+        self.assertIsNone(config.proportion_attn_var)
+        self.assertTrue(vla._vla_cache_force_full_refresh)
+        self.assertTrue(trace.full_refresh_fallback)
+
     def test_s1_first_observation_keeps_population_and_v2_order_on_row_major_ties(self):
         state = PersistenceOrdering(1)
         v2 = np.array([9, 2, 7], dtype=np.int64)

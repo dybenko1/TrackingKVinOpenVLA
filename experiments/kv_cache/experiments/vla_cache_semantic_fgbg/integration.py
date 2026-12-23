@@ -53,6 +53,20 @@ def find_dino_featurizer(vla: Any) -> Any:
     raise RuntimeError("Could not resolve the OpenVLA DINOv2 featurizer for passive E3 capture")
 
 
+def force_full_refresh_for_empty_reuse(vla: Any, trace: E3SelectionTrace) -> None:
+    """Preserve V2's safe fallback when no visual token can be reused.
+
+    Clearing both controls is necessary because `get_vla_action` carries the
+    previous DynamicCache into generation. Without dropping that cache, a new
+    multimodal prefill is assigned cache positions after the prior prefix
+    (e.g. 287..573 into a 287-position cache) and fails in `index_copy_`.
+    """
+    vla.language_model.config.reusable_patches = None
+    vla.language_model.config.proportion_attn_var = None
+    vla._vla_cache_force_full_refresh = True
+    trace.full_refresh_fallback = True
+
+
 def install_e3_selection_hook(
     vla: Any,
     projected_queries: Any,
@@ -209,17 +223,18 @@ def install_e3_selection_hook(
                 trace.keepa_boundary_prefixes = boundary_prefixes(reusable_positions, schedule)
                 trace.keepa_selector_ms = (time.perf_counter() - keepa_started) * 1000.0
         elif keepa_state is not None:
-            # Empty eligible sets take the inherited full-refresh fallback.
+            # Empty eligible sets take the inherited V2 full-refresh fallback.
+            # This must discard the incoming cache, not just disable pruning:
+            # otherwise DynamicCache receives a new full prefill at positions
+            # offset by the old prefix and index_copy_ runs past its capacity.
+            force_full_refresh_for_empty_reuse(vla, trace)
             trace.keepa_boundary_prefixes = {}
             trace.keepa_selector_ms = (time.perf_counter() - keepa_started) * 1000.0
         else:
             # VLA-Cache's patched Llama layers require the reuse schedule and
             # token list to be enabled together. An empty candidate set is an
             # ordinary full-refresh decision, so clear both controls.
-            vla.language_model.config.reusable_patches = None
-            vla.language_model.config.proportion_attn_var = None
-            trace.full_refresh_fallback = True
-            vla._vla_cache_force_full_refresh = True
+            force_full_refresh_for_empty_reuse(vla, trace)
         trace.overlay = np.asarray(overlay)
         trace.reusable_lm_positions = [int(index) for index in reusable_positions]
         if __import__("os").environ.get("VLA_CACHE_DEBUG_SELECTION") == "1":
