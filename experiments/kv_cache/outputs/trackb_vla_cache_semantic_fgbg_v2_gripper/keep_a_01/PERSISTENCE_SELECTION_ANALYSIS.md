@@ -1,3 +1,3 @@
 # Persistence selection analysis
 
-Per-decision eligibility, streak, persistent counts and semantic foreground are in `persistence_selection_metrics.csv`. The selector changes candidate ordering only; all original per-layer budgets and schedules are checked in the runtime validation artifacts.
+Per-decision eligibility, streak, persistent counts and semantic foreground are in `persistence_selection_metrics.csv`. The ordering selector preserved its candidate population, and each treatment's saved processed mask matched its own boundary-prefix arithmetic. A separate comparison against V2 found realized per-layer row-count differences on identical saved RGB and robot-state inputs. The inherited entropy-adaptive schedule responded to changed cache contents. KEEP-A therefore did not maintain strict V2 budget parity in the closed-loop run. See `ANALYSIS_VALIDATION.json` and the final interpretation in `KEEP_A01_MASTER_REPORT.md`.
