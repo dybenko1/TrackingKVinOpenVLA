@@ -32,7 +32,7 @@
     },
     {
       "path": "EXPERIMENT_MANIFEST.json",
-      "sha256": "069810fe8d219a22f4cda1f0979eb569026edca6fcdd0f1cf6a300bae3da720e",
+      "sha256": "32cc3f01e4c735fc896c51d28fcc025b1b6ef408e3d29e40b6a1b954566c4960",
       "size_bytes": 42194
     },
     {
@@ -71,6 +71,11 @@
       "size_bytes": 2284
     },
     {
+      "path": "PUBLICATION_VERIFICATION.json",
+      "sha256": "7bef550be7c1635fd07cdf95344554c5581d6996bb178bd0a813aab280e2cca7",
+      "size_bytes": 492
+    },
+    {
       "path": "RUNTIME_MANIFEST.json",
       "sha256": "c703e3bc0640b4129fe3d27e77fe43f3eb1384f843ee42ec61b4c772096f0371",
       "size_bytes": 12907
@@ -82,7 +87,7 @@
     },
     {
       "path": "RUN_STATUS.json",
-      "sha256": "6fce64eba24c6abe0487d7c2803a70de38c928726bd5f93942e9e8489118f488",
+      "sha256": "d2239ad56404fb7b16432074bf3637408359db962791c4a3dc928ace8d64d621",
       "size_bytes": 258
     },
     {
@@ -92,13 +97,13 @@
     },
     {
       "path": "action_kv_association.csv",
-      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
-      "size_bytes": 2
+      "sha256": "43b617128c45f9635cca4d23681cdfb378f310702c0f039776664c8d95608a92",
+      "size_bytes": 18876
     },
     {
       "path": "action_kv_association_summary.csv",
-      "sha256": "cb4e69a5d0f9eb98d2115598798c023b804b1c59b163c5bf34304ff399cb9555",
-      "size_bytes": 630
+      "sha256": "3792b5d555025a862869a2cf99603dcbd266ad2268fd364a354471075169ceda",
+      "size_bytes": 712
     },
     {
       "path": "benchmark_selection.json",
@@ -75707,8 +75712,8 @@
     },
     {
       "path": "kv_error_by_persistence.csv",
-      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
-      "size_bytes": 2
+      "sha256": "f9799014793ef3d13edda2bd2168287363eab6f808c98315dcdf4b6c04bbb4fe",
+      "size_bytes": 201855
     },
     {
       "path": "kv_reliability_summary.csv",
@@ -75832,8 +75837,8 @@
     },
     {
       "path": "persistence_sample_errors.csv",
-      "sha256": "be02f70d9025a62c10b338532c1d85bbf6f1c142122f3e1421c9012a79bbb6cc",
-      "size_bytes": 32074
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "size_bytes": 2
     },
     {
       "path": "persistence_selection_metrics.csv",
@@ -75847,7 +75852,7 @@
     },
     {
       "path": "summary.json",
-      "sha256": "79ba129ab3a25ca7081a50f575979aa95a30e2db3364515db056acb7b095023c",
+      "sha256": "a105469447c52ca20af29cf0a2676cd0dd0ef67c69a5d4cc560345f2e4313b35",
       "size_bytes": 4421
     },
     {

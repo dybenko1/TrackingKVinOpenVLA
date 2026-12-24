@@ -1,0 +1,8 @@
+{
+  "branch": "thesis/trackb-keep-a-01",
+  "commit": "4eb5096dab9a20b4e3549161316a116cdae41814",
+  "note": "Verification generated after commit; the commit SHA is the authoritative remote value.",
+  "remote_ref": "refs/heads/thesis/trackb-keep-a-01",
+  "report_url": "https://github.com/dybenko1/TrackingKVinOpenVLA/blob/4eb5096dab9a20b4e3549161316a116cdae41814/experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/keep_a_01/KEEP_A01_MASTER_REPORT.md",
+  "verified": true
+}

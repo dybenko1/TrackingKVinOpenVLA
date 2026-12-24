@@ -74,7 +74,7 @@
     }
   },
   "experiment": "KEEP-A-01",
-  "generated_utc": "2026-12-24T11:02:00.822867+00:00",
+  "generated_utc": "2026-12-24T11:05:51.043933+00:00",
   "kv_error_values_by_source_age_and_metric": 7137188,
   "limits": [
     "36 scenarios per arm provide low power; this is not a formal noninferiority test.",

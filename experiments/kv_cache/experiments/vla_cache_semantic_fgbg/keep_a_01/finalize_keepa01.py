@@ -20,7 +20,7 @@ def writecsv(p, rows, fields=None):
     with p.open("w", newline="") as f:
         w=csv.DictWriter(f, fieldnames=fields, extrasaction="ignore"); w.writeheader(); w.writerows(rows)
 def mean(xs): return statistics.fmean(xs) if xs else None
-def quant(xs, q): return float(np.quantile(np.asarray(xs,dtype=float),q)) if xs else None
+def quant(xs, q): return float(np.quantile(np.asarray(xs,dtype=float),q)) if len(xs)>0 else None
 def wilson(successes,n,z=1.96):
     if not n:return [None,None]
     p=successes/n; den=1+z*z/n; center=(p+z*z/(2*n))/den; half=z*math.sqrt((p*(1-p)+z*z/(4*n))/n)/den
