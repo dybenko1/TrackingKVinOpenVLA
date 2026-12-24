@@ -188,6 +188,25 @@ def main():
                     ages=np.asarray(z.get("source_age_after",np.zeros((32,len(ids)))),int)
                     added=np.asarray(z.get("keepb_layer2_added_patch_ids",np.empty(0,int)),int)
                     added_mask=np.isin(ids,added)
+                    for field,kind in (("incoming_key_relative_l2","K_incoming"),("incoming_value_relative_l2","V_incoming")):
+                        if field not in z: continue
+                        arr=np.asarray(z[field],float)
+                        inc_ages=np.asarray(z.get("source_age_by_layer",np.zeros(arr.shape)),int)
+                        known=np.asarray(z.get("source_known_by_layer",np.isfinite(arr)),bool)
+                        if inc_ages.shape!=arr.shape or known.shape!=arr.shape:
+                            raise RuntimeError(f"{p}: incoming {kind} age/validity shape mismatch")
+                        valid=known & np.isfinite(arr)
+                        vals=arr[valid]
+                        if vals.size:
+                            reliability.append({"configuration":arm,"metric":kind,"group":"incoming_reused","n_layer_patch_values":int(vals.size),
+                                "mean_relative_l2":float(np.mean(vals)),"median_relative_l2":float(np.median(vals)),"p95_relative_l2":float(np.quantile(vals,.95))})
+                        for li in range(arr.shape[0]):
+                            vals=arr[li][valid[li]]
+                            if vals.size: error_by_layer[(arm,kind,li)].extend(vals.tolist())
+                        for age in np.unique(inc_ages[valid]):
+                            vals=arr[valid & (inc_ages==age)]
+                            if vals.size: age_rows.append({"configuration":arm,"metric":kind,"age":int(age),"n":int(vals.size),
+                                "mean_relative_l2":float(vals.mean()),"median_relative_l2":float(np.median(vals)),"p95_relative_l2":float(np.quantile(vals,.95))})
                     for field,kind in kind_map.items():
                         if field not in z: continue
                         arr=np.asarray(z[field],float)
