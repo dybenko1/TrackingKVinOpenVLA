@@ -1,0 +1,3 @@
+configuration,identical_input_observations,exact_action_count,exact_action_fraction,token_exact_fraction,mean_action_token_id_max_abs_delta,mean_action_token_id_mean_abs_delta,continuous_action_delta_rows,mean_action_max_abs_delta,p95_action_max_abs_delta
+KEEP-A1,386,350,0.9067357512953368,0.9067357512953368,2.5155440414507773,0.7005921539600296,0,,
+KEEP-A3,406,370,0.9113300492610837,0.9113300492610837,2.3399014778325125,0.6565798733286418,0,,

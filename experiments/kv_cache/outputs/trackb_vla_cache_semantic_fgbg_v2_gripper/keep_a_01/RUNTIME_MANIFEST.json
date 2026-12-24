@@ -1,0 +1,244 @@
+{
+  "runtime_by_configuration_suite": {
+    "KEEP-A1/libero_10": {
+      "attention_backend": "sdpa",
+      "cuda": "12.8",
+      "gpu": "Orin",
+      "selector_strategy": "keep_a_s1",
+      "source_files": {
+        "attention_class": {
+          "path": "/opt/openvla/cache/references/transformers-2302fce58afa3a4f8461625b1394f9e9c8a7f1ea/src/transformers/models/llama/modeling_llama.py",
+          "sha256": "8ba89a545ade3f3ee3176fea6c68f61ba36fcf988b1a4b3dadd570fc011c3547"
+        },
+        "decoder_layer_class": {
+          "path": "/opt/openvla/cache/references/transformers-2302fce58afa3a4f8461625b1394f9e9c8a7f1ea/src/transformers/models/llama/modeling_llama.py",
+          "sha256": "8ba89a545ade3f3ee3176fea6c68f61ba36fcf988b1a4b3dadd570fc011c3547"
+        },
+        "model_class": {
+          "path": "/opt/openvla/cache/huggingface/modules/transformers_modules/80970322773f81baa2e22fe495d0487b93a05cfa/modeling_prismatic.py",
+          "sha256": "4700e595653513d81ec39d3c97ad65d7e896d1711bce78853ef75a2e2fb15dda"
+        },
+        "policy_get_action": {
+          "path": "/opt/openvla/cache/references/vla-cache-a490988/src/openvla/experiments/robot/robot_utils.py",
+          "sha256": "41c57909cbc661181d0085db8cb7427553da6a016ed73b6d7df188d36430043d"
+        },
+        "processor_class": {
+          "path": "/opt/openvla/cache/huggingface/modules/transformers_modules/openvla/openvla-7b/47a0ec7fc4ec123775a391911046cf33cf9ed83f/processing_prismatic.py",
+          "sha256": "06563586bbc73d36501a14a231a3174904ede830d33174d0c625ece8e931ef1e"
+        }
+      },
+      "torch": "2.6.0",
+      "transformers": "4.47.0"
+    },
+    "KEEP-A1/libero_goal": {
+      "attention_backend": "sdpa",
+      "cuda": "12.8",
+      "gpu": "Orin",
+      "selector_strategy": "keep_a_s1",
+      "source_files": {
+        "attention_class": {
+          "path": "/opt/openvla/cache/references/transformers-2302fce58afa3a4f8461625b1394f9e9c8a7f1ea/src/transformers/models/llama/modeling_llama.py",
+          "sha256": "8ba89a545ade3f3ee3176fea6c68f61ba36fcf988b1a4b3dadd570fc011c3547"
+        },
+        "decoder_layer_class": {
+          "path": "/opt/openvla/cache/references/transformers-2302fce58afa3a4f8461625b1394f9e9c8a7f1ea/src/transformers/models/llama/modeling_llama.py",
+          "sha256": "8ba89a545ade3f3ee3176fea6c68f61ba36fcf988b1a4b3dadd570fc011c3547"
+        },
+        "model_class": {
+          "path": "/opt/openvla/cache/huggingface/modules/transformers_modules/fa5ae1e7509348889295bba8e08621d8b55e9baf/modeling_prismatic.py",
+          "sha256": "4700e595653513d81ec39d3c97ad65d7e896d1711bce78853ef75a2e2fb15dda"
+        },
+        "policy_get_action": {
+          "path": "/opt/openvla/cache/references/vla-cache-a490988/src/openvla/experiments/robot/robot_utils.py",
+          "sha256": "41c57909cbc661181d0085db8cb7427553da6a016ed73b6d7df188d36430043d"
+        },
+        "processor_class": {
+          "path": "/opt/openvla/cache/huggingface/modules/transformers_modules/openvla/openvla-7b/47a0ec7fc4ec123775a391911046cf33cf9ed83f/processing_prismatic.py",
+          "sha256": "06563586bbc73d36501a14a231a3174904ede830d33174d0c625ece8e931ef1e"
+        }
+      },
+      "torch": "2.6.0",
+      "transformers": "4.47.0"
+    },
+    "KEEP-A1/libero_object": {
+      "attention_backend": "sdpa",
+      "cuda": "12.8",
+      "gpu": "Orin",
+      "selector_strategy": "keep_a_s1",
+      "source_files": {
+        "attention_class": {
+          "path": "/opt/openvla/cache/references/transformers-2302fce58afa3a4f8461625b1394f9e9c8a7f1ea/src/transformers/models/llama/modeling_llama.py",
+          "sha256": "8ba89a545ade3f3ee3176fea6c68f61ba36fcf988b1a4b3dadd570fc011c3547"
+        },
+        "decoder_layer_class": {
+          "path": "/opt/openvla/cache/references/transformers-2302fce58afa3a4f8461625b1394f9e9c8a7f1ea/src/transformers/models/llama/modeling_llama.py",
+          "sha256": "8ba89a545ade3f3ee3176fea6c68f61ba36fcf988b1a4b3dadd570fc011c3547"
+        },
+        "model_class": {
+          "path": "/opt/openvla/cache/huggingface/modules/transformers_modules/287d6cfdf12d07b1449505f66d9bf3550257e9b3/modeling_prismatic.py",
+          "sha256": "4700e595653513d81ec39d3c97ad65d7e896d1711bce78853ef75a2e2fb15dda"
+        },
+        "policy_get_action": {
+          "path": "/opt/openvla/cache/references/vla-cache-a490988/src/openvla/experiments/robot/robot_utils.py",
+          "sha256": "41c57909cbc661181d0085db8cb7427553da6a016ed73b6d7df188d36430043d"
+        },
+        "processor_class": {
+          "path": "/opt/openvla/cache/huggingface/modules/transformers_modules/openvla/openvla-7b/47a0ec7fc4ec123775a391911046cf33cf9ed83f/processing_prismatic.py",
+          "sha256": "06563586bbc73d36501a14a231a3174904ede830d33174d0c625ece8e931ef1e"
+        }
+      },
+      "torch": "2.6.0",
+      "transformers": "4.47.0"
+    },
+    "KEEP-A1/libero_spatial": {
+      "attention_backend": "sdpa",
+      "cuda": "12.8",
+      "gpu": "Orin",
+      "selector_strategy": "keep_a_s1",
+      "source_files": {
+        "attention_class": {
+          "path": "/opt/openvla/cache/references/transformers-2302fce58afa3a4f8461625b1394f9e9c8a7f1ea/src/transformers/models/llama/modeling_llama.py",
+          "sha256": "8ba89a545ade3f3ee3176fea6c68f61ba36fcf988b1a4b3dadd570fc011c3547"
+        },
+        "decoder_layer_class": {
+          "path": "/opt/openvla/cache/references/transformers-2302fce58afa3a4f8461625b1394f9e9c8a7f1ea/src/transformers/models/llama/modeling_llama.py",
+          "sha256": "8ba89a545ade3f3ee3176fea6c68f61ba36fcf988b1a4b3dadd570fc011c3547"
+        },
+        "model_class": {
+          "path": "/opt/openvla/cache/huggingface/modules/transformers_modules/962318cec55ac10993ff0f5f43eda9a270b4c873/modeling_prismatic.py",
+          "sha256": "4700e595653513d81ec39d3c97ad65d7e896d1711bce78853ef75a2e2fb15dda"
+        },
+        "policy_get_action": {
+          "path": "/opt/openvla/cache/references/vla-cache-a490988/src/openvla/experiments/robot/robot_utils.py",
+          "sha256": "41c57909cbc661181d0085db8cb7427553da6a016ed73b6d7df188d36430043d"
+        },
+        "processor_class": {
+          "path": "/opt/openvla/cache/huggingface/modules/transformers_modules/openvla/openvla-7b/47a0ec7fc4ec123775a391911046cf33cf9ed83f/processing_prismatic.py",
+          "sha256": "06563586bbc73d36501a14a231a3174904ede830d33174d0c625ece8e931ef1e"
+        }
+      },
+      "torch": "2.6.0",
+      "transformers": "4.47.0"
+    },
+    "KEEP-A3/libero_10": {
+      "attention_backend": "sdpa",
+      "cuda": "12.8",
+      "gpu": "Orin",
+      "selector_strategy": "keep_a_s3",
+      "source_files": {
+        "attention_class": {
+          "path": "/opt/openvla/cache/references/transformers-2302fce58afa3a4f8461625b1394f9e9c8a7f1ea/src/transformers/models/llama/modeling_llama.py",
+          "sha256": "8ba89a545ade3f3ee3176fea6c68f61ba36fcf988b1a4b3dadd570fc011c3547"
+        },
+        "decoder_layer_class": {
+          "path": "/opt/openvla/cache/references/transformers-2302fce58afa3a4f8461625b1394f9e9c8a7f1ea/src/transformers/models/llama/modeling_llama.py",
+          "sha256": "8ba89a545ade3f3ee3176fea6c68f61ba36fcf988b1a4b3dadd570fc011c3547"
+        },
+        "model_class": {
+          "path": "/opt/openvla/cache/huggingface/modules/transformers_modules/80970322773f81baa2e22fe495d0487b93a05cfa/modeling_prismatic.py",
+          "sha256": "4700e595653513d81ec39d3c97ad65d7e896d1711bce78853ef75a2e2fb15dda"
+        },
+        "policy_get_action": {
+          "path": "/opt/openvla/cache/references/vla-cache-a490988/src/openvla/experiments/robot/robot_utils.py",
+          "sha256": "41c57909cbc661181d0085db8cb7427553da6a016ed73b6d7df188d36430043d"
+        },
+        "processor_class": {
+          "path": "/opt/openvla/cache/huggingface/modules/transformers_modules/openvla/openvla-7b/47a0ec7fc4ec123775a391911046cf33cf9ed83f/processing_prismatic.py",
+          "sha256": "06563586bbc73d36501a14a231a3174904ede830d33174d0c625ece8e931ef1e"
+        }
+      },
+      "torch": "2.6.0",
+      "transformers": "4.47.0"
+    },
+    "KEEP-A3/libero_goal": {
+      "attention_backend": "sdpa",
+      "cuda": "12.8",
+      "gpu": "Orin",
+      "selector_strategy": "keep_a_s3",
+      "source_files": {
+        "attention_class": {
+          "path": "/opt/openvla/cache/references/transformers-2302fce58afa3a4f8461625b1394f9e9c8a7f1ea/src/transformers/models/llama/modeling_llama.py",
+          "sha256": "8ba89a545ade3f3ee3176fea6c68f61ba36fcf988b1a4b3dadd570fc011c3547"
+        },
+        "decoder_layer_class": {
+          "path": "/opt/openvla/cache/references/transformers-2302fce58afa3a4f8461625b1394f9e9c8a7f1ea/src/transformers/models/llama/modeling_llama.py",
+          "sha256": "8ba89a545ade3f3ee3176fea6c68f61ba36fcf988b1a4b3dadd570fc011c3547"
+        },
+        "model_class": {
+          "path": "/opt/openvla/cache/huggingface/modules/transformers_modules/fa5ae1e7509348889295bba8e08621d8b55e9baf/modeling_prismatic.py",
+          "sha256": "4700e595653513d81ec39d3c97ad65d7e896d1711bce78853ef75a2e2fb15dda"
+        },
+        "policy_get_action": {
+          "path": "/opt/openvla/cache/references/vla-cache-a490988/src/openvla/experiments/robot/robot_utils.py",
+          "sha256": "41c57909cbc661181d0085db8cb7427553da6a016ed73b6d7df188d36430043d"
+        },
+        "processor_class": {
+          "path": "/opt/openvla/cache/huggingface/modules/transformers_modules/openvla/openvla-7b/47a0ec7fc4ec123775a391911046cf33cf9ed83f/processing_prismatic.py",
+          "sha256": "06563586bbc73d36501a14a231a3174904ede830d33174d0c625ece8e931ef1e"
+        }
+      },
+      "torch": "2.6.0",
+      "transformers": "4.47.0"
+    },
+    "KEEP-A3/libero_object": {
+      "attention_backend": "sdpa",
+      "cuda": "12.8",
+      "gpu": "Orin",
+      "selector_strategy": "keep_a_s3",
+      "source_files": {
+        "attention_class": {
+          "path": "/opt/openvla/cache/references/transformers-2302fce58afa3a4f8461625b1394f9e9c8a7f1ea/src/transformers/models/llama/modeling_llama.py",
+          "sha256": "8ba89a545ade3f3ee3176fea6c68f61ba36fcf988b1a4b3dadd570fc011c3547"
+        },
+        "decoder_layer_class": {
+          "path": "/opt/openvla/cache/references/transformers-2302fce58afa3a4f8461625b1394f9e9c8a7f1ea/src/transformers/models/llama/modeling_llama.py",
+          "sha256": "8ba89a545ade3f3ee3176fea6c68f61ba36fcf988b1a4b3dadd570fc011c3547"
+        },
+        "model_class": {
+          "path": "/opt/openvla/cache/huggingface/modules/transformers_modules/287d6cfdf12d07b1449505f66d9bf3550257e9b3/modeling_prismatic.py",
+          "sha256": "4700e595653513d81ec39d3c97ad65d7e896d1711bce78853ef75a2e2fb15dda"
+        },
+        "policy_get_action": {
+          "path": "/opt/openvla/cache/references/vla-cache-a490988/src/openvla/experiments/robot/robot_utils.py",
+          "sha256": "41c57909cbc661181d0085db8cb7427553da6a016ed73b6d7df188d36430043d"
+        },
+        "processor_class": {
+          "path": "/opt/openvla/cache/huggingface/modules/transformers_modules/openvla/openvla-7b/47a0ec7fc4ec123775a391911046cf33cf9ed83f/processing_prismatic.py",
+          "sha256": "06563586bbc73d36501a14a231a3174904ede830d33174d0c625ece8e931ef1e"
+        }
+      },
+      "torch": "2.6.0",
+      "transformers": "4.47.0"
+    },
+    "KEEP-A3/libero_spatial": {
+      "attention_backend": "sdpa",
+      "cuda": "12.8",
+      "gpu": "Orin",
+      "selector_strategy": "keep_a_s3",
+      "source_files": {
+        "attention_class": {
+          "path": "/opt/openvla/cache/references/transformers-2302fce58afa3a4f8461625b1394f9e9c8a7f1ea/src/transformers/models/llama/modeling_llama.py",
+          "sha256": "8ba89a545ade3f3ee3176fea6c68f61ba36fcf988b1a4b3dadd570fc011c3547"
+        },
+        "decoder_layer_class": {
+          "path": "/opt/openvla/cache/references/transformers-2302fce58afa3a4f8461625b1394f9e9c8a7f1ea/src/transformers/models/llama/modeling_llama.py",
+          "sha256": "8ba89a545ade3f3ee3176fea6c68f61ba36fcf988b1a4b3dadd570fc011c3547"
+        },
+        "model_class": {
+          "path": "/opt/openvla/cache/huggingface/modules/transformers_modules/962318cec55ac10993ff0f5f43eda9a270b4c873/modeling_prismatic.py",
+          "sha256": "4700e595653513d81ec39d3c97ad65d7e896d1711bce78853ef75a2e2fb15dda"
+        },
+        "policy_get_action": {
+          "path": "/opt/openvla/cache/references/vla-cache-a490988/src/openvla/experiments/robot/robot_utils.py",
+          "sha256": "41c57909cbc661181d0085db8cb7427553da6a016ed73b6d7df188d36430043d"
+        },
+        "processor_class": {
+          "path": "/opt/openvla/cache/huggingface/modules/transformers_modules/openvla/openvla-7b/47a0ec7fc4ec123775a391911046cf33cf9ed83f/processing_prismatic.py",
+          "sha256": "06563586bbc73d36501a14a231a3174904ede830d33174d0c625ece8e931ef1e"
+        }
+      },
+      "torch": "2.6.0",
+      "transformers": "4.47.0"
+    }
+  }
+}

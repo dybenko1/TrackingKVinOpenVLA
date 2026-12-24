@@ -1,0 +1,119 @@
+{
+  "configurations": {
+    "KEEP-A1": {
+      "actual_kv_projection_row_reuse": 0.33860711578682373,
+      "episodes": 36,
+      "full_refresh_decisions": 45,
+      "full_refresh_fraction": 0.0058471933471933475,
+      "kv_projection_rows_computed": 92815200,
+      "kv_projection_rows_dense_denominator": 140332928,
+      "kv_projection_rows_omitted": 47517728,
+      "mean_policy_call_ms": 987.8793901584544,
+      "mean_reusable_visual_tokens": 116.04119022869023,
+      "mean_selector_overhead_ms": 16.217782497716406,
+      "mean_semantic_fg_tokens": 68.24779106029106,
+      "median_policy_call_ms": 933.1291840062477,
+      "p95_policy_call_ms": 1266.49146823911,
+      "policy_decisions": 7696,
+      "scenario_weighted_latency_p95_ms": 1237.522096478274,
+      "scenario_weighted_mean_policy_call_ms": 1024.6452787364558,
+      "success_rate": 0.6944444444444444,
+      "success_wilson_95": [
+        0.5314342132091627,
+        0.8199572971719464
+      ],
+      "successes": 25
+    },
+    "KEEP-A3": {
+      "actual_kv_projection_row_reuse": 0.33953604695504774,
+      "episodes": 36,
+      "full_refresh_decisions": 49,
+      "full_refresh_fraction": 0.0071334983258116175,
+      "kv_projection_rows_computed": 82690256,
+      "kv_projection_rows_dense_denominator": 125200256,
+      "kv_projection_rows_omitted": 42510000,
+      "mean_policy_call_ms": 942.2891822634833,
+      "mean_reusable_visual_tokens": 116.0611442713641,
+      "mean_selector_overhead_ms": 16.01713143407996,
+      "mean_semantic_fg_tokens": 67.98325811617411,
+      "median_policy_call_ms": 939.8988300235942,
+      "p95_policy_call_ms": 962.7876406069845,
+      "policy_decisions": 6869,
+      "scenario_weighted_latency_p95_ms": 953.6550598222673,
+      "scenario_weighted_mean_policy_call_ms": 940.9153898472762,
+      "success_rate": 0.8055555555555556,
+      "success_wilson_95": [
+        0.6497163793648479,
+        0.9024702798054665
+      ],
+      "successes": 29
+    },
+    "V2": {
+      "actual_kv_projection_row_reuse": 0.335872587127194,
+      "episodes": 36,
+      "full_refresh_decisions": 69,
+      "full_refresh_fraction": 0.009636871508379889,
+      "kv_projection_rows_computed": 86692876,
+      "kv_projection_rows_dense_denominator": 130536512,
+      "kv_projection_rows_omitted": 43843636,
+      "mean_policy_call_ms": 993.236795626285,
+      "mean_reusable_visual_tokens": 115.00921787709497,
+      "mean_selector_overhead_ms": null,
+      "mean_semantic_fg_tokens": 69.70670391061452,
+      "median_policy_call_ms": 976.8532524904003,
+      "p95_policy_call_ms": 1070.6214559009807,
+      "policy_decisions": 7160,
+      "scenario_weighted_latency_p95_ms": 1020.2159010285478,
+      "scenario_weighted_mean_policy_call_ms": 996.317778116471,
+      "success_rate": 0.8055555555555556,
+      "success_wilson_95": [
+        0.6497163793648479,
+        0.9024702798054665
+      ],
+      "successes": 29
+    }
+  },
+  "experiment": "KEEP-A-01",
+  "generated_utc": "2026-12-24T11:02:00.822867+00:00",
+  "kv_error_values_by_source_age_and_metric": 7137188,
+  "limits": [
+    "36 scenarios per arm provide low power; this is not a formal noninferiority test.",
+    "Matched action comparisons include only identical saved RGB and robot-state inputs; closed-loop observations after divergence are not treated as paired.",
+    "KV errors are available only at saved independent-reference sample events.",
+    "Semantic persistence is not proof of K/V correctness."
+  ],
+  "matched_action_observations": 792,
+  "new_episodes": 72,
+  "paired_counts": {
+    "KEEP-A1": {
+      "loss": 6,
+      "tie": 28,
+      "win": 2
+    },
+    "KEEP-A3": {
+      "loss": 5,
+      "tie": 26,
+      "win": 5
+    }
+  },
+  "paired_uncertainty": {
+    "KEEP-A1": {
+      "resampling": "10,000 bootstrap draws; resample 3 task identities with replacement within each suite; retain all 3 states per task",
+      "risk_difference_vs_v2": -0.1111111111111111,
+      "stratified_task_cluster_bootstrap_95": [
+        -0.19444444444444445,
+        0.0
+      ]
+    },
+    "KEEP-A3": {
+      "resampling": "10,000 bootstrap draws; resample 3 task identities with replacement within each suite; retain all 3 states per task",
+      "risk_difference_vs_v2": 0.0,
+      "stratified_task_cluster_bootstrap_95": [
+        -0.1111111111111111,
+        0.1388888888888889
+      ]
+    }
+  },
+  "persistence_decision_rows": 14565,
+  "selected_scenarios": 36
+}

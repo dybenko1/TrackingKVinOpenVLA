@@ -1,0 +1,5 @@
+configuration,kv_metric,paired_reference_samples,pearson_r_with_action_max_abs_error_vs_fresh,interpretation
+KEEP-A1,mean_reused_outgoing_key_relative_l2,0,,descriptive association across sparse independent-reference samples; not causal
+KEEP-A1,mean_reused_outgoing_value_relative_l2,0,,descriptive association across sparse independent-reference samples; not causal
+KEEP-A3,mean_reused_outgoing_key_relative_l2,0,,descriptive association across sparse independent-reference samples; not causal
+KEEP-A3,mean_reused_outgoing_value_relative_l2,0,,descriptive association across sparse independent-reference samples; not causal

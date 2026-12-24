@@ -1,0 +1,35 @@
+{
+  "coverage_by_suite": {
+    "libero_10": {
+      "KEEP-A1": 3678,
+      "KEEP-A3": 2876
+    },
+    "libero_goal": {
+      "KEEP-A1": 1095,
+      "KEEP-A3": 1153
+    },
+    "libero_object": {
+      "KEEP-A1": 1693,
+      "KEEP-A3": 1654
+    },
+    "libero_spatial": {
+      "KEEP-A1": 1230,
+      "KEEP-A3": 1186
+    }
+  },
+  "expected_scenarios_per_configuration": 36,
+  "invariants": [
+    "same eligible candidate population",
+    "runtime ordered list is a permutation of inherited V2 candidates",
+    "exact boundary-prefix integer arithmetic",
+    "32x256 processed-patch tensor geometry",
+    "observed per-layer processed mask exactly equals the expected cumulative selected prefixes"
+  ],
+  "matched_scenarios_each": 36,
+  "observed_scenarios": {
+    "KEEP-A1": 36,
+    "KEEP-A3": 36
+  },
+  "per_decision_invariants_checked": 14565,
+  "valid": true
+}

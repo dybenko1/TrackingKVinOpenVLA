@@ -1,0 +1,957 @@
+{
+  "branch": "thesis/trackb-keep-a-01",
+  "configuration_path": "configuration.json",
+  "experiment": "KEEP-A-01",
+  "frozen_weights": {
+    "e3_sha256": "7ee1fe84b9cec2220d5a7bd3d9c5e3eb2c3a05e9b54679d0e065e671ed8564b4",
+    "gripper_sha256": "89c1cda35d59f4bed720c63b76100c969df3650fee22c630a384c0cf07fb255f"
+  },
+  "implementation_commit_before_final_report": "0453fbfb26eb3e26db77010265c83044e72e9d48",
+  "parent_v2_commit": "6f4465c52a9c30d0ddd2fcdc1c17a098d41fc73d",
+  "runtime_manifests": {
+    "KEEP-A1/libero_10": {
+      "arm": "V2-E3-Gripper",
+      "attention_backend": "sdpa",
+      "center_crop": true,
+      "checkpoint": "/data/models/huggingface/models--openvla--openvla-7b-finetuned-libero-10/snapshots/80970322773f81baa2e22fe495d0487b93a05cfa",
+      "checkpoint_config_sha256": "03b8e92eb629ea54e45c0a0aea6a174ce0fec75c9cac7bd90ae07c0b6f38c644",
+      "checkpoint_model_index_sha256": "ca8b53fed8133ee2afcd2fc483de8febf7f5bb0f6bcb09f91189772e59e8f659",
+      "checkpoint_norm_stats": {
+        "norm_stats_keys": [
+          "libero_10"
+        ],
+        "selected_key": "libero_10"
+      },
+      "configuration_id": "keep_a_s1",
+      "created_at": "2026-12-23T09:01:00.762251+00:00",
+      "cuda": "12.8",
+      "e3_checkpoint": "/opt/openvla/cache/datasets/trackb_talk2dino_openvla_e3_libero_expanded/checkpoints/best_development.pt",
+      "e3_checkpoint_path": "/opt/openvla/cache/datasets/trackb_talk2dino_openvla_e3_libero_expanded/checkpoints/best_development.pt",
+      "e3_checkpoint_sha256": "7ee1fe84b9cec2220d5a7bd3d9c5e3eb2c3a05e9b54679d0e065e671ed8564b4",
+      "experiment_id": "KEEP-A-01",
+      "gpu": "Orin",
+      "gripper_checkpoint": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/bg_streak5/gripper_relevance_ablation/detector_checkpoints/best_dev.pt",
+      "gripper_checkpoint_path": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/bg_streak5/gripper_relevance_ablation/detector_checkpoints/best_dev.pt",
+      "gripper_checkpoint_sha256": null,
+      "gripper_confidence_threshold": 0.10108617693185806,
+      "horizon": 520,
+      "horizon_source": "official_libero_eval_default",
+      "keep_a_streak_threshold": 1,
+      "model_parameter_dtype": "torch.bfloat16",
+      "protocol_version": "THESIS_EXPERIMENT_MANAGEMENT.md v1.1",
+      "resolved_unnorm_key": "libero_10",
+      "seed": 7,
+      "selector_strategy": "keep_a_s1",
+      "semantic_threshold": 0.475,
+      "settling_steps": 10,
+      "source_files": {
+        "attention_class": {
+          "path": "/opt/openvla/cache/references/transformers-2302fce58afa3a4f8461625b1394f9e9c8a7f1ea/src/transformers/models/llama/modeling_llama.py",
+          "sha256": "8ba89a545ade3f3ee3176fea6c68f61ba36fcf988b1a4b3dadd570fc011c3547"
+        },
+        "decoder_layer_class": {
+          "path": "/opt/openvla/cache/references/transformers-2302fce58afa3a4f8461625b1394f9e9c8a7f1ea/src/transformers/models/llama/modeling_llama.py",
+          "sha256": "8ba89a545ade3f3ee3176fea6c68f61ba36fcf988b1a4b3dadd570fc011c3547"
+        },
+        "model_class": {
+          "path": "/opt/openvla/cache/huggingface/modules/transformers_modules/80970322773f81baa2e22fe495d0487b93a05cfa/modeling_prismatic.py",
+          "sha256": "4700e595653513d81ec39d3c97ad65d7e896d1711bce78853ef75a2e2fb15dda"
+        },
+        "policy_get_action": {
+          "path": "/opt/openvla/cache/references/vla-cache-a490988/src/openvla/experiments/robot/robot_utils.py",
+          "sha256": "41c57909cbc661181d0085db8cb7427553da6a016ed73b6d7df188d36430043d"
+        },
+        "processor_class": {
+          "path": "/opt/openvla/cache/huggingface/modules/transformers_modules/openvla/openvla-7b/47a0ec7fc4ec123775a391911046cf33cf9ed83f/processing_prismatic.py",
+          "sha256": "06563586bbc73d36501a14a231a3174904ede830d33174d0c625ece8e931ef1e"
+        }
+      },
+      "suite": "libero_10",
+      "suite_validation": {
+        "initial_state_count_assumption": 50,
+        "libero_metadata_checked": false,
+        "scenario_count": 9,
+        "scenarios": [
+          {
+            "initial_state_id": 2,
+            "task_id": 1
+          },
+          {
+            "initial_state_id": 12,
+            "task_id": 1
+          },
+          {
+            "initial_state_id": 18,
+            "task_id": 1
+          },
+          {
+            "initial_state_id": 7,
+            "task_id": 7
+          },
+          {
+            "initial_state_id": 19,
+            "task_id": 7
+          },
+          {
+            "initial_state_id": 38,
+            "task_id": 7
+          },
+          {
+            "initial_state_id": 17,
+            "task_id": 0
+          },
+          {
+            "initial_state_id": 25,
+            "task_id": 0
+          },
+          {
+            "initial_state_id": 33,
+            "task_id": 0
+          }
+        ],
+        "suite": "libero_10",
+        "task_count_expected": 10
+      },
+      "torch": "2.6.0",
+      "transformers": "4.47.0",
+      "vla_cache_runtime_methods": {
+        "enabled": true,
+        "methods": [
+          "forward",
+          "prepare_inputs_for_generation",
+          "predict_action"
+        ],
+        "reason": "checkpoint trust_remote_code methods are not cache-compatible; use the pinned VLA-Cache methods for multimodal prefill, KV carry, and action/cache return",
+        "source": "/opt/openvla/cache/references/vla-cache-a490988/src/openvla/prismatic/extern/hf/modeling_prismatic.py",
+        "source_sha256": "d99f23bbd9bd21bccbcdec681b1772d3bbd27cbbfb084bdfe5137dac55c7d680"
+      }
+    },
+    "KEEP-A1/libero_goal": {
+      "arm": "V2-E3-Gripper",
+      "attention_backend": "sdpa",
+      "center_crop": true,
+      "checkpoint": "/data/models/huggingface/models--openvla--openvla-7b-finetuned-libero-goal/snapshots/fa5ae1e7509348889295bba8e08621d8b55e9baf",
+      "checkpoint_config_sha256": "532c17bc2e11a7827295d4e706cfba28521f3fa77d64d0222fa2a47d64d3369f",
+      "checkpoint_model_index_sha256": "ca8b53fed8133ee2afcd2fc483de8febf7f5bb0f6bcb09f91189772e59e8f659",
+      "checkpoint_norm_stats": {
+        "norm_stats_keys": [
+          "libero_goal"
+        ],
+        "selected_key": "libero_goal"
+      },
+      "configuration_id": "keep_a_s1",
+      "created_at": "2026-12-23T08:27:10.513970+00:00",
+      "cuda": "12.8",
+      "e3_checkpoint": "/opt/openvla/cache/datasets/trackb_talk2dino_openvla_e3_libero_expanded/checkpoints/best_development.pt",
+      "e3_checkpoint_path": "/opt/openvla/cache/datasets/trackb_talk2dino_openvla_e3_libero_expanded/checkpoints/best_development.pt",
+      "e3_checkpoint_sha256": "7ee1fe84b9cec2220d5a7bd3d9c5e3eb2c3a05e9b54679d0e065e671ed8564b4",
+      "experiment_id": "KEEP-A-01",
+      "gpu": "Orin",
+      "gripper_checkpoint": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/bg_streak5/gripper_relevance_ablation/detector_checkpoints/best_dev.pt",
+      "gripper_checkpoint_path": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/bg_streak5/gripper_relevance_ablation/detector_checkpoints/best_dev.pt",
+      "gripper_checkpoint_sha256": null,
+      "gripper_confidence_threshold": 0.10108617693185806,
+      "horizon": 300,
+      "horizon_source": "official_libero_eval_default",
+      "keep_a_streak_threshold": 1,
+      "model_parameter_dtype": "torch.bfloat16",
+      "protocol_version": "THESIS_EXPERIMENT_MANAGEMENT.md v1.1",
+      "resolved_unnorm_key": "libero_goal",
+      "seed": 7,
+      "selector_strategy": "keep_a_s1",
+      "semantic_threshold": 0.475,
+      "settling_steps": 10,
+      "source_files": {
+        "attention_class": {
+          "path": "/opt/openvla/cache/references/transformers-2302fce58afa3a4f8461625b1394f9e9c8a7f1ea/src/transformers/models/llama/modeling_llama.py",
+          "sha256": "8ba89a545ade3f3ee3176fea6c68f61ba36fcf988b1a4b3dadd570fc011c3547"
+        },
+        "decoder_layer_class": {
+          "path": "/opt/openvla/cache/references/transformers-2302fce58afa3a4f8461625b1394f9e9c8a7f1ea/src/transformers/models/llama/modeling_llama.py",
+          "sha256": "8ba89a545ade3f3ee3176fea6c68f61ba36fcf988b1a4b3dadd570fc011c3547"
+        },
+        "model_class": {
+          "path": "/opt/openvla/cache/huggingface/modules/transformers_modules/fa5ae1e7509348889295bba8e08621d8b55e9baf/modeling_prismatic.py",
+          "sha256": "4700e595653513d81ec39d3c97ad65d7e896d1711bce78853ef75a2e2fb15dda"
+        },
+        "policy_get_action": {
+          "path": "/opt/openvla/cache/references/vla-cache-a490988/src/openvla/experiments/robot/robot_utils.py",
+          "sha256": "41c57909cbc661181d0085db8cb7427553da6a016ed73b6d7df188d36430043d"
+        },
+        "processor_class": {
+          "path": "/opt/openvla/cache/huggingface/modules/transformers_modules/openvla/openvla-7b/47a0ec7fc4ec123775a391911046cf33cf9ed83f/processing_prismatic.py",
+          "sha256": "06563586bbc73d36501a14a231a3174904ede830d33174d0c625ece8e931ef1e"
+        }
+      },
+      "suite": "libero_goal",
+      "suite_validation": {
+        "initial_state_count_assumption": 50,
+        "libero_metadata_checked": false,
+        "scenario_count": 9,
+        "scenarios": [
+          {
+            "initial_state_id": 4,
+            "task_id": 4
+          },
+          {
+            "initial_state_id": 16,
+            "task_id": 4
+          },
+          {
+            "initial_state_id": 23,
+            "task_id": 4
+          },
+          {
+            "initial_state_id": 10,
+            "task_id": 5
+          },
+          {
+            "initial_state_id": 26,
+            "task_id": 5
+          },
+          {
+            "initial_state_id": 28,
+            "task_id": 5
+          },
+          {
+            "initial_state_id": 15,
+            "task_id": 8
+          },
+          {
+            "initial_state_id": 36,
+            "task_id": 8
+          },
+          {
+            "initial_state_id": 44,
+            "task_id": 8
+          }
+        ],
+        "suite": "libero_goal",
+        "task_count_expected": 10
+      },
+      "torch": "2.6.0",
+      "transformers": "4.47.0",
+      "vla_cache_runtime_methods": {
+        "enabled": true,
+        "methods": [
+          "forward",
+          "prepare_inputs_for_generation",
+          "predict_action"
+        ],
+        "reason": "checkpoint trust_remote_code methods are not cache-compatible; use the pinned VLA-Cache methods for multimodal prefill, KV carry, and action/cache return",
+        "source": "/opt/openvla/cache/references/vla-cache-a490988/src/openvla/prismatic/extern/hf/modeling_prismatic.py",
+        "source_sha256": "d99f23bbd9bd21bccbcdec681b1772d3bbd27cbbfb084bdfe5137dac55c7d680"
+      }
+    },
+    "KEEP-A1/libero_object": {
+      "arm": "V2-E3-Gripper",
+      "attention_backend": "sdpa",
+      "center_crop": true,
+      "checkpoint": "/data/models/huggingface/models--openvla--openvla-7b-finetuned-libero-object/snapshots/287d6cfdf12d07b1449505f66d9bf3550257e9b3",
+      "checkpoint_config_sha256": "4d6cc69e17f61897508f9d851514bc5d690ab5373b4d217adf366db099c52357",
+      "checkpoint_model_index_sha256": "ca8b53fed8133ee2afcd2fc483de8febf7f5bb0f6bcb09f91189772e59e8f659",
+      "checkpoint_norm_stats": {
+        "norm_stats_keys": [
+          "libero_object"
+        ],
+        "selected_key": "libero_object"
+      },
+      "configuration_id": "keep_a_s1",
+      "created_at": "2026-12-23T07:50:11.412875+00:00",
+      "cuda": "12.8",
+      "e3_checkpoint": "/opt/openvla/cache/datasets/trackb_talk2dino_openvla_e3_libero_expanded/checkpoints/best_development.pt",
+      "e3_checkpoint_path": "/opt/openvla/cache/datasets/trackb_talk2dino_openvla_e3_libero_expanded/checkpoints/best_development.pt",
+      "e3_checkpoint_sha256": "7ee1fe84b9cec2220d5a7bd3d9c5e3eb2c3a05e9b54679d0e065e671ed8564b4",
+      "experiment_id": "KEEP-A-01",
+      "gpu": "Orin",
+      "gripper_checkpoint": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/bg_streak5/gripper_relevance_ablation/detector_checkpoints/best_dev.pt",
+      "gripper_checkpoint_path": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/bg_streak5/gripper_relevance_ablation/detector_checkpoints/best_dev.pt",
+      "gripper_checkpoint_sha256": null,
+      "gripper_confidence_threshold": 0.10108617693185806,
+      "horizon": 280,
+      "horizon_source": "official_libero_eval_default",
+      "keep_a_streak_threshold": 1,
+      "model_parameter_dtype": "torch.bfloat16",
+      "protocol_version": "THESIS_EXPERIMENT_MANAGEMENT.md v1.1",
+      "resolved_unnorm_key": "libero_object",
+      "seed": 7,
+      "selector_strategy": "keep_a_s1",
+      "semantic_threshold": 0.475,
+      "settling_steps": 10,
+      "source_files": {
+        "attention_class": {
+          "path": "/opt/openvla/cache/references/transformers-2302fce58afa3a4f8461625b1394f9e9c8a7f1ea/src/transformers/models/llama/modeling_llama.py",
+          "sha256": "8ba89a545ade3f3ee3176fea6c68f61ba36fcf988b1a4b3dadd570fc011c3547"
+        },
+        "decoder_layer_class": {
+          "path": "/opt/openvla/cache/references/transformers-2302fce58afa3a4f8461625b1394f9e9c8a7f1ea/src/transformers/models/llama/modeling_llama.py",
+          "sha256": "8ba89a545ade3f3ee3176fea6c68f61ba36fcf988b1a4b3dadd570fc011c3547"
+        },
+        "model_class": {
+          "path": "/opt/openvla/cache/huggingface/modules/transformers_modules/287d6cfdf12d07b1449505f66d9bf3550257e9b3/modeling_prismatic.py",
+          "sha256": "4700e595653513d81ec39d3c97ad65d7e896d1711bce78853ef75a2e2fb15dda"
+        },
+        "policy_get_action": {
+          "path": "/opt/openvla/cache/references/vla-cache-a490988/src/openvla/experiments/robot/robot_utils.py",
+          "sha256": "41c57909cbc661181d0085db8cb7427553da6a016ed73b6d7df188d36430043d"
+        },
+        "processor_class": {
+          "path": "/opt/openvla/cache/huggingface/modules/transformers_modules/openvla/openvla-7b/47a0ec7fc4ec123775a391911046cf33cf9ed83f/processing_prismatic.py",
+          "sha256": "06563586bbc73d36501a14a231a3174904ede830d33174d0c625ece8e931ef1e"
+        }
+      },
+      "suite": "libero_object",
+      "suite_validation": {
+        "initial_state_count_assumption": 50,
+        "libero_metadata_checked": false,
+        "scenario_count": 9,
+        "scenarios": [
+          {
+            "initial_state_id": 10,
+            "task_id": 3
+          },
+          {
+            "initial_state_id": 24,
+            "task_id": 3
+          },
+          {
+            "initial_state_id": 26,
+            "task_id": 3
+          },
+          {
+            "initial_state_id": 5,
+            "task_id": 5
+          },
+          {
+            "initial_state_id": 6,
+            "task_id": 5
+          },
+          {
+            "initial_state_id": 25,
+            "task_id": 5
+          },
+          {
+            "initial_state_id": 31,
+            "task_id": 2
+          },
+          {
+            "initial_state_id": 35,
+            "task_id": 2
+          },
+          {
+            "initial_state_id": 37,
+            "task_id": 2
+          }
+        ],
+        "suite": "libero_object",
+        "task_count_expected": 10
+      },
+      "torch": "2.6.0",
+      "transformers": "4.47.0",
+      "vla_cache_runtime_methods": {
+        "enabled": true,
+        "methods": [
+          "forward",
+          "prepare_inputs_for_generation",
+          "predict_action"
+        ],
+        "reason": "checkpoint trust_remote_code methods are not cache-compatible; use the pinned VLA-Cache methods for multimodal prefill, KV carry, and action/cache return",
+        "source": "/opt/openvla/cache/references/vla-cache-a490988/src/openvla/prismatic/extern/hf/modeling_prismatic.py",
+        "source_sha256": "d99f23bbd9bd21bccbcdec681b1772d3bbd27cbbfb084bdfe5137dac55c7d680"
+      }
+    },
+    "KEEP-A1/libero_spatial": {
+      "arm": "V2-E3-Gripper",
+      "attention_backend": "sdpa",
+      "center_crop": true,
+      "checkpoint": "/data/models/huggingface/models--openvla--openvla-7b-finetuned-libero-spatial/snapshots/962318cec55ac10993ff0f5f43eda9a270b4c873",
+      "checkpoint_config_sha256": "0c14337b023e36172d39b458ba316b278d08367453f0a85f6661cbb0efebc067",
+      "checkpoint_model_index_sha256": "ca8b53fed8133ee2afcd2fc483de8febf7f5bb0f6bcb09f91189772e59e8f659",
+      "checkpoint_norm_stats": {
+        "norm_stats_keys": [
+          "libero_spatial"
+        ],
+        "selected_key": "libero_spatial"
+      },
+      "configuration_id": "keep_a_s1",
+      "created_at": "2026-12-23T07:32:30.260723+00:00",
+      "cuda": "12.8",
+      "e3_checkpoint": "/opt/openvla/cache/datasets/trackb_talk2dino_openvla_e3_libero_expanded/checkpoints/best_development.pt",
+      "e3_checkpoint_path": "/opt/openvla/cache/datasets/trackb_talk2dino_openvla_e3_libero_expanded/checkpoints/best_development.pt",
+      "e3_checkpoint_sha256": "7ee1fe84b9cec2220d5a7bd3d9c5e3eb2c3a05e9b54679d0e065e671ed8564b4",
+      "experiment_id": "KEEP-A-01",
+      "gpu": "Orin",
+      "gripper_checkpoint": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/bg_streak5/gripper_relevance_ablation/detector_checkpoints/best_dev.pt",
+      "gripper_checkpoint_path": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/bg_streak5/gripper_relevance_ablation/detector_checkpoints/best_dev.pt",
+      "gripper_checkpoint_sha256": null,
+      "gripper_confidence_threshold": 0.10108617693185806,
+      "horizon": 220,
+      "horizon_source": "official_libero_eval_default",
+      "keep_a_streak_threshold": 1,
+      "model_parameter_dtype": "torch.bfloat16",
+      "protocol_version": "THESIS_EXPERIMENT_MANAGEMENT.md v1.1",
+      "resolved_unnorm_key": "libero_spatial",
+      "seed": 7,
+      "selector_strategy": "keep_a_s1",
+      "semantic_threshold": 0.475,
+      "settling_steps": 10,
+      "source_files": {
+        "attention_class": {
+          "path": "/opt/openvla/cache/references/transformers-2302fce58afa3a4f8461625b1394f9e9c8a7f1ea/src/transformers/models/llama/modeling_llama.py",
+          "sha256": "8ba89a545ade3f3ee3176fea6c68f61ba36fcf988b1a4b3dadd570fc011c3547"
+        },
+        "decoder_layer_class": {
+          "path": "/opt/openvla/cache/references/transformers-2302fce58afa3a4f8461625b1394f9e9c8a7f1ea/src/transformers/models/llama/modeling_llama.py",
+          "sha256": "8ba89a545ade3f3ee3176fea6c68f61ba36fcf988b1a4b3dadd570fc011c3547"
+        },
+        "model_class": {
+          "path": "/opt/openvla/cache/huggingface/modules/transformers_modules/962318cec55ac10993ff0f5f43eda9a270b4c873/modeling_prismatic.py",
+          "sha256": "4700e595653513d81ec39d3c97ad65d7e896d1711bce78853ef75a2e2fb15dda"
+        },
+        "policy_get_action": {
+          "path": "/opt/openvla/cache/references/vla-cache-a490988/src/openvla/experiments/robot/robot_utils.py",
+          "sha256": "41c57909cbc661181d0085db8cb7427553da6a016ed73b6d7df188d36430043d"
+        },
+        "processor_class": {
+          "path": "/opt/openvla/cache/huggingface/modules/transformers_modules/openvla/openvla-7b/47a0ec7fc4ec123775a391911046cf33cf9ed83f/processing_prismatic.py",
+          "sha256": "06563586bbc73d36501a14a231a3174904ede830d33174d0c625ece8e931ef1e"
+        }
+      },
+      "suite": "libero_spatial",
+      "suite_validation": {
+        "initial_state_count_assumption": 50,
+        "libero_metadata_checked": false,
+        "scenario_count": 9,
+        "scenarios": [
+          {
+            "initial_state_id": 13,
+            "task_id": 9
+          },
+          {
+            "initial_state_id": 27,
+            "task_id": 9
+          },
+          {
+            "initial_state_id": 34,
+            "task_id": 9
+          },
+          {
+            "initial_state_id": 28,
+            "task_id": 0
+          },
+          {
+            "initial_state_id": 29,
+            "task_id": 0
+          },
+          {
+            "initial_state_id": 32,
+            "task_id": 0
+          },
+          {
+            "initial_state_id": 5,
+            "task_id": 7
+          },
+          {
+            "initial_state_id": 10,
+            "task_id": 7
+          },
+          {
+            "initial_state_id": 24,
+            "task_id": 7
+          }
+        ],
+        "suite": "libero_spatial",
+        "task_count_expected": 10
+      },
+      "torch": "2.6.0",
+      "transformers": "4.47.0",
+      "vla_cache_runtime_methods": {
+        "enabled": true,
+        "methods": [
+          "forward",
+          "prepare_inputs_for_generation",
+          "predict_action"
+        ],
+        "reason": "checkpoint trust_remote_code methods are not cache-compatible; use the pinned VLA-Cache methods for multimodal prefill, KV carry, and action/cache return",
+        "source": "/opt/openvla/cache/references/vla-cache-a490988/src/openvla/prismatic/extern/hf/modeling_prismatic.py",
+        "source_sha256": "d99f23bbd9bd21bccbcdec681b1772d3bbd27cbbfb084bdfe5137dac55c7d680"
+      }
+    },
+    "KEEP-A3/libero_10": {
+      "arm": "V2-E3-Gripper",
+      "attention_backend": "sdpa",
+      "center_crop": true,
+      "checkpoint": "/data/models/huggingface/models--openvla--openvla-7b-finetuned-libero-10/snapshots/80970322773f81baa2e22fe495d0487b93a05cfa",
+      "checkpoint_config_sha256": "03b8e92eb629ea54e45c0a0aea6a174ce0fec75c9cac7bd90ae07c0b6f38c644",
+      "checkpoint_model_index_sha256": "ca8b53fed8133ee2afcd2fc483de8febf7f5bb0f6bcb09f91189772e59e8f659",
+      "checkpoint_norm_stats": {
+        "norm_stats_keys": [
+          "libero_10"
+        ],
+        "selected_key": "libero_10"
+      },
+      "configuration_id": "keep_a_s3",
+      "created_at": "2026-12-23T11:40:19.272952+00:00",
+      "cuda": "12.8",
+      "e3_checkpoint": "/opt/openvla/cache/datasets/trackb_talk2dino_openvla_e3_libero_expanded/checkpoints/best_development.pt",
+      "e3_checkpoint_path": "/opt/openvla/cache/datasets/trackb_talk2dino_openvla_e3_libero_expanded/checkpoints/best_development.pt",
+      "e3_checkpoint_sha256": "7ee1fe84b9cec2220d5a7bd3d9c5e3eb2c3a05e9b54679d0e065e671ed8564b4",
+      "experiment_id": "KEEP-A-01",
+      "gpu": "Orin",
+      "gripper_checkpoint": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/bg_streak5/gripper_relevance_ablation/detector_checkpoints/best_dev.pt",
+      "gripper_checkpoint_path": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/bg_streak5/gripper_relevance_ablation/detector_checkpoints/best_dev.pt",
+      "gripper_checkpoint_sha256": null,
+      "gripper_confidence_threshold": 0.10108617693185806,
+      "horizon": 520,
+      "horizon_source": "official_libero_eval_default",
+      "keep_a_streak_threshold": 3,
+      "model_parameter_dtype": "torch.bfloat16",
+      "protocol_version": "THESIS_EXPERIMENT_MANAGEMENT.md v1.1",
+      "resolved_unnorm_key": "libero_10",
+      "seed": 7,
+      "selector_strategy": "keep_a_s3",
+      "semantic_threshold": 0.475,
+      "settling_steps": 10,
+      "source_files": {
+        "attention_class": {
+          "path": "/opt/openvla/cache/references/transformers-2302fce58afa3a4f8461625b1394f9e9c8a7f1ea/src/transformers/models/llama/modeling_llama.py",
+          "sha256": "8ba89a545ade3f3ee3176fea6c68f61ba36fcf988b1a4b3dadd570fc011c3547"
+        },
+        "decoder_layer_class": {
+          "path": "/opt/openvla/cache/references/transformers-2302fce58afa3a4f8461625b1394f9e9c8a7f1ea/src/transformers/models/llama/modeling_llama.py",
+          "sha256": "8ba89a545ade3f3ee3176fea6c68f61ba36fcf988b1a4b3dadd570fc011c3547"
+        },
+        "model_class": {
+          "path": "/opt/openvla/cache/huggingface/modules/transformers_modules/80970322773f81baa2e22fe495d0487b93a05cfa/modeling_prismatic.py",
+          "sha256": "4700e595653513d81ec39d3c97ad65d7e896d1711bce78853ef75a2e2fb15dda"
+        },
+        "policy_get_action": {
+          "path": "/opt/openvla/cache/references/vla-cache-a490988/src/openvla/experiments/robot/robot_utils.py",
+          "sha256": "41c57909cbc661181d0085db8cb7427553da6a016ed73b6d7df188d36430043d"
+        },
+        "processor_class": {
+          "path": "/opt/openvla/cache/huggingface/modules/transformers_modules/openvla/openvla-7b/47a0ec7fc4ec123775a391911046cf33cf9ed83f/processing_prismatic.py",
+          "sha256": "06563586bbc73d36501a14a231a3174904ede830d33174d0c625ece8e931ef1e"
+        }
+      },
+      "suite": "libero_10",
+      "suite_validation": {
+        "initial_state_count_assumption": 50,
+        "libero_metadata_checked": false,
+        "scenario_count": 9,
+        "scenarios": [
+          {
+            "initial_state_id": 2,
+            "task_id": 1
+          },
+          {
+            "initial_state_id": 12,
+            "task_id": 1
+          },
+          {
+            "initial_state_id": 18,
+            "task_id": 1
+          },
+          {
+            "initial_state_id": 7,
+            "task_id": 7
+          },
+          {
+            "initial_state_id": 19,
+            "task_id": 7
+          },
+          {
+            "initial_state_id": 38,
+            "task_id": 7
+          },
+          {
+            "initial_state_id": 17,
+            "task_id": 0
+          },
+          {
+            "initial_state_id": 25,
+            "task_id": 0
+          },
+          {
+            "initial_state_id": 33,
+            "task_id": 0
+          }
+        ],
+        "suite": "libero_10",
+        "task_count_expected": 10
+      },
+      "torch": "2.6.0",
+      "transformers": "4.47.0",
+      "vla_cache_runtime_methods": {
+        "enabled": true,
+        "methods": [
+          "forward",
+          "prepare_inputs_for_generation",
+          "predict_action"
+        ],
+        "reason": "checkpoint trust_remote_code methods are not cache-compatible; use the pinned VLA-Cache methods for multimodal prefill, KV carry, and action/cache return",
+        "source": "/opt/openvla/cache/references/vla-cache-a490988/src/openvla/prismatic/extern/hf/modeling_prismatic.py",
+        "source_sha256": "d99f23bbd9bd21bccbcdec681b1772d3bbd27cbbfb084bdfe5137dac55c7d680"
+      }
+    },
+    "KEEP-A3/libero_goal": {
+      "arm": "V2-E3-Gripper",
+      "attention_backend": "sdpa",
+      "center_crop": true,
+      "checkpoint": "/data/models/huggingface/models--openvla--openvla-7b-finetuned-libero-goal/snapshots/fa5ae1e7509348889295bba8e08621d8b55e9baf",
+      "checkpoint_config_sha256": "532c17bc2e11a7827295d4e706cfba28521f3fa77d64d0222fa2a47d64d3369f",
+      "checkpoint_model_index_sha256": "ca8b53fed8133ee2afcd2fc483de8febf7f5bb0f6bcb09f91189772e59e8f659",
+      "checkpoint_norm_stats": {
+        "norm_stats_keys": [
+          "libero_goal"
+        ],
+        "selected_key": "libero_goal"
+      },
+      "configuration_id": "keep_a_s3",
+      "created_at": "2026-12-23T11:15:44.455499+00:00",
+      "cuda": "12.8",
+      "e3_checkpoint": "/opt/openvla/cache/datasets/trackb_talk2dino_openvla_e3_libero_expanded/checkpoints/best_development.pt",
+      "e3_checkpoint_path": "/opt/openvla/cache/datasets/trackb_talk2dino_openvla_e3_libero_expanded/checkpoints/best_development.pt",
+      "e3_checkpoint_sha256": "7ee1fe84b9cec2220d5a7bd3d9c5e3eb2c3a05e9b54679d0e065e671ed8564b4",
+      "experiment_id": "KEEP-A-01",
+      "gpu": "Orin",
+      "gripper_checkpoint": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/bg_streak5/gripper_relevance_ablation/detector_checkpoints/best_dev.pt",
+      "gripper_checkpoint_path": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/bg_streak5/gripper_relevance_ablation/detector_checkpoints/best_dev.pt",
+      "gripper_checkpoint_sha256": null,
+      "gripper_confidence_threshold": 0.10108617693185806,
+      "horizon": 300,
+      "horizon_source": "official_libero_eval_default",
+      "keep_a_streak_threshold": 3,
+      "model_parameter_dtype": "torch.bfloat16",
+      "protocol_version": "THESIS_EXPERIMENT_MANAGEMENT.md v1.1",
+      "resolved_unnorm_key": "libero_goal",
+      "seed": 7,
+      "selector_strategy": "keep_a_s3",
+      "semantic_threshold": 0.475,
+      "settling_steps": 10,
+      "source_files": {
+        "attention_class": {
+          "path": "/opt/openvla/cache/references/transformers-2302fce58afa3a4f8461625b1394f9e9c8a7f1ea/src/transformers/models/llama/modeling_llama.py",
+          "sha256": "8ba89a545ade3f3ee3176fea6c68f61ba36fcf988b1a4b3dadd570fc011c3547"
+        },
+        "decoder_layer_class": {
+          "path": "/opt/openvla/cache/references/transformers-2302fce58afa3a4f8461625b1394f9e9c8a7f1ea/src/transformers/models/llama/modeling_llama.py",
+          "sha256": "8ba89a545ade3f3ee3176fea6c68f61ba36fcf988b1a4b3dadd570fc011c3547"
+        },
+        "model_class": {
+          "path": "/opt/openvla/cache/huggingface/modules/transformers_modules/fa5ae1e7509348889295bba8e08621d8b55e9baf/modeling_prismatic.py",
+          "sha256": "4700e595653513d81ec39d3c97ad65d7e896d1711bce78853ef75a2e2fb15dda"
+        },
+        "policy_get_action": {
+          "path": "/opt/openvla/cache/references/vla-cache-a490988/src/openvla/experiments/robot/robot_utils.py",
+          "sha256": "41c57909cbc661181d0085db8cb7427553da6a016ed73b6d7df188d36430043d"
+        },
+        "processor_class": {
+          "path": "/opt/openvla/cache/huggingface/modules/transformers_modules/openvla/openvla-7b/47a0ec7fc4ec123775a391911046cf33cf9ed83f/processing_prismatic.py",
+          "sha256": "06563586bbc73d36501a14a231a3174904ede830d33174d0c625ece8e931ef1e"
+        }
+      },
+      "suite": "libero_goal",
+      "suite_validation": {
+        "initial_state_count_assumption": 50,
+        "libero_metadata_checked": false,
+        "scenario_count": 9,
+        "scenarios": [
+          {
+            "initial_state_id": 4,
+            "task_id": 4
+          },
+          {
+            "initial_state_id": 16,
+            "task_id": 4
+          },
+          {
+            "initial_state_id": 23,
+            "task_id": 4
+          },
+          {
+            "initial_state_id": 10,
+            "task_id": 5
+          },
+          {
+            "initial_state_id": 26,
+            "task_id": 5
+          },
+          {
+            "initial_state_id": 28,
+            "task_id": 5
+          },
+          {
+            "initial_state_id": 15,
+            "task_id": 8
+          },
+          {
+            "initial_state_id": 36,
+            "task_id": 8
+          },
+          {
+            "initial_state_id": 44,
+            "task_id": 8
+          }
+        ],
+        "suite": "libero_goal",
+        "task_count_expected": 10
+      },
+      "torch": "2.6.0",
+      "transformers": "4.47.0",
+      "vla_cache_runtime_methods": {
+        "enabled": true,
+        "methods": [
+          "forward",
+          "prepare_inputs_for_generation",
+          "predict_action"
+        ],
+        "reason": "checkpoint trust_remote_code methods are not cache-compatible; use the pinned VLA-Cache methods for multimodal prefill, KV carry, and action/cache return",
+        "source": "/opt/openvla/cache/references/vla-cache-a490988/src/openvla/prismatic/extern/hf/modeling_prismatic.py",
+        "source_sha256": "d99f23bbd9bd21bccbcdec681b1772d3bbd27cbbfb084bdfe5137dac55c7d680"
+      }
+    },
+    "KEEP-A3/libero_object": {
+      "arm": "V2-E3-Gripper",
+      "attention_backend": "sdpa",
+      "center_crop": true,
+      "checkpoint": "/data/models/huggingface/models--openvla--openvla-7b-finetuned-libero-object/snapshots/287d6cfdf12d07b1449505f66d9bf3550257e9b3",
+      "checkpoint_config_sha256": "4d6cc69e17f61897508f9d851514bc5d690ab5373b4d217adf366db099c52357",
+      "checkpoint_model_index_sha256": "ca8b53fed8133ee2afcd2fc483de8febf7f5bb0f6bcb09f91189772e59e8f659",
+      "checkpoint_norm_stats": {
+        "norm_stats_keys": [
+          "libero_object"
+        ],
+        "selected_key": "libero_object"
+      },
+      "configuration_id": "keep_a_s3",
+      "created_at": "2026-12-23T10:41:21.378680+00:00",
+      "cuda": "12.8",
+      "e3_checkpoint": "/opt/openvla/cache/datasets/trackb_talk2dino_openvla_e3_libero_expanded/checkpoints/best_development.pt",
+      "e3_checkpoint_path": "/opt/openvla/cache/datasets/trackb_talk2dino_openvla_e3_libero_expanded/checkpoints/best_development.pt",
+      "e3_checkpoint_sha256": "7ee1fe84b9cec2220d5a7bd3d9c5e3eb2c3a05e9b54679d0e065e671ed8564b4",
+      "experiment_id": "KEEP-A-01",
+      "gpu": "Orin",
+      "gripper_checkpoint": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/bg_streak5/gripper_relevance_ablation/detector_checkpoints/best_dev.pt",
+      "gripper_checkpoint_path": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/bg_streak5/gripper_relevance_ablation/detector_checkpoints/best_dev.pt",
+      "gripper_checkpoint_sha256": null,
+      "gripper_confidence_threshold": 0.10108617693185806,
+      "horizon": 280,
+      "horizon_source": "official_libero_eval_default",
+      "keep_a_streak_threshold": 3,
+      "model_parameter_dtype": "torch.bfloat16",
+      "protocol_version": "THESIS_EXPERIMENT_MANAGEMENT.md v1.1",
+      "resolved_unnorm_key": "libero_object",
+      "seed": 7,
+      "selector_strategy": "keep_a_s3",
+      "semantic_threshold": 0.475,
+      "settling_steps": 10,
+      "source_files": {
+        "attention_class": {
+          "path": "/opt/openvla/cache/references/transformers-2302fce58afa3a4f8461625b1394f9e9c8a7f1ea/src/transformers/models/llama/modeling_llama.py",
+          "sha256": "8ba89a545ade3f3ee3176fea6c68f61ba36fcf988b1a4b3dadd570fc011c3547"
+        },
+        "decoder_layer_class": {
+          "path": "/opt/openvla/cache/references/transformers-2302fce58afa3a4f8461625b1394f9e9c8a7f1ea/src/transformers/models/llama/modeling_llama.py",
+          "sha256": "8ba89a545ade3f3ee3176fea6c68f61ba36fcf988b1a4b3dadd570fc011c3547"
+        },
+        "model_class": {
+          "path": "/opt/openvla/cache/huggingface/modules/transformers_modules/287d6cfdf12d07b1449505f66d9bf3550257e9b3/modeling_prismatic.py",
+          "sha256": "4700e595653513d81ec39d3c97ad65d7e896d1711bce78853ef75a2e2fb15dda"
+        },
+        "policy_get_action": {
+          "path": "/opt/openvla/cache/references/vla-cache-a490988/src/openvla/experiments/robot/robot_utils.py",
+          "sha256": "41c57909cbc661181d0085db8cb7427553da6a016ed73b6d7df188d36430043d"
+        },
+        "processor_class": {
+          "path": "/opt/openvla/cache/huggingface/modules/transformers_modules/openvla/openvla-7b/47a0ec7fc4ec123775a391911046cf33cf9ed83f/processing_prismatic.py",
+          "sha256": "06563586bbc73d36501a14a231a3174904ede830d33174d0c625ece8e931ef1e"
+        }
+      },
+      "suite": "libero_object",
+      "suite_validation": {
+        "initial_state_count_assumption": 50,
+        "libero_metadata_checked": false,
+        "scenario_count": 9,
+        "scenarios": [
+          {
+            "initial_state_id": 10,
+            "task_id": 3
+          },
+          {
+            "initial_state_id": 24,
+            "task_id": 3
+          },
+          {
+            "initial_state_id": 26,
+            "task_id": 3
+          },
+          {
+            "initial_state_id": 5,
+            "task_id": 5
+          },
+          {
+            "initial_state_id": 6,
+            "task_id": 5
+          },
+          {
+            "initial_state_id": 25,
+            "task_id": 5
+          },
+          {
+            "initial_state_id": 31,
+            "task_id": 2
+          },
+          {
+            "initial_state_id": 35,
+            "task_id": 2
+          },
+          {
+            "initial_state_id": 37,
+            "task_id": 2
+          }
+        ],
+        "suite": "libero_object",
+        "task_count_expected": 10
+      },
+      "torch": "2.6.0",
+      "transformers": "4.47.0",
+      "vla_cache_runtime_methods": {
+        "enabled": true,
+        "methods": [
+          "forward",
+          "prepare_inputs_for_generation",
+          "predict_action"
+        ],
+        "reason": "checkpoint trust_remote_code methods are not cache-compatible; use the pinned VLA-Cache methods for multimodal prefill, KV carry, and action/cache return",
+        "source": "/opt/openvla/cache/references/vla-cache-a490988/src/openvla/prismatic/extern/hf/modeling_prismatic.py",
+        "source_sha256": "d99f23bbd9bd21bccbcdec681b1772d3bbd27cbbfb084bdfe5137dac55c7d680"
+      }
+    },
+    "KEEP-A3/libero_spatial": {
+      "arm": "V2-E3-Gripper",
+      "attention_backend": "sdpa",
+      "center_crop": true,
+      "checkpoint": "/data/models/huggingface/models--openvla--openvla-7b-finetuned-libero-spatial/snapshots/962318cec55ac10993ff0f5f43eda9a270b4c873",
+      "checkpoint_config_sha256": "0c14337b023e36172d39b458ba316b278d08367453f0a85f6661cbb0efebc067",
+      "checkpoint_model_index_sha256": "ca8b53fed8133ee2afcd2fc483de8febf7f5bb0f6bcb09f91189772e59e8f659",
+      "checkpoint_norm_stats": {
+        "norm_stats_keys": [
+          "libero_spatial"
+        ],
+        "selected_key": "libero_spatial"
+      },
+      "configuration_id": "keep_a_s3",
+      "created_at": "2026-12-23T10:13:43.366741+00:00",
+      "cuda": "12.8",
+      "e3_checkpoint": "/opt/openvla/cache/datasets/trackb_talk2dino_openvla_e3_libero_expanded/checkpoints/best_development.pt",
+      "e3_checkpoint_path": "/opt/openvla/cache/datasets/trackb_talk2dino_openvla_e3_libero_expanded/checkpoints/best_development.pt",
+      "e3_checkpoint_sha256": "7ee1fe84b9cec2220d5a7bd3d9c5e3eb2c3a05e9b54679d0e065e671ed8564b4",
+      "experiment_id": "KEEP-A-01",
+      "gpu": "Orin",
+      "gripper_checkpoint": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/bg_streak5/gripper_relevance_ablation/detector_checkpoints/best_dev.pt",
+      "gripper_checkpoint_path": "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/bg_streak5/gripper_relevance_ablation/detector_checkpoints/best_dev.pt",
+      "gripper_checkpoint_sha256": null,
+      "gripper_confidence_threshold": 0.10108617693185806,
+      "horizon": 220,
+      "horizon_source": "official_libero_eval_default",
+      "keep_a_streak_threshold": 3,
+      "model_parameter_dtype": "torch.bfloat16",
+      "protocol_version": "THESIS_EXPERIMENT_MANAGEMENT.md v1.1",
+      "resolved_unnorm_key": "libero_spatial",
+      "seed": 7,
+      "selector_strategy": "keep_a_s3",
+      "semantic_threshold": 0.475,
+      "settling_steps": 10,
+      "source_files": {
+        "attention_class": {
+          "path": "/opt/openvla/cache/references/transformers-2302fce58afa3a4f8461625b1394f9e9c8a7f1ea/src/transformers/models/llama/modeling_llama.py",
+          "sha256": "8ba89a545ade3f3ee3176fea6c68f61ba36fcf988b1a4b3dadd570fc011c3547"
+        },
+        "decoder_layer_class": {
+          "path": "/opt/openvla/cache/references/transformers-2302fce58afa3a4f8461625b1394f9e9c8a7f1ea/src/transformers/models/llama/modeling_llama.py",
+          "sha256": "8ba89a545ade3f3ee3176fea6c68f61ba36fcf988b1a4b3dadd570fc011c3547"
+        },
+        "model_class": {
+          "path": "/opt/openvla/cache/huggingface/modules/transformers_modules/962318cec55ac10993ff0f5f43eda9a270b4c873/modeling_prismatic.py",
+          "sha256": "4700e595653513d81ec39d3c97ad65d7e896d1711bce78853ef75a2e2fb15dda"
+        },
+        "policy_get_action": {
+          "path": "/opt/openvla/cache/references/vla-cache-a490988/src/openvla/experiments/robot/robot_utils.py",
+          "sha256": "41c57909cbc661181d0085db8cb7427553da6a016ed73b6d7df188d36430043d"
+        },
+        "processor_class": {
+          "path": "/opt/openvla/cache/huggingface/modules/transformers_modules/openvla/openvla-7b/47a0ec7fc4ec123775a391911046cf33cf9ed83f/processing_prismatic.py",
+          "sha256": "06563586bbc73d36501a14a231a3174904ede830d33174d0c625ece8e931ef1e"
+        }
+      },
+      "suite": "libero_spatial",
+      "suite_validation": {
+        "initial_state_count_assumption": 50,
+        "libero_metadata_checked": false,
+        "scenario_count": 9,
+        "scenarios": [
+          {
+            "initial_state_id": 13,
+            "task_id": 9
+          },
+          {
+            "initial_state_id": 27,
+            "task_id": 9
+          },
+          {
+            "initial_state_id": 34,
+            "task_id": 9
+          },
+          {
+            "initial_state_id": 28,
+            "task_id": 0
+          },
+          {
+            "initial_state_id": 29,
+            "task_id": 0
+          },
+          {
+            "initial_state_id": 32,
+            "task_id": 0
+          },
+          {
+            "initial_state_id": 5,
+            "task_id": 7
+          },
+          {
+            "initial_state_id": 10,
+            "task_id": 7
+          },
+          {
+            "initial_state_id": 24,
+            "task_id": 7
+          }
+        ],
+        "suite": "libero_spatial",
+        "task_count_expected": 10
+      },
+      "torch": "2.6.0",
+      "transformers": "4.47.0",
+      "vla_cache_runtime_methods": {
+        "enabled": true,
+        "methods": [
+          "forward",
+          "prepare_inputs_for_generation",
+          "predict_action"
+        ],
+        "reason": "checkpoint trust_remote_code methods are not cache-compatible; use the pinned VLA-Cache methods for multimodal prefill, KV carry, and action/cache return",
+        "source": "/opt/openvla/cache/references/vla-cache-a490988/src/openvla/prismatic/extern/hf/modeling_prismatic.py",
+        "source_sha256": "d99f23bbd9bd21bccbcdec681b1772d3bbd27cbbfb084bdfe5137dac55c7d680"
+      }
+    }
+  },
+  "scenario_counts": {
+    "historical_v2": 200,
+    "keep_a_s1": 36,
+    "keep_a_s3": 36
+  },
+  "seed": 7,
+  "selection_path": "benchmark_selection.json",
+  "settling_steps": 10
+}

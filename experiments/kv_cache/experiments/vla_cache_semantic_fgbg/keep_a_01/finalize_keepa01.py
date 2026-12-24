@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build KEEP-A-01 compact analysis and audit reports from completed artifacts."""
 from __future__ import annotations
-import argparse, csv, hashlib, json, math, statistics, subprocess, random
+import argparse, csv, hashlib, json, math, statistics, subprocess, random, sys
 from collections import defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
@@ -87,7 +87,7 @@ def layer_svg(values):
     return f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}"><rect width="100%" height="100%" fill="white"/><text x="540" y="30" text-anchor="middle" font-size="20" font-weight="bold">Measured K/V row omission by decoder layer</text><text x="22" y="235" transform="rotate(-90 22 235)" text-anchor="middle" font-size="14">Omitted fraction vs full prompt rows</text>{"".join(parts)}</svg>\n'
 
 def main():
-    ap=argparse.ArgumentParser(); ap.add_argument("--root",type=Path,required=True); a=ap.parse_args(); root=a.root
+    ap=argparse.ArgumentParser(); ap.add_argument("--root",type=Path,required=True); a=ap.parse_args(); root=a.root.resolve()
     v2=load_episodes(root,"V2"); a1=load_episodes(root,"KEEP-A1"); a3=load_episodes(root,"KEEP-A3")
     expected=json.loads((root/"benchmark_selection.json").read_text())
     keys=[(x["suite"],int(x["task_id"]),int(x["initial_state_id"])) for x in expected["scenarios"]]
@@ -177,11 +177,22 @@ def main():
                     with np.load(rp_path,allow_pickle=False) as rz, np.load(tp_path,allow_pickle=False) as tz:
                         same=all(np.array_equal(rz[f],tz[f]) for f in ("rgb_policy_input","robot_state"))
                         if same:
-                            dx=np.asarray(tz["action_vector"],float)-np.asarray(rz["action_vector"],float)
-                            action_pairs.append({"configuration":cfg,"suite":k[0],"task_id":k[1],"initial_state_id":k[2],"decision":i,
-                                "same_rgb_and_robot_state":1,"action_exact":int(np.array_equal(tz["action_vector"],rz["action_vector"])),
-                                "action_max_abs_delta":float(np.max(np.abs(dx))),"action_mean_abs_delta":float(np.mean(np.abs(dx))),
-                                "tokens_exact":int(np.array_equal(tz["action_token_ids"],rz["action_token_ids"]))})
+                            v2_ids=np.asarray(rz["action_token_ids"],dtype=np.int64)
+                            keep_ids=np.asarray(tz["action_token_ids"],dtype=np.int64)
+                            token_delta=keep_ids-v2_ids
+                            row={"configuration":cfg,"suite":k[0],"task_id":k[1],"initial_state_id":k[2],"decision":i,
+                                "same_rgb_and_robot_state":1,"action_exact":int(np.array_equal(keep_ids,v2_ids)),
+                                "tokens_exact":int(np.array_equal(keep_ids,v2_ids)),
+                                "action_token_id_delta_by_dimension_json":json.dumps(token_delta.reshape(-1).tolist()),
+                                "action_token_id_max_abs_delta":int(np.max(np.abs(token_delta))),
+                                "action_token_id_mean_abs_delta":float(np.mean(np.abs(token_delta))),
+                                "continuous_action_delta_available":False,
+                                "continuous_action_note":"historical V2 memory artifact stores action token IDs but no continuous action vector"}
+                            if "action_vector" in rz and "action_vector" in tz:
+                                dx=np.asarray(tz["action_vector"],float)-np.asarray(rz["action_vector"],float)
+                                row.update({"continuous_action_delta_available":True,"action_max_abs_delta":float(np.max(np.abs(dx))),
+                                    "action_mean_abs_delta":float(np.mean(np.abs(dx))),"action_delta_by_dimension_json":json.dumps(dx.reshape(-1).tolist())})
+                            action_pairs.append(row)
                 except (OSError,ValueError,KeyError): pass
     paired_uncertainty={}
     # Stratified bootstrap over task identities (three tasks per suite), keeping
@@ -240,11 +251,15 @@ def main():
         xs=[x for x in action_pairs if x["configuration"]==cfg]
         action_summary.append({"configuration":cfg,"identical_input_observations":len(xs),"exact_action_count":sum(x["action_exact"] for x in xs),
             "exact_action_fraction":mean([x["action_exact"] for x in xs]),"token_exact_fraction":mean([x["tokens_exact"] for x in xs]),
-            "mean_action_max_abs_delta":mean([x["action_max_abs_delta"] for x in xs]),"p95_action_max_abs_delta":quant([x["action_max_abs_delta"] for x in xs],.95)})
+            "mean_action_token_id_max_abs_delta":mean([x["action_token_id_max_abs_delta"] for x in xs]),
+            "mean_action_token_id_mean_abs_delta":mean([x["action_token_id_mean_abs_delta"] for x in xs]),
+            "continuous_action_delta_rows":sum(bool(x.get("continuous_action_delta_available")) for x in xs),
+            "mean_action_max_abs_delta":mean([x["action_max_abs_delta"] for x in xs if x.get("action_max_abs_delta") is not None]),
+            "p95_action_max_abs_delta":quant([x["action_max_abs_delta"] for x in xs if x.get("action_max_abs_delta") is not None],.95)})
     writecsv(root/"action_deviation_summary.csv",action_summary)
     writecsv(root/"configuration_summary.csv",config_summary)
 
-    persistence=[]; kv_rows=[]; persistence_error_rows=[]; age_summ=defaultdict(list); layer_summ=defaultdict(list)
+    persistence=[]; kv_rows=[]; persistence_error_rows=[]; action_kv_rows=[]; persistence_sample_errors=[]; age_summ=defaultdict(list); layer_summ=defaultdict(list)
     for cfg in ("KEEP-A1","KEEP-A3"):
         directory=root/("keep_a_s1" if cfg=="KEEP-A1" else "keep_a_s3")
         for suite in SUITES:
@@ -263,8 +278,13 @@ def main():
                     try:
                         with np.load(sp,allow_pickle=False) as z:
                             add_kv_sample(cfg,z,age_summ,layer_summ)
-                            eligible=np.asarray(z.get("keepa_eligible_mask",np.zeros(256)),bool)
-                            streak=np.asarray(z.get("keepa_streak_after",np.zeros(256)),int)
+                            decision=int(sp.stem.split("decision_")[-1])
+                            decision_path=directory/suite/"V2-E3-Gripper"/"memory"/f"{task}_{state}"/f"{decision:04d}.npz"
+                            if not decision_path.exists():
+                                raise FileNotFoundError(f"missing selector snapshot for sampled reference {decision_path}")
+                            with np.load(decision_path,allow_pickle=False) as mz:
+                                eligible=np.asarray(mz["keepa_eligible_mask"],bool)
+                                streak=np.asarray(mz["keepa_streak_after"],int)
                             threshold=1 if cfg=="KEEP-A1" else 3
                             groups={"persistent_priority":eligible & (streak>=threshold),
                                     "eligible_fallback":eligible & (streak<threshold),
@@ -278,9 +298,23 @@ def main():
                                     selected=val[combined & np.isfinite(val)]
                                     if selected.size:
                                         persistence_error_rows.append({"configuration":cfg,"suite":suite,"task_id":task,"initial_state_id":state,
-                                            "decision":int(sp.stem.split("decision_")[-1]),"persistence_group":group,"metric":typ,
+                                            "decision":decision,"persistence_group":group,"metric":typ,
                                             "n":int(selected.size),"mean":mean(selected.tolist()),"median":float(np.median(selected)),"p95":quant(selected,.95)})
-                    except (KeyError,OSError,ValueError): pass
+                            out_valid=~np.asarray(z["processed_by_layer"],bool)
+                            out_k=np.asarray(z["outgoing_key_relative_l2"],float)
+                            out_v=np.asarray(z["outgoing_value_relative_l2"],float)
+                            def safe_mean(arr,valid):
+                                vals=arr[valid & np.isfinite(arr)]
+                                return float(np.mean(vals)) if vals.size else None
+                            action_kv_rows.append({"configuration":cfg,"suite":suite,"task_id":task,"initial_state_id":state,
+                                "decision":decision,"action_max_abs_error_vs_fresh":float(z["action_max_abs_error"]),
+                                "action_exact_match_vs_fresh":bool(z["action_exact_match"]),
+                                "mean_reused_outgoing_key_relative_l2":safe_mean(out_k,out_valid),
+                                "mean_reused_outgoing_value_relative_l2":safe_mean(out_v,out_valid),
+                                "reused_token_layer_rows":int(out_valid.sum())})
+                    except (KeyError,OSError,ValueError) as exc:
+                        persistence_sample_errors.append({"configuration":cfg,"suite":suite,"task_id":task,"initial_state_id":state,
+                            "sample_file":sp.name,"error_type":type(exc).__name__,"error":str(exc)})
     # Historical V2 samples are the control for sampled K/V reliability, using
     # only the same 36 task/state identities.
     v2dir=root.parent/"v2_gen_01"/"closed_loop"
@@ -293,6 +327,31 @@ def main():
             except (KeyError,OSError,ValueError): pass
     writecsv(root/"persistence_selection_metrics.csv",persistence)
     writecsv(root/"kv_error_by_persistence.csv",persistence_error_rows)
+    writecsv(root/"action_kv_association.csv",action_kv_rows)
+    writecsv(root/"persistence_sample_errors.csv",persistence_sample_errors)
+    first_divergence=[]
+    scenario_groups=defaultdict(list)
+    for x in action_pairs: scenario_groups[(x["configuration"],x["suite"],x["task_id"],x["initial_state_id"])].append(x)
+    for (cfg,suite,task,state),xs in scenario_groups.items():
+        mismatches=sorted((x for x in xs if not x["action_exact"]),key=lambda x:int(x["decision"]))
+        first_divergence.append({"configuration":cfg,"suite":suite,"task_id":task,"initial_state_id":state,
+            "first_matched_input_action_token_divergence_decision":mismatches[0]["decision"] if mismatches else "",
+            "matched_identical_input_count":len(xs),"matched_input_action_mismatch_count":len(mismatches),
+            "interpretation":"earliest token disagreement among saved decisions whose RGB and robot state match exactly; not a claim about later unmatched trajectory divergence"})
+    writecsv(root/"first_matched_action_divergence.csv",first_divergence)
+    association_summary=[]
+    for cfg in ("KEEP-A1","KEEP-A3"):
+        rows=[x for x in action_kv_rows if x["configuration"]==cfg]
+        for metric in ("mean_reused_outgoing_key_relative_l2","mean_reused_outgoing_value_relative_l2"):
+            pairs0=[(float(x[metric]),float(x["action_max_abs_error_vs_fresh"])) for x in rows if x.get(metric) is not None and math.isfinite(float(x[metric])) and math.isfinite(float(x["action_max_abs_error_vs_fresh"]))]
+            rho=None
+            if len(pairs0)>=3:
+                aa=np.asarray([v[0] for v in pairs0]); bb=np.asarray([v[1] for v in pairs0])
+                if np.std(aa)>0 and np.std(bb)>0: rho=float(np.corrcoef(aa,bb)[0,1])
+            association_summary.append({"configuration":cfg,"kv_metric":metric,"paired_reference_samples":len(pairs0),
+                "pearson_r_with_action_max_abs_error_vs_fresh":rho,
+                "interpretation":"descriptive association across sparse independent-reference samples; not causal"})
+    writecsv(root/"action_kv_association_summary.csv",association_summary)
     for (cfg,age,kind),vals in age_summ.items(): kv_rows.append({"configuration":cfg,"group":"source_age","group_value":age,"metric":kind,"n":len(vals),"mean":mean(vals),"median":statistics.median(vals),"p95":quant(vals,.95)})
     for (cfg,layer,kind),vals in layer_summ.items(): kv_rows.append({"configuration":cfg,"group":"layer","group_value":layer,"metric":kind,"n":len(vals),"mean":mean(vals),"median":statistics.median(vals),"p95":quant(vals,.95)})
     writecsv(root/"kv_reliability_summary.csv",kv_rows)
@@ -308,6 +367,11 @@ def main():
         "limits":["36 scenarios per arm provide low power; this is not a formal noninferiority test.","Matched action comparisons include only identical saved RGB and robot-state inputs; closed-loop observations after divergence are not treated as paired.","KV errors are available only at saved independent-reference sample events.","Semantic persistence is not proof of K/V correctness."]})
     # Validate every saved decision artifact against the V2 candidate population
     # and exact pinned boundary-prefix arithmetic before calling analysis complete.
+    # The supervisor may invoke this file by absolute path from a different
+    # working directory. Make package resolution independent of that cwd.
+    repository_root=Path(__file__).resolve().parents[5]
+    if str(repository_root) not in sys.path:
+        sys.path.insert(0,str(repository_root))
     from experiments.kv_cache.experiments.vla_cache_semantic_fgbg.keep_a_01.persistence_selector import boundary_prefixes
     validation_rows=[]; runtime_manifests={}
     for cfg,episodes in (("KEEP-A1",a1),("KEEP-A3",a3)):

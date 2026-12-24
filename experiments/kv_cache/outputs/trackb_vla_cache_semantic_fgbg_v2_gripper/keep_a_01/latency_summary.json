@@ -1,0 +1,173 @@
+{
+  "overall_by_configuration": {
+    "KEEP-A1": {
+      "mean_policy_call_ms": 987.8793901584544,
+      "median_policy_call_ms": 933.1291840062477,
+      "p95_policy_call_ms": 1266.49146823911,
+      "policy_decisions": 7696,
+      "scenario_weighted_latency_p95_ms": 1237.522096478274,
+      "scenario_weighted_mean_policy_call_ms": 1024.6452787364558
+    },
+    "KEEP-A3": {
+      "mean_policy_call_ms": 942.2891822634833,
+      "median_policy_call_ms": 939.8988300235942,
+      "p95_policy_call_ms": 962.7876406069845,
+      "policy_decisions": 6869,
+      "scenario_weighted_latency_p95_ms": 953.6550598222673,
+      "scenario_weighted_mean_policy_call_ms": 940.9153898472762
+    },
+    "V2": {
+      "mean_policy_call_ms": 993.236795626285,
+      "median_policy_call_ms": 976.8532524904003,
+      "p95_policy_call_ms": 1070.6214559009807,
+      "policy_decisions": 7160,
+      "scenario_weighted_latency_p95_ms": 1020.2159010285478,
+      "scenario_weighted_mean_policy_call_ms": 996.317778116471
+    }
+  },
+  "paired_scenario_summary": [
+    {
+      "configuration": "KEEP-A1",
+      "faster_scenarios": 23,
+      "matched_scenarios": 36,
+      "mean_scenario_latency_delta_ms": 28.3275006199848,
+      "median_scenario_latency_delta_ms": -40.53355535018562,
+      "p95_scenario_latency_delta_ms": 240.90357655656868,
+      "resampling": "10,000 bootstrap draws; resample task identities with replacement within each suite",
+      "slower_scenarios": 13,
+      "task_cluster_bootstrap_95_ms": [
+        3.271120503841708,
+        56.439971654279596
+      ]
+    },
+    {
+      "configuration": "KEEP-A3",
+      "faster_scenarios": 36,
+      "matched_scenarios": 36,
+      "mean_scenario_latency_delta_ms": -55.40238826919496,
+      "median_scenario_latency_delta_ms": -54.54109968780756,
+      "p95_scenario_latency_delta_ms": -27.99591063716528,
+      "resampling": "10,000 bootstrap draws; resample task identities with replacement within each suite",
+      "slower_scenarios": 0,
+      "task_cluster_bootstrap_95_ms": [
+        -59.541051770378886,
+        -51.59861017161603
+      ]
+    }
+  ],
+  "per_suite": [
+    {
+      "configuration": "V2",
+      "mean_decisions": 140.55555555555554,
+      "mean_episode_seconds": 182.44012956442828,
+      "n": 9,
+      "success_rate": 0.7777777777777778,
+      "successes": 7,
+      "suite": "libero_spatial"
+    },
+    {
+      "configuration": "V2",
+      "mean_decisions": 150.11111111111111,
+      "mean_episode_seconds": 192.73739574775877,
+      "n": 9,
+      "success_rate": 0.8888888888888888,
+      "successes": 8,
+      "suite": "libero_object"
+    },
+    {
+      "configuration": "V2",
+      "mean_decisions": 135.33333333333334,
+      "mean_episode_seconds": 175.05984224188876,
+      "n": 9,
+      "success_rate": 0.7777777777777778,
+      "successes": 7,
+      "suite": "libero_goal"
+    },
+    {
+      "configuration": "V2",
+      "mean_decisions": 369.55555555555554,
+      "mean_episode_seconds": 451.4888250387796,
+      "n": 9,
+      "success_rate": 0.7777777777777778,
+      "successes": 7,
+      "suite": "libero_10"
+    },
+    {
+      "configuration": "KEEP-A1",
+      "mean_decisions": 136.66666666666666,
+      "mean_episode_seconds": 181.15448371176092,
+      "n": 9,
+      "success_rate": 0.7777777777777778,
+      "successes": 7,
+      "suite": "libero_spatial"
+    },
+    {
+      "configuration": "KEEP-A1",
+      "mean_decisions": 188.11111111111111,
+      "mean_episode_seconds": 236.98663212252237,
+      "n": 9,
+      "success_rate": 0.6666666666666666,
+      "successes": 6,
+      "suite": "libero_object"
+    },
+    {
+      "configuration": "KEEP-A1",
+      "mean_decisions": 121.66666666666667,
+      "mean_episode_seconds": 215.25762565655168,
+      "n": 9,
+      "success_rate": 0.8888888888888888,
+      "successes": 8,
+      "suite": "libero_goal"
+    },
+    {
+      "configuration": "KEEP-A1",
+      "mean_decisions": 408.6666666666667,
+      "mean_episode_seconds": 471.76346362878877,
+      "n": 9,
+      "success_rate": 0.4444444444444444,
+      "successes": 4,
+      "suite": "libero_10"
+    },
+    {
+      "configuration": "KEEP-A3",
+      "mean_decisions": 131.77777777777777,
+      "mean_episode_seconds": 159.6224900330029,
+      "n": 9,
+      "success_rate": 0.7777777777777778,
+      "successes": 7,
+      "suite": "libero_spatial"
+    },
+    {
+      "configuration": "KEEP-A3",
+      "mean_decisions": 183.77777777777777,
+      "mean_episode_seconds": 218.0137638286558,
+      "n": 9,
+      "success_rate": 0.6666666666666666,
+      "successes": 6,
+      "suite": "libero_object"
+    },
+    {
+      "configuration": "KEEP-A3",
+      "mean_decisions": 128.11111111111111,
+      "mean_episode_seconds": 153.97984947608268,
+      "n": 9,
+      "success_rate": 0.8888888888888888,
+      "successes": 8,
+      "suite": "libero_goal"
+    },
+    {
+      "configuration": "KEEP-A3",
+      "mean_decisions": 319.55555555555554,
+      "mean_episode_seconds": 378.70826886966825,
+      "n": 9,
+      "success_rate": 0.8888888888888888,
+      "successes": 8,
+      "suite": "libero_10"
+    }
+  ],
+  "primary_measure": "full policy-call wall time recorded per decision; episode wall time reported separately",
+  "selector_overhead_ms_mean_by_configuration": {
+    "KEEP-A1": 16.217782497716406,
+    "KEEP-A3": 16.01713143407996
+  }
+}

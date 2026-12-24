@@ -1,0 +1,11 @@
+{
+  "episodes_expected_per_keep_configuration": 36,
+  "episodes_observed": {
+    "keep_a_s1": 36,
+    "keep_a_s3": 36
+  },
+  "experiment": "KEEP-A-01",
+  "state": "analysis_complete",
+  "updated_at_utc": "2026-12-24T11:02:35.076370+00:00",
+  "valid": true
+}
