@@ -32,6 +32,13 @@ class E3SelectionTrace:
     full_refresh_fallback: bool = False
     scoring_ms: float = 0.0
     task_relevance_ms: float = 0.0
+    keepb_fraction: float = 0.0
+    keepb_schedule_host_ms: float = 0.0
+    keepb_candidate_count: int = 0
+    keepb_native_layer2_target: int | None = None
+    keepb_layer2_added: int = 0
+    keepb_layer2_target: int | None = None
+    keepb_native_schedule: Any | None = None
 
 
 def find_dino_featurizer(vla: Any) -> Any:
@@ -57,6 +64,7 @@ def install_e3_selection_hook(
     layer_mask_schedule: Callable[..., Any],
     gripper_detector: Any | None = None,
     gripper_confidence_threshold: float = 0.10108617693185806,
+    reuse_admission_fraction: float = 0.0,
 ) -> tuple[Any, E3SelectionTrace]:
     """Install one block-24 forward hook and update official VLA-Cache config.
 
@@ -80,7 +88,9 @@ def install_e3_selection_hook(
         vla.language_model.config.proportion_attn_var = None
     vla._vla_cache_force_full_refresh = False
 
-    trace = E3SelectionTrace()
+    if not 0.0 <= float(reuse_admission_fraction) <= 1.0:
+        raise ValueError("reuse_admission_fraction must be in [0,1]")
+    trace = E3SelectionTrace(keepb_fraction=float(reuse_admission_fraction))
 
     def capture(_module: Any, _inputs: Any, output: Any) -> None:
         if trace.calls != 0:
@@ -158,7 +168,28 @@ def install_e3_selection_hook(
                 dtype=torch.long,
                 device=next(vla.language_model.parameters()).device,
             )
-            vla.language_model.config.proportion_attn_var = layer_mask_schedule(previous_attentions)
+            schedule = layer_mask_schedule(previous_attentions)
+            trace.keepb_candidate_count = len(reusable_positions)
+            trace.keepb_native_schedule = schedule.detach()
+            if reuse_admission_fraction:
+                # Preserve upstream ordering and pruning code. At pruning_loc[0]
+                # (layer 2), raising this one target admits a longer V2 prefix.
+                # The pinned Llama implementation retains that selected set at
+                # later boundaries until its unchanged adaptive target catches up.
+                from .keep_b_01.layer2_admission import expanded_schedule
+                schedule_started = time.perf_counter()
+                schedule, admission = expanded_schedule(
+                    schedule, len(reusable_positions), float(reuse_admission_fraction)
+                )
+                trace.keepb_schedule_host_ms = (time.perf_counter() - schedule_started) * 1000.0
+                # These scalar tensors are converted to host values after the
+                # synchronized policy-call timing boundary by the runner.
+                trace.keepb_layer2_added = admission.added_count
+                trace.keepb_layer2_target = admission.expanded_target
+            else:
+                trace.keepb_layer2_added = 0
+                trace.keepb_layer2_target = None
+            vla.language_model.config.proportion_attn_var = schedule
         else:
             # VLA-Cache's patched Llama layers require the reuse schedule and
             # token list to be enabled together. An empty candidate set is an

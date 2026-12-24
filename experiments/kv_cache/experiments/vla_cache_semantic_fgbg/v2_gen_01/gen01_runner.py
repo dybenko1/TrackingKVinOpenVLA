@@ -10,6 +10,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import math
 import os
 from pathlib import Path
 import sys
@@ -32,7 +33,7 @@ SUITE_TASK_COUNTS = {
     "libero_spatial": 10, "libero_object": 10, "libero_goal": 10,
     "libero_10": 10, "libero_90": 90, "libero_100": 100,
 }
-ARMS = ("F0-Original", "V0-Cache", "V2-E3-Gripper")
+ARMS = ("F0-Original", "V0-Cache", "V2-E3-Gripper", "KEEP-B50")
 DEFAULT_SPATIAL_CHECKPOINT = "/opt/openvla/cache/datasets/vla_cache_semantic_fgbg/openvla_checkpoint_overlay"
 DEFAULT_E3 = "/opt/openvla/cache/datasets/trackb_talk2dino_openvla_e3_libero_expanded/checkpoints/best_development.pt"
 DEFAULT_GRIPPER = "/opt/openvla/cache/worktrees/trackb-dense-grounding-v2/experiments/kv_cache/outputs/trackb_e3_global_hybrid_r5/bg_streak5/gripper_relevance_ablation/detector_checkpoints/best_dev.pt"
@@ -205,19 +206,20 @@ def main() -> int:
         raise SystemExit("settling steps must be >=0 and horizon must be >0")
     if args.max_decisions is not None and args.max_decisions <= 0:
         raise SystemExit("max decisions must be >0")
-    if args.parity_check and (args.arm != "V2-E3-Gripper" or (args.max_decisions or 0) < 2):
-        raise SystemExit("--parity-check requires V2-E3-Gripper and --max-decisions >= 2")
+    if args.parity_check and (args.arm not in {"V2-E3-Gripper", "KEEP-B50"} or (args.max_decisions or 0) < 2):
+        raise SystemExit("--parity-check requires a V2 selector arm and --max-decisions >= 2")
     checkpoint = resolve_checkpoint(args)
     checkpoint_suite = validate_checkpoint_suite(checkpoint, args.suite)
     scenarios = args.scenario
     suite_meta = validate_scenarios(args.suite, scenarios, live=args.validate_libero or args.dry_run)
     horizon = args.horizon or SUITE_HORIZONS[args.suite]
     run_manifest = {
-        "experiment_id": "V2-GEN-01-MEM-02", "suite": args.suite, "arm": args.arm,
+        "experiment_id": "KEEP-B-01", "suite": args.suite, "arm": args.arm,
         "checkpoint": str(checkpoint), "checkpoint_norm_stats": checkpoint_suite, "checkpoint_config_sha256": sha256_file(checkpoint / "config.json") if (checkpoint / "config.json").is_file() else None,
         "checkpoint_model_index_sha256": sha256_file(checkpoint / "model.safetensors.index.json") if (checkpoint / "model.safetensors.index.json").is_file() else None,
-        "e3_checkpoint": args.e3_checkpoint if args.arm == "V2-E3-Gripper" else None,
-        "gripper_checkpoint": args.gripper_checkpoint if args.arm == "V2-E3-Gripper" else None,
+        "e3_checkpoint": args.e3_checkpoint if args.arm in {"V2-E3-Gripper", "KEEP-B50"} else None,
+        "gripper_checkpoint": args.gripper_checkpoint if args.arm in {"V2-E3-Gripper", "KEEP-B50"} else None,
+        "keepb_admission_fraction": 0.5 if args.arm == "KEEP-B50" else 0.0,
         "seed": args.seed, "settling_steps": args.settling_steps, "horizon": horizon,
         "horizon_source": "cli_override" if args.horizon else "official_libero_eval_default",
         "center_crop": args.center_crop == "true", "suite_validation": suite_meta,
@@ -248,11 +250,12 @@ def main() -> int:
     import copy
     from episode_latency import Meter, cache_state, selector_state
 
-    mem02_enabled = args.arm == "V2-E3-Gripper"
+    mem02_enabled = args.arm in {"V2-E3-Gripper", "KEEP-B50"}
     cfg = SimpleNamespace(model_family="openvla", pretrained_checkpoint=str(checkpoint),
         load_in_4bit=False, load_in_8bit=False, center_crop=(args.center_crop == "true"),
         use_vla_cache=args.arm != "F0-Original", unnorm_key=args.suite,
-        e3_semantic_selector=args.arm == "V2-E3-Gripper")
+        e3_semantic_selector=args.arm in {"V2-E3-Gripper", "KEEP-B50"},
+        keepb_admission_fraction=0.5 if args.arm == "KEEP-B50" else 0.0)
     robot_utils.set_seed_everywhere(args.seed)
     model = robot_utils.get_model(cfg)
     vla_cache_model_class, installed_vla_cache_methods = install_vla_cache_model_methods(model)
@@ -312,6 +315,7 @@ def main() -> int:
         # selected for reuse, before their cache values can be overwritten.
         original_install = e3_integration.install_e3_selection_hook
         def install_with_mem02(*hook_args, **hook_kwargs):
+            hook_kwargs["reuse_admission_fraction"] = float(cfg.keepb_admission_fraction)
             base_handle, trace = original_install(*hook_args, **hook_kwargs)
             dino = e3_integration.find_dino_featurizer(model)
             def sample_hook(_module, _inputs, output):
@@ -387,7 +391,8 @@ def main() -> int:
         "e3_checkpoint_path": args.e3_checkpoint if cfg.e3_semantic_selector else None,
         "e3_checkpoint_sha256": cfg.e3_runtime.get("checkpoint_sha256") if isinstance(getattr(cfg, "e3_runtime", None), dict) else None,
         "gripper_checkpoint_path": args.gripper_checkpoint if cfg.e3_semantic_selector else None,
-        "gripper_checkpoint_sha256": cfg.gripper_manifest.get("sha256") if cfg.e3_semantic_selector else None,
+        "gripper_checkpoint_sha256": (sha256_file(Path(args.gripper_checkpoint))
+                                      if cfg.e3_semantic_selector and args.gripper_checkpoint else None),
         "semantic_threshold": 0.475 if cfg.e3_semantic_selector else None,
         "gripper_confidence_threshold": getattr(cfg, "gripper_confidence_threshold", None),
         "vla_cache_runtime_methods": {
@@ -491,6 +496,30 @@ def main() -> int:
                     metrics = meter.metrics(before, args.arm)
                     selection = selector_state(cfg, model)
                     active_trace = getattr(cfg, "e3_last_trace", None)
+                    if active_trace is not None:
+                        native_schedule = (active_trace.keepb_native_schedule.detach().float().cpu().tolist()
+                                           if active_trace.keepb_native_schedule is not None else None)
+                        candidate_count = int(active_trace.keepb_candidate_count)
+                        native_target = (max(1, int(float(native_schedule[2]) * candidate_count))
+                                         if candidate_count and native_schedule is not None else 0)
+                        added = math.floor(float(active_trace.keepb_fraction) * (candidate_count - native_target)) if candidate_count else 0
+                        admitted_lm_positions = list(active_trace.reusable_lm_positions or ())[native_target:native_target + added]
+                        admitted_patch_ids = [int(position) - 1 for position in admitted_lm_positions
+                                              if 1 <= int(position) <= 256]
+                        selection.update({
+                            "keepb_admission_fraction": float(active_trace.keepb_fraction),
+                            "keepb_candidate_count": candidate_count,
+                            "keepb_native_layer2_target": native_target,
+                            "keepb_layer2_added": added,
+                            "keepb_layer2_added_lm_positions": [int(x) for x in admitted_lm_positions],
+                            "keepb_layer2_added_patch_ids": admitted_patch_ids,
+                            "keepb_layer2_target": native_target + added,
+                            "keepb_native_schedule": native_schedule,
+                            "keepb_effective_schedule": selection.get("schedule"),
+                            "keepb_schedule_host_ms": float(active_trace.keepb_schedule_host_ms),
+                        })
+                        if mem02_enabled:
+                            mem_record["keepb_layer2_added_patch_ids"] = np.asarray(admitted_patch_ids, dtype=np.int16)
                     active_trace_snapshot = None
                     if args.parity_check:
                         active_trace_snapshot = {
@@ -556,7 +585,8 @@ def main() -> int:
                             "absolute_layer_rows_exact": bool(validation_metrics["prefill_hidden_rows"] == metrics["prefill_hidden_rows"]),
                         }
                         parity_rows.append({"decision": step, "parity": parity, "projection_rows": metrics["prefill_k_rows"],
-                                            "hidden_rows": metrics["prefill_hidden_rows"], "cache": active_cache_state})
+                                            "hidden_rows": metrics["prefill_hidden_rows"], "cache": active_cache_state,
+                                            "selection": selection})
                         __import__("random").setstate(active_rng[0]); np.random.set_state(active_rng[1])
                         torch.random.set_rng_state(active_rng[2]); torch.cuda.set_rng_state_all(active_rng[3])
                         # Restore the state after the real policy decision so
@@ -597,6 +627,8 @@ def main() -> int:
                             sample["source_age_after"] = mem_record["age_after"].copy()
                             sample["consecutive_cosine_distance"] = mem_record["consecutive_cosine_distance"].copy()
                             sample["source_relative_cosine_distance"] = mem_record["source_relative_cosine_distance"].copy()
+                            sample["keepb_layer2_added_patch_ids"] = mem_record.get(
+                                "keepb_layer2_added_patch_ids", np.empty(0, dtype=np.int16)).copy()
                             from experiments.kv_cache.experiments.vla_cache_semantic_fgbg.v2_mem_02.passive_reference import (
                                 compare_patch_kv, compare_snapshot_to_reference,
                             )
