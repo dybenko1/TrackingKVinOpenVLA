@@ -27,7 +27,7 @@ import json,os,sys,tempfile,datetime
 p,state,stage,detail,done=sys.argv[1:]
 try:d=json.load(open(p))
 except Exception:d={"experiment_id":"KEEP-B-01","protocol_version":"THESIS_EXPERIMENT_MANAGEMENT.md v1.1","planned_episodes":72,"completed_episodes":0}
-    d.update(state=state,stage=stage,detail=detail,completed_episodes=int(done),updated_at_utc=datetime.datetime.now(datetime.timezone.utc).isoformat(),worker_pid=int(os.environ.get('KEEPB_SUPERVISOR_PID',os.getpid())),host=os.uname().nodename)
+d.update(state=state,stage=stage,detail=detail,completed_episodes=int(done),updated_at_utc=datetime.datetime.now(datetime.timezone.utc).isoformat(),worker_pid=int(os.environ.get('KEEPB_SUPERVISOR_PID',os.getpid())),host=os.uname().nodename)
 fd,t=tempfile.mkstemp(dir=os.path.dirname(p),prefix='.status-',suffix='.tmp')
 with os.fdopen(fd,'w') as f:json.dump(d,f,indent=2,sort_keys=True);f.write('\n');f.flush();os.fsync(f.fileno())
 os.replace(t,p)
