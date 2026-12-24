@@ -72,8 +72,8 @@
     },
     {
       "path": "PUBLICATION_VERIFICATION.json",
-      "sha256": "7bef550be7c1635fd07cdf95344554c5581d6996bb178bd0a813aab280e2cca7",
-      "size_bytes": 492
+      "sha256": "b6699a70aef45c6860257f15425ddcbe32d8f3c08fc2a956de576153721b6d54",
+      "size_bytes": 642
     },
     {
       "path": "RUNTIME_MANIFEST.json",
