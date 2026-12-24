@@ -1,0 +1,14 @@
+{
+  "experiment_id": "KEEP-B-01",
+  "protocol_version": "THESIS_EXPERIMENT_MANAGEMENT.md v1.1",
+  "branch": "thesis/trackb-keep-b-01",
+  "parent_commit": "6f4465c52a9c30d0ddd2fcdc1c17a098d41fc73",
+  "assignments": [
+    {"role": "Codex Lead", "owner": "root", "task": "integration, runtime, GPU scheduling, persistent execution, analysis integration, publication", "depends_on": [], "outputs": "all experiment stages"},
+    {"role": "Implementation source audit", "owner": "inspect_v2_integration agent", "task": "read-only identification of V2 source, layer boundaries, ordering and schedule semantics", "depends_on": [], "outputs": "source findings supplied to Lead; no code edits"},
+    {"role": "KEEP-A evidence audit", "owner": "inspect_keepa_evidence agent", "task": "read-only lineage, manifest and adaptive-schedule caveat review", "depends_on": [], "outputs": "evidence findings supplied to Lead; no code edits"},
+    {"role": "Independent validator", "owner": "unassigned until implementation is ready", "task": "review B0 equivalence and B50 mechanism/runtime evidence independently", "depends_on": ["implementation", "live smoke"], "outputs": "independent validation record"},
+    {"role": "Analysis/reporting", "owner": "Codex Lead", "task": "aggregate the fixed experiment and write reports/figures", "depends_on": ["closed-loop ledger", "reliability captures"], "outputs": "reports and compact metrics"}
+  ],
+  "actual_parallelism": "Two read-only source/evidence agents ran concurrently. No concurrent GPU work is planned."
+}
