@@ -1,11 +1,17 @@
 {
+  "completed_new_episodes": 72,
+  "control_deviation": "realized per-layer K/V row counts differed from V2 on matched RGB and robot-state inputs",
   "episodes_expected_per_keep_configuration": 36,
   "episodes_observed": {
     "keep_a_s1": 36,
     "keep_a_s3": 36
   },
   "experiment": "KEEP-A-01",
-  "state": "analysis_complete",
-  "updated_at_utc": "2026-12-24T11:06:25.183188+00:00",
+  "planned_new_episodes": 72,
+  "scientific_control_valid": false,
+  "stage": "final_analysis_and_validation_complete",
+  "state": "analysis_complete_with_control_deviation",
+  "strict_v2_budget_parity": false,
+  "updated_at_utc": "2026-12-24T11:15:39.222912+00:00",
   "valid": true
 }

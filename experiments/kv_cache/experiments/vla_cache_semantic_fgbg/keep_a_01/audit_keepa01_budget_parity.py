@@ -6,6 +6,7 @@ import argparse
 import csv
 import hashlib
 import json
+from datetime import datetime, timezone
 from pathlib import Path
 
 
@@ -76,6 +77,23 @@ def main():
     validation["valid"] = True  # structural/data integrity passed; see control flag above
     write_json(validation_path, validation)
 
+    status_path = root / "RUN_STATUS.json"
+    status = json.loads(status_path.read_text())
+    status.update({"state": "analysis_complete_with_control_deviation",
+        "stage": "final_analysis_and_validation_complete",
+        "completed_new_episodes": 72, "planned_new_episodes": 72,
+        "scientific_control_valid": validation["scientific_control_valid"],
+        "strict_v2_budget_parity": validation["scientific_control_valid"],
+        "control_deviation": "realized per-layer K/V row counts differed from V2 on matched RGB and robot-state inputs",
+        "updated_at_utc": datetime.now(timezone.utc).isoformat()})
+    write_json(status_path, status)
+    history_path = root / "RUN_HISTORY.jsonl"
+    with history_path.open("a") as f:
+        f.write(json.dumps({"event": "final_audit_complete_with_control_deviation",
+            "timestamp_utc": status["updated_at_utc"], "episodes_complete": 72,
+            "scientific_control_valid": validation["scientific_control_valid"],
+            "budget_parity": parity}, sort_keys=True) + "\n")
+
     summary_path = root / "summary.json"
     summary = json.loads(summary_path.read_text())
     summary["budget_parity_vs_v2_on_identical_inputs"] = parity
@@ -131,7 +149,7 @@ Do not treat KEEP-A1 or KEEP-A3 as a validated fixed-budget parent for KEEP-B. K
 
     manifest_path = root / "ARTIFACT_MANIFEST.json"
     manifest = json.loads(manifest_path.read_text())
-    refresh = ["ANALYSIS_VALIDATION.json", "summary.json", "KEEP_A01_MASTER_REPORT.md",
+    refresh = ["ANALYSIS_VALIDATION.json", "summary.json", "RUN_STATUS.json", "RUN_HISTORY.jsonl", "KEEP_A01_MASTER_REPORT.md",
                "NEXT_EXPERIMENT_RECOMMENDATION.md", "EXPERIMENT_LIMITATIONS.md"]
     by_path = {x["path"]: x for x in manifest.get("files", [])}
     for rel in refresh:
