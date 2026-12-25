@@ -1,0 +1,3 @@
+# KV reliability
+
+The campaign saved 209 bounded same-observation full-refresh reference artifacts. Those references were run outside the timed policy call, with active policy cache preservation checks. Incoming cached K and V errors are reported by layer and source age where saved validity/age metadata aligns. Outgoing K and V relative-L2 errors for values actually reused at each layer are separately reported in `kv_reliability_by_layer.csv` and `kv_reliability_by_age.csv`. `kv_reliability_groups.csv` separates direct B50-admitted positions and other outgoing reused positions. `action_reference_samples.csv` records action-token agreement and continuous action deviations against same-input full refresh. These samples are numerical diagnostics, not proof of cache safety.

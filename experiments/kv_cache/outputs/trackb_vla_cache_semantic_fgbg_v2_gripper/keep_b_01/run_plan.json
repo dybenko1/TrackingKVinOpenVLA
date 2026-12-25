@@ -1,0 +1,299 @@
+{
+  "experiment_id": "KEEP-B-01",
+  "scenarios_sha256": "74298f30bff84e5c38cbfbb095675f65eda7b548828802ef7f2f5fa9894f5998",
+  "scenario_count": 36,
+  "episodes_per_arm": 36,
+  "total_episodes": 72,
+  "runs": [
+    {
+      "run_index": 1,
+      "suite": "libero_spatial",
+      "task_id": 0,
+      "arm": "V2-E3-Gripper",
+      "scenarios": [
+        "0:28",
+        "0:29",
+        "0:32"
+      ],
+      "matched_partner": "KEEP-B50"
+    },
+    {
+      "run_index": 2,
+      "suite": "libero_spatial",
+      "task_id": 0,
+      "arm": "KEEP-B50",
+      "scenarios": [
+        "0:28",
+        "0:29",
+        "0:32"
+      ],
+      "matched_partner": "V2-E3-Gripper"
+    },
+    {
+      "run_index": 3,
+      "suite": "libero_spatial",
+      "task_id": 7,
+      "arm": "KEEP-B50",
+      "scenarios": [
+        "7:5",
+        "7:10",
+        "7:24"
+      ],
+      "matched_partner": "V2-E3-Gripper"
+    },
+    {
+      "run_index": 4,
+      "suite": "libero_spatial",
+      "task_id": 7,
+      "arm": "V2-E3-Gripper",
+      "scenarios": [
+        "7:5",
+        "7:10",
+        "7:24"
+      ],
+      "matched_partner": "KEEP-B50"
+    },
+    {
+      "run_index": 5,
+      "suite": "libero_spatial",
+      "task_id": 9,
+      "arm": "V2-E3-Gripper",
+      "scenarios": [
+        "9:13",
+        "9:27",
+        "9:34"
+      ],
+      "matched_partner": "KEEP-B50"
+    },
+    {
+      "run_index": 6,
+      "suite": "libero_spatial",
+      "task_id": 9,
+      "arm": "KEEP-B50",
+      "scenarios": [
+        "9:13",
+        "9:27",
+        "9:34"
+      ],
+      "matched_partner": "V2-E3-Gripper"
+    },
+    {
+      "run_index": 7,
+      "suite": "libero_object",
+      "task_id": 2,
+      "arm": "KEEP-B50",
+      "scenarios": [
+        "2:31",
+        "2:35",
+        "2:37"
+      ],
+      "matched_partner": "V2-E3-Gripper"
+    },
+    {
+      "run_index": 8,
+      "suite": "libero_object",
+      "task_id": 2,
+      "arm": "V2-E3-Gripper",
+      "scenarios": [
+        "2:31",
+        "2:35",
+        "2:37"
+      ],
+      "matched_partner": "KEEP-B50"
+    },
+    {
+      "run_index": 9,
+      "suite": "libero_object",
+      "task_id": 3,
+      "arm": "V2-E3-Gripper",
+      "scenarios": [
+        "3:10",
+        "3:24",
+        "3:26"
+      ],
+      "matched_partner": "KEEP-B50"
+    },
+    {
+      "run_index": 10,
+      "suite": "libero_object",
+      "task_id": 3,
+      "arm": "KEEP-B50",
+      "scenarios": [
+        "3:10",
+        "3:24",
+        "3:26"
+      ],
+      "matched_partner": "V2-E3-Gripper"
+    },
+    {
+      "run_index": 11,
+      "suite": "libero_object",
+      "task_id": 5,
+      "arm": "KEEP-B50",
+      "scenarios": [
+        "5:5",
+        "5:6",
+        "5:25"
+      ],
+      "matched_partner": "V2-E3-Gripper"
+    },
+    {
+      "run_index": 12,
+      "suite": "libero_object",
+      "task_id": 5,
+      "arm": "V2-E3-Gripper",
+      "scenarios": [
+        "5:5",
+        "5:6",
+        "5:25"
+      ],
+      "matched_partner": "KEEP-B50"
+    },
+    {
+      "run_index": 13,
+      "suite": "libero_goal",
+      "task_id": 4,
+      "arm": "V2-E3-Gripper",
+      "scenarios": [
+        "4:4",
+        "4:16",
+        "4:23"
+      ],
+      "matched_partner": "KEEP-B50"
+    },
+    {
+      "run_index": 14,
+      "suite": "libero_goal",
+      "task_id": 4,
+      "arm": "KEEP-B50",
+      "scenarios": [
+        "4:4",
+        "4:16",
+        "4:23"
+      ],
+      "matched_partner": "V2-E3-Gripper"
+    },
+    {
+      "run_index": 15,
+      "suite": "libero_goal",
+      "task_id": 5,
+      "arm": "KEEP-B50",
+      "scenarios": [
+        "5:10",
+        "5:26",
+        "5:28"
+      ],
+      "matched_partner": "V2-E3-Gripper"
+    },
+    {
+      "run_index": 16,
+      "suite": "libero_goal",
+      "task_id": 5,
+      "arm": "V2-E3-Gripper",
+      "scenarios": [
+        "5:10",
+        "5:26",
+        "5:28"
+      ],
+      "matched_partner": "KEEP-B50"
+    },
+    {
+      "run_index": 17,
+      "suite": "libero_goal",
+      "task_id": 8,
+      "arm": "V2-E3-Gripper",
+      "scenarios": [
+        "8:15",
+        "8:36",
+        "8:44"
+      ],
+      "matched_partner": "KEEP-B50"
+    },
+    {
+      "run_index": 18,
+      "suite": "libero_goal",
+      "task_id": 8,
+      "arm": "KEEP-B50",
+      "scenarios": [
+        "8:15",
+        "8:36",
+        "8:44"
+      ],
+      "matched_partner": "V2-E3-Gripper"
+    },
+    {
+      "run_index": 19,
+      "suite": "libero_10",
+      "task_id": 0,
+      "arm": "KEEP-B50",
+      "scenarios": [
+        "0:17",
+        "0:25",
+        "0:33"
+      ],
+      "matched_partner": "V2-E3-Gripper"
+    },
+    {
+      "run_index": 20,
+      "suite": "libero_10",
+      "task_id": 0,
+      "arm": "V2-E3-Gripper",
+      "scenarios": [
+        "0:17",
+        "0:25",
+        "0:33"
+      ],
+      "matched_partner": "KEEP-B50"
+    },
+    {
+      "run_index": 21,
+      "suite": "libero_10",
+      "task_id": 1,
+      "arm": "V2-E3-Gripper",
+      "scenarios": [
+        "1:2",
+        "1:12",
+        "1:18"
+      ],
+      "matched_partner": "KEEP-B50"
+    },
+    {
+      "run_index": 22,
+      "suite": "libero_10",
+      "task_id": 1,
+      "arm": "KEEP-B50",
+      "scenarios": [
+        "1:2",
+        "1:12",
+        "1:18"
+      ],
+      "matched_partner": "V2-E3-Gripper"
+    },
+    {
+      "run_index": 23,
+      "suite": "libero_10",
+      "task_id": 7,
+      "arm": "KEEP-B50",
+      "scenarios": [
+        "7:7",
+        "7:19",
+        "7:38"
+      ],
+      "matched_partner": "V2-E3-Gripper"
+    },
+    {
+      "run_index": 24,
+      "suite": "libero_10",
+      "task_id": 7,
+      "arm": "V2-E3-Gripper",
+      "scenarios": [
+        "7:7",
+        "7:19",
+        "7:38"
+      ],
+      "matched_partner": "KEEP-B50"
+    }
+  ],
+  "run_order": "Within each suite/task cluster, run both arms over the same three states; alternate which arm runs first across task clusters and suites.",
+  "gpu_serial": true
+}

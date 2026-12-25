@@ -1,0 +1,1487 @@
+{
+  "samples": [
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "V2-E3-Gripper",
+      "sample": "0_29_decision_0010.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.014235294040511659,
+      "action_token_exact": 0,
+      "configuration": "V2-E3-Gripper",
+      "sample": "9_34_decision_0080.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.13867647273867734,
+      "action_token_exact": 0,
+      "configuration": "V2-E3-Gripper",
+      "sample": "7_5_decision_0010.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "V2-E3-Gripper",
+      "sample": "9_27_decision_0040.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.1613025207145541,
+      "action_token_exact": 0,
+      "configuration": "V2-E3-Gripper",
+      "sample": "7_10_decision_0040.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "V2-E3-Gripper",
+      "sample": "9_27_decision_0080.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "V2-E3-Gripper",
+      "sample": "0_32_decision_0040.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "V2-E3-Gripper",
+      "sample": "9_34_decision_0010.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "V2-E3-Gripper",
+      "sample": "7_24_decision_0040.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "V2-E3-Gripper",
+      "sample": "0_29_decision_0040.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.13867647273867734,
+      "action_token_exact": 0,
+      "configuration": "V2-E3-Gripper",
+      "sample": "9_13_decision_0040.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.03910924242992027,
+      "action_token_exact": 0,
+      "configuration": "V2-E3-Gripper",
+      "sample": "7_24_decision_0010.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.10264705863653445,
+      "action_token_exact": 0,
+      "configuration": "V2-E3-Gripper",
+      "sample": "7_10_decision_0080.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.004512604895760025,
+      "action_token_exact": 0,
+      "configuration": "V2-E3-Gripper",
+      "sample": "0_32_decision_0080.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.027176470440976735,
+      "action_token_exact": 0,
+      "configuration": "V2-E3-Gripper",
+      "sample": "7_10_decision_0010.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "V2-E3-Gripper",
+      "sample": "0_28_decision_0010.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.06016806527680041,
+      "action_token_exact": 0,
+      "configuration": "V2-E3-Gripper",
+      "sample": "7_5_decision_0040.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "V2-E3-Gripper",
+      "sample": "7_24_decision_0080.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "V2-E3-Gripper",
+      "sample": "0_28_decision_0040.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.22728991555232625,
+      "action_token_exact": 0,
+      "configuration": "V2-E3-Gripper",
+      "sample": "9_27_decision_0010.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 1.2058823716406728,
+      "action_token_exact": 0,
+      "configuration": "V2-E3-Gripper",
+      "sample": "9_13_decision_0080.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.07235294229844036,
+      "action_token_exact": 0,
+      "configuration": "V2-E3-Gripper",
+      "sample": "9_13_decision_0010.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.0917562995471206,
+      "action_token_exact": 0,
+      "configuration": "V2-E3-Gripper",
+      "sample": "0_29_decision_0080.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "V2-E3-Gripper",
+      "sample": "0_32_decision_0010.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.08441176601484701,
+      "action_token_exact": 0,
+      "configuration": "V2-E3-Gripper",
+      "sample": "9_34_decision_0040.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.018088235574609923,
+      "action_token_exact": 0,
+      "configuration": "V2-E3-Gripper",
+      "sample": "7_5_decision_0080.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "V2-E3-Gripper",
+      "sample": "3_10_decision_0010.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.17647058823529416,
+      "action_token_exact": 0,
+      "configuration": "V2-E3-Gripper",
+      "sample": "2_37_decision_0010.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.06743697559132289,
+      "action_token_exact": 0,
+      "configuration": "V2-E3-Gripper",
+      "sample": "3_26_decision_0080.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "V2-E3-Gripper",
+      "sample": "2_31_decision_0080.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.04720588291392591,
+      "action_token_exact": 0,
+      "configuration": "V2-E3-Gripper",
+      "sample": "5_5_decision_0080.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "V2-E3-Gripper",
+      "sample": "5_5_decision_0010.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "V2-E3-Gripper",
+      "sample": "5_6_decision_0010.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "V2-E3-Gripper",
+      "sample": "5_5_decision_0040.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "V2-E3-Gripper",
+      "sample": "3_24_decision_0080.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "V2-E3-Gripper",
+      "sample": "3_24_decision_0010.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "V2-E3-Gripper",
+      "sample": "5_6_decision_0040.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.03258403329288262,
+      "action_token_exact": 0,
+      "configuration": "V2-E3-Gripper",
+      "sample": "3_26_decision_0040.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "V2-E3-Gripper",
+      "sample": "5_25_decision_0040.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "V2-E3-Gripper",
+      "sample": "5_6_decision_0080.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "V2-E3-Gripper",
+      "sample": "3_10_decision_0040.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.026974790236529267,
+      "action_token_exact": 0,
+      "configuration": "V2-E3-Gripper",
+      "sample": "5_25_decision_0010.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.0808823529411764,
+      "action_token_exact": 0,
+      "configuration": "V2-E3-Gripper",
+      "sample": "2_31_decision_0040.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "V2-E3-Gripper",
+      "sample": "2_37_decision_0080.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "V2-E3-Gripper",
+      "sample": "3_24_decision_0040.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "V2-E3-Gripper",
+      "sample": "2_37_decision_0040.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.007352941176470562,
+      "action_token_exact": 0,
+      "configuration": "V2-E3-Gripper",
+      "sample": "2_35_decision_0040.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "V2-E3-Gripper",
+      "sample": "2_35_decision_0010.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.02917646999452629,
+      "action_token_exact": 0,
+      "configuration": "V2-E3-Gripper",
+      "sample": "2_35_decision_0080.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "V2-E3-Gripper",
+      "sample": "5_25_decision_0080.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.17647058823529416,
+      "action_token_exact": 0,
+      "configuration": "V2-E3-Gripper",
+      "sample": "3_26_decision_0010.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "V2-E3-Gripper",
+      "sample": "3_10_decision_0080.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.07418067315045529,
+      "action_token_exact": 0,
+      "configuration": "V2-E3-Gripper",
+      "sample": "2_31_decision_0010.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.10729412004059435,
+      "action_token_exact": 0,
+      "configuration": "V2-E3-Gripper",
+      "sample": "4_4_decision_0080.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "V2-E3-Gripper",
+      "sample": "8_36_decision_0080.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.09723529628678867,
+      "action_token_exact": 0,
+      "configuration": "V2-E3-Gripper",
+      "sample": "4_16_decision_0040.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.013067226783902042,
+      "action_token_exact": 0,
+      "configuration": "V2-E3-Gripper",
+      "sample": "5_28_decision_0080.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "V2-E3-Gripper",
+      "sample": "5_26_decision_0010.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.07352941176470584,
+      "action_token_exact": 0,
+      "configuration": "V2-E3-Gripper",
+      "sample": "5_28_decision_0040.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "V2-E3-Gripper",
+      "sample": "4_16_decision_0010.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "V2-E3-Gripper",
+      "sample": "4_23_decision_0040.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "V2-E3-Gripper",
+      "sample": "8_15_decision_0010.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "V2-E3-Gripper",
+      "sample": "5_10_decision_0010.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "V2-E3-Gripper",
+      "sample": "4_4_decision_0040.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "V2-E3-Gripper",
+      "sample": "4_23_decision_0010.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.17647058823529416,
+      "action_token_exact": 0,
+      "configuration": "V2-E3-Gripper",
+      "sample": "4_23_decision_0080.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "V2-E3-Gripper",
+      "sample": "5_10_decision_0080.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.11107142766316735,
+      "action_token_exact": 0,
+      "configuration": "V2-E3-Gripper",
+      "sample": "8_36_decision_0010.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "V2-E3-Gripper",
+      "sample": "5_26_decision_0080.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "V2-E3-Gripper",
+      "sample": "4_4_decision_0010.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "V2-E3-Gripper",
+      "sample": "5_28_decision_0010.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.02850000063578287,
+      "action_token_exact": 0,
+      "configuration": "V2-E3-Gripper",
+      "sample": "8_44_decision_0010.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "V2-E3-Gripper",
+      "sample": "8_15_decision_0040.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.2548109222860897,
+      "action_token_exact": 0,
+      "configuration": "V2-E3-Gripper",
+      "sample": "4_16_decision_0080.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "V2-E3-Gripper",
+      "sample": "5_26_decision_0040.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.03217411767735201,
+      "action_token_exact": 0,
+      "configuration": "V2-E3-Gripper",
+      "sample": "8_44_decision_0040.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.044239411806358986,
+      "action_token_exact": 0,
+      "configuration": "V2-E3-Gripper",
+      "sample": "8_36_decision_0040.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "V2-E3-Gripper",
+      "sample": "5_10_decision_0040.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.007046218479380861,
+      "action_token_exact": 0,
+      "configuration": "V2-E3-Gripper",
+      "sample": "0_17_decision_0040.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "V2-E3-Gripper",
+      "sample": "1_18_decision_0010.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "V2-E3-Gripper",
+      "sample": "0_25_decision_0010.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "V2-E3-Gripper",
+      "sample": "7_38_decision_0010.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "V2-E3-Gripper",
+      "sample": "1_2_decision_0010.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "V2-E3-Gripper",
+      "sample": "0_25_decision_0080.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.06355042083590645,
+      "action_token_exact": 0,
+      "configuration": "V2-E3-Gripper",
+      "sample": "0_17_decision_0010.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.1334558837554034,
+      "action_token_exact": 0,
+      "configuration": "V2-E3-Gripper",
+      "sample": "0_25_decision_0040.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.996078431372549,
+      "action_token_exact": 0,
+      "configuration": "V2-E3-Gripper",
+      "sample": "7_38_decision_0080.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "V2-E3-Gripper",
+      "sample": "7_19_decision_0080.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "V2-E3-Gripper",
+      "sample": "1_12_decision_0040.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.06003151290556974,
+      "action_token_exact": 0,
+      "configuration": "V2-E3-Gripper",
+      "sample": "7_7_decision_0080.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "V2-E3-Gripper",
+      "sample": "1_12_decision_0080.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.03177521041795317,
+      "action_token_exact": 0,
+      "configuration": "V2-E3-Gripper",
+      "sample": "1_2_decision_0040.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "V2-E3-Gripper",
+      "sample": "0_33_decision_0080.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "V2-E3-Gripper",
+      "sample": "1_18_decision_0080.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "V2-E3-Gripper",
+      "sample": "0_17_decision_0080.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.19700630459130974,
+      "action_token_exact": 0,
+      "configuration": "V2-E3-Gripper",
+      "sample": "7_7_decision_0010.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.06990546291949695,
+      "action_token_exact": 0,
+      "configuration": "V2-E3-Gripper",
+      "sample": "7_7_decision_0040.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.007046218479380917,
+      "action_token_exact": 0,
+      "configuration": "V2-E3-Gripper",
+      "sample": "0_33_decision_0010.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.0169011766396317,
+      "action_token_exact": 0,
+      "configuration": "V2-E3-Gripper",
+      "sample": "7_19_decision_0010.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.018789915945015667,
+      "action_token_exact": 0,
+      "configuration": "V2-E3-Gripper",
+      "sample": "0_33_decision_0040.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.1267331939117583,
+      "action_token_exact": 0,
+      "configuration": "V2-E3-Gripper",
+      "sample": "1_2_decision_0080.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.02818487391752353,
+      "action_token_exact": 0,
+      "configuration": "V2-E3-Gripper",
+      "sample": "7_38_decision_0040.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "V2-E3-Gripper",
+      "sample": "1_12_decision_0010.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "V2-E3-Gripper",
+      "sample": "1_18_decision_0040.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.018108403542462514,
+      "action_token_exact": 0,
+      "configuration": "V2-E3-Gripper",
+      "sample": "7_19_decision_0040.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "KEEP-B50",
+      "sample": "0_29_decision_0010.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "KEEP-B50",
+      "sample": "9_34_decision_0080.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.030147059291016798,
+      "action_token_exact": 0,
+      "configuration": "KEEP-B50",
+      "sample": "7_5_decision_0010.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "KEEP-B50",
+      "sample": "9_27_decision_0040.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "KEEP-B50",
+      "sample": "7_10_decision_0040.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.10250000158945705,
+      "action_token_exact": 0,
+      "configuration": "KEEP-B50",
+      "sample": "9_27_decision_0080.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "KEEP-B50",
+      "sample": "0_32_decision_0040.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "KEEP-B50",
+      "sample": "9_34_decision_0010.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.09647058973125389,
+      "action_token_exact": 0,
+      "configuration": "KEEP-B50",
+      "sample": "7_24_decision_0040.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "KEEP-B50",
+      "sample": "0_29_decision_0040.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.04304201743182014,
+      "action_token_exact": 0,
+      "configuration": "KEEP-B50",
+      "sample": "9_13_decision_0040.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.030147059291016798,
+      "action_token_exact": 0,
+      "configuration": "KEEP-B50",
+      "sample": "7_24_decision_0010.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.21262605003282142,
+      "action_token_exact": 0,
+      "configuration": "KEEP-B50",
+      "sample": "7_10_decision_0080.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.31527310866935565,
+      "action_token_exact": 0,
+      "configuration": "KEEP-B50",
+      "sample": "0_32_decision_0080.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "KEEP-B50",
+      "sample": "7_10_decision_0010.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "KEEP-B50",
+      "sample": "0_28_decision_0010.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.13867647273867734,
+      "action_token_exact": 0,
+      "configuration": "KEEP-B50",
+      "sample": "7_5_decision_0040.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.024117647432813305,
+      "action_token_exact": 0,
+      "configuration": "KEEP-B50",
+      "sample": "7_24_decision_0080.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.00413865552229041,
+      "action_token_exact": 0,
+      "configuration": "KEEP-B50",
+      "sample": "0_28_decision_0040.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.06470588200232562,
+      "action_token_exact": 0,
+      "configuration": "KEEP-B50",
+      "sample": "9_27_decision_0010.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.09239852925375402,
+      "action_token_exact": 0,
+      "configuration": "KEEP-B50",
+      "sample": "9_13_decision_0080.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "KEEP-B50",
+      "sample": "9_13_decision_0010.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "KEEP-B50",
+      "sample": "0_32_decision_0010.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "KEEP-B50",
+      "sample": "9_34_decision_0040.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "KEEP-B50",
+      "sample": "7_5_decision_0080.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "KEEP-B50",
+      "sample": "3_10_decision_0010.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.17647058823529416,
+      "action_token_exact": 0,
+      "configuration": "KEEP-B50",
+      "sample": "2_37_decision_0010.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "KEEP-B50",
+      "sample": "3_26_decision_0080.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.014705882352941124,
+      "action_token_exact": 0,
+      "configuration": "KEEP-B50",
+      "sample": "2_31_decision_0080.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "KEEP-B50",
+      "sample": "5_5_decision_0080.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "KEEP-B50",
+      "sample": "5_5_decision_0010.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "KEEP-B50",
+      "sample": "5_6_decision_0010.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "KEEP-B50",
+      "sample": "5_5_decision_0040.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "KEEP-B50",
+      "sample": "3_24_decision_0080.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "KEEP-B50",
+      "sample": "3_24_decision_0010.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "KEEP-B50",
+      "sample": "5_6_decision_0040.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.06460504070216533,
+      "action_token_exact": 0,
+      "configuration": "KEEP-B50",
+      "sample": "3_26_decision_0040.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.05882352941176472,
+      "action_token_exact": 0,
+      "configuration": "KEEP-B50",
+      "sample": "5_25_decision_0040.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "KEEP-B50",
+      "sample": "5_6_decision_0080.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.13235294117647045,
+      "action_token_exact": 0,
+      "configuration": "KEEP-B50",
+      "sample": "3_10_decision_0040.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.026974790236529267,
+      "action_token_exact": 0,
+      "configuration": "KEEP-B50",
+      "sample": "5_25_decision_0010.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.032584033292882564,
+      "action_token_exact": 0,
+      "configuration": "KEEP-B50",
+      "sample": "2_31_decision_0040.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "KEEP-B50",
+      "sample": "2_37_decision_0080.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "KEEP-B50",
+      "sample": "3_24_decision_0040.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "KEEP-B50",
+      "sample": "2_37_decision_0040.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.06184873954922543,
+      "action_token_exact": 0,
+      "configuration": "KEEP-B50",
+      "sample": "2_35_decision_0040.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "KEEP-B50",
+      "sample": "2_35_decision_0010.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "KEEP-B50",
+      "sample": "2_35_decision_0080.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "KEEP-B50",
+      "sample": "5_25_decision_0080.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.17647058823529416,
+      "action_token_exact": 0,
+      "configuration": "KEEP-B50",
+      "sample": "3_26_decision_0010.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "KEEP-B50",
+      "sample": "3_10_decision_0080.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.07418067315045529,
+      "action_token_exact": 0,
+      "configuration": "KEEP-B50",
+      "sample": "2_31_decision_0010.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.0519705893946629,
+      "action_token_exact": 0,
+      "configuration": "KEEP-B50",
+      "sample": "4_4_decision_0080.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.05882352941176472,
+      "action_token_exact": 0,
+      "configuration": "KEEP-B50",
+      "sample": "8_36_decision_0080.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.044117647058823595,
+      "action_token_exact": 0,
+      "configuration": "KEEP-B50",
+      "sample": "4_16_decision_0040.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "KEEP-B50",
+      "sample": "5_28_decision_0080.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "KEEP-B50",
+      "sample": "5_26_decision_0010.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.022058823529411686,
+      "action_token_exact": 0,
+      "configuration": "KEEP-B50",
+      "sample": "5_28_decision_0040.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "KEEP-B50",
+      "sample": "4_16_decision_0010.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "KEEP-B50",
+      "sample": "4_23_decision_0040.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "KEEP-B50",
+      "sample": "8_15_decision_0010.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "KEEP-B50",
+      "sample": "5_10_decision_0010.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.0020108823548344867,
+      "action_token_exact": 0,
+      "configuration": "KEEP-B50",
+      "sample": "4_4_decision_0040.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "KEEP-B50",
+      "sample": "4_23_decision_0010.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.1911764705882354,
+      "action_token_exact": 0,
+      "configuration": "KEEP-B50",
+      "sample": "5_10_decision_0080.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "KEEP-B50",
+      "sample": "8_36_decision_0010.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "KEEP-B50",
+      "sample": "5_26_decision_0080.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "KEEP-B50",
+      "sample": "4_4_decision_0010.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "KEEP-B50",
+      "sample": "5_28_decision_0010.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.07186974731146123,
+      "action_token_exact": 0,
+      "configuration": "KEEP-B50",
+      "sample": "8_44_decision_0010.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.0020108823548344867,
+      "action_token_exact": 0,
+      "configuration": "KEEP-B50",
+      "sample": "8_15_decision_0040.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.11760504105511838,
+      "action_token_exact": 0,
+      "configuration": "KEEP-B50",
+      "sample": "4_16_decision_0080.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "KEEP-B50",
+      "sample": "5_26_decision_0040.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.010058823753805735,
+      "action_token_exact": 0,
+      "configuration": "KEEP-B50",
+      "sample": "8_44_decision_0040.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.08823529411764697,
+      "action_token_exact": 0,
+      "configuration": "KEEP-B50",
+      "sample": "8_36_decision_0040.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "KEEP-B50",
+      "sample": "5_10_decision_0040.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.09338235340866385,
+      "action_token_exact": 0,
+      "configuration": "KEEP-B50",
+      "sample": "0_17_decision_0040.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "KEEP-B50",
+      "sample": "1_18_decision_0010.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.019315630445293358,
+      "action_token_exact": 0,
+      "configuration": "KEEP-B50",
+      "sample": "0_25_decision_0010.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "KEEP-B50",
+      "sample": "7_38_decision_0010.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.00845058831981585,
+      "action_token_exact": 0,
+      "configuration": "KEEP-B50",
+      "sample": "1_2_decision_0010.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.030533613410650473,
+      "action_token_exact": 0,
+      "configuration": "KEEP-B50",
+      "sample": "0_25_decision_0080.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "KEEP-B50",
+      "sample": "1_12_decision_0011.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.06355042083590645,
+      "action_token_exact": 0,
+      "configuration": "KEEP-B50",
+      "sample": "0_17_decision_0010.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.16523109417335657,
+      "action_token_exact": 0,
+      "configuration": "KEEP-B50",
+      "sample": "0_25_decision_0040.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.09295647151797423,
+      "action_token_exact": 0,
+      "configuration": "KEEP-B50",
+      "sample": "7_38_decision_0080.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.996078431372549,
+      "action_token_exact": 0,
+      "configuration": "KEEP-B50",
+      "sample": "7_19_decision_0080.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.060361345141541733,
+      "action_token_exact": 0,
+      "configuration": "KEEP-B50",
+      "sample": "1_12_decision_0040.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.17342437061609028,
+      "action_token_exact": 0,
+      "configuration": "KEEP-B50",
+      "sample": "7_7_decision_0080.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.003621680708492475,
+      "action_token_exact": 0,
+      "configuration": "KEEP-B50",
+      "sample": "1_12_decision_0080.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.049632352941176405,
+      "action_token_exact": 0,
+      "configuration": "KEEP-B50",
+      "sample": "1_2_decision_0040.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "KEEP-B50",
+      "sample": "0_33_decision_0080.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.21507352941176472,
+      "action_token_exact": 0,
+      "configuration": "KEEP-B50",
+      "sample": "1_18_decision_0080.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "KEEP-B50",
+      "sample": "0_17_decision_0080.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.19700630459130974,
+      "action_token_exact": 0,
+      "configuration": "KEEP-B50",
+      "sample": "7_7_decision_0010.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.03053361341065053,
+      "action_token_exact": 0,
+      "configuration": "KEEP-B50",
+      "sample": "7_7_decision_0040.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "KEEP-B50",
+      "sample": "0_33_decision_0010.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.07626050500308756,
+      "action_token_exact": 0,
+      "configuration": "KEEP-B50",
+      "sample": "7_19_decision_0010.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.06990546291949706,
+      "action_token_exact": 0,
+      "configuration": "KEEP-B50",
+      "sample": "0_33_decision_0040.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.03523109239690436,
+      "action_token_exact": 0,
+      "configuration": "KEEP-B50",
+      "sample": "1_2_decision_0080.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.09375,
+      "action_token_exact": 0,
+      "configuration": "KEEP-B50",
+      "sample": "7_38_decision_0040.npz"
+    },
+    {
+      "action_exact": 1,
+      "action_max_abs_error": 0.0,
+      "action_token_exact": 1,
+      "configuration": "KEEP-B50",
+      "sample": "1_12_decision_0010.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.09926470588235292,
+      "action_token_exact": 0,
+      "configuration": "KEEP-B50",
+      "sample": "1_18_decision_0040.npz"
+    },
+    {
+      "action_exact": 0,
+      "action_max_abs_error": 0.01644117645188875,
+      "action_token_exact": 0,
+      "configuration": "KEEP-B50",
+      "sample": "7_19_decision_0040.npz"
+    }
+  ],
+  "summary": [
+    {
+      "configuration": "V2-E3-Gripper",
+      "exact_action_count": 56,
+      "exact_action_fraction": 0.5333333333333333,
+      "exact_action_token_fraction": 0.5333333333333333,
+      "mean_action_max_abs_error": 0.055409778849539855,
+      "p95_action_max_abs_error": 0.17647058823529416,
+      "reference_samples": 105
+    },
+    {
+      "configuration": "KEEP-B50",
+      "exact_action_count": 50,
+      "exact_action_fraction": 0.4807692307692308,
+      "exact_action_token_fraction": 0.4807692307692308,
+      "mean_action_max_abs_error": 0.05022309955018452,
+      "p95_action_max_abs_error": 0.1889705882352941,
+      "reference_samples": 104
+    }
+  ]
+}

@@ -1,0 +1,973 @@
+{
+  "experiment_id": "KEEP-B-01",
+  "items": [
+    {
+      "bytes": 1542,
+      "path": "AGENT_ASSIGNMENTS.json",
+      "raw_local_only": false,
+      "sha256": "4faa165ce8bb61600405bcfecf37b63e9223729e18f120ef55dcd8d4dc328570"
+    },
+    {
+      "bytes": 349,
+      "path": "CLOSED_LOOP_SUCCESS_REPORT.md",
+      "raw_local_only": false,
+      "sha256": "064d3d6d8355a629739eb5526805fa39b066d62434fd3ff93141085019c38bec"
+    },
+    {
+      "bytes": 421,
+      "path": "CONFIGURATION_LINEAGE.md",
+      "raw_local_only": false,
+      "sha256": "3c3c0ecf831b2a7e7fbda1e7b30c7014b4c6659bea1eb01aad547b51ce923781"
+    },
+    {
+      "bytes": 606,
+      "path": "EARLY_LAYER_REUSE_REPORT.md",
+      "raw_local_only": false,
+      "sha256": "db688c1e37f8187d34d777f64f936809bbff6fb859233375f03de0139a61e59e"
+    },
+    {
+      "bytes": 6539,
+      "path": "EXECUTION_PLAN.md",
+      "raw_local_only": false,
+      "sha256": "6301896d01b5ef6ee58efe73eac53802964a4b448c77fdb60a01faccee884690"
+    },
+    {
+      "bytes": 5852,
+      "path": "EXPERIMENT_DESIGN.md",
+      "raw_local_only": false,
+      "sha256": "9780012198b28488fc819a4ac3d08026e4509808df2a5020e4cac8db27e43fa0"
+    },
+    {
+      "bytes": 4724,
+      "path": "IMPLEMENTATION_REPORT.md",
+      "raw_local_only": false,
+      "sha256": "e4fc6a2faff56649586c12cd6409fb702cab6900909f10a882ef0dc6d291712f"
+    },
+    {
+      "bytes": 604,
+      "path": "INFERENCE_PIPELINE_COMPARISON.md",
+      "raw_local_only": false,
+      "sha256": "359f966c79e9a6fe064dbf27becd9e735d892e270abd84a4dd79d6585640aaf4"
+    },
+    {
+      "bytes": 3841,
+      "path": "KEEP_B01_MASTER_REPORT.md",
+      "raw_local_only": false,
+      "sha256": "250db251e0328f6af18231f0901dddf76818332505bb40e5af3b7a20f7579f1c"
+    },
+    {
+      "bytes": 781,
+      "path": "KV_RELIABILITY_REPORT.md",
+      "raw_local_only": false,
+      "sha256": "a3c2a9a8375e03054df2d5acfc5182b701026feb27139e1706a04f5dbec18876"
+    },
+    {
+      "bytes": 603,
+      "path": "LATENCY_REPORT.md",
+      "raw_local_only": false,
+      "sha256": "c9da14a089f589757240df9bec0282f5ef068d44c41c5cedc064f99a47ba8f30"
+    },
+    {
+      "bytes": 9716,
+      "path": "RUNTIME_MANIFEST.json",
+      "raw_local_only": false,
+      "sha256": "de4adc98e0454f7a5f272bde3193f4b7e1318ee9f4992ecaf5ad514976690e9d"
+    },
+    {
+      "bytes": 608,
+      "path": "VALIDATION_REPORT.md",
+      "raw_local_only": false,
+      "sha256": "68d168f153afce4b230bbcfcca539b5fce242168c2efe626d5c091108b1f9784"
+    },
+    {
+      "bytes": 10785,
+      "path": "action_reference_samples.csv",
+      "raw_local_only": false,
+      "sha256": "21ea67953b4f8daec7773dda989388bbcbe6a584525515352466e87df1675c58"
+    },
+    {
+      "bytes": 40467,
+      "path": "action_reference_summary.json",
+      "raw_local_only": false,
+      "sha256": "58196d18c1a0968b817ab353241bf1e0aec0398a17631fbd256371735956ddc7"
+    },
+    {
+      "bytes": 4249,
+      "path": "closed_loop/libero_10/KEEP-B50/RUNTIME_MANIFEST.json",
+      "raw_local_only": false,
+      "sha256": "977545b4e144ae07b6bea4dd5ecaa89d58d85ac427d464de8367f7d7cb3040b1"
+    },
+    {
+      "bytes": 4437587,
+      "path": "closed_loop/libero_10/KEEP-B50/episodes/0_17.json",
+      "raw_local_only": true,
+      "sha256": "a2e1dc710cab4782f27c3ec4e49caccf22722269da6be5f95c4205faaf1c2515"
+    },
+    {
+      "bytes": 2636657,
+      "path": "closed_loop/libero_10/KEEP-B50/episodes/0_25.json",
+      "raw_local_only": true,
+      "sha256": "0a9fcd5fa50ff5226b27a666ca02132eda8fd712f0b34c7a026f237d67200540"
+    },
+    {
+      "bytes": 3297041,
+      "path": "closed_loop/libero_10/KEEP-B50/episodes/0_33.json",
+      "raw_local_only": true,
+      "sha256": "efb288336f4c41845788a682f6f9878021093b790c6ba8312b93604be76caae1"
+    },
+    {
+      "bytes": 2612376,
+      "path": "closed_loop/libero_10/KEEP-B50/episodes/1_12.json",
+      "raw_local_only": true,
+      "sha256": "b9343eb7b314cb0570a6b109a54171368cd7411b04a39df102587a9bee18a38e"
+    },
+    {
+      "bytes": 2365411,
+      "path": "closed_loop/libero_10/KEEP-B50/episodes/1_18.json",
+      "raw_local_only": true,
+      "sha256": "112b19b725e0efb623e3e829e7d024410e0a3e730941b4a03c6f17e799a5a7ba"
+    },
+    {
+      "bytes": 2460772,
+      "path": "closed_loop/libero_10/KEEP-B50/episodes/1_2.json",
+      "raw_local_only": true,
+      "sha256": "2886d62c822839e56d9c38773586e69058c478960200ad29d54490da4e2326aa"
+    },
+    {
+      "bytes": 2795064,
+      "path": "closed_loop/libero_10/KEEP-B50/episodes/7_19.json",
+      "raw_local_only": true,
+      "sha256": "fc9a6a40a8816bd2d6223141efbe0168f816fd2dfa21b875a02746347ebf9145"
+    },
+    {
+      "bytes": 3031571,
+      "path": "closed_loop/libero_10/KEEP-B50/episodes/7_38.json",
+      "raw_local_only": true,
+      "sha256": "7636aa1732741d090ae1f1a2acf4acafb0e9cc9ac76f6356416071834effa0a1"
+    },
+    {
+      "bytes": 4843983,
+      "path": "closed_loop/libero_10/KEEP-B50/episodes/7_7.json",
+      "raw_local_only": true,
+      "sha256": "f01430d5783de3fe378cef175833b424d3057239d3fff30cf3b815980b6982ca"
+    },
+    {
+      "bytes": 4254,
+      "path": "closed_loop/libero_10/V2-E3-Gripper/RUNTIME_MANIFEST.json",
+      "raw_local_only": false,
+      "sha256": "7484aa108e0fe3a4e9779b72acbf259653fdfda3b81a806b5f1b8b45627e0766"
+    },
+    {
+      "bytes": 3846626,
+      "path": "closed_loop/libero_10/V2-E3-Gripper/episodes/0_17.json",
+      "raw_local_only": true,
+      "sha256": "2970da14fcc27fbdcfda9d2150ef6f1821026f784e812ea079fe3dd9c971eae5"
+    },
+    {
+      "bytes": 4030551,
+      "path": "closed_loop/libero_10/V2-E3-Gripper/episodes/0_25.json",
+      "raw_local_only": true,
+      "sha256": "5caca49524b92cacdef6ebc86130cde15ce73964cd7605c59b490b71e3dd0881"
+    },
+    {
+      "bytes": 4387858,
+      "path": "closed_loop/libero_10/V2-E3-Gripper/episodes/0_33.json",
+      "raw_local_only": true,
+      "sha256": "4e26ea0f5e4d82d8aab5514780ee1f6c14f7fdb99d623719f975ca80dcbdbe3a"
+    },
+    {
+      "bytes": 2272560,
+      "path": "closed_loop/libero_10/V2-E3-Gripper/episodes/1_12.json",
+      "raw_local_only": true,
+      "sha256": "4619fc552d930d4dca9b6071175ce3d9e71d8700c94c4f4674320890b9fa9654"
+    },
+    {
+      "bytes": 2125968,
+      "path": "closed_loop/libero_10/V2-E3-Gripper/episodes/1_18.json",
+      "raw_local_only": true,
+      "sha256": "67bedbf1b516fda24af034b743c7982836c07964a06bcfaff825ae44b1fa2afc"
+    },
+    {
+      "bytes": 2595860,
+      "path": "closed_loop/libero_10/V2-E3-Gripper/episodes/1_2.json",
+      "raw_local_only": true,
+      "sha256": "62ad47ea3dde5ccd6c3963e120d7199d838e5cee0d9d9f8bc05be857eeac41de"
+    },
+    {
+      "bytes": 4527401,
+      "path": "closed_loop/libero_10/V2-E3-Gripper/episodes/7_19.json",
+      "raw_local_only": true,
+      "sha256": "b9511201b76e4062fe55bd8d0313a4d7f1442d01e6d4e88c477b5e9fdc0b3eb4"
+    },
+    {
+      "bytes": 2392308,
+      "path": "closed_loop/libero_10/V2-E3-Gripper/episodes/7_38.json",
+      "raw_local_only": true,
+      "sha256": "a43db6a2265e3eae2f8dd52869a6725a3e6e6ef487b9a243c8617dbf11fa6dd7"
+    },
+    {
+      "bytes": 2150219,
+      "path": "closed_loop/libero_10/V2-E3-Gripper/episodes/7_7.json",
+      "raw_local_only": true,
+      "sha256": "8ce0f493e371117f4b477ad7927a96d64e8efe67684fc12ebdfb21a9ba957238"
+    },
+    {
+      "bytes": 4262,
+      "path": "closed_loop/libero_goal/KEEP-B50/RUNTIME_MANIFEST.json",
+      "raw_local_only": false,
+      "sha256": "454987dd7db95349783f2df66372763747be2789190a4ce21ad87d698fd2a8fa"
+    },
+    {
+      "bytes": 2769475,
+      "path": "closed_loop/libero_goal/KEEP-B50/episodes/4_16.json",
+      "raw_local_only": true,
+      "sha256": "27c69f8a700e122bc45e7fb492acaf418e287b5a4a2021c072183f3af0386bdf"
+    },
+    {
+      "bytes": 688897,
+      "path": "closed_loop/libero_goal/KEEP-B50/episodes/4_23.json",
+      "raw_local_only": true,
+      "sha256": "32b59227f21e0b59906b062b47ba8afb75db344a9d4329c71a708d2f05500dfb"
+    },
+    {
+      "bytes": 772518,
+      "path": "closed_loop/libero_goal/KEEP-B50/episodes/4_4.json",
+      "raw_local_only": true,
+      "sha256": "0c4030355ea54e8bcaef29995c6190d0b67cd6f8c2ebe780f54779b79beda68a"
+    },
+    {
+      "bytes": 1483493,
+      "path": "closed_loop/libero_goal/KEEP-B50/episodes/5_10.json",
+      "raw_local_only": true,
+      "sha256": "3e3df55cf82637752168459857c51395b441958af8b742543d8b9f4a6204e532"
+    },
+    {
+      "bytes": 1287600,
+      "path": "closed_loop/libero_goal/KEEP-B50/episodes/5_26.json",
+      "raw_local_only": true,
+      "sha256": "e8bac3e76607d513aa86779586f1e38edb1905ded580eb94f2ddbc4eb70e57b5"
+    },
+    {
+      "bytes": 1265068,
+      "path": "closed_loop/libero_goal/KEEP-B50/episodes/5_28.json",
+      "raw_local_only": true,
+      "sha256": "ad3e56c212eb5e101bfdbdcbae61f9bb53f743a1a2bb3d485a444f4eb9545ea1"
+    },
+    {
+      "bytes": 692168,
+      "path": "closed_loop/libero_goal/KEEP-B50/episodes/8_15.json",
+      "raw_local_only": true,
+      "sha256": "3401502b60d3d7431830b4a74216cb51f0da28851c355dd02a08034357c12a30"
+    },
+    {
+      "bytes": 747671,
+      "path": "closed_loop/libero_goal/KEEP-B50/episodes/8_36.json",
+      "raw_local_only": true,
+      "sha256": "076e62cecfbf77f79c5251bbef805350cfeb40c2e1ef29f82e5c04e40a7808ab"
+    },
+    {
+      "bytes": 689117,
+      "path": "closed_loop/libero_goal/KEEP-B50/episodes/8_44.json",
+      "raw_local_only": true,
+      "sha256": "c8e3e820622a81b738f3370f0399f7344ee316dcdfff96e637d47643526ff899"
+    },
+    {
+      "bytes": 4267,
+      "path": "closed_loop/libero_goal/V2-E3-Gripper/RUNTIME_MANIFEST.json",
+      "raw_local_only": false,
+      "sha256": "75562aa431edac2557c1618ac74078cee83f1594871511cae898373a881840dd"
+    },
+    {
+      "bytes": 700412,
+      "path": "closed_loop/libero_goal/V2-E3-Gripper/episodes/4_16.json",
+      "raw_local_only": true,
+      "sha256": "241ccb820aefcba1697cab481094b86234ca3e0c11686f1c3e9edb865f4067d3"
+    },
+    {
+      "bytes": 700125,
+      "path": "closed_loop/libero_goal/V2-E3-Gripper/episodes/4_23.json",
+      "raw_local_only": true,
+      "sha256": "8ab86627e7ca7149cc426e650fd67cc4f4bca6f607b3ae23f93723bc345bfb02"
+    },
+    {
+      "bytes": 734057,
+      "path": "closed_loop/libero_goal/V2-E3-Gripper/episodes/4_4.json",
+      "raw_local_only": true,
+      "sha256": "078f526c760d6e0a9a65b7772d47f153fac89d43d4cedae185f438b5d7bc5fe9"
+    },
+    {
+      "bytes": 2618661,
+      "path": "closed_loop/libero_goal/V2-E3-Gripper/episodes/5_10.json",
+      "raw_local_only": true,
+      "sha256": "a76c294f853377e35e6e274941c30005624fb14781f5f4c1c48f3ef5bbb8ee0a"
+    },
+    {
+      "bytes": 2587096,
+      "path": "closed_loop/libero_goal/V2-E3-Gripper/episodes/5_26.json",
+      "raw_local_only": true,
+      "sha256": "f81fc8038dca8fd4cdcee308b5c148ea21a197af2e5024df7730133f35fe28f3"
+    },
+    {
+      "bytes": 1199417,
+      "path": "closed_loop/libero_goal/V2-E3-Gripper/episodes/5_28.json",
+      "raw_local_only": true,
+      "sha256": "e2b631b6f527dc94a2829f588d62031bf76386fa8ac535ae6c7504a9a66fe0c3"
+    },
+    {
+      "bytes": 631799,
+      "path": "closed_loop/libero_goal/V2-E3-Gripper/episodes/8_15.json",
+      "raw_local_only": true,
+      "sha256": "d60938ac83e61d5d3f0dec295e0c6e5fa9a5f04928a0c2dea15bdbe1303457f6"
+    },
+    {
+      "bytes": 679111,
+      "path": "closed_loop/libero_goal/V2-E3-Gripper/episodes/8_36.json",
+      "raw_local_only": true,
+      "sha256": "d614366983fa3ab3d6dd9fc80baf1f53591fb5a3a6c7c95e19b52a57d2522783"
+    },
+    {
+      "bytes": 617973,
+      "path": "closed_loop/libero_goal/V2-E3-Gripper/episodes/8_44.json",
+      "raw_local_only": true,
+      "sha256": "9e82e8bec16aff413ea5782f582f933f6681073123beaaad86499782ff22eb82"
+    },
+    {
+      "bytes": 4272,
+      "path": "closed_loop/libero_object/KEEP-B50/RUNTIME_MANIFEST.json",
+      "raw_local_only": false,
+      "sha256": "79943480334d22ec796feef9c746748e4691db96f0634a4997929f7435188cfc"
+    },
+    {
+      "bytes": 1116632,
+      "path": "closed_loop/libero_object/KEEP-B50/episodes/2_31.json",
+      "raw_local_only": true,
+      "sha256": "8dc09df3c3d595f12691b652a747ced7222917db2ee3c7b0b60ff83afe181005"
+    },
+    {
+      "bytes": 1079936,
+      "path": "closed_loop/libero_object/KEEP-B50/episodes/2_35.json",
+      "raw_local_only": true,
+      "sha256": "6710a5759e2e8913b89fa98c8ed3f4fbed8fa3091837a878d05e966734c4f3ca"
+    },
+    {
+      "bytes": 1069574,
+      "path": "closed_loop/libero_object/KEEP-B50/episodes/2_37.json",
+      "raw_local_only": true,
+      "sha256": "f8f9bbfa5f515522f3d69d421fb07a7b031c3b55186957401a49c1044d4fc034"
+    },
+    {
+      "bytes": 2603899,
+      "path": "closed_loop/libero_object/KEEP-B50/episodes/3_10.json",
+      "raw_local_only": true,
+      "sha256": "5ede674e7f14d99d28e5049ec1364bf2eccd10ef8ef37a36626a182042e462d3"
+    },
+    {
+      "bytes": 1517219,
+      "path": "closed_loop/libero_object/KEEP-B50/episodes/3_24.json",
+      "raw_local_only": true,
+      "sha256": "b963a323a9966051d23cbaffdfcbd050cfb8f677a9a5b137a3f591ea16357e53"
+    },
+    {
+      "bytes": 1350823,
+      "path": "closed_loop/libero_object/KEEP-B50/episodes/3_26.json",
+      "raw_local_only": true,
+      "sha256": "f63fafba80ebb7ae759999187e32292eb5548b965cbbe2fd1298f809db4dcbd8"
+    },
+    {
+      "bytes": 1606112,
+      "path": "closed_loop/libero_object/KEEP-B50/episodes/5_25.json",
+      "raw_local_only": true,
+      "sha256": "1a13d976c14c3a0e4a391abe823b3d749e58753d0799c3898a7055ee4b1920ce"
+    },
+    {
+      "bytes": 1223436,
+      "path": "closed_loop/libero_object/KEEP-B50/episodes/5_5.json",
+      "raw_local_only": true,
+      "sha256": "71221e7dd80dae3e13500432aaf261173a13e2d29bf36c09b20ef023221a146c"
+    },
+    {
+      "bytes": 1628244,
+      "path": "closed_loop/libero_object/KEEP-B50/episodes/5_6.json",
+      "raw_local_only": true,
+      "sha256": "6e9974dc0da2e307300b4972e38f0a56ca653853cac437533a37cd172022378a"
+    },
+    {
+      "bytes": 4277,
+      "path": "closed_loop/libero_object/V2-E3-Gripper/RUNTIME_MANIFEST.json",
+      "raw_local_only": false,
+      "sha256": "68308163ceb1baeabf1da18a3c927feb29cb982e32a2520f110d5cf5973f9c88"
+    },
+    {
+      "bytes": 1072416,
+      "path": "closed_loop/libero_object/V2-E3-Gripper/episodes/2_31.json",
+      "raw_local_only": true,
+      "sha256": "6b1432c2b74badcbbf9f4063756ef6dc53e070e03df9a0eb6945b7c2d2f87ba8"
+    },
+    {
+      "bytes": 997690,
+      "path": "closed_loop/libero_object/V2-E3-Gripper/episodes/2_35.json",
+      "raw_local_only": true,
+      "sha256": "a5187f350de50dfba71e3fc654b6cf0be53732285f4504a04c11c5139d02694b"
+    },
+    {
+      "bytes": 950305,
+      "path": "closed_loop/libero_object/V2-E3-Gripper/episodes/2_37.json",
+      "raw_local_only": true,
+      "sha256": "44609a2ab2768563da78ecf1859dc9c2836660b3e04aecfd768b9424f1e60740"
+    },
+    {
+      "bytes": 2418464,
+      "path": "closed_loop/libero_object/V2-E3-Gripper/episodes/3_10.json",
+      "raw_local_only": true,
+      "sha256": "a7cb178505f355556dc4135ad7840a4853a9a2060e1c1dbd6d8fd42350c8a963"
+    },
+    {
+      "bytes": 1071644,
+      "path": "closed_loop/libero_object/V2-E3-Gripper/episodes/3_24.json",
+      "raw_local_only": true,
+      "sha256": "9a11de1210003b897b5b5b3d20d69a6950dde0d4acdab8e75dff9029a394ce5a"
+    },
+    {
+      "bytes": 1271620,
+      "path": "closed_loop/libero_object/V2-E3-Gripper/episodes/3_26.json",
+      "raw_local_only": true,
+      "sha256": "35c48882bb56619945c4b78e74fafb957929137484bff6a57701f15b28e650fd"
+    },
+    {
+      "bytes": 1308664,
+      "path": "closed_loop/libero_object/V2-E3-Gripper/episodes/5_25.json",
+      "raw_local_only": true,
+      "sha256": "e7a20041247d187567f7342e028109423889f57b846199f1ec7d5686b01b66b8"
+    },
+    {
+      "bytes": 1053166,
+      "path": "closed_loop/libero_object/V2-E3-Gripper/episodes/5_5.json",
+      "raw_local_only": true,
+      "sha256": "a5cb286b352da1c41fe90515ddd266834cb4a53463903ce449f827014261aae0"
+    },
+    {
+      "bytes": 1436780,
+      "path": "closed_loop/libero_object/V2-E3-Gripper/episodes/5_6.json",
+      "raw_local_only": true,
+      "sha256": "d6aa80c0195b461b2497ea57a091887a6b4f15be13a976f51fd9b61e8d1ec00d"
+    },
+    {
+      "bytes": 4280,
+      "path": "closed_loop/libero_spatial/KEEP-B50/RUNTIME_MANIFEST.json",
+      "raw_local_only": false,
+      "sha256": "ef2de56bacd3e5623d223591ee0b6c3a0245960a661101361cc90cab21d88ada"
+    },
+    {
+      "bytes": 684677,
+      "path": "closed_loop/libero_spatial/KEEP-B50/episodes/0_28.json",
+      "raw_local_only": true,
+      "sha256": "396b11ed96292b393a61618236953364802a06f6d6b89c82594925734152c9d6"
+    },
+    {
+      "bytes": 712749,
+      "path": "closed_loop/libero_spatial/KEEP-B50/episodes/0_29.json",
+      "raw_local_only": true,
+      "sha256": "beac185a83d6b4805ea687fda7328bf8e855363336e4f5f70df1c3ce95a0bd92"
+    },
+    {
+      "bytes": 885084,
+      "path": "closed_loop/libero_spatial/KEEP-B50/episodes/0_32.json",
+      "raw_local_only": true,
+      "sha256": "3eb7791358665e389b94b5530062892c3ba6c90e389534f35e58744a85b45891"
+    },
+    {
+      "bytes": 2044318,
+      "path": "closed_loop/libero_spatial/KEEP-B50/episodes/7_10.json",
+      "raw_local_only": true,
+      "sha256": "9c9ce439f1993509a196c9f0fa8c7c688ca05103829ac94022a660e6b382c40f"
+    },
+    {
+      "bytes": 1059644,
+      "path": "closed_loop/libero_spatial/KEEP-B50/episodes/7_24.json",
+      "raw_local_only": true,
+      "sha256": "96a8432e10a2c31c140da1d3cf728e5d88ce7df2d7fad9df6e031ddfa032db57"
+    },
+    {
+      "bytes": 1168779,
+      "path": "closed_loop/libero_spatial/KEEP-B50/episodes/7_5.json",
+      "raw_local_only": true,
+      "sha256": "f9590e56e42018be9698b7492e914b84bec6142a6eca9da2a2edd214a7114b27"
+    },
+    {
+      "bytes": 1246991,
+      "path": "closed_loop/libero_spatial/KEEP-B50/episodes/9_13.json",
+      "raw_local_only": true,
+      "sha256": "3b048d9a412be73fce99eba43e73344aecb82d984c82dcc6ef3fec143f887e28"
+    },
+    {
+      "bytes": 2045855,
+      "path": "closed_loop/libero_spatial/KEEP-B50/episodes/9_27.json",
+      "raw_local_only": true,
+      "sha256": "b5eebe44fd392356ddb5ee5a58717b1b96c13a24c4f1f098e6a09f326009281e"
+    },
+    {
+      "bytes": 1100320,
+      "path": "closed_loop/libero_spatial/KEEP-B50/episodes/9_34.json",
+      "raw_local_only": true,
+      "sha256": "68c1f7587df884a940d181204f99901bba707868fee2cef893689cd2aef1d765"
+    },
+    {
+      "bytes": 4285,
+      "path": "closed_loop/libero_spatial/V2-E3-Gripper/RUNTIME_MANIFEST.json",
+      "raw_local_only": false,
+      "sha256": "f1583f27ad643188fb8ca01e13393312f2fe98e69fa40a58e846d29fa66cc123"
+    },
+    {
+      "bytes": 674956,
+      "path": "closed_loop/libero_spatial/V2-E3-Gripper/episodes/0_28.json",
+      "raw_local_only": true,
+      "sha256": "0e1504a0606c5dc4c418a9010145c2e6bddda85a551d4d3ea31151d99dbec2be"
+    },
+    {
+      "bytes": 1146589,
+      "path": "closed_loop/libero_spatial/V2-E3-Gripper/episodes/0_29.json",
+      "raw_local_only": true,
+      "sha256": "685f61cbd401e11e1f75bac6126381ec97bdd06ca25d949502584e1a605cf3d5"
+    },
+    {
+      "bytes": 791736,
+      "path": "closed_loop/libero_spatial/V2-E3-Gripper/episodes/0_32.json",
+      "raw_local_only": true,
+      "sha256": "6fbb79be2594fceed60a05b8975c3d681553a86239a35347dcacbd778994448c"
+    },
+    {
+      "bytes": 1898401,
+      "path": "closed_loop/libero_spatial/V2-E3-Gripper/episodes/7_10.json",
+      "raw_local_only": true,
+      "sha256": "a78daa99e081dab9962146e18449d24fbd03094d343b34efbde9061e7df4fe7c"
+    },
+    {
+      "bytes": 1079198,
+      "path": "closed_loop/libero_spatial/V2-E3-Gripper/episodes/7_24.json",
+      "raw_local_only": true,
+      "sha256": "d7a71c2bd12131b1d28f254f999cc2c058664a33395b58705311138b9a7cd283"
+    },
+    {
+      "bytes": 1042478,
+      "path": "closed_loop/libero_spatial/V2-E3-Gripper/episodes/7_5.json",
+      "raw_local_only": true,
+      "sha256": "f07ab2ddf290c6ea69ebef45c5b88fd57b14b3b545216afb8b000d51a0938e74"
+    },
+    {
+      "bytes": 1910694,
+      "path": "closed_loop/libero_spatial/V2-E3-Gripper/episodes/9_13.json",
+      "raw_local_only": true,
+      "sha256": "362150681f54aba726beb5505c9147f071e205ba0b1dd230bdca929ae43e194c"
+    },
+    {
+      "bytes": 1213425,
+      "path": "closed_loop/libero_spatial/V2-E3-Gripper/episodes/9_27.json",
+      "raw_local_only": true,
+      "sha256": "272bfbea0987f4cc5888c918c11a4dbd42dd11ade0ddcdb3f2350501556878c0"
+    },
+    {
+      "bytes": 1118813,
+      "path": "closed_loop/libero_spatial/V2-E3-Gripper/episodes/9_34.json",
+      "raw_local_only": true,
+      "sha256": "f99aa1fdf10f7933d9b4aa0834317896c9ec16121b4de7cceff15ccd4504b60c"
+    },
+    {
+      "bytes": 4324,
+      "path": "figures/k_projection_omission_by_layer.svg",
+      "raw_local_only": false,
+      "sha256": "b93787bc26034f8afaf775719521a18fc64fe0f0cb04f1409ceaaf66b2125ebd"
+    },
+    {
+      "bytes": 3795,
+      "path": "figures/k_relative_error_KEEP-B50.svg",
+      "raw_local_only": false,
+      "sha256": "a2255583dd0ba2868b1a07024b4fcb7896f0a775bb759a9c4cd1a0d15732be6a"
+    },
+    {
+      "bytes": 3805,
+      "path": "figures/k_relative_error_V2-E3-Gripper.svg",
+      "raw_local_only": false,
+      "sha256": "9f3afb2d64d7bb4c2f1054188f5380132b90efcfc119d0c68955bad1a452440b"
+    },
+    {
+      "bytes": 1576,
+      "path": "figures/mean_policy_call_latency.svg",
+      "raw_local_only": false,
+      "sha256": "a66ea2b35f6ce5693698abeff64b8c61c3ae9aaf99ba9d3e170036beb2a9485a"
+    },
+    {
+      "bytes": 1566,
+      "path": "figures/mean_prefill_latency.svg",
+      "raw_local_only": false,
+      "sha256": "7ced29cb752ea2dcfd1d9d46b0bc068bf985cc1c768a767ae29a9a54e7144d80"
+    },
+    {
+      "bytes": 8741,
+      "path": "figures/paired_scenario_latency_delta.svg",
+      "raw_local_only": false,
+      "sha256": "63dc27d8f7a710e841dd805d02ad016aa6136e79e11fc8acb6728429069388d3"
+    },
+    {
+      "bytes": 2394,
+      "path": "figures/success_by_suite.svg",
+      "raw_local_only": false,
+      "sha256": "64f269f383958de78014566819f04d12f6fc3f268e28a6ac7d59781e4088ed78"
+    },
+    {
+      "bytes": 3795,
+      "path": "figures/v_relative_error_KEEP-B50.svg",
+      "raw_local_only": false,
+      "sha256": "9d630066dfccf8df6d6f5445c47d164da8814f1b331fa9d7e215504e42247706"
+    },
+    {
+      "bytes": 3805,
+      "path": "figures/v_relative_error_V2-E3-Gripper.svg",
+      "raw_local_only": false,
+      "sha256": "da810cf69016c203ac2efb1317181119e3e24abf5c76a861c94cb162874e07a5"
+    },
+    {
+      "bytes": 1429458,
+      "path": "kv_reliability_by_age.csv",
+      "raw_local_only": false,
+      "sha256": "b180ca95b2144ca61240eea6eda226188279a4dfd262b7a77684c949a6dd40fe"
+    },
+    {
+      "bytes": 21311,
+      "path": "kv_reliability_by_layer.csv",
+      "raw_local_only": false,
+      "sha256": "265d3fe8ded0b62a9f68a4f6aca7c6ead048fdb819323b2d549d22dc082ec0c0"
+    },
+    {
+      "bytes": 205431,
+      "path": "kv_reliability_groups.csv",
+      "raw_local_only": false,
+      "sha256": "8194cb4cda7c311561938443ea3f7588edc2d9df70de7a9367e1b78d5e766594"
+    },
+    {
+      "bytes": 4931897,
+      "path": "kv_reliability_summary.json",
+      "raw_local_only": false,
+      "sha256": "e4dc263c1fb901eabbdab735f00d99cc5d71f1c8e1342105161884705c0676ea"
+    },
+    {
+      "bytes": 3731,
+      "path": "latency_metrics.json",
+      "raw_local_only": false,
+      "sha256": "6479a51c517fff92e9cc26f42b53919eb690bfcd5c374e459da07f8449f88854"
+    },
+    {
+      "bytes": 45782,
+      "path": "logs/run_01_libero_spatial_task0_V2-E3-Gripper.log",
+      "raw_local_only": false,
+      "sha256": "da9d88397d344be6f0c43f1487ff39147eb991c113e41ce5142363029f7b341e"
+    },
+    {
+      "bytes": 38102,
+      "path": "logs/run_02_libero_spatial_task0_KEEP-B50.log",
+      "raw_local_only": false,
+      "sha256": "60f059eb27f2ec00f14337497898609bec3b5b766eb8e8f7b35c10e4ad88f56d"
+    },
+    {
+      "bytes": 65366,
+      "path": "logs/run_03_libero_spatial_task7_KEEP-B50.log",
+      "raw_local_only": false,
+      "sha256": "2f3bacdd67519962cdec5725590062f3eb22c078bbc44c418a320ef11aa25f7a"
+    },
+    {
+      "bytes": 66262,
+      "path": "logs/run_04_libero_spatial_task7_V2-E3-Gripper.log",
+      "raw_local_only": false,
+      "sha256": "c6dbbd2481b185076c9d0c71071958daf7bb984a5450b7d1c0d2b79fe268a27d"
+    },
+    {
+      "bytes": 68822,
+      "path": "logs/run_05_libero_spatial_task9_V2-E3-Gripper.log",
+      "raw_local_only": false,
+      "sha256": "fd55a6e60529307811085fd7c7addde6a5d503385ba26e713dadc1c438f5d8a7"
+    },
+    {
+      "bytes": 66774,
+      "path": "logs/run_06_libero_spatial_task9_KEEP-B50.log",
+      "raw_local_only": false,
+      "sha256": "4e6c7f59a1b1e8715f05c61424ebbcf47b0c349647a88df80c368b09cd6dad38"
+    },
+    {
+      "bytes": 53558,
+      "path": "logs/run_07_libero_object_task2_KEEP-B50.log",
+      "raw_local_only": false,
+      "sha256": "7e9e02d1b8618360bdc0679ffa72e88eeb26c25281404a26c58904f88d4805f0"
+    },
+    {
+      "bytes": 51785,
+      "path": "logs/run_08_libero_object_task2_V2-E3-Gripper.log",
+      "raw_local_only": false,
+      "sha256": "ae7ebfc660fb6c77ddea58dbf74cd9bebbc44fd76a18ca0cdfb02eca3f622ade"
+    },
+    {
+      "bytes": 76617,
+      "path": "logs/run_09_libero_object_task3_V2-E3-Gripper.log",
+      "raw_local_only": false,
+      "sha256": "fd5a1c38394f56a6dbbac153703518bbe36a7cbf5cc80aa060b65f16fd0b87d3"
+    },
+    {
+      "bytes": 81097,
+      "path": "logs/run_10_libero_object_task3_KEEP-B50.log",
+      "raw_local_only": false,
+      "sha256": "5bd41928ce51dc75e63c377f57a85a01e7268552ce424dbe607370a0124d7f5c"
+    },
+    {
+      "bytes": 67529,
+      "path": "logs/run_11_libero_object_task5_KEEP-B50.log",
+      "raw_local_only": false,
+      "sha256": "37837c9698e1bd655eba082321fe61b2fab27e9ad851f7416f23154f7053e9f5"
+    },
+    {
+      "bytes": 62793,
+      "path": "logs/run_12_libero_object_task5_V2-E3-Gripper.log",
+      "raw_local_only": false,
+      "sha256": "67bc3f320b0af310d28c6937b36ae9fd22d57b16e8143e1e9035a8a3e15c26f4"
+    },
+    {
+      "bytes": 40358,
+      "path": "logs/run_13_libero_goal_task4_V2-E3-Gripper.log",
+      "raw_local_only": false,
+      "sha256": "91463af21e5d8fba7c7145f3ac79af53469f4c7c92149fb83a75b6f008875eb7"
+    },
+    {
+      "bytes": 65221,
+      "path": "logs/run_14_libero_goal_task4_KEEP-B50.log",
+      "raw_local_only": false,
+      "sha256": "abbb30b853f21c0e5cc57d80ccf472367038c7c1f7ad33b6dca0f97b78a456bb"
+    },
+    {
+      "bytes": 61253,
+      "path": "logs/run_15_libero_goal_task5_KEEP-B50.log",
+      "raw_local_only": false,
+      "sha256": "c31cfa8e8f7deab36c1f0a08f72f256b640a9fda5a575d8b0d3c6462ee77de6a"
+    },
+    {
+      "bytes": 100293,
+      "path": "logs/run_16_libero_goal_task5_V2-E3-Gripper.log",
+      "raw_local_only": false,
+      "sha256": "746ec4f82808490794e774b473857156995211fdbd5213b034af181b478277dd"
+    },
+    {
+      "bytes": 35141,
+      "path": "logs/run_17_libero_goal_task8_V2-E3-Gripper.log",
+      "raw_local_only": false,
+      "sha256": "108cdb80acf96697dcc70d5d49e56e1d3fc2d5be973e0a067f716e118ac13f69"
+    },
+    {
+      "bytes": 35653,
+      "path": "logs/run_18_libero_goal_task8_KEEP-B50.log",
+      "raw_local_only": false,
+      "sha256": "713c0501a28f390c1f43b378546fdfc7a3e0c47a6f9032127c9e6bc1d498f4fd"
+    },
+    {
+      "bytes": 153238,
+      "path": "logs/run_19_libero_10_task0_KEEP-B50.log",
+      "raw_local_only": false,
+      "sha256": "4f30733d8d769141a652a7a2b1f6d8e5cd235b1d9792a0e2db2af3aa818c4ccd"
+    },
+    {
+      "bytes": 191297,
+      "path": "logs/run_20_libero_10_task0_V2-E3-Gripper.log",
+      "raw_local_only": false,
+      "sha256": "7cbff6d2eb99c4edf7c4811fc4ebc308fb0e4b698bbebf5922bbde70e743e1e1"
+    },
+    {
+      "bytes": 111553,
+      "path": "logs/run_21_libero_10_task1_V2-E3-Gripper.log",
+      "raw_local_only": false,
+      "sha256": "50564c7497a86e7cc457e3dff476a279494d55a9fccee2ff5282b3a079ed28c2"
+    },
+    {
+      "bytes": 110273,
+      "path": "logs/run_22_libero_10_task1_KEEP-B50.log",
+      "raw_local_only": false,
+      "sha256": "ed21e3ff94b19c751420944c241f18fb6d20e189b49e76aa6d42911df8ed95d8"
+    },
+    {
+      "bytes": 153025,
+      "path": "logs/run_23_libero_10_task7_KEEP-B50.log",
+      "raw_local_only": false,
+      "sha256": "56a218713e9c379a0fbb5863411d497f5f9db5746a0d193754566040b1451e51"
+    },
+    {
+      "bytes": 141121,
+      "path": "logs/run_24_libero_10_task7_V2-E3-Gripper.log",
+      "raw_local_only": false,
+      "sha256": "f2717f5cde592ce8c2bae7ec2de95088d3b28a085270b3032674ed6753698d25"
+    },
+    {
+      "bytes": 1393,
+      "path": "logs/supervisor.log",
+      "raw_local_only": false,
+      "sha256": "953b372c502606891e0b64af44786eb47f4e821aa1ac5ac0e3176e6bff06710d"
+    },
+    {
+      "bytes": 2153,
+      "path": "paired_latency_analysis.csv",
+      "raw_local_only": false,
+      "sha256": "dbeddef90b5d8def429913abe26303ef0d624e633c80caec653e5eddf2573569"
+    },
+    {
+      "bytes": 5609,
+      "path": "paired_success_analysis.csv",
+      "raw_local_only": false,
+      "sha256": "c2ba574e251b35c78d22ef264eaa24f702bb58b7efe08d92112e1b2196fbca60"
+    },
+    {
+      "bytes": 17926075,
+      "path": "per_decision_metrics.csv",
+      "raw_local_only": false,
+      "sha256": "d6fd1c6deca9161d9a11d1b3eaada9013e1b0e759619daafcf0ba110ff023e7c"
+    },
+    {
+      "bytes": 6384,
+      "path": "per_layer_reuse_metrics.csv",
+      "raw_local_only": false,
+      "sha256": "70442e0806182d4b667f878a9ff0c43d3b5bb2c2c0b046452bf6656da0da9ea4"
+    },
+    {
+      "bytes": 737,
+      "path": "per_suite_summary.csv",
+      "raw_local_only": false,
+      "sha256": "eefc7d814a40f6ba1956ce42aec21a13fad66f67d3e3e6f60b67afc3b75ae97c"
+    },
+    {
+      "bytes": 1912,
+      "path": "per_task_summary.csv",
+      "raw_local_only": false,
+      "sha256": "dbe18b94ed4d01bd8de6cb1d9d3566b71cd4b0696296c7fff91e6cf0b624d171"
+    },
+    {
+      "bytes": 73122,
+      "path": "preflight/VALIDATION_REPORT.json",
+      "raw_local_only": false,
+      "sha256": "7d494855552904b06092346bad3e03451a2208eb9af33cdcbbdc8482aa45163e"
+    },
+    {
+      "bytes": 4140,
+      "path": "preflight/live/KEEP-B50/libero_spatial/KEEP-B50/RUNTIME_MANIFEST.json",
+      "raw_local_only": false,
+      "sha256": "dd6963e4f5d2ce4c93fe78a5fcd63d1058ef0c9eac71cd4a88c7f60eed3dbb1e"
+    },
+    {
+      "bytes": 27078,
+      "path": "preflight/live/KEEP-B50/validation/libero_spatial/9_13.json",
+      "raw_local_only": false,
+      "sha256": "a75753893d1e8fc1ba64e76c16ab166b96177c5274a1696cf6560bf31b7b8fa3"
+    },
+    {
+      "bytes": 4145,
+      "path": "preflight/live/V2-E3-Gripper/libero_spatial/V2-E3-Gripper/RUNTIME_MANIFEST.json",
+      "raw_local_only": false,
+      "sha256": "35b40c7229b1726768e2ab6d869d8564d2308d0b23c8dd4465d779b9fb6a0289"
+    },
+    {
+      "bytes": 26373,
+      "path": "preflight/live/V2-E3-Gripper/validation/libero_spatial/9_13.json",
+      "raw_local_only": false,
+      "sha256": "f9ba03c295bbede71d19053c928c0be4268bdab58dcfc97becb029e8ca95dac6"
+    },
+    {
+      "bytes": 5442,
+      "path": "preflight/logs/KEEP-B50.log",
+      "raw_local_only": false,
+      "sha256": "4b959928100acd3c409814e01f00f1afbaa7523e639c40b8672dc28580bd6648"
+    },
+    {
+      "bytes": 5442,
+      "path": "preflight/logs/V2-E3-Gripper.log",
+      "raw_local_only": false,
+      "sha256": "ba5daa80fd0cc5519f26417c0223030933a0adfb7ecf4c33341eb459ba3dc5e8"
+    },
+    {
+      "bytes": 5886,
+      "path": "run_plan.json",
+      "raw_local_only": false,
+      "sha256": "d1646a4d033475f162de77ef8a9de74b7376d3683a64c883d62eb891a0032165"
+    },
+    {
+      "bytes": 593,
+      "path": "runtime/checkpoint_map.json",
+      "raw_local_only": false,
+      "sha256": "d7decb02cc0a5094b7309df916320f7ae88d7f114bc9284299391d0372b24870"
+    },
+    {
+      "bytes": 871,
+      "path": "runtime/container_runtime.json",
+      "raw_local_only": false,
+      "sha256": "76bc8a4de9d2f1dee51c675b3f19ad7fad4714958f5d12fe3e22f0d618661fb6"
+    },
+    {
+      "bytes": 120,
+      "path": "runtime/home/.keras/keras.json",
+      "raw_local_only": false,
+      "sha256": "760f24a997adf5b270e12494d6614c28f7d9665b0a3b9281d9c2beb5400adcdb"
+    },
+    {
+      "bytes": 24399,
+      "path": "runtime/matplotlib/fontlist-v390.json",
+      "raw_local_only": false,
+      "sha256": "d8f9d878e1f2314e49e2e783ff9ec3b8c234f1c99ac86008efefa09a047d4eff"
+    },
+    {
+      "bytes": 124569,
+      "path": "runtime/numba_cache/utils_e1496e1b9bfc868a5636aecdd7d10b889526a43f/transform_utils.mat2quat-316.py312.1.nbc",
+      "raw_local_only": false,
+      "sha256": "0c31ecb7829eca63db6d105da873cad999719480141668ffc288ce332ba77963"
+    },
+    {
+      "bytes": 124967,
+      "path": "runtime/numba_cache/utils_e1496e1b9bfc868a5636aecdd7d10b889526a43f/transform_utils.mat2quat-316.py312.2.nbc",
+      "raw_local_only": false,
+      "sha256": "29b156b7e29075e0da575ad9496e5e33e0e9819bee0e51ea82700f91b2d28c50"
+    },
+    {
+      "bytes": 980,
+      "path": "runtime/numba_cache/utils_e1496e1b9bfc868a5636aecdd7d10b889526a43f/transform_utils.mat2quat-316.py312.nbi",
+      "raw_local_only": false,
+      "sha256": "5ddbfc1ca2aae1ff879c99be35993d1fc25ea8b88cfa21a87fb0f7e9a10609c2"
+    },
+    {
+      "bytes": 151927,
+      "path": "runtime/numba_cache/utils_e1496e1b9bfc868a5636aecdd7d10b889526a43f/transform_utils.quat2mat-461.py312.1.nbc",
+      "raw_local_only": false,
+      "sha256": "dbad684d053e57f50dab90a3832b13c569a864cef91ed07510f9ef8f16f40421"
+    },
+    {
+      "bytes": 637,
+      "path": "runtime/numba_cache/utils_e1496e1b9bfc868a5636aecdd7d10b889526a43f/transform_utils.quat2mat-461.py312.nbi",
+      "raw_local_only": false,
+      "sha256": "fdd2da18189e1ed070805cc51483e3ae206a7f3aa20d313269a80913b7d1d39c"
+    },
+    {
+      "bytes": 6,
+      "path": "runtime/supervisor.pid",
+      "raw_local_only": false,
+      "sha256": "58d286bf3ea816ce06cfadbbabb24854ec7326bfdc0416d39084ba11bc0e1450"
+    },
+    {
+      "bytes": 23474,
+      "path": "scenario_manifest.json",
+      "raw_local_only": false,
+      "sha256": "74298f30bff84e5c38cbfbb095675f65eda7b548828802ef7f2f5fa9894f5998"
+    },
+    {
+      "bytes": 9135,
+      "path": "scenario_results.csv",
+      "raw_local_only": false,
+      "sha256": "a026af5ea30db33ac06e3c87fcc1c82be0761c792cfecefcaf5e209ec06ee447"
+    },
+    {
+      "bytes": 601038,
+      "path": "summary.json",
+      "raw_local_only": false,
+      "sha256": "3b844f4ba3705e771da2d23867e29cebfe6b8274721af3ab61575aa66be5b7a8"
+    }
+  ],
+  "raw_artifacts": "Persistent local output under this experiment's closed_loop/*/{episodes,memory,mem02_reference}; checksums can be regenerated with the listed scripts.",
+  "source_commit": "39cb25833d091ea35c20cfecd888c1eeefc2b2a2"
+}

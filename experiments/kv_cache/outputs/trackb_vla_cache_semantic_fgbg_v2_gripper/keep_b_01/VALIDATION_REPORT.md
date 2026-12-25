@@ -1,0 +1,3 @@
+# Validation report
+
+Fifteen CPU integrity tests passed. Live CUDA parity passed for both V2 and KEEP-B50 across two consecutive decisions on the same selected LIBERO Spatial task/state, with separately restored incoming reference caches. The checks covered exact actions/tokens, semantic and selector masks, task relevance, positions/schedules, 32-layer K/V projection rows, outgoing K/V and attention. Bootstrap row counts matched. KEEP-B50's selective step admitted 23 additional layer-2 rows; recorded patch IDs and target arithmetic matched. This is a correctness test, not a latency or success result.

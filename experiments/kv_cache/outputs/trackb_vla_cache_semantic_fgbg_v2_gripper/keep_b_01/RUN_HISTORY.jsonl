@@ -1,0 +1,52 @@
+{"timestamp_utc":"2026-12-24T16:10:29Z","state":"running","stage":"closed_loop","detail":"Starting 24 balanced task-cluster runs; 72 total episodes","completed_episodes":0}
+{"timestamp_utc":"2026-12-24T16:10:29Z","state":"running","stage":"closed_loop","detail":"run=1/24 suite=libero_spatial task=0 arm=V2-E3-Gripper attempt=1","completed_episodes":0}
+{"timestamp_utc":"2026-12-24T16:17:42Z","state":"running","stage":"closed_loop","detail":"finished run=1/24 suite=libero_spatial task=0 arm=V2-E3-Gripper","completed_episodes":3}
+{"timestamp_utc":"2026-12-24T16:17:42Z","state":"running","stage":"closed_loop","detail":"run=2/24 suite=libero_spatial task=0 arm=KEEP-B50 attempt=1","completed_episodes":3}
+{"timestamp_utc":"2026-12-24T16:23:59Z","state":"running","stage":"closed_loop","detail":"finished run=2/24 suite=libero_spatial task=0 arm=KEEP-B50","completed_episodes":6}
+{"timestamp_utc":"2026-12-24T16:23:59Z","state":"running","stage":"closed_loop","detail":"run=3/24 suite=libero_spatial task=7 arm=KEEP-B50 attempt=1","completed_episodes":6}
+{"timestamp_utc":"2026-12-24T16:34:39Z","state":"running","stage":"closed_loop","detail":"finished run=3/24 suite=libero_spatial task=7 arm=KEEP-B50","completed_episodes":9}
+{"timestamp_utc":"2026-12-24T16:34:39Z","state":"running","stage":"closed_loop","detail":"run=4/24 suite=libero_spatial task=7 arm=V2-E3-Gripper attempt=1","completed_episodes":9}
+{"timestamp_utc":"2026-12-24T16:45:06Z","state":"running","stage":"closed_loop","detail":"finished run=4/24 suite=libero_spatial task=7 arm=V2-E3-Gripper","completed_episodes":12}
+{"timestamp_utc":"2026-12-24T16:45:07Z","state":"running","stage":"closed_loop","detail":"run=5/24 suite=libero_spatial task=9 arm=V2-E3-Gripper attempt=1","completed_episodes":12}
+{"timestamp_utc":"2026-12-24T16:56:01Z","state":"running","stage":"closed_loop","detail":"finished run=5/24 suite=libero_spatial task=9 arm=V2-E3-Gripper","completed_episodes":15}
+{"timestamp_utc":"2026-12-24T16:56:02Z","state":"running","stage":"closed_loop","detail":"run=6/24 suite=libero_spatial task=9 arm=KEEP-B50 attempt=1","completed_episodes":15}
+{"timestamp_utc":"2026-12-24T17:06:25Z","state":"running","stage":"closed_loop","detail":"finished run=6/24 suite=libero_spatial task=9 arm=KEEP-B50","completed_episodes":18}
+{"timestamp_utc":"2026-12-24T17:06:25Z","state":"running","stage":"closed_loop","detail":"run=7/24 suite=libero_object task=2 arm=KEEP-B50 attempt=1","completed_episodes":18}
+{"timestamp_utc":"2026-12-24T17:14:36Z","state":"running","stage":"closed_loop","detail":"finished run=7/24 suite=libero_object task=2 arm=KEEP-B50","completed_episodes":21}
+{"timestamp_utc":"2026-12-24T17:14:37Z","state":"running","stage":"closed_loop","detail":"run=8/24 suite=libero_object task=2 arm=V2-E3-Gripper attempt=1","completed_episodes":21}
+{"timestamp_utc":"2026-12-24T17:22:52Z","state":"running","stage":"closed_loop","detail":"finished run=8/24 suite=libero_object task=2 arm=V2-E3-Gripper","completed_episodes":24}
+{"timestamp_utc":"2026-12-24T17:22:53Z","state":"running","stage":"closed_loop","detail":"run=9/24 suite=libero_object task=3 arm=V2-E3-Gripper attempt=1","completed_episodes":24}
+{"timestamp_utc":"2026-12-24T17:34:36Z","state":"running","stage":"closed_loop","detail":"finished run=9/24 suite=libero_object task=3 arm=V2-E3-Gripper","completed_episodes":27}
+{"timestamp_utc":"2026-12-24T17:34:37Z","state":"running","stage":"closed_loop","detail":"run=10/24 suite=libero_object task=3 arm=KEEP-B50 attempt=1","completed_episodes":27}
+{"timestamp_utc":"2026-12-24T17:46:55Z","state":"running","stage":"closed_loop","detail":"finished run=10/24 suite=libero_object task=3 arm=KEEP-B50","completed_episodes":30}
+{"timestamp_utc":"2026-12-24T17:46:56Z","state":"running","stage":"closed_loop","detail":"run=11/24 suite=libero_object task=5 arm=KEEP-B50 attempt=1","completed_episodes":30}
+{"timestamp_utc":"2026-12-24T17:57:16Z","state":"running","stage":"closed_loop","detail":"finished run=11/24 suite=libero_object task=5 arm=KEEP-B50","completed_episodes":33}
+{"timestamp_utc":"2026-12-24T17:57:17Z","state":"running","stage":"closed_loop","detail":"run=12/24 suite=libero_object task=5 arm=V2-E3-Gripper attempt=1","completed_episodes":33}
+{"timestamp_utc":"2026-12-24T18:07:10Z","state":"running","stage":"closed_loop","detail":"finished run=12/24 suite=libero_object task=5 arm=V2-E3-Gripper","completed_episodes":36}
+{"timestamp_utc":"2026-12-24T18:07:11Z","state":"running","stage":"closed_loop","detail":"run=13/24 suite=libero_goal task=4 arm=V2-E3-Gripper attempt=1","completed_episodes":36}
+{"timestamp_utc":"2026-12-24T18:13:25Z","state":"running","stage":"closed_loop","detail":"finished run=13/24 suite=libero_goal task=4 arm=V2-E3-Gripper","completed_episodes":39}
+{"timestamp_utc":"2026-12-24T18:13:26Z","state":"running","stage":"closed_loop","detail":"run=14/24 suite=libero_goal task=4 arm=KEEP-B50 attempt=1","completed_episodes":39}
+{"timestamp_utc":"2026-12-24T18:24:09Z","state":"running","stage":"closed_loop","detail":"finished run=14/24 suite=libero_goal task=4 arm=KEEP-B50","completed_episodes":42}
+{"timestamp_utc":"2026-12-24T18:24:10Z","state":"running","stage":"closed_loop","detail":"run=15/24 suite=libero_goal task=5 arm=KEEP-B50 attempt=1","completed_episodes":42}
+{"timestamp_utc":"2026-12-24T18:33:44Z","state":"running","stage":"closed_loop","detail":"finished run=15/24 suite=libero_goal task=5 arm=KEEP-B50","completed_episodes":45}
+{"timestamp_utc":"2026-12-24T18:33:44Z","state":"running","stage":"closed_loop","detail":"run=16/24 suite=libero_goal task=5 arm=V2-E3-Gripper attempt=1","completed_episodes":45}
+{"timestamp_utc":"2026-12-24T18:48:52Z","state":"running","stage":"closed_loop","detail":"finished run=16/24 suite=libero_goal task=5 arm=V2-E3-Gripper","completed_episodes":48}
+{"timestamp_utc":"2026-12-24T18:48:53Z","state":"running","stage":"closed_loop","detail":"run=17/24 suite=libero_goal task=8 arm=V2-E3-Gripper attempt=1","completed_episodes":48}
+{"timestamp_utc":"2026-12-24T18:54:22Z","state":"running","stage":"closed_loop","detail":"finished run=17/24 suite=libero_goal task=8 arm=V2-E3-Gripper","completed_episodes":51}
+{"timestamp_utc":"2026-12-24T18:54:23Z","state":"running","stage":"closed_loop","detail":"run=18/24 suite=libero_goal task=8 arm=KEEP-B50 attempt=1","completed_episodes":51}
+{"timestamp_utc":"2026-12-24T19:00:01Z","state":"running","stage":"closed_loop","detail":"finished run=18/24 suite=libero_goal task=8 arm=KEEP-B50","completed_episodes":54}
+{"timestamp_utc":"2026-12-24T19:00:02Z","state":"running","stage":"closed_loop","detail":"run=19/24 suite=libero_10 task=0 arm=KEEP-B50 attempt=1","completed_episodes":54}
+{"timestamp_utc":"2026-12-24T19:22:53Z","state":"running","stage":"closed_loop","detail":"finished run=19/24 suite=libero_10 task=0 arm=KEEP-B50","completed_episodes":57}
+{"timestamp_utc":"2026-12-24T19:22:54Z","state":"running","stage":"closed_loop","detail":"run=20/24 suite=libero_10 task=0 arm=V2-E3-Gripper attempt=1","completed_episodes":57}
+{"timestamp_utc":"2026-12-24T19:51:48Z","state":"running","stage":"closed_loop","detail":"finished run=20/24 suite=libero_10 task=0 arm=V2-E3-Gripper","completed_episodes":60}
+{"timestamp_utc":"2026-12-24T19:51:49Z","state":"running","stage":"closed_loop","detail":"run=21/24 suite=libero_10 task=1 arm=V2-E3-Gripper attempt=1","completed_episodes":60}
+{"timestamp_utc":"2026-12-24T20:09:28Z","state":"running","stage":"closed_loop","detail":"finished run=21/24 suite=libero_10 task=1 arm=V2-E3-Gripper","completed_episodes":63}
+{"timestamp_utc":"2026-12-24T20:09:30Z","state":"running","stage":"closed_loop","detail":"run=22/24 suite=libero_10 task=1 arm=KEEP-B50 attempt=1","completed_episodes":63}
+{"timestamp_utc":"2026-12-24T20:26:09Z","state":"running","stage":"closed_loop","detail":"finished run=22/24 suite=libero_10 task=1 arm=KEEP-B50","completed_episodes":66}
+{"timestamp_utc":"2026-12-24T20:26:10Z","state":"running","stage":"closed_loop","detail":"run=23/24 suite=libero_10 task=7 arm=KEEP-B50 attempt=1","completed_episodes":66}
+{"timestamp_utc":"2026-12-24T20:48:48Z","state":"running","stage":"closed_loop","detail":"finished run=23/24 suite=libero_10 task=7 arm=KEEP-B50","completed_episodes":69}
+{"timestamp_utc":"2026-12-24T20:48:49Z","state":"running","stage":"closed_loop","detail":"run=24/24 suite=libero_10 task=7 arm=V2-E3-Gripper attempt=1","completed_episodes":69}
+{"timestamp_utc":"2026-12-24T21:10:14Z","state":"running","stage":"closed_loop","detail":"finished run=24/24 suite=libero_10 task=7 arm=V2-E3-Gripper","completed_episodes":72}
+{"timestamp_utc":"2026-12-24T21:10:16Z","state":"validating","stage":"analysis","detail":"All 72 episodes valid; aggregating metrics and figures","completed_episodes":72}
+{"timestamp_utc":"2026-12-24T21:10:22Z","state":"failed","stage":"supervisor","detail":"command failed rc=1","completed_episodes":72}
+{"timestamp_utc":"2026-12-25T05:28:19.880754+00:00","state":"completed","stage":"analysis","detail":"Recovery: aggregation and report generation completed from saved results; no policy episodes rerun. Publication remains separate.","completed_episodes":72}

@@ -1,0 +1,3 @@
+# Inference pipeline comparison
+
+Both arms use identical suite policy checkpoints, E3 epoch-26 projection, gripper detector, semantic threshold, task relevance, action decoding, runtime and VLA-Cache cache lifecycle. The treatment raises only the layer-2 reuse target by admitting half the remaining V2-ordered eligible candidates. The original adaptive schedule and nested per-layer reuse are unchanged downstream. Configured SDPA falls back to manual attention when attention outputs are requested; both arms use the same effective path. See `RUNTIME_MANIFEST.json` and actual hook-counted layer rows.

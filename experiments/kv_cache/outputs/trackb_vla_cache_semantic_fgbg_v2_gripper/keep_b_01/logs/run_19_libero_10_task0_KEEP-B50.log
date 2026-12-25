@@ -1,0 +1,2357 @@
+/opt/venv/lib/python3.12/site-packages/tensorflow/python/keras/engine/training_arrays_v1.py:37: UserWarning: A NumPy version >=1.23.5 and <2.5.0 is required for this version of SciPy (detected version 2.5.2)
+  from scipy.sparse import issparse  # pylint: disable=g-import-not-at-top
+/opt/openvla/cache/references/transformers-2302fce58afa3a4f8461625b1394f9e9c8a7f1ea/src/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+[robosuite WARNING] No private macro file found! (macros.py:53)
+12/24 [19:00:25] WARNING  | >> No private macro file found!         macros.py:53
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+                 WARNING  | >> It is recommended to use a private   macros.py:54
+                          macro file                                            
+[robosuite WARNING] To setup, run: python /opt/robosuite/robosuite/scripts/setup_macros.py (macros.py:55)
+                 WARNING  | >> To setup, run: python                macros.py:55
+                          /opt/robosuite/robosuite/scripts/setup_ma             
+                          cros.py                                               
+                 INFO     | >> No OpenGL_accelerate      acceleratesupport.py:24
+                          module loaded: No module named                        
+                          'OpenGL_accelerate'                                   
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[*] Instantiating Pretrained VLA model
+[*] Loading in BF16 with Flash-Attention Enabled
+Created backup of original config at: /data/models/huggingface/models--openvla--openvla-7b-finetuned-libero-10/snapshots/80970322773f81baa2e22fe495d0487b93a05cfa/config.json.back.20261224_190026
+Updated config.json at: /data/models/huggingface/models--openvla--openvla-7b-finetuned-libero-10/snapshots/80970322773f81baa2e22fe495d0487b93a05cfa/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+
+------------------------------------------------------------------------------------------------
+Found mismatch between:
+Current:   ./prismatic/extern/hf/modeling_prismatic.py
+Checkpoint: /data/models/huggingface/models--openvla--openvla-7b-finetuned-libero-10/snapshots/80970322773f81baa2e22fe495d0487b93a05cfa/modeling_prismatic.py
+
+Created backup of original checkpoint file at: /data/models/huggingface/models--openvla--openvla-7b-finetuned-libero-10/snapshots/80970322773f81baa2e22fe495d0487b93a05cfa/modeling_prismatic.py.back.20261224_190026
+Copied current version to checkpoint at: /data/models/huggingface/models--openvla--openvla-7b-finetuned-libero-10/snapshots/80970322773f81baa2e22fe495d0487b93a05cfa/modeling_prismatic.py
+Changes complete. The checkpoint will now use the current version of modeling_prismatic.py
+------------------------------------------------------------------------------------------------
+
+
+------------------------------------------------------------------------------------------------
+Found mismatch between:
+Current:   ./prismatic/extern/hf/configuration_prismatic.py
+Checkpoint: /data/models/huggingface/models--openvla--openvla-7b-finetuned-libero-10/snapshots/80970322773f81baa2e22fe495d0487b93a05cfa/configuration_prismatic.py
+
+Created backup of original checkpoint file at: /data/models/huggingface/models--openvla--openvla-7b-finetuned-libero-10/snapshots/80970322773f81baa2e22fe495d0487b93a05cfa/configuration_prismatic.py.back.20261224_190026
+Copied current version to checkpoint at: /data/models/huggingface/models--openvla--openvla-7b-finetuned-libero-10/snapshots/80970322773f81baa2e22fe495d0487b93a05cfa/configuration_prismatic.py
+Changes complete. The checkpoint will now use the current version of configuration_prismatic.py
+------------------------------------------------------------------------------------------------
+
+12/24 [19:00:26] WARNING  | >> Expected                modeling_prismatic.py:228
+                          `transformers==4.40.1` and                            
+                          `tokenizers==0.19.1` but got                          
+                          `transformers==4.47.0` and                            
+                          `tokenizers==0.21.0`; there                           
+                          might be inference-time                               
+                          regressions due to                                    
+                          dependency changes. If in                             
+                          doubt, pleaseuse the above                            
+                          versions.                                             
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:01,  1.53it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:01<00:01,  1.80it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:01<00:00,  1.91it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:02<00:00,  2.05it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:02<00:00,  1.94it/s]
+Loaded model: <class 'transformers_modules.80970322773f81baa2e22fe495d0487b93a05cfa.modeling_prismatic.OpenVLAForActionPrediction'>
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/datasets does not exist!
+[Warning]: datasets path /opt/LIBERO/libero/datasets does not exist!
+>> VLA-Cache inference mode
+LlamaModel is using LlamaSdpaAttention, but `torch.nn.functional.scaled_dot_product_attention` does not support `output_attentions=True`. Falling back to the manual attention implementation, but specifying the manual implementation will be required from Transformers version v5.0.0 onwards. This warning can be removed using the argument `attn_implementation="eager"` when loading the model.
+Current CUDA latency: 349.797760 ms | Average CUDA latency: 349.797760 ms, Average TFLOPs: 1.866954
+>> VLA-Cache inference mode
+Current CUDA latency: 241.696640 ms | Average CUDA latency: 295.747200 ms, Average TFLOPs: 1.550845
+>> VLA-Cache inference mode
+Current CUDA latency: 200.123611 ms | Average CUDA latency: 263.872670 ms, Average TFLOPs: 1.443421
+>> VLA-Cache inference mode
+Current CUDA latency: 199.840607 ms | Average CUDA latency: 247.864655 ms, Average TFLOPs: 1.389709
+>> VLA-Cache inference mode
+Current CUDA latency: 199.957504 ms | Average CUDA latency: 238.283224 ms, Average TFLOPs: 1.356250
+>> VLA-Cache inference mode
+Current CUDA latency: 200.275208 ms | Average CUDA latency: 231.948555 ms, Average TFLOPs: 1.334834
+>> VLA-Cache inference mode
+Current CUDA latency: 199.984924 ms | Average CUDA latency: 227.382322 ms, Average TFLOPs: 1.319536
+>> VLA-Cache inference mode
+Current CUDA latency: 199.932251 ms | Average CUDA latency: 223.951063 ms, Average TFLOPs: 1.308833
+>> VLA-Cache inference mode
+Current CUDA latency: 199.922592 ms | Average CUDA latency: 221.281233 ms, Average TFLOPs: 1.299140
+>> VLA-Cache inference mode
+Current CUDA latency: 199.601440 ms | Average CUDA latency: 219.113254 ms, Average TFLOPs: 1.290235
+>> VLA-Cache inference mode
+Current CUDA latency: 198.881241 ms | Average CUDA latency: 217.273980 ms, Average TFLOPs: 1.282464
+>> VLA-Cache inference mode
+Current CUDA latency: 254.537369 ms | Average CUDA latency: 220.379262 ms, Average TFLOPs: 1.331172
+>> VLA-Cache inference mode
+Current CUDA latency: 200.536896 ms | Average CUDA latency: 218.852926 ms, Average TFLOPs: 1.322395
+>> VLA-Cache inference mode
+Current CUDA latency: 199.030457 ms | Average CUDA latency: 217.437036 ms, Average TFLOPs: 1.313612
+>> VLA-Cache inference mode
+Current CUDA latency: 199.897339 ms | Average CUDA latency: 216.267723 ms, Average TFLOPs: 1.307121
+>> VLA-Cache inference mode
+Current CUDA latency: 199.629761 ms | Average CUDA latency: 215.227850 ms, Average TFLOPs: 1.300338
+>> VLA-Cache inference mode
+Current CUDA latency: 199.461761 ms | Average CUDA latency: 214.300433 ms, Average TFLOPs: 1.294354
+>> VLA-Cache inference mode
+Current CUDA latency: 200.258713 ms | Average CUDA latency: 213.520337 ms, Average TFLOPs: 1.290015
+>> VLA-Cache inference mode
+Current CUDA latency: 200.721222 ms | Average CUDA latency: 212.846700 ms, Average TFLOPs: 1.286457
+>> VLA-Cache inference mode
+Current CUDA latency: 200.153946 ms | Average CUDA latency: 212.212062 ms, Average TFLOPs: 1.282947
+>> VLA-Cache inference mode
+Current CUDA latency: 200.326172 ms | Average CUDA latency: 211.646067 ms, Average TFLOPs: 1.280064
+>> VLA-Cache inference mode
+Current CUDA latency: 201.334534 ms | Average CUDA latency: 211.177361 ms, Average TFLOPs: 1.278489
+>> VLA-Cache inference mode
+Current CUDA latency: 200.224197 ms | Average CUDA latency: 210.701137 ms, Average TFLOPs: 1.276283
+>> VLA-Cache inference mode
+Current CUDA latency: 200.358688 ms | Average CUDA latency: 210.270201 ms, Average TFLOPs: 1.274004
+>> VLA-Cache inference mode
+Current CUDA latency: 199.159943 ms | Average CUDA latency: 209.825791 ms, Average TFLOPs: 1.270988
+>> VLA-Cache inference mode
+Current CUDA latency: 200.235107 ms | Average CUDA latency: 209.456919 ms, Average TFLOPs: 1.268172
+>> VLA-Cache inference mode
+Current CUDA latency: 200.642746 ms | Average CUDA latency: 209.130468 ms, Average TFLOPs: 1.266219
+>> VLA-Cache inference mode
+Current CUDA latency: 200.504929 ms | Average CUDA latency: 208.822413 ms, Average TFLOPs: 1.264816
+>> VLA-Cache inference mode
+Current CUDA latency: 200.140579 ms | Average CUDA latency: 208.523039 ms, Average TFLOPs: 1.263509
+>> VLA-Cache inference mode
+Current CUDA latency: 200.937347 ms | Average CUDA latency: 208.270183 ms, Average TFLOPs: 1.262290
+>> VLA-Cache inference mode
+Current CUDA latency: 200.457825 ms | Average CUDA latency: 208.018171 ms, Average TFLOPs: 1.261348
+>> VLA-Cache inference mode
+Current CUDA latency: 199.642334 ms | Average CUDA latency: 207.756426 ms, Average TFLOPs: 1.259721
+>> VLA-Cache inference mode
+Current CUDA latency: 200.205597 ms | Average CUDA latency: 207.527613 ms, Average TFLOPs: 1.258354
+>> VLA-Cache inference mode
+Current CUDA latency: 200.514694 ms | Average CUDA latency: 207.321351 ms, Average TFLOPs: 1.257067
+>> VLA-Cache inference mode
+Current CUDA latency: 206.843811 ms | Average CUDA latency: 207.307707 ms, Average TFLOPs: 1.256182
+>> VLA-Cache inference mode
+Current CUDA latency: 199.775742 ms | Average CUDA latency: 207.098486 ms, Average TFLOPs: 1.254663
+>> VLA-Cache inference mode
+Current CUDA latency: 199.235931 ms | Average CUDA latency: 206.885984 ms, Average TFLOPs: 1.252748
+>> VLA-Cache inference mode
+Current CUDA latency: 199.372635 ms | Average CUDA latency: 206.688265 ms, Average TFLOPs: 1.251236
+>> VLA-Cache inference mode
+Current CUDA latency: 199.440002 ms | Average CUDA latency: 206.502412 ms, Average TFLOPs: 1.249644
+>> VLA-Cache inference mode
+Current CUDA latency: 200.492477 ms | Average CUDA latency: 206.352163 ms, Average TFLOPs: 1.248881
+>> VLA-Cache inference mode
+Current CUDA latency: 201.106842 ms | Average CUDA latency: 206.224229 ms, Average TFLOPs: 1.248606
+>> VLA-Cache inference mode
+Current CUDA latency: 199.383545 ms | Average CUDA latency: 206.061355 ms, Average TFLOPs: 1.247777
+>> VLA-Cache inference mode
+Current CUDA latency: 255.110397 ms | Average CUDA latency: 207.202031 ms, Average TFLOPs: 1.262177
+>> VLA-Cache inference mode
+Current CUDA latency: 200.089981 ms | Average CUDA latency: 207.040393 ms, Average TFLOPs: 1.261217
+>> VLA-Cache inference mode
+Current CUDA latency: 200.671066 ms | Average CUDA latency: 206.898853 ms, Average TFLOPs: 1.260674
+>> VLA-Cache inference mode
+Current CUDA latency: 200.640839 ms | Average CUDA latency: 206.762809 ms, Average TFLOPs: 1.260155
+>> VLA-Cache inference mode
+Current CUDA latency: 201.837250 ms | Average CUDA latency: 206.658010 ms, Average TFLOPs: 1.260051
+>> VLA-Cache inference mode
+Current CUDA latency: 201.344482 ms | Average CUDA latency: 206.547311 ms, Average TFLOPs: 1.259694
+>> VLA-Cache inference mode
+Current CUDA latency: 200.508057 ms | Average CUDA latency: 206.424061 ms, Average TFLOPs: 1.259227
+>> VLA-Cache inference mode
+Current CUDA latency: 201.477921 ms | Average CUDA latency: 206.325138 ms, Average TFLOPs: 1.259024
+>> VLA-Cache inference mode
+Current CUDA latency: 201.025955 ms | Average CUDA latency: 206.221233 ms, Average TFLOPs: 1.258709
+>> VLA-Cache inference mode
+Current CUDA latency: 200.343811 ms | Average CUDA latency: 206.108205 ms, Average TFLOPs: 1.258169
+>> VLA-Cache inference mode
+Current CUDA latency: 200.853149 ms | Average CUDA latency: 206.009053 ms, Average TFLOPs: 1.257766
+>> VLA-Cache inference mode
+Current CUDA latency: 201.163040 ms | Average CUDA latency: 205.919312 ms, Average TFLOPs: 1.257377
+>> VLA-Cache inference mode
+Current CUDA latency: 200.707047 ms | Average CUDA latency: 205.824544 ms, Average TFLOPs: 1.256891
+>> VLA-Cache inference mode
+Current CUDA latency: 200.821991 ms | Average CUDA latency: 205.735213 ms, Average TFLOPs: 1.256531
+>> VLA-Cache inference mode
+Current CUDA latency: 200.970215 ms | Average CUDA latency: 205.651616 ms, Average TFLOPs: 1.256185
+>> VLA-Cache inference mode
+Current CUDA latency: 200.803329 ms | Average CUDA latency: 205.568025 ms, Average TFLOPs: 1.255744
+>> VLA-Cache inference mode
+Current CUDA latency: 200.520386 ms | Average CUDA latency: 205.482472 ms, Average TFLOPs: 1.255318
+>> VLA-Cache inference mode
+Current CUDA latency: 200.785049 ms | Average CUDA latency: 205.404181 ms, Average TFLOPs: 1.254907
+>> VLA-Cache inference mode
+Current CUDA latency: 200.064743 ms | Average CUDA latency: 205.316650 ms, Average TFLOPs: 1.254320
+>> VLA-Cache inference mode
+Current CUDA latency: 200.293304 ms | Average CUDA latency: 205.235628 ms, Average TFLOPs: 1.253753
+>> VLA-Cache inference mode
+Current CUDA latency: 200.512711 ms | Average CUDA latency: 205.160661 ms, Average TFLOPs: 1.253301
+>> VLA-Cache inference mode
+Current CUDA latency: 200.489441 ms | Average CUDA latency: 205.087673 ms, Average TFLOPs: 1.252863
+>> VLA-Cache inference mode
+Current CUDA latency: 200.224899 ms | Average CUDA latency: 205.012861 ms, Average TFLOPs: 1.252439
+>> VLA-Cache inference mode
+Current CUDA latency: 200.354950 ms | Average CUDA latency: 204.942287 ms, Average TFLOPs: 1.251934
+>> VLA-Cache inference mode
+Current CUDA latency: 199.733795 ms | Average CUDA latency: 204.864548 ms, Average TFLOPs: 1.251444
+>> VLA-Cache inference mode
+Current CUDA latency: 199.941788 ms | Average CUDA latency: 204.792155 ms, Average TFLOPs: 1.251059
+>> VLA-Cache inference mode
+Current CUDA latency: 199.938660 ms | Average CUDA latency: 204.721814 ms, Average TFLOPs: 1.250686
+>> VLA-Cache inference mode
+Current CUDA latency: 200.425888 ms | Average CUDA latency: 204.660444 ms, Average TFLOPs: 1.250323
+>> VLA-Cache inference mode
+Current CUDA latency: 200.237564 ms | Average CUDA latency: 204.598150 ms, Average TFLOPs: 1.249970
+>> VLA-Cache inference mode
+Current CUDA latency: 200.808060 ms | Average CUDA latency: 204.545510 ms, Average TFLOPs: 1.249787
+>> VLA-Cache inference mode
+Current CUDA latency: 200.201157 ms | Average CUDA latency: 204.485998 ms, Average TFLOPs: 1.249367
+>> VLA-Cache inference mode
+Current CUDA latency: 200.421432 ms | Average CUDA latency: 204.431071 ms, Average TFLOPs: 1.249042
+>> VLA-Cache inference mode
+Current CUDA latency: 201.220703 ms | Average CUDA latency: 204.388266 ms, Average TFLOPs: 1.248878
+>> VLA-Cache inference mode
+Current CUDA latency: 200.247360 ms | Average CUDA latency: 204.333781 ms, Average TFLOPs: 1.248568
+>> VLA-Cache inference mode
+Current CUDA latency: 200.085220 ms | Average CUDA latency: 204.278605 ms, Average TFLOPs: 1.248265
+>> VLA-Cache inference mode
+Current CUDA latency: 200.651367 ms | Average CUDA latency: 204.232102 ms, Average TFLOPs: 1.248118
+>> VLA-Cache inference mode
+Current CUDA latency: 200.460800 ms | Average CUDA latency: 204.184364 ms, Average TFLOPs: 1.247897
+>> VLA-Cache inference mode
+Current CUDA latency: 200.845184 ms | Average CUDA latency: 204.142624 ms, Average TFLOPs: 1.247681
+>> VLA-Cache inference mode
+Current CUDA latency: 200.110367 ms | Average CUDA latency: 204.092843 ms, Average TFLOPs: 1.247404
+>> VLA-Cache inference mode
+Current CUDA latency: 200.669113 ms | Average CUDA latency: 204.051090 ms, Average TFLOPs: 1.247200
+>> VLA-Cache inference mode
+Current CUDA latency: 199.844666 ms | Average CUDA latency: 204.000410 ms, Average TFLOPs: 1.246936
+>> VLA-Cache inference mode
+Current CUDA latency: 255.554016 ms | Average CUDA latency: 204.614144 ms, Average TFLOPs: 1.254317
+>> VLA-Cache inference mode
+Current CUDA latency: 200.169281 ms | Average CUDA latency: 204.561851 ms, Average TFLOPs: 1.254038
+>> VLA-Cache inference mode
+Current CUDA latency: 200.434021 ms | Average CUDA latency: 204.513853 ms, Average TFLOPs: 1.253704
+>> VLA-Cache inference mode
+Current CUDA latency: 200.637604 ms | Average CUDA latency: 204.469299 ms, Average TFLOPs: 1.253368
+>> VLA-Cache inference mode
+Current CUDA latency: 200.809250 ms | Average CUDA latency: 204.427707 ms, Average TFLOPs: 1.253048
+>> VLA-Cache inference mode
+Current CUDA latency: 200.757446 ms | Average CUDA latency: 204.386468 ms, Average TFLOPs: 1.252796
+>> VLA-Cache inference mode
+Current CUDA latency: 200.173187 ms | Average CUDA latency: 204.339654 ms, Average TFLOPs: 1.252491
+>> VLA-Cache inference mode
+Current CUDA latency: 200.999680 ms | Average CUDA latency: 204.302951 ms, Average TFLOPs: 1.252309
+>> VLA-Cache inference mode
+Current CUDA latency: 201.153305 ms | Average CUDA latency: 204.268716 ms, Average TFLOPs: 1.252140
+>> VLA-Cache inference mode
+Current CUDA latency: 200.656769 ms | Average CUDA latency: 204.229878 ms, Average TFLOPs: 1.251918
+>> VLA-Cache inference mode
+Current CUDA latency: 199.993210 ms | Average CUDA latency: 204.184807 ms, Average TFLOPs: 1.251635
+>> VLA-Cache inference mode
+Current CUDA latency: 200.796295 ms | Average CUDA latency: 204.149138 ms, Average TFLOPs: 1.251422
+>> VLA-Cache inference mode
+Current CUDA latency: 200.647903 ms | Average CUDA latency: 204.112667 ms, Average TFLOPs: 1.251214
+>> VLA-Cache inference mode
+Current CUDA latency: 201.559586 ms | Average CUDA latency: 204.086346 ms, Average TFLOPs: 1.251010
+>> VLA-Cache inference mode
+Current CUDA latency: 201.126495 ms | Average CUDA latency: 204.056144 ms, Average TFLOPs: 1.250865
+>> VLA-Cache inference mode
+Current CUDA latency: 201.076004 ms | Average CUDA latency: 204.026042 ms, Average TFLOPs: 1.250785
+>> VLA-Cache inference mode
+Current CUDA latency: 200.821274 ms | Average CUDA latency: 203.993994 ms, Average TFLOPs: 1.250707
+>> VLA-Cache inference mode
+Current CUDA latency: 201.104736 ms | Average CUDA latency: 203.965387 ms, Average TFLOPs: 1.250630
+>> VLA-Cache inference mode
+Current CUDA latency: 201.163651 ms | Average CUDA latency: 203.937919 ms, Average TFLOPs: 1.250554
+>> VLA-Cache inference mode
+Current CUDA latency: 201.318848 ms | Average CUDA latency: 203.912491 ms, Average TFLOPs: 1.250480
+>> VLA-Cache inference mode
+Current CUDA latency: 201.080933 ms | Average CUDA latency: 203.885265 ms, Average TFLOPs: 1.250408
+>> VLA-Cache inference mode
+Current CUDA latency: 201.758591 ms | Average CUDA latency: 203.865011 ms, Average TFLOPs: 1.250454
+>> VLA-Cache inference mode
+Current CUDA latency: 201.049637 ms | Average CUDA latency: 203.838451 ms, Average TFLOPs: 1.250442
+>> VLA-Cache inference mode
+Current CUDA latency: 201.107010 ms | Average CUDA latency: 203.812923 ms, Average TFLOPs: 1.250429
+>> VLA-Cache inference mode
+Current CUDA latency: 200.793823 ms | Average CUDA latency: 203.784969 ms, Average TFLOPs: 1.250424
+>> VLA-Cache inference mode
+Current CUDA latency: 201.224319 ms | Average CUDA latency: 203.761476 ms, Average TFLOPs: 1.250420
+>> VLA-Cache inference mode
+Current CUDA latency: 201.717529 ms | Average CUDA latency: 203.742895 ms, Average TFLOPs: 1.250520
+>> VLA-Cache inference mode
+Current CUDA latency: 201.353348 ms | Average CUDA latency: 203.721368 ms, Average TFLOPs: 1.250507
+>> VLA-Cache inference mode
+Current CUDA latency: 201.615265 ms | Average CUDA latency: 203.702563 ms, Average TFLOPs: 1.250550
+>> VLA-Cache inference mode
+Current CUDA latency: 201.113693 ms | Average CUDA latency: 203.679653 ms, Average TFLOPs: 1.250483
+>> VLA-Cache inference mode
+Current CUDA latency: 200.986557 ms | Average CUDA latency: 203.656029 ms, Average TFLOPs: 1.250416
+>> VLA-Cache inference mode
+Current CUDA latency: 201.307648 ms | Average CUDA latency: 203.635608 ms, Average TFLOPs: 1.250351
+>> VLA-Cache inference mode
+Current CUDA latency: 200.859558 ms | Average CUDA latency: 203.611677 ms, Average TFLOPs: 1.250288
+>> VLA-Cache inference mode
+Current CUDA latency: 203.851105 ms | Average CUDA latency: 203.613723 ms, Average TFLOPs: 1.250277
+>> VLA-Cache inference mode
+Current CUDA latency: 200.237854 ms | Average CUDA latency: 203.585114 ms, Average TFLOPs: 1.250013
+>> VLA-Cache inference mode
+Current CUDA latency: 200.488068 ms | Average CUDA latency: 203.559089 ms, Average TFLOPs: 1.249806
+>> VLA-Cache inference mode
+Current CUDA latency: 200.739365 ms | Average CUDA latency: 203.535591 ms, Average TFLOPs: 1.249755
+>> VLA-Cache inference mode
+Current CUDA latency: 201.022690 ms | Average CUDA latency: 203.514823 ms, Average TFLOPs: 1.249604
+>> VLA-Cache inference mode
+Current CUDA latency: 200.983673 ms | Average CUDA latency: 203.494076 ms, Average TFLOPs: 1.249506
+>> VLA-Cache inference mode
+Current CUDA latency: 200.541565 ms | Average CUDA latency: 203.470072 ms, Average TFLOPs: 1.249309
+>> VLA-Cache inference mode
+Current CUDA latency: 199.740738 ms | Average CUDA latency: 203.439997 ms, Average TFLOPs: 1.249022
+>> VLA-Cache inference mode
+Current CUDA latency: 200.300095 ms | Average CUDA latency: 203.414877 ms, Average TFLOPs: 1.248740
+>> VLA-Cache inference mode
+Current CUDA latency: 200.291641 ms | Average CUDA latency: 203.390090 ms, Average TFLOPs: 1.248512
+>> VLA-Cache inference mode
+Current CUDA latency: 199.877701 ms | Average CUDA latency: 203.362433 ms, Average TFLOPs: 1.248245
+>> VLA-Cache inference mode
+Current CUDA latency: 199.727386 ms | Average CUDA latency: 203.334034 ms, Average TFLOPs: 1.248024
+>> VLA-Cache inference mode
+Current CUDA latency: 200.328293 ms | Average CUDA latency: 203.310734 ms, Average TFLOPs: 1.247806
+>> VLA-Cache inference mode
+Current CUDA latency: 199.678650 ms | Average CUDA latency: 203.282795 ms, Average TFLOPs: 1.247503
+>> VLA-Cache inference mode
+Current CUDA latency: 199.310013 ms | Average CUDA latency: 203.252468 ms, Average TFLOPs: 1.247111
+>> VLA-Cache inference mode
+Current CUDA latency: 199.550018 ms | Average CUDA latency: 203.224420 ms, Average TFLOPs: 1.246685
+>> VLA-Cache inference mode
+Current CUDA latency: 198.666534 ms | Average CUDA latency: 203.190150 ms, Average TFLOPs: 1.246264
+>> VLA-Cache inference mode
+Current CUDA latency: 199.246521 ms | Average CUDA latency: 203.160720 ms, Average TFLOPs: 1.245936
+>> VLA-Cache inference mode
+Current CUDA latency: 200.098236 ms | Average CUDA latency: 203.138035 ms, Average TFLOPs: 1.245659
+>> VLA-Cache inference mode
+Current CUDA latency: 199.517212 ms | Average CUDA latency: 203.111411 ms, Average TFLOPs: 1.245301
+>> VLA-Cache inference mode
+Current CUDA latency: 199.802078 ms | Average CUDA latency: 203.087255 ms, Average TFLOPs: 1.244993
+>> VLA-Cache inference mode
+Current CUDA latency: 199.355804 ms | Average CUDA latency: 203.060216 ms, Average TFLOPs: 1.244689
+>> VLA-Cache inference mode
+Current CUDA latency: 200.222275 ms | Average CUDA latency: 203.039799 ms, Average TFLOPs: 1.244517
+>> VLA-Cache inference mode
+Current CUDA latency: 200.383224 ms | Average CUDA latency: 203.020823 ms, Average TFLOPs: 1.244397
+>> VLA-Cache inference mode
+Current CUDA latency: 199.736420 ms | Average CUDA latency: 202.997530 ms, Average TFLOPs: 1.244192
+>> VLA-Cache inference mode
+Current CUDA latency: 200.342209 ms | Average CUDA latency: 202.978830 ms, Average TFLOPs: 1.244033
+>> VLA-Cache inference mode
+Current CUDA latency: 202.480515 ms | Average CUDA latency: 202.975346 ms, Average TFLOPs: 1.244166
+>> VLA-Cache inference mode
+Current CUDA latency: 201.112320 ms | Average CUDA latency: 202.962408 ms, Average TFLOPs: 1.244132
+>> VLA-Cache inference mode
+Current CUDA latency: 200.313889 ms | Average CUDA latency: 202.944142 ms, Average TFLOPs: 1.244056
+>> VLA-Cache inference mode
+Current CUDA latency: 200.995514 ms | Average CUDA latency: 202.930795 ms, Average TFLOPs: 1.243980
+>> VLA-Cache inference mode
+Current CUDA latency: 201.825439 ms | Average CUDA latency: 202.923276 ms, Average TFLOPs: 1.244068
+>> VLA-Cache inference mode
+Current CUDA latency: 202.846024 ms | Average CUDA latency: 202.922754 ms, Average TFLOPs: 1.244280
+>> VLA-Cache inference mode
+Current CUDA latency: 201.817245 ms | Average CUDA latency: 202.915335 ms, Average TFLOPs: 1.244365
+>> VLA-Cache inference mode
+Current CUDA latency: 202.531143 ms | Average CUDA latency: 202.912773 ms, Average TFLOPs: 1.244531
+>> VLA-Cache inference mode
+Current CUDA latency: 201.609177 ms | Average CUDA latency: 202.904140 ms, Average TFLOPs: 1.244613
+>> VLA-Cache inference mode
+Current CUDA latency: 202.445724 ms | Average CUDA latency: 202.901124 ms, Average TFLOPs: 1.244734
+>> VLA-Cache inference mode
+Current CUDA latency: 202.571899 ms | Average CUDA latency: 202.898972 ms, Average TFLOPs: 1.244940
+>> VLA-Cache inference mode
+Current CUDA latency: 202.820389 ms | Average CUDA latency: 202.898462 ms, Average TFLOPs: 1.245138
+>> VLA-Cache inference mode
+Current CUDA latency: 201.199203 ms | Average CUDA latency: 202.887499 ms, Average TFLOPs: 1.245180
+>> VLA-Cache inference mode
+Current CUDA latency: 202.023514 ms | Average CUDA latency: 202.881961 ms, Average TFLOPs: 1.245334
+>> VLA-Cache inference mode
+Current CUDA latency: 203.135834 ms | Average CUDA latency: 202.883578 ms, Average TFLOPs: 1.245565
+>> VLA-Cache inference mode
+Current CUDA latency: 200.905182 ms | Average CUDA latency: 202.871056 ms, Average TFLOPs: 1.245525
+>> VLA-Cache inference mode
+Current CUDA latency: 201.552475 ms | Average CUDA latency: 202.862763 ms, Average TFLOPs: 1.245557
+>> VLA-Cache inference mode
+Current CUDA latency: 201.707230 ms | Average CUDA latency: 202.855541 ms, Average TFLOPs: 1.245590
+>> VLA-Cache inference mode
+Current CUDA latency: 200.754074 ms | Average CUDA latency: 202.842489 ms, Average TFLOPs: 1.245551
+>> VLA-Cache inference mode
+Current CUDA latency: 201.837753 ms | Average CUDA latency: 202.836287 ms, Average TFLOPs: 1.245621
+>> VLA-Cache inference mode
+Current CUDA latency: 200.867386 ms | Average CUDA latency: 202.824208 ms, Average TFLOPs: 1.245582
+>> VLA-Cache inference mode
+Current CUDA latency: 200.867584 ms | Average CUDA latency: 202.812277 ms, Average TFLOPs: 1.245576
+>> VLA-Cache inference mode
+Current CUDA latency: 200.752090 ms | Average CUDA latency: 202.799791 ms, Average TFLOPs: 1.245463
+>> VLA-Cache inference mode
+Current CUDA latency: 198.895615 ms | Average CUDA latency: 202.776272 ms, Average TFLOPs: 1.245203
+>> VLA-Cache inference mode
+Current CUDA latency: 198.917862 ms | Average CUDA latency: 202.753168 ms, Average TFLOPs: 1.244914
+>> VLA-Cache inference mode
+Current CUDA latency: 199.342300 ms | Average CUDA latency: 202.732865 ms, Average TFLOPs: 1.244665
+>> VLA-Cache inference mode
+Current CUDA latency: 199.936447 ms | Average CUDA latency: 202.716318 ms, Average TFLOPs: 1.244523
+>> VLA-Cache inference mode
+Current CUDA latency: 199.774689 ms | Average CUDA latency: 202.699014 ms, Average TFLOPs: 1.244316
+>> VLA-Cache inference mode
+Current CUDA latency: 199.641983 ms | Average CUDA latency: 202.681137 ms, Average TFLOPs: 1.244178
+>> VLA-Cache inference mode
+Current CUDA latency: 199.589920 ms | Average CUDA latency: 202.663165 ms, Average TFLOPs: 1.243940
+>> VLA-Cache inference mode
+Current CUDA latency: 199.833435 ms | Average CUDA latency: 202.646808 ms, Average TFLOPs: 1.243775
+>> VLA-Cache inference mode
+Current CUDA latency: 200.093658 ms | Average CUDA latency: 202.632135 ms, Average TFLOPs: 1.243647
+>> VLA-Cache inference mode
+Current CUDA latency: 200.424164 ms | Average CUDA latency: 202.619518 ms, Average TFLOPs: 1.243517
+>> VLA-Cache inference mode
+Current CUDA latency: 199.590820 ms | Average CUDA latency: 202.602309 ms, Average TFLOPs: 1.243357
+>> VLA-Cache inference mode
+Current CUDA latency: 199.930725 ms | Average CUDA latency: 202.587215 ms, Average TFLOPs: 1.243195
+>> VLA-Cache inference mode
+Current CUDA latency: 199.686554 ms | Average CUDA latency: 202.570920 ms, Average TFLOPs: 1.243039
+>> VLA-Cache inference mode
+Current CUDA latency: 200.149414 ms | Average CUDA latency: 202.557392 ms, Average TFLOPs: 1.242914
+>> VLA-Cache inference mode
+Current CUDA latency: 199.974152 ms | Average CUDA latency: 202.543040 ms, Average TFLOPs: 1.242761
+>> VLA-Cache inference mode
+Current CUDA latency: 199.546494 ms | Average CUDA latency: 202.526485 ms, Average TFLOPs: 1.242576
+>> VLA-Cache inference mode
+Current CUDA latency: 199.313629 ms | Average CUDA latency: 202.508832 ms, Average TFLOPs: 1.242393
+>> VLA-Cache inference mode
+Current CUDA latency: 199.877243 ms | Average CUDA latency: 202.494451 ms, Average TFLOPs: 1.242212
+>> VLA-Cache inference mode
+Current CUDA latency: 200.064224 ms | Average CUDA latency: 202.481244 ms, Average TFLOPs: 1.242062
+>> VLA-Cache inference mode
+Current CUDA latency: 199.672348 ms | Average CUDA latency: 202.466060 ms, Average TFLOPs: 1.241885
+>> VLA-Cache inference mode
+Current CUDA latency: 199.650375 ms | Average CUDA latency: 202.450922 ms, Average TFLOPs: 1.241710
+>> VLA-Cache inference mode
+Current CUDA latency: 199.976730 ms | Average CUDA latency: 202.437691 ms, Average TFLOPs: 1.241565
+>> VLA-Cache inference mode
+Current CUDA latency: 199.492386 ms | Average CUDA latency: 202.422025 ms, Average TFLOPs: 1.241360
+>> VLA-Cache inference mode
+Current CUDA latency: 200.775650 ms | Average CUDA latency: 202.413314 ms, Average TFLOPs: 1.241158
+>> VLA-Cache inference mode
+Current CUDA latency: 200.192062 ms | Average CUDA latency: 202.401623 ms, Average TFLOPs: 1.240986
+>> VLA-Cache inference mode
+Current CUDA latency: 200.835999 ms | Average CUDA latency: 202.393426 ms, Average TFLOPs: 1.240788
+>> VLA-Cache inference mode
+Current CUDA latency: 198.979034 ms | Average CUDA latency: 202.375643 ms, Average TFLOPs: 1.240591
+>> VLA-Cache inference mode
+Current CUDA latency: 199.106567 ms | Average CUDA latency: 202.358705 ms, Average TFLOPs: 1.240365
+>> VLA-Cache inference mode
+Current CUDA latency: 199.182556 ms | Average CUDA latency: 202.342333 ms, Average TFLOPs: 1.240173
+>> VLA-Cache inference mode
+Current CUDA latency: 199.790619 ms | Average CUDA latency: 202.329247 ms, Average TFLOPs: 1.240019
+>> VLA-Cache inference mode
+Current CUDA latency: 199.548157 ms | Average CUDA latency: 202.315058 ms, Average TFLOPs: 1.239862
+>> VLA-Cache inference mode
+Current CUDA latency: 199.944672 ms | Average CUDA latency: 202.303025 ms, Average TFLOPs: 1.239707
+>> VLA-Cache inference mode
+Current CUDA latency: 199.594818 ms | Average CUDA latency: 202.289347 ms, Average TFLOPs: 1.239553
+>> VLA-Cache inference mode
+Current CUDA latency: 199.060410 ms | Average CUDA latency: 202.273122 ms, Average TFLOPs: 1.239343
+>> VLA-Cache inference mode
+Current CUDA latency: 199.520767 ms | Average CUDA latency: 202.259360 ms, Average TFLOPs: 1.239166
+>> VLA-Cache inference mode
+Current CUDA latency: 199.914490 ms | Average CUDA latency: 202.247694 ms, Average TFLOPs: 1.239017
+>> VLA-Cache inference mode
+Current CUDA latency: 200.051270 ms | Average CUDA latency: 202.236820 ms, Average TFLOPs: 1.238874
+>> VLA-Cache inference mode
+Current CUDA latency: 199.909088 ms | Average CUDA latency: 202.225354 ms, Average TFLOPs: 1.238789
+>> VLA-Cache inference mode
+Current CUDA latency: 200.808060 ms | Average CUDA latency: 202.218406 ms, Average TFLOPs: 1.238735
+>> VLA-Cache inference mode
+Current CUDA latency: 200.817184 ms | Average CUDA latency: 202.211571 ms, Average TFLOPs: 1.238681
+>> VLA-Cache inference mode
+Current CUDA latency: 200.151962 ms | Average CUDA latency: 202.201573 ms, Average TFLOPs: 1.238599
+>> VLA-Cache inference mode
+Current CUDA latency: 200.873184 ms | Average CUDA latency: 202.195156 ms, Average TFLOPs: 1.238572
+>> VLA-Cache inference mode
+Current CUDA latency: 200.727386 ms | Average CUDA latency: 202.188099 ms, Average TFLOPs: 1.238549
+>> VLA-Cache inference mode
+Current CUDA latency: 201.414810 ms | Average CUDA latency: 202.184399 ms, Average TFLOPs: 1.238586
+>> VLA-Cache inference mode
+Current CUDA latency: 201.326050 ms | Average CUDA latency: 202.180312 ms, Average TFLOPs: 1.238652
+>> VLA-Cache inference mode
+Current CUDA latency: 201.275711 ms | Average CUDA latency: 202.176025 ms, Average TFLOPs: 1.238659
+>> VLA-Cache inference mode
+Current CUDA latency: 202.397659 ms | Average CUDA latency: 202.177070 ms, Average TFLOPs: 1.238807
+>> VLA-Cache inference mode
+Current CUDA latency: 201.462784 ms | Average CUDA latency: 202.173717 ms, Average TFLOPs: 1.238842
+>> VLA-Cache inference mode
+Current CUDA latency: 201.459930 ms | Average CUDA latency: 202.170381 ms, Average TFLOPs: 1.238876
+>> VLA-Cache inference mode
+Current CUDA latency: 202.038681 ms | Average CUDA latency: 202.169769 ms, Average TFLOPs: 1.238914
+>> VLA-Cache inference mode
+Current CUDA latency: 201.604385 ms | Average CUDA latency: 202.167151 ms, Average TFLOPs: 1.238948
+>> VLA-Cache inference mode
+Current CUDA latency: 202.201981 ms | Average CUDA latency: 202.167311 ms, Average TFLOPs: 1.239063
+>> VLA-Cache inference mode
+Current CUDA latency: 201.739334 ms | Average CUDA latency: 202.165348 ms, Average TFLOPs: 1.239149
+>> VLA-Cache inference mode
+Current CUDA latency: 203.309189 ms | Average CUDA latency: 202.170571 ms, Average TFLOPs: 1.239371
+>> VLA-Cache inference mode
+Current CUDA latency: 203.932953 ms | Average CUDA latency: 202.178582 ms, Average TFLOPs: 1.239619
+>> VLA-Cache inference mode
+Current CUDA latency: 203.625702 ms | Average CUDA latency: 202.185130 ms, Average TFLOPs: 1.239864
+>> VLA-Cache inference mode
+Current CUDA latency: 204.794144 ms | Average CUDA latency: 202.196883 ms, Average TFLOPs: 1.240187
+>> VLA-Cache inference mode
+Current CUDA latency: 203.944550 ms | Average CUDA latency: 202.204720 ms, Average TFLOPs: 1.240480
+>> VLA-Cache inference mode
+Current CUDA latency: 202.215042 ms | Average CUDA latency: 202.204766 ms, Average TFLOPs: 1.240636
+>> VLA-Cache inference mode
+Current CUDA latency: 202.833923 ms | Average CUDA latency: 202.207562 ms, Average TFLOPs: 1.240818
+>> VLA-Cache inference mode
+Current CUDA latency: 202.693787 ms | Average CUDA latency: 202.209713 ms, Average TFLOPs: 1.240971
+>> VLA-Cache inference mode
+Current CUDA latency: 203.036514 ms | Average CUDA latency: 202.213356 ms, Average TFLOPs: 1.241150
+>> VLA-Cache inference mode
+Current CUDA latency: 202.547195 ms | Average CUDA latency: 202.214820 ms, Average TFLOPs: 1.241300
+>> VLA-Cache inference mode
+Current CUDA latency: 202.293625 ms | Average CUDA latency: 202.215164 ms, Average TFLOPs: 1.241395
+>> VLA-Cache inference mode
+Current CUDA latency: 201.767929 ms | Average CUDA latency: 202.213219 ms, Average TFLOPs: 1.241462
+>> VLA-Cache inference mode
+Current CUDA latency: 201.465469 ms | Average CUDA latency: 202.209982 ms, Average TFLOPs: 1.241506
+>> VLA-Cache inference mode
+Current CUDA latency: 202.299744 ms | Average CUDA latency: 202.210369 ms, Average TFLOPs: 1.241599
+>> VLA-Cache inference mode
+Current CUDA latency: 201.258789 ms | Average CUDA latency: 202.206285 ms, Average TFLOPs: 1.241589
+>> VLA-Cache inference mode
+Current CUDA latency: 201.911484 ms | Average CUDA latency: 202.205026 ms, Average TFLOPs: 1.241658
+>> VLA-Cache inference mode
+Current CUDA latency: 201.911484 ms | Average CUDA latency: 202.203776 ms, Average TFLOPs: 1.241726
+>> VLA-Cache inference mode
+Current CUDA latency: 202.281189 ms | Average CUDA latency: 202.204104 ms, Average TFLOPs: 1.241843
+>> VLA-Cache inference mode
+Current CUDA latency: 203.452576 ms | Average CUDA latency: 202.209372 ms, Average TFLOPs: 1.242037
+>> VLA-Cache inference mode
+Current CUDA latency: 203.917633 ms | Average CUDA latency: 202.216550 ms, Average TFLOPs: 1.242277
+>> VLA-Cache inference mode
+Current CUDA latency: 204.106628 ms | Average CUDA latency: 202.224458 ms, Average TFLOPs: 1.242490
+>> VLA-Cache inference mode
+Current CUDA latency: 203.554947 ms | Average CUDA latency: 202.230002 ms, Average TFLOPs: 1.242726
+>> VLA-Cache inference mode
+Current CUDA latency: 203.772293 ms | Average CUDA latency: 202.236401 ms, Average TFLOPs: 1.242957
+>> VLA-Cache inference mode
+Current CUDA latency: 203.476486 ms | Average CUDA latency: 202.241526 ms, Average TFLOPs: 1.243186
+>> VLA-Cache inference mode
+Current CUDA latency: 203.395386 ms | Average CUDA latency: 202.246274 ms, Average TFLOPs: 1.243414
+>> VLA-Cache inference mode
+Current CUDA latency: 203.608124 ms | Average CUDA latency: 202.251855 ms, Average TFLOPs: 1.243664
+>> VLA-Cache inference mode
+Current CUDA latency: 203.696869 ms | Average CUDA latency: 202.257753 ms, Average TFLOPs: 1.243913
+>> VLA-Cache inference mode
+Current CUDA latency: 203.737793 ms | Average CUDA latency: 202.263770 ms, Average TFLOPs: 1.244160
+>> VLA-Cache inference mode
+Current CUDA latency: 203.746170 ms | Average CUDA latency: 202.269771 ms, Average TFLOPs: 1.244404
+>> VLA-Cache inference mode
+Current CUDA latency: 203.709473 ms | Average CUDA latency: 202.275577 ms, Average TFLOPs: 1.244622
+>> VLA-Cache inference mode
+Current CUDA latency: 203.656067 ms | Average CUDA latency: 202.281121 ms, Average TFLOPs: 1.244863
+>> VLA-Cache inference mode
+Current CUDA latency: 203.497025 ms | Average CUDA latency: 202.285984 ms, Average TFLOPs: 1.245077
+>> VLA-Cache inference mode
+Current CUDA latency: 204.528290 ms | Average CUDA latency: 202.294918 ms, Average TFLOPs: 1.245336
+>> VLA-Cache inference mode
+Current CUDA latency: 204.197113 ms | Average CUDA latency: 202.302466 ms, Average TFLOPs: 1.245571
+>> VLA-Cache inference mode
+Current CUDA latency: 203.862396 ms | Average CUDA latency: 202.308632 ms, Average TFLOPs: 1.245801
+>> VLA-Cache inference mode
+Current CUDA latency: 204.076706 ms | Average CUDA latency: 202.315593 ms, Average TFLOPs: 1.246029
+>> VLA-Cache inference mode
+Current CUDA latency: 203.478149 ms | Average CUDA latency: 202.320152 ms, Average TFLOPs: 1.246255
+>> VLA-Cache inference mode
+Current CUDA latency: 203.170212 ms | Average CUDA latency: 202.323473 ms, Average TFLOPs: 1.246435
+>> VLA-Cache inference mode
+Current CUDA latency: 203.319931 ms | Average CUDA latency: 202.327350 ms, Average TFLOPs: 1.246637
+>> VLA-Cache inference mode
+Current CUDA latency: 203.465408 ms | Average CUDA latency: 202.331761 ms, Average TFLOPs: 1.246838
+>> VLA-Cache inference mode
+Current CUDA latency: 203.663940 ms | Average CUDA latency: 202.336904 ms, Average TFLOPs: 1.247037
+>> VLA-Cache inference mode
+Current CUDA latency: 203.581375 ms | Average CUDA latency: 202.341691 ms, Average TFLOPs: 1.247235
+>> VLA-Cache inference mode
+Current CUDA latency: 203.268646 ms | Average CUDA latency: 202.345242 ms, Average TFLOPs: 1.247431
+>> VLA-Cache inference mode
+Current CUDA latency: 205.950851 ms | Average CUDA latency: 202.359004 ms, Average TFLOPs: 1.247626
+>> VLA-Cache inference mode
+Current CUDA latency: 203.700989 ms | Average CUDA latency: 202.364107 ms, Average TFLOPs: 1.247819
+>> VLA-Cache inference mode
+Current CUDA latency: 203.347717 ms | Average CUDA latency: 202.367833 ms, Average TFLOPs: 1.248010
+>> VLA-Cache inference mode
+Current CUDA latency: 203.667938 ms | Average CUDA latency: 202.372739 ms, Average TFLOPs: 1.248201
+>> VLA-Cache inference mode
+Current CUDA latency: 203.585464 ms | Average CUDA latency: 202.377298 ms, Average TFLOPs: 1.248389
+>> VLA-Cache inference mode
+Current CUDA latency: 204.697220 ms | Average CUDA latency: 202.385987 ms, Average TFLOPs: 1.248620
+>> VLA-Cache inference mode
+Current CUDA latency: 205.165955 ms | Average CUDA latency: 202.396360 ms, Average TFLOPs: 1.248872
+>> VLA-Cache inference mode
+Current CUDA latency: 204.999939 ms | Average CUDA latency: 202.406038 ms, Average TFLOPs: 1.249099
+>> VLA-Cache inference mode
+Current CUDA latency: 204.912506 ms | Average CUDA latency: 202.415322 ms, Average TFLOPs: 1.249324
+>> VLA-Cache inference mode
+Current CUDA latency: 204.968582 ms | Average CUDA latency: 202.424743 ms, Average TFLOPs: 1.249548
+>> VLA-Cache inference mode
+Current CUDA latency: 204.939941 ms | Average CUDA latency: 202.433990 ms, Average TFLOPs: 1.249770
+>> VLA-Cache inference mode
+Current CUDA latency: 204.164795 ms | Average CUDA latency: 202.440330 ms, Average TFLOPs: 1.249967
+>> VLA-Cache inference mode
+Current CUDA latency: 204.604736 ms | Average CUDA latency: 202.448230 ms, Average TFLOPs: 1.250164
+>> VLA-Cache inference mode
+Current CUDA latency: 203.813919 ms | Average CUDA latency: 202.453196 ms, Average TFLOPs: 1.250362
+>> VLA-Cache inference mode
+Current CUDA latency: 204.329529 ms | Average CUDA latency: 202.459994 ms, Average TFLOPs: 1.250555
+>> VLA-Cache inference mode
+Current CUDA latency: 205.270630 ms | Average CUDA latency: 202.470141 ms, Average TFLOPs: 1.250747
+>> VLA-Cache inference mode
+Current CUDA latency: 203.697113 ms | Average CUDA latency: 202.474554 ms, Average TFLOPs: 1.250919
+>> VLA-Cache inference mode
+Current CUDA latency: 203.674820 ms | Average CUDA latency: 202.478856 ms, Average TFLOPs: 1.251089
+>> VLA-Cache inference mode
+Current CUDA latency: 203.948380 ms | Average CUDA latency: 202.484105 ms, Average TFLOPs: 1.251258
+>> VLA-Cache inference mode
+Current CUDA latency: 203.705185 ms | Average CUDA latency: 202.488450 ms, Average TFLOPs: 1.251426
+>> VLA-Cache inference mode
+Current CUDA latency: 203.928345 ms | Average CUDA latency: 202.493556 ms, Average TFLOPs: 1.251592
+>> VLA-Cache inference mode
+Current CUDA latency: 203.633759 ms | Average CUDA latency: 202.497585 ms, Average TFLOPs: 1.251758
+>> VLA-Cache inference mode
+Current CUDA latency: 203.556549 ms | Average CUDA latency: 202.501314 ms, Average TFLOPs: 1.251922
+>> VLA-Cache inference mode
+Current CUDA latency: 203.682785 ms | Average CUDA latency: 202.505459 ms, Average TFLOPs: 1.252085
+>> VLA-Cache inference mode
+Current CUDA latency: 203.797852 ms | Average CUDA latency: 202.509978 ms, Average TFLOPs: 1.252244
+>> VLA-Cache inference mode
+Current CUDA latency: 203.432800 ms | Average CUDA latency: 202.513194 ms, Average TFLOPs: 1.252403
+>> VLA-Cache inference mode
+Current CUDA latency: 203.566818 ms | Average CUDA latency: 202.516852 ms, Average TFLOPs: 1.252559
+>> VLA-Cache inference mode
+Current CUDA latency: 203.261948 ms | Average CUDA latency: 202.519430 ms, Average TFLOPs: 1.252715
+>> VLA-Cache inference mode
+Current CUDA latency: 203.457794 ms | Average CUDA latency: 202.522666 ms, Average TFLOPs: 1.252852
+>> VLA-Cache inference mode
+Current CUDA latency: 203.386719 ms | Average CUDA latency: 202.525635 ms, Average TFLOPs: 1.253027
+>> VLA-Cache inference mode
+Current CUDA latency: 203.652390 ms | Average CUDA latency: 202.529494 ms, Average TFLOPs: 1.253200
+>> VLA-Cache inference mode
+Current CUDA latency: 203.636383 ms | Average CUDA latency: 202.533272 ms, Average TFLOPs: 1.253373
+>> VLA-Cache inference mode
+Current CUDA latency: 203.631805 ms | Average CUDA latency: 202.537008 ms, Average TFLOPs: 1.253544
+>> VLA-Cache inference mode
+Current CUDA latency: 203.314362 ms | Average CUDA latency: 202.539643 ms, Average TFLOPs: 1.253715
+>> VLA-Cache inference mode
+Current CUDA latency: 203.314560 ms | Average CUDA latency: 202.542261 ms, Average TFLOPs: 1.253866
+>> VLA-Cache inference mode
+Current CUDA latency: 203.318909 ms | Average CUDA latency: 202.544876 ms, Average TFLOPs: 1.254013
+>> VLA-Cache inference mode
+Current CUDA latency: 203.809158 ms | Average CUDA latency: 202.549119 ms, Average TFLOPs: 1.254162
+>> VLA-Cache inference mode
+Current CUDA latency: 203.438309 ms | Average CUDA latency: 202.552093 ms, Average TFLOPs: 1.254310
+>> VLA-Cache inference mode
+Current CUDA latency: 210.316132 ms | Average CUDA latency: 202.577973 ms, Average TFLOPs: 1.254475
+>> VLA-Cache inference mode
+Current CUDA latency: 204.174500 ms | Average CUDA latency: 202.583277 ms, Average TFLOPs: 1.254621
+>> VLA-Cache inference mode
+Current CUDA latency: 205.794266 ms | Average CUDA latency: 202.593909 ms, Average TFLOPs: 1.254783
+>> VLA-Cache inference mode
+Current CUDA latency: 203.522659 ms | Average CUDA latency: 202.596975 ms, Average TFLOPs: 1.254927
+>> VLA-Cache inference mode
+Current CUDA latency: 203.391769 ms | Average CUDA latency: 202.599589 ms, Average TFLOPs: 1.255071
+>> VLA-Cache inference mode
+Current CUDA latency: 203.334396 ms | Average CUDA latency: 202.601998 ms, Average TFLOPs: 1.255213
+>> VLA-Cache inference mode
+Current CUDA latency: 203.352127 ms | Average CUDA latency: 202.604450 ms, Average TFLOPs: 1.255354
+>> VLA-Cache inference mode
+Current CUDA latency: 203.516602 ms | Average CUDA latency: 202.607421 ms, Average TFLOPs: 1.255474
+>> VLA-Cache inference mode
+Current CUDA latency: 203.601318 ms | Average CUDA latency: 202.610648 ms, Average TFLOPs: 1.255614
+>> VLA-Cache inference mode
+Current CUDA latency: 203.139771 ms | Average CUDA latency: 202.612360 ms, Average TFLOPs: 1.255752
+>> VLA-Cache inference mode
+Current CUDA latency: 203.442276 ms | Average CUDA latency: 202.615037 ms, Average TFLOPs: 1.255887
+>> VLA-Cache inference mode
+Current CUDA latency: 203.315430 ms | Average CUDA latency: 202.617289 ms, Average TFLOPs: 1.256024
+>> VLA-Cache inference mode
+Current CUDA latency: 203.496094 ms | Average CUDA latency: 202.620106 ms, Average TFLOPs: 1.256177
+>> VLA-Cache inference mode
+Current CUDA latency: 203.219833 ms | Average CUDA latency: 202.622022 ms, Average TFLOPs: 1.256312
+>> VLA-Cache inference mode
+Current CUDA latency: 203.365662 ms | Average CUDA latency: 202.624390 ms, Average TFLOPs: 1.256446
+>> VLA-Cache inference mode
+Current CUDA latency: 203.116028 ms | Average CUDA latency: 202.625951 ms, Average TFLOPs: 1.256560
+>> VLA-Cache inference mode
+Current CUDA latency: 203.869537 ms | Average CUDA latency: 202.629886 ms, Average TFLOPs: 1.256673
+>> VLA-Cache inference mode
+Current CUDA latency: 203.450302 ms | Average CUDA latency: 202.632475 ms, Average TFLOPs: 1.256802
+>> VLA-Cache inference mode
+Current CUDA latency: 203.632889 ms | Average CUDA latency: 202.635621 ms, Average TFLOPs: 1.256932
+>> VLA-Cache inference mode
+Current CUDA latency: 203.245438 ms | Average CUDA latency: 202.637532 ms, Average TFLOPs: 1.257063
+>> VLA-Cache inference mode
+Current CUDA latency: 203.228134 ms | Average CUDA latency: 202.639378 ms, Average TFLOPs: 1.257173
+>> VLA-Cache inference mode
+Current CUDA latency: 203.409698 ms | Average CUDA latency: 202.641778 ms, Average TFLOPs: 1.257282
+>> VLA-Cache inference mode
+Current CUDA latency: 203.724380 ms | Average CUDA latency: 202.645140 ms, Average TFLOPs: 1.257410
+>> VLA-Cache inference mode
+Current CUDA latency: 203.370331 ms | Average CUDA latency: 202.647385 ms, Average TFLOPs: 1.257537
+>> VLA-Cache inference mode
+Current CUDA latency: 203.540222 ms | Average CUDA latency: 202.650141 ms, Average TFLOPs: 1.257660
+>> VLA-Cache inference mode
+Current CUDA latency: 204.768127 ms | Average CUDA latency: 202.656657 ms, Average TFLOPs: 1.257729
+>> VLA-Cache inference mode
+Current CUDA latency: 204.039108 ms | Average CUDA latency: 202.660898 ms, Average TFLOPs: 1.257835
+>> VLA-Cache inference mode
+Current CUDA latency: 202.960281 ms | Average CUDA latency: 202.661814 ms, Average TFLOPs: 1.257921
+>> VLA-Cache inference mode
+Current CUDA latency: 203.156647 ms | Average CUDA latency: 202.663322 ms, Average TFLOPs: 1.257988
+>> VLA-Cache inference mode
+Current CUDA latency: 203.099014 ms | Average CUDA latency: 202.664647 ms, Average TFLOPs: 1.258055
+>> VLA-Cache inference mode
+Current CUDA latency: 203.191833 ms | Average CUDA latency: 202.666244 ms, Average TFLOPs: 1.258121
+>> VLA-Cache inference mode
+Current CUDA latency: 202.874817 ms | Average CUDA latency: 202.666874 ms, Average TFLOPs: 1.258187
+>> VLA-Cache inference mode
+Current CUDA latency: 203.116196 ms | Average CUDA latency: 202.668228 ms, Average TFLOPs: 1.258252
+>> VLA-Cache inference mode
+Current CUDA latency: 203.105530 ms | Average CUDA latency: 202.669541 ms, Average TFLOPs: 1.258336
+>> VLA-Cache inference mode
+Current CUDA latency: 203.091812 ms | Average CUDA latency: 202.670805 ms, Average TFLOPs: 1.258419
+>> VLA-Cache inference mode
+Current CUDA latency: 203.036057 ms | Average CUDA latency: 202.671895 ms, Average TFLOPs: 1.258483
+>> VLA-Cache inference mode
+Current CUDA latency: 202.964615 ms | Average CUDA latency: 202.672767 ms, Average TFLOPs: 1.258529
+>> VLA-Cache inference mode
+Current CUDA latency: 203.506119 ms | Average CUDA latency: 202.675239 ms, Average TFLOPs: 1.258592
+>> VLA-Cache inference mode
+Current CUDA latency: 202.954300 ms | Average CUDA latency: 202.676065 ms, Average TFLOPs: 1.258655
+>> VLA-Cache inference mode
+Current CUDA latency: 202.473053 ms | Average CUDA latency: 202.675466 ms, Average TFLOPs: 1.258700
+>> VLA-Cache inference mode
+Current CUDA latency: 202.768219 ms | Average CUDA latency: 202.675739 ms, Average TFLOPs: 1.258762
+>> VLA-Cache inference mode
+Current CUDA latency: 202.045761 ms | Average CUDA latency: 202.673892 ms, Average TFLOPs: 1.258788
+>> VLA-Cache inference mode
+Current CUDA latency: 202.547333 ms | Average CUDA latency: 202.673521 ms, Average TFLOPs: 1.258814
+>> VLA-Cache inference mode
+Current CUDA latency: 201.912964 ms | Average CUDA latency: 202.671304 ms, Average TFLOPs: 1.258806
+>> VLA-Cache inference mode
+Current CUDA latency: 201.612122 ms | Average CUDA latency: 202.668225 ms, Average TFLOPs: 1.258780
+>> VLA-Cache inference mode
+Current CUDA latency: 201.788223 ms | Average CUDA latency: 202.665674 ms, Average TFLOPs: 1.258755
+>> VLA-Cache inference mode
+Current CUDA latency: 201.719589 ms | Average CUDA latency: 202.662940 ms, Average TFLOPs: 1.258729
+>> VLA-Cache inference mode
+Current CUDA latency: 201.881851 ms | Average CUDA latency: 202.660689 ms, Average TFLOPs: 1.258721
+>> VLA-Cache inference mode
+Current CUDA latency: 202.295303 ms | Average CUDA latency: 202.659639 ms, Average TFLOPs: 1.258714
+>> VLA-Cache inference mode
+Current CUDA latency: 201.650726 ms | Average CUDA latency: 202.656748 ms, Average TFLOPs: 1.258689
+>> VLA-Cache inference mode
+Current CUDA latency: 201.589157 ms | Average CUDA latency: 202.653698 ms, Average TFLOPs: 1.258664
+>> VLA-Cache inference mode
+Current CUDA latency: 201.457947 ms | Average CUDA latency: 202.650291 ms, Average TFLOPs: 1.258621
+>> VLA-Cache inference mode
+Current CUDA latency: 201.275558 ms | Average CUDA latency: 202.646386 ms, Average TFLOPs: 1.258612
+>> VLA-Cache inference mode
+Current CUDA latency: 201.684677 ms | Average CUDA latency: 202.643661 ms, Average TFLOPs: 1.258605
+>> VLA-Cache inference mode
+Current CUDA latency: 201.035065 ms | Average CUDA latency: 202.639117 ms, Average TFLOPs: 1.258545
+>> VLA-Cache inference mode
+Current CUDA latency: 201.819778 ms | Average CUDA latency: 202.636809 ms, Average TFLOPs: 1.258538
+>> VLA-Cache inference mode
+Current CUDA latency: 202.076675 ms | Average CUDA latency: 202.635236 ms, Average TFLOPs: 1.258514
+>> VLA-Cache inference mode
+Current CUDA latency: 201.504730 ms | Average CUDA latency: 202.632069 ms, Average TFLOPs: 1.258505
+>> VLA-Cache inference mode
+Current CUDA latency: 201.702789 ms | Average CUDA latency: 202.629473 ms, Average TFLOPs: 1.258479
+>> VLA-Cache inference mode
+Current CUDA latency: 201.941498 ms | Average CUDA latency: 202.627557 ms, Average TFLOPs: 1.258470
+>> VLA-Cache inference mode
+Current CUDA latency: 201.617447 ms | Average CUDA latency: 202.624751 ms, Average TFLOPs: 1.258427
+>> VLA-Cache inference mode
+Current CUDA latency: 201.587173 ms | Average CUDA latency: 202.621877 ms, Average TFLOPs: 1.258401
+>> VLA-Cache inference mode
+Current CUDA latency: 202.722595 ms | Average CUDA latency: 202.622155 ms, Average TFLOPs: 1.258375
+>> VLA-Cache inference mode
+Current CUDA latency: 202.263550 ms | Average CUDA latency: 202.621167 ms, Average TFLOPs: 1.258350
+>> VLA-Cache inference mode
+Current CUDA latency: 202.295517 ms | Average CUDA latency: 202.620273 ms, Average TFLOPs: 1.258324
+>> VLA-Cache inference mode
+Current CUDA latency: 201.997955 ms | Average CUDA latency: 202.618568 ms, Average TFLOPs: 1.258299
+>> VLA-Cache inference mode
+Current CUDA latency: 202.095642 ms | Average CUDA latency: 202.617139 ms, Average TFLOPs: 1.258274
+>> VLA-Cache inference mode
+Current CUDA latency: 201.695099 ms | Average CUDA latency: 202.614627 ms, Average TFLOPs: 1.258251
+>> VLA-Cache inference mode
+Current CUDA latency: 201.905792 ms | Average CUDA latency: 202.612700 ms, Average TFLOPs: 1.258226
+>> VLA-Cache inference mode
+Current CUDA latency: 201.803070 ms | Average CUDA latency: 202.610506 ms, Average TFLOPs: 1.258204
+>> VLA-Cache inference mode
+Current CUDA latency: 201.842651 ms | Average CUDA latency: 202.608431 ms, Average TFLOPs: 1.258179
+>> VLA-Cache inference mode
+Current CUDA latency: 201.638855 ms | Average CUDA latency: 202.605818 ms, Average TFLOPs: 1.258155
+>> VLA-Cache inference mode
+Current CUDA latency: 201.685379 ms | Average CUDA latency: 202.603343 ms, Average TFLOPs: 1.258131
+>> VLA-Cache inference mode
+Current CUDA latency: 203.668900 ms | Average CUDA latency: 202.606200 ms, Average TFLOPs: 1.258106
+>> VLA-Cache inference mode
+Current CUDA latency: 201.909927 ms | Average CUDA latency: 202.604338 ms, Average TFLOPs: 1.258085
+>> VLA-Cache inference mode
+Current CUDA latency: 201.880295 ms | Average CUDA latency: 202.602408 ms, Average TFLOPs: 1.258061
+>> VLA-Cache inference mode
+Current CUDA latency: 201.510117 ms | Average CUDA latency: 202.599503 ms, Average TFLOPs: 1.258037
+>> VLA-Cache inference mode
+Current CUDA latency: 201.315720 ms | Average CUDA latency: 202.596097 ms, Average TFLOPs: 1.258013
+>> VLA-Cache inference mode
+Current CUDA latency: 201.254684 ms | Average CUDA latency: 202.592549 ms, Average TFLOPs: 1.257973
+>> VLA-Cache inference mode
+Current CUDA latency: 201.927521 ms | Average CUDA latency: 202.590794 ms, Average TFLOPs: 1.257950
+>> VLA-Cache inference mode
+Current CUDA latency: 201.858978 ms | Average CUDA latency: 202.588868 ms, Average TFLOPs: 1.257910
+>> VLA-Cache inference mode
+Current CUDA latency: 201.598846 ms | Average CUDA latency: 202.586270 ms, Average TFLOPs: 1.257871
+>> VLA-Cache inference mode
+Current CUDA latency: 201.937241 ms | Average CUDA latency: 202.584571 ms, Average TFLOPs: 1.257832
+>> VLA-Cache inference mode
+Current CUDA latency: 200.456314 ms | Average CUDA latency: 202.579014 ms, Average TFLOPs: 1.257761
+>> VLA-Cache inference mode
+Current CUDA latency: 200.542175 ms | Average CUDA latency: 202.573709 ms, Average TFLOPs: 1.257676
+>> VLA-Cache inference mode
+Current CUDA latency: 200.348129 ms | Average CUDA latency: 202.567929 ms, Average TFLOPs: 1.257592
+>> VLA-Cache inference mode
+Current CUDA latency: 200.543655 ms | Average CUDA latency: 202.562685 ms, Average TFLOPs: 1.257509
+>> VLA-Cache inference mode
+Current CUDA latency: 200.575104 ms | Average CUDA latency: 202.557549 ms, Average TFLOPs: 1.257425
+>> VLA-Cache inference mode
+Current CUDA latency: 201.170151 ms | Average CUDA latency: 202.553973 ms, Average TFLOPs: 1.257342
+>> VLA-Cache inference mode
+Current CUDA latency: 200.910141 ms | Average CUDA latency: 202.549747 ms, Average TFLOPs: 1.257260
+>> VLA-Cache inference mode
+Current CUDA latency: 200.574402 ms | Average CUDA latency: 202.544682 ms, Average TFLOPs: 1.257178
+>> VLA-Cache inference mode
+Current CUDA latency: 200.482040 ms | Average CUDA latency: 202.539407 ms, Average TFLOPs: 1.257099
+>> VLA-Cache inference mode
+Current CUDA latency: 200.041656 ms | Average CUDA latency: 202.533035 ms, Average TFLOPs: 1.256972
+>> VLA-Cache inference mode
+Current CUDA latency: 201.146362 ms | Average CUDA latency: 202.529507 ms, Average TFLOPs: 1.256925
+>> VLA-Cache inference mode
+Current CUDA latency: 200.846024 ms | Average CUDA latency: 202.525234 ms, Average TFLOPs: 1.256865
+>> VLA-Cache inference mode
+Current CUDA latency: 202.323486 ms | Average CUDA latency: 202.524723 ms, Average TFLOPs: 1.256851
+>> VLA-Cache inference mode
+Current CUDA latency: 202.530334 ms | Average CUDA latency: 202.524737 ms, Average TFLOPs: 1.256809
+>> VLA-Cache inference mode
+Current CUDA latency: 201.852646 ms | Average CUDA latency: 202.523044 ms, Average TFLOPs: 1.256753
+>> VLA-Cache inference mode
+Current CUDA latency: 211.585052 ms | Average CUDA latency: 202.545813 ms, Average TFLOPs: 1.256698
+>> VLA-Cache inference mode
+Current CUDA latency: 201.816635 ms | Average CUDA latency: 202.543986 ms, Average TFLOPs: 1.256612
+>> VLA-Cache inference mode
+Current CUDA latency: 201.278625 ms | Average CUDA latency: 202.540822 ms, Average TFLOPs: 1.256540
+>> VLA-Cache inference mode
+Current CUDA latency: 200.520218 ms | Average CUDA latency: 202.535783 ms, Average TFLOPs: 1.256437
+>> VLA-Cache inference mode
+Current CUDA latency: 200.046494 ms | Average CUDA latency: 202.529591 ms, Average TFLOPs: 1.256335
+>> VLA-Cache inference mode
+Current CUDA latency: 200.571899 ms | Average CUDA latency: 202.524733 ms, Average TFLOPs: 1.256264
+>> VLA-Cache inference mode
+Current CUDA latency: 201.445343 ms | Average CUDA latency: 202.522061 ms, Average TFLOPs: 1.256152
+>> VLA-Cache inference mode
+Current CUDA latency: 200.334824 ms | Average CUDA latency: 202.516661 ms, Average TFLOPs: 1.256054
+>> VLA-Cache inference mode
+Current CUDA latency: 199.797348 ms | Average CUDA latency: 202.509963 ms, Average TFLOPs: 1.255940
+>> VLA-Cache inference mode
+Current CUDA latency: 200.148315 ms | Average CUDA latency: 202.504161 ms, Average TFLOPs: 1.255828
+>> VLA-Cache inference mode
+Current CUDA latency: 201.350876 ms | Average CUDA latency: 202.501334 ms, Average TFLOPs: 1.255774
+>> VLA-Cache inference mode
+Current CUDA latency: 200.724167 ms | Average CUDA latency: 202.496989 ms, Average TFLOPs: 1.255706
+>> VLA-Cache inference mode
+Current CUDA latency: 200.590210 ms | Average CUDA latency: 202.492338 ms, Average TFLOPs: 1.255652
+>> VLA-Cache inference mode
+Current CUDA latency: 201.416382 ms | Average CUDA latency: 202.489720 ms, Average TFLOPs: 1.255613
+>> VLA-Cache inference mode
+Current CUDA latency: 201.617538 ms | Average CUDA latency: 202.487603 ms, Average TFLOPs: 1.255573
+>> VLA-Cache inference mode
+Current CUDA latency: 201.240997 ms | Average CUDA latency: 202.484585 ms, Average TFLOPs: 1.255535
+>> VLA-Cache inference mode
+Current CUDA latency: 203.842300 ms | Average CUDA latency: 202.487864 ms, Average TFLOPs: 1.255498
+>> VLA-Cache inference mode
+Current CUDA latency: 201.419525 ms | Average CUDA latency: 202.485290 ms, Average TFLOPs: 1.255459
+>> VLA-Cache inference mode
+Current CUDA latency: 201.058243 ms | Average CUDA latency: 202.481860 ms, Average TFLOPs: 1.255392
+>> VLA-Cache inference mode
+Current CUDA latency: 201.237350 ms | Average CUDA latency: 202.478875 ms, Average TFLOPs: 1.255324
+>> VLA-Cache inference mode
+Current CUDA latency: 201.975815 ms | Average CUDA latency: 202.477672 ms, Average TFLOPs: 1.255284
+>> VLA-Cache inference mode
+Current CUDA latency: 200.123672 ms | Average CUDA latency: 202.472053 ms, Average TFLOPs: 1.255186
+>> VLA-Cache inference mode
+Current CUDA latency: 200.211777 ms | Average CUDA latency: 202.466672 ms, Average TFLOPs: 1.255090
+>> VLA-Cache inference mode
+Current CUDA latency: 200.204742 ms | Average CUDA latency: 202.461299 ms, Average TFLOPs: 1.254979
+>> VLA-Cache inference mode
+Current CUDA latency: 200.447327 ms | Average CUDA latency: 202.456527 ms, Average TFLOPs: 1.254898
+>> VLA-Cache inference mode
+Current CUDA latency: 200.219452 ms | Average CUDA latency: 202.451238 ms, Average TFLOPs: 1.254813
+>> VLA-Cache inference mode
+Current CUDA latency: 201.019455 ms | Average CUDA latency: 202.447861 ms, Average TFLOPs: 1.254758
+>> VLA-Cache inference mode
+Current CUDA latency: 201.500229 ms | Average CUDA latency: 202.445631 ms, Average TFLOPs: 1.254718
+>> VLA-Cache inference mode
+Current CUDA latency: 201.412155 ms | Average CUDA latency: 202.443205 ms, Average TFLOPs: 1.254692
+>> VLA-Cache inference mode
+Current CUDA latency: 201.173050 ms | Average CUDA latency: 202.440231 ms, Average TFLOPs: 1.254652
+>> VLA-Cache inference mode
+Current CUDA latency: 201.578140 ms | Average CUDA latency: 202.438217 ms, Average TFLOPs: 1.254625
+>> VLA-Cache inference mode
+Current CUDA latency: 201.608414 ms | Average CUDA latency: 202.436282 ms, Average TFLOPs: 1.254600
+>> VLA-Cache inference mode
+Current CUDA latency: 201.384125 ms | Average CUDA latency: 202.433836 ms, Average TFLOPs: 1.254574
+>> VLA-Cache inference mode
+Current CUDA latency: 201.150909 ms | Average CUDA latency: 202.430859 ms, Average TFLOPs: 1.254535
+>> VLA-Cache inference mode
+Current CUDA latency: 201.550842 ms | Average CUDA latency: 202.428822 ms, Average TFLOPs: 1.254496
+>> VLA-Cache inference mode
+Current CUDA latency: 201.214722 ms | Average CUDA latency: 202.426018 ms, Average TFLOPs: 1.254457
+>> VLA-Cache inference mode
+Current CUDA latency: 201.927841 ms | Average CUDA latency: 202.424870 ms, Average TFLOPs: 1.254432
+>> VLA-Cache inference mode
+Current CUDA latency: 201.058075 ms | Average CUDA latency: 202.421728 ms, Average TFLOPs: 1.254408
+>> VLA-Cache inference mode
+Current CUDA latency: 201.330948 ms | Average CUDA latency: 202.419226 ms, Average TFLOPs: 1.254412
+>> VLA-Cache inference mode
+Current CUDA latency: 201.440002 ms | Average CUDA latency: 202.416985 ms, Average TFLOPs: 1.254401
+>> VLA-Cache inference mode
+Current CUDA latency: 201.224411 ms | Average CUDA latency: 202.414263 ms, Average TFLOPs: 1.254363
+>> VLA-Cache inference mode
+Current CUDA latency: 202.023773 ms | Average CUDA latency: 202.413373 ms, Average TFLOPs: 1.254299
+>> VLA-Cache inference mode
+Current CUDA latency: 200.784927 ms | Average CUDA latency: 202.409672 ms, Average TFLOPs: 1.254248
+>> VLA-Cache inference mode
+Current CUDA latency: 199.893600 ms | Average CUDA latency: 202.403967 ms, Average TFLOPs: 1.254159
+>> VLA-Cache inference mode
+Current CUDA latency: 199.580643 ms | Average CUDA latency: 202.397579 ms, Average TFLOPs: 1.254055
+>> VLA-Cache inference mode
+Current CUDA latency: 200.000763 ms | Average CUDA latency: 202.392169 ms, Average TFLOPs: 1.253982
+>> VLA-Cache inference mode
+Current CUDA latency: 199.531937 ms | Average CUDA latency: 202.385727 ms, Average TFLOPs: 1.253881
+>> VLA-Cache inference mode
+Current CUDA latency: 200.548004 ms | Average CUDA latency: 202.381597 ms, Average TFLOPs: 1.253809
+>> VLA-Cache inference mode
+Current CUDA latency: 200.084961 ms | Average CUDA latency: 202.376448 ms, Average TFLOPs: 1.253723
+>> VLA-Cache inference mode
+Current CUDA latency: 200.591232 ms | Average CUDA latency: 202.372454 ms, Average TFLOPs: 1.253637
+>> VLA-Cache inference mode
+Current CUDA latency: 199.926147 ms | Average CUDA latency: 202.366993 ms, Average TFLOPs: 1.253552
+>> VLA-Cache inference mode
+Current CUDA latency: 200.541504 ms | Average CUDA latency: 202.362928 ms, Average TFLOPs: 1.253506
+>> VLA-Cache inference mode
+Current CUDA latency: 200.984741 ms | Average CUDA latency: 202.359865 ms, Average TFLOPs: 1.253463
+>> VLA-Cache inference mode
+Current CUDA latency: 200.952988 ms | Average CUDA latency: 202.356746 ms, Average TFLOPs: 1.253431
+>> VLA-Cache inference mode
+Current CUDA latency: 201.706818 ms | Average CUDA latency: 202.355308 ms, Average TFLOPs: 1.253427
+>> VLA-Cache inference mode
+Current CUDA latency: 201.202042 ms | Average CUDA latency: 202.352762 ms, Average TFLOPs: 1.253384
+>> VLA-Cache inference mode
+Current CUDA latency: 201.387772 ms | Average CUDA latency: 202.350636 ms, Average TFLOPs: 1.253355
+>> VLA-Cache inference mode
+Current CUDA latency: 202.551163 ms | Average CUDA latency: 202.351077 ms, Average TFLOPs: 1.253378
+>> VLA-Cache inference mode
+Current CUDA latency: 201.618652 ms | Average CUDA latency: 202.349471 ms, Average TFLOPs: 1.253362
+>> VLA-Cache inference mode
+Current CUDA latency: 201.177444 ms | Average CUDA latency: 202.346906 ms, Average TFLOPs: 1.253335
+>> VLA-Cache inference mode
+Current CUDA latency: 200.977921 ms | Average CUDA latency: 202.343917 ms, Average TFLOPs: 1.253294
+>> VLA-Cache inference mode
+Current CUDA latency: 200.686371 ms | Average CUDA latency: 202.340306 ms, Average TFLOPs: 1.253229
+>> VLA-Cache inference mode
+Current CUDA latency: 199.999069 ms | Average CUDA latency: 202.335216 ms, Average TFLOPs: 1.253148
+>> VLA-Cache inference mode
+Current CUDA latency: 199.371490 ms | Average CUDA latency: 202.328787 ms, Average TFLOPs: 1.253028
+>> VLA-Cache inference mode
+Current CUDA latency: 199.593246 ms | Average CUDA latency: 202.322866 ms, Average TFLOPs: 1.252935
+>> VLA-Cache inference mode
+Current CUDA latency: 200.198563 ms | Average CUDA latency: 202.318278 ms, Average TFLOPs: 1.252856
+>> VLA-Cache inference mode
+Current CUDA latency: 200.058212 ms | Average CUDA latency: 202.313407 ms, Average TFLOPs: 1.252775
+>> VLA-Cache inference mode
+Current CUDA latency: 199.906235 ms | Average CUDA latency: 202.308231 ms, Average TFLOPs: 1.252669
+>> VLA-Cache inference mode
+Current CUDA latency: 199.958405 ms | Average CUDA latency: 202.303188 ms, Average TFLOPs: 1.252590
+>> VLA-Cache inference mode
+Current CUDA latency: 199.841125 ms | Average CUDA latency: 202.297916 ms, Average TFLOPs: 1.252513
+>> VLA-Cache inference mode
+Current CUDA latency: 199.620544 ms | Average CUDA latency: 202.292195 ms, Average TFLOPs: 1.252409
+>> VLA-Cache inference mode
+Current CUDA latency: 198.977310 ms | Average CUDA latency: 202.285127 ms, Average TFLOPs: 1.252292
+>> VLA-Cache inference mode
+Current CUDA latency: 200.381958 ms | Average CUDA latency: 202.281078 ms, Average TFLOPs: 1.252227
+>> VLA-Cache inference mode
+Current CUDA latency: 199.463135 ms | Average CUDA latency: 202.275095 ms, Average TFLOPs: 1.252124
+>> VLA-Cache inference mode
+Current CUDA latency: 199.332352 ms | Average CUDA latency: 202.268860 ms, Average TFLOPs: 1.252022
+>> VLA-Cache inference mode
+Current CUDA latency: 198.280029 ms | Average CUDA latency: 202.260427 ms, Average TFLOPs: 1.251880
+>> VLA-Cache inference mode
+Current CUDA latency: 199.010941 ms | Average CUDA latency: 202.253572 ms, Average TFLOPs: 1.251740
+>> VLA-Cache inference mode
+Current CUDA latency: 198.678299 ms | Average CUDA latency: 202.246045 ms, Average TFLOPs: 1.251611
+>> VLA-Cache inference mode
+Current CUDA latency: 198.812927 ms | Average CUDA latency: 202.238832 ms, Average TFLOPs: 1.251484
+>> VLA-Cache inference mode
+Current CUDA latency: 199.215103 ms | Average CUDA latency: 202.232493 ms, Average TFLOPs: 1.251382
+>> VLA-Cache inference mode
+Current CUDA latency: 199.263962 ms | Average CUDA latency: 202.226283 ms, Average TFLOPs: 1.251293
+>> VLA-Cache inference mode
+Current CUDA latency: 199.222855 ms | Average CUDA latency: 202.220013 ms, Average TFLOPs: 1.251192
+>> VLA-Cache inference mode
+Current CUDA latency: 199.811356 ms | Average CUDA latency: 202.214995 ms, Average TFLOPs: 1.251092
+>> VLA-Cache inference mode
+Current CUDA latency: 199.929977 ms | Average CUDA latency: 202.210244 ms, Average TFLOPs: 1.251003
+>> VLA-Cache inference mode
+Current CUDA latency: 200.199203 ms | Average CUDA latency: 202.206072 ms, Average TFLOPs: 1.250904
+>> VLA-Cache inference mode
+Current CUDA latency: 211.942947 ms | Average CUDA latency: 202.226231 ms, Average TFLOPs: 1.250805
+>> VLA-Cache inference mode
+Current CUDA latency: 200.178787 ms | Average CUDA latency: 202.222001 ms, Average TFLOPs: 1.250717
+>> VLA-Cache inference mode
+Current CUDA latency: 199.794373 ms | Average CUDA latency: 202.216996 ms, Average TFLOPs: 1.250619
+>> VLA-Cache inference mode
+Current CUDA latency: 200.533447 ms | Average CUDA latency: 202.213531 ms, Average TFLOPs: 1.250532
+[Warning]: datasets path /opt/LIBERO/libero/datasets does not exist!
+[Warning]: datasets path /opt/LIBERO/libero/datasets does not exist!
+>> VLA-Cache inference mode
+Current CUDA latency: 260.364929 ms | Average CUDA latency: 202.332939 ms, Average TFLOPs: 1.251798
+>> VLA-Cache inference mode
+Current CUDA latency: 200.898407 ms | Average CUDA latency: 202.329999 ms, Average TFLOPs: 1.251776
+>> VLA-Cache inference mode
+Current CUDA latency: 201.248550 ms | Average CUDA latency: 202.327788 ms, Average TFLOPs: 1.251764
+>> VLA-Cache inference mode
+Current CUDA latency: 199.802521 ms | Average CUDA latency: 202.322634 ms, Average TFLOPs: 1.251706
+>> VLA-Cache inference mode
+Current CUDA latency: 200.167007 ms | Average CUDA latency: 202.318244 ms, Average TFLOPs: 1.251647
+>> VLA-Cache inference mode
+Current CUDA latency: 200.734528 ms | Average CUDA latency: 202.315025 ms, Average TFLOPs: 1.251611
+>> VLA-Cache inference mode
+Current CUDA latency: 200.711288 ms | Average CUDA latency: 202.311772 ms, Average TFLOPs: 1.251562
+>> VLA-Cache inference mode
+Current CUDA latency: 200.785309 ms | Average CUDA latency: 202.308682 ms, Average TFLOPs: 1.251526
+>> VLA-Cache inference mode
+Current CUDA latency: 200.848831 ms | Average CUDA latency: 202.305733 ms, Average TFLOPs: 1.251466
+>> VLA-Cache inference mode
+Current CUDA latency: 200.699997 ms | Average CUDA latency: 202.302495 ms, Average TFLOPs: 1.251418
+>> VLA-Cache inference mode
+Current CUDA latency: 200.210938 ms | Average CUDA latency: 202.298287 ms, Average TFLOPs: 1.251347
+>> VLA-Cache inference mode
+Current CUDA latency: 254.412003 ms | Average CUDA latency: 202.402933 ms, Average TFLOPs: 1.252584
+>> VLA-Cache inference mode
+Current CUDA latency: 199.737305 ms | Average CUDA latency: 202.397591 ms, Average TFLOPs: 1.252474
+>> VLA-Cache inference mode
+Current CUDA latency: 199.164963 ms | Average CUDA latency: 202.391126 ms, Average TFLOPs: 1.252378
+>> VLA-Cache inference mode
+Current CUDA latency: 200.195526 ms | Average CUDA latency: 202.386743 ms, Average TFLOPs: 1.252318
+>> VLA-Cache inference mode
+Current CUDA latency: 200.514816 ms | Average CUDA latency: 202.383014 ms, Average TFLOPs: 1.252259
+>> VLA-Cache inference mode
+Current CUDA latency: 203.150330 ms | Average CUDA latency: 202.384540 ms, Average TFLOPs: 1.252175
+>> VLA-Cache inference mode
+Current CUDA latency: 200.160995 ms | Average CUDA latency: 202.380128 ms, Average TFLOPs: 1.252114
+>> VLA-Cache inference mode
+Current CUDA latency: 199.306107 ms | Average CUDA latency: 202.374041 ms, Average TFLOPs: 1.252019
+>> VLA-Cache inference mode
+Current CUDA latency: 198.578018 ms | Average CUDA latency: 202.366539 ms, Average TFLOPs: 1.251889
+>> VLA-Cache inference mode
+Current CUDA latency: 199.950851 ms | Average CUDA latency: 202.361774 ms, Average TFLOPs: 1.251807
+>> VLA-Cache inference mode
+Current CUDA latency: 198.966202 ms | Average CUDA latency: 202.355090 ms, Average TFLOPs: 1.251700
+>> VLA-Cache inference mode
+Current CUDA latency: 198.566086 ms | Average CUDA latency: 202.347646 ms, Average TFLOPs: 1.251572
+>> VLA-Cache inference mode
+Current CUDA latency: 198.646332 ms | Average CUDA latency: 202.340388 ms, Average TFLOPs: 1.251442
+>> VLA-Cache inference mode
+Current CUDA latency: 198.960739 ms | Average CUDA latency: 202.333775 ms, Average TFLOPs: 1.251325
+>> VLA-Cache inference mode
+Current CUDA latency: 199.144516 ms | Average CUDA latency: 202.327546 ms, Average TFLOPs: 1.251219
+>> VLA-Cache inference mode
+Current CUDA latency: 198.201538 ms | Average CUDA latency: 202.319503 ms, Average TFLOPs: 1.251079
+>> VLA-Cache inference mode
+Current CUDA latency: 199.543777 ms | Average CUDA latency: 202.314102 ms, Average TFLOPs: 1.250985
+>> VLA-Cache inference mode
+Current CUDA latency: 198.832870 ms | Average CUDA latency: 202.307343 ms, Average TFLOPs: 1.250868
+>> VLA-Cache inference mode
+Current CUDA latency: 199.840317 ms | Average CUDA latency: 202.302562 ms, Average TFLOPs: 1.250800
+>> VLA-Cache inference mode
+Current CUDA latency: 199.530823 ms | Average CUDA latency: 202.297201 ms, Average TFLOPs: 1.250731
+>> VLA-Cache inference mode
+Current CUDA latency: 199.860901 ms | Average CUDA latency: 202.292497 ms, Average TFLOPs: 1.250674
+>> VLA-Cache inference mode
+Current CUDA latency: 199.904358 ms | Average CUDA latency: 202.287896 ms, Average TFLOPs: 1.250618
+>> VLA-Cache inference mode
+Current CUDA latency: 200.408035 ms | Average CUDA latency: 202.284281 ms, Average TFLOPs: 1.250560
+>> VLA-Cache inference mode
+Current CUDA latency: 199.768005 ms | Average CUDA latency: 202.279451 ms, Average TFLOPs: 1.250481
+>> VLA-Cache inference mode
+Current CUDA latency: 199.923431 ms | Average CUDA latency: 202.274938 ms, Average TFLOPs: 1.250402
+>> VLA-Cache inference mode
+Current CUDA latency: 199.292099 ms | Average CUDA latency: 202.269234 ms, Average TFLOPs: 1.250310
+>> VLA-Cache inference mode
+Current CUDA latency: 199.390686 ms | Average CUDA latency: 202.263741 ms, Average TFLOPs: 1.250230
+>> VLA-Cache inference mode
+Current CUDA latency: 199.288986 ms | Average CUDA latency: 202.258075 ms, Average TFLOPs: 1.250127
+>> VLA-Cache inference mode
+Current CUDA latency: 199.713287 ms | Average CUDA latency: 202.253237 ms, Average TFLOPs: 1.250048
+>> VLA-Cache inference mode
+Current CUDA latency: 199.643173 ms | Average CUDA latency: 202.248284 ms, Average TFLOPs: 1.249967
+>> VLA-Cache inference mode
+Current CUDA latency: 204.691650 ms | Average CUDA latency: 202.252912 ms, Average TFLOPs: 1.249922
+>> VLA-Cache inference mode
+Current CUDA latency: 255.651718 ms | Average CUDA latency: 202.353854 ms, Average TFLOPs: 1.251089
+>> VLA-Cache inference mode
+Current CUDA latency: 200.601028 ms | Average CUDA latency: 202.350547 ms, Average TFLOPs: 1.251030
+>> VLA-Cache inference mode
+Current CUDA latency: 199.826874 ms | Average CUDA latency: 202.345795 ms, Average TFLOPs: 1.250971
+>> VLA-Cache inference mode
+Current CUDA latency: 201.594238 ms | Average CUDA latency: 202.344382 ms, Average TFLOPs: 1.250924
+>> VLA-Cache inference mode
+Current CUDA latency: 201.116928 ms | Average CUDA latency: 202.342079 ms, Average TFLOPs: 1.250911
+>> VLA-Cache inference mode
+Current CUDA latency: 201.552185 ms | Average CUDA latency: 202.340600 ms, Average TFLOPs: 1.250921
+>> VLA-Cache inference mode
+Current CUDA latency: 201.770721 ms | Average CUDA latency: 202.339535 ms, Average TFLOPs: 1.250930
+>> VLA-Cache inference mode
+Current CUDA latency: 200.166809 ms | Average CUDA latency: 202.335481 ms, Average TFLOPs: 1.250873
+>> VLA-Cache inference mode
+Current CUDA latency: 201.010529 ms | Average CUDA latency: 202.333014 ms, Average TFLOPs: 1.250859
+>> VLA-Cache inference mode
+Current CUDA latency: 199.851303 ms | Average CUDA latency: 202.328401 ms, Average TFLOPs: 1.250789
+>> VLA-Cache inference mode
+Current CUDA latency: 199.524643 ms | Average CUDA latency: 202.323199 ms, Average TFLOPs: 1.250719
+>> VLA-Cache inference mode
+Current CUDA latency: 199.804932 ms | Average CUDA latency: 202.318536 ms, Average TFLOPs: 1.250649
+>> VLA-Cache inference mode
+Current CUDA latency: 200.458466 ms | Average CUDA latency: 202.315097 ms, Average TFLOPs: 1.250558
+>> VLA-Cache inference mode
+Current CUDA latency: 199.136124 ms | Average CUDA latency: 202.309232 ms, Average TFLOPs: 1.250456
+>> VLA-Cache inference mode
+Current CUDA latency: 199.967422 ms | Average CUDA latency: 202.304919 ms, Average TFLOPs: 1.250398
+>> VLA-Cache inference mode
+Current CUDA latency: 199.318375 ms | Average CUDA latency: 202.299429 ms, Average TFLOPs: 1.250308
+>> VLA-Cache inference mode
+Current CUDA latency: 199.663712 ms | Average CUDA latency: 202.294593 ms, Average TFLOPs: 1.250230
+>> VLA-Cache inference mode
+Current CUDA latency: 199.442841 ms | Average CUDA latency: 202.289370 ms, Average TFLOPs: 1.250152
+>> VLA-Cache inference mode
+Current CUDA latency: 199.850723 ms | Average CUDA latency: 202.284912 ms, Average TFLOPs: 1.250086
+>> VLA-Cache inference mode
+Current CUDA latency: 199.807358 ms | Average CUDA latency: 202.280391 ms, Average TFLOPs: 1.250031
+>> VLA-Cache inference mode
+Current CUDA latency: 199.941788 ms | Average CUDA latency: 202.276131 ms, Average TFLOPs: 1.249965
+>> VLA-Cache inference mode
+Current CUDA latency: 199.683136 ms | Average CUDA latency: 202.271417 ms, Average TFLOPs: 1.249899
+>> VLA-Cache inference mode
+Current CUDA latency: 199.501404 ms | Average CUDA latency: 202.266389 ms, Average TFLOPs: 1.249822
+>> VLA-Cache inference mode
+Current CUDA latency: 199.610748 ms | Average CUDA latency: 202.261578 ms, Average TFLOPs: 1.249747
+>> VLA-Cache inference mode
+Current CUDA latency: 199.758118 ms | Average CUDA latency: 202.257051 ms, Average TFLOPs: 1.249682
+>> VLA-Cache inference mode
+Current CUDA latency: 200.014587 ms | Average CUDA latency: 202.253004 ms, Average TFLOPs: 1.249628
+>> VLA-Cache inference mode
+Current CUDA latency: 200.326630 ms | Average CUDA latency: 202.249533 ms, Average TFLOPs: 1.249575
+>> VLA-Cache inference mode
+Current CUDA latency: 199.814407 ms | Average CUDA latency: 202.245153 ms, Average TFLOPs: 1.249509
+>> VLA-Cache inference mode
+Current CUDA latency: 200.846405 ms | Average CUDA latency: 202.242642 ms, Average TFLOPs: 1.249488
+>> VLA-Cache inference mode
+Current CUDA latency: 205.845123 ms | Average CUDA latency: 202.249098 ms, Average TFLOPs: 1.249444
+>> VLA-Cache inference mode
+Current CUDA latency: 200.944122 ms | Average CUDA latency: 202.246763 ms, Average TFLOPs: 1.249412
+>> VLA-Cache inference mode
+Current CUDA latency: 199.556900 ms | Average CUDA latency: 202.241960 ms, Average TFLOPs: 1.249326
+>> VLA-Cache inference mode
+Current CUDA latency: 199.375198 ms | Average CUDA latency: 202.236850 ms, Average TFLOPs: 1.249241
+>> VLA-Cache inference mode
+Current CUDA latency: 198.943619 ms | Average CUDA latency: 202.230990 ms, Average TFLOPs: 1.249145
+>> VLA-Cache inference mode
+Current CUDA latency: 199.343872 ms | Average CUDA latency: 202.225862 ms, Average TFLOPs: 1.249061
+>> VLA-Cache inference mode
+Current CUDA latency: 198.133438 ms | Average CUDA latency: 202.218606 ms, Average TFLOPs: 1.248934
+>> VLA-Cache inference mode
+Current CUDA latency: 198.580322 ms | Average CUDA latency: 202.212166 ms, Average TFLOPs: 1.248820
+>> VLA-Cache inference mode
+Current CUDA latency: 198.510590 ms | Average CUDA latency: 202.205627 ms, Average TFLOPs: 1.248705
+>> VLA-Cache inference mode
+Current CUDA latency: 199.870590 ms | Average CUDA latency: 202.201508 ms, Average TFLOPs: 1.248634
+>> VLA-Cache inference mode
+Current CUDA latency: 200.027451 ms | Average CUDA latency: 202.197681 ms, Average TFLOPs: 1.248573
+>> VLA-Cache inference mode
+Current CUDA latency: 198.274689 ms | Average CUDA latency: 202.190786 ms, Average TFLOPs: 1.248459
+>> VLA-Cache inference mode
+Current CUDA latency: 254.569382 ms | Average CUDA latency: 202.282679 ms, Average TFLOPs: 1.249544
+>> VLA-Cache inference mode
+Current CUDA latency: 197.871780 ms | Average CUDA latency: 202.274954 ms, Average TFLOPs: 1.249420
+>> VLA-Cache inference mode
+Current CUDA latency: 198.929977 ms | Average CUDA latency: 202.269106 ms, Average TFLOPs: 1.249327
+>> VLA-Cache inference mode
+Current CUDA latency: 198.580261 ms | Average CUDA latency: 202.262668 ms, Average TFLOPs: 1.249214
+>> VLA-Cache inference mode
+Current CUDA latency: 198.186523 ms | Average CUDA latency: 202.255567 ms, Average TFLOPs: 1.249078
+>> VLA-Cache inference mode
+Current CUDA latency: 197.731552 ms | Average CUDA latency: 202.247699 ms, Average TFLOPs: 1.248945
+>> VLA-Cache inference mode
+Current CUDA latency: 198.786469 ms | Average CUDA latency: 202.241690 ms, Average TFLOPs: 1.248853
+>> VLA-Cache inference mode
+Current CUDA latency: 198.176514 ms | Average CUDA latency: 202.234644 ms, Average TFLOPs: 1.248722
+>> VLA-Cache inference mode
+Current CUDA latency: 198.425156 ms | Average CUDA latency: 202.228054 ms, Average TFLOPs: 1.248613
+>> VLA-Cache inference mode
+Current CUDA latency: 198.938690 ms | Average CUDA latency: 202.222372 ms, Average TFLOPs: 1.248513
+>> VLA-Cache inference mode
+Current CUDA latency: 199.100327 ms | Average CUDA latency: 202.216990 ms, Average TFLOPs: 1.248413
+>> VLA-Cache inference mode
+Current CUDA latency: 198.913376 ms | Average CUDA latency: 202.211304 ms, Average TFLOPs: 1.248314
+>> VLA-Cache inference mode
+Current CUDA latency: 198.531357 ms | Average CUDA latency: 202.204981 ms, Average TFLOPs: 1.248205
+>> VLA-Cache inference mode
+Current CUDA latency: 200.434982 ms | Average CUDA latency: 202.201945 ms, Average TFLOPs: 1.248147
+>> VLA-Cache inference mode
+Current CUDA latency: 198.861923 ms | Average CUDA latency: 202.196225 ms, Average TFLOPs: 1.248040
+>> VLA-Cache inference mode
+Current CUDA latency: 198.982529 ms | Average CUDA latency: 202.190732 ms, Average TFLOPs: 1.247952
+>> VLA-Cache inference mode
+Current CUDA latency: 200.559814 ms | Average CUDA latency: 202.187949 ms, Average TFLOPs: 1.247918
+>> VLA-Cache inference mode
+Current CUDA latency: 200.008835 ms | Average CUDA latency: 202.184236 ms, Average TFLOPs: 1.247862
+>> VLA-Cache inference mode
+Current CUDA latency: 199.909958 ms | Average CUDA latency: 202.180369 ms, Average TFLOPs: 1.247797
+>> VLA-Cache inference mode
+Current CUDA latency: 201.022522 ms | Average CUDA latency: 202.178403 ms, Average TFLOPs: 1.247791
+>> VLA-Cache inference mode
+Current CUDA latency: 201.432098 ms | Average CUDA latency: 202.177138 ms, Average TFLOPs: 1.247807
+>> VLA-Cache inference mode
+Current CUDA latency: 202.375046 ms | Average CUDA latency: 202.177473 ms, Average TFLOPs: 1.247842
+>> VLA-Cache inference mode
+Current CUDA latency: 202.564545 ms | Average CUDA latency: 202.178127 ms, Average TFLOPs: 1.247887
+>> VLA-Cache inference mode
+Current CUDA latency: 202.777405 ms | Average CUDA latency: 202.179137 ms, Average TFLOPs: 1.247932
+>> VLA-Cache inference mode
+Current CUDA latency: 201.942535 ms | Average CUDA latency: 202.178739 ms, Average TFLOPs: 1.247947
+>> VLA-Cache inference mode
+Current CUDA latency: 201.985886 ms | Average CUDA latency: 202.178415 ms, Average TFLOPs: 1.247962
+>> VLA-Cache inference mode
+Current CUDA latency: 203.052994 ms | Average CUDA latency: 202.179882 ms, Average TFLOPs: 1.248007
+>> VLA-Cache inference mode
+Current CUDA latency: 202.622849 ms | Average CUDA latency: 202.180624 ms, Average TFLOPs: 1.248051
+>> VLA-Cache inference mode
+Current CUDA latency: 202.152985 ms | Average CUDA latency: 202.180578 ms, Average TFLOPs: 1.248076
+>> VLA-Cache inference mode
+Current CUDA latency: 204.145691 ms | Average CUDA latency: 202.183859 ms, Average TFLOPs: 1.248171
+>> VLA-Cache inference mode
+Current CUDA latency: 203.055878 ms | Average CUDA latency: 202.185312 ms, Average TFLOPs: 1.248237
+>> VLA-Cache inference mode
+Current CUDA latency: 203.254105 ms | Average CUDA latency: 202.187090 ms, Average TFLOPs: 1.248292
+>> VLA-Cache inference mode
+Current CUDA latency: 205.891068 ms | Average CUDA latency: 202.193243 ms, Average TFLOPs: 1.248367
+>> VLA-Cache inference mode
+Current CUDA latency: 203.351624 ms | Average CUDA latency: 202.195164 ms, Average TFLOPs: 1.248430
+>> VLA-Cache inference mode
+Current CUDA latency: 203.001663 ms | Average CUDA latency: 202.196499 ms, Average TFLOPs: 1.248484
+>> VLA-Cache inference mode
+Current CUDA latency: 203.584442 ms | Average CUDA latency: 202.198794 ms, Average TFLOPs: 1.248556
+>> VLA-Cache inference mode
+Current CUDA latency: 203.662598 ms | Average CUDA latency: 202.201209 ms, Average TFLOPs: 1.248628
+>> VLA-Cache inference mode
+Current CUDA latency: 203.115067 ms | Average CUDA latency: 202.202715 ms, Average TFLOPs: 1.248681
+>> VLA-Cache inference mode
+Current CUDA latency: 203.259262 ms | Average CUDA latency: 202.204452 ms, Average TFLOPs: 1.248744
+>> VLA-Cache inference mode
+Current CUDA latency: 202.119675 ms | Average CUDA latency: 202.204313 ms, Average TFLOPs: 1.248758
+>> VLA-Cache inference mode
+Current CUDA latency: 201.521729 ms | Average CUDA latency: 202.203194 ms, Average TFLOPs: 1.248751
+>> VLA-Cache inference mode
+Current CUDA latency: 202.349411 ms | Average CUDA latency: 202.203433 ms, Average TFLOPs: 1.248764
+>> VLA-Cache inference mode
+Current CUDA latency: 201.744125 ms | Average CUDA latency: 202.202683 ms, Average TFLOPs: 1.248767
+>> VLA-Cache inference mode
+Current CUDA latency: 201.107483 ms | Average CUDA latency: 202.200896 ms, Average TFLOPs: 1.248761
+>> VLA-Cache inference mode
+Current CUDA latency: 201.385284 ms | Average CUDA latency: 202.199568 ms, Average TFLOPs: 1.248754
+>> VLA-Cache inference mode
+Current CUDA latency: 201.038788 ms | Average CUDA latency: 202.197681 ms, Average TFLOPs: 1.248737
+>> VLA-Cache inference mode
+Current CUDA latency: 201.106812 ms | Average CUDA latency: 202.195910 ms, Average TFLOPs: 1.248720
+>> VLA-Cache inference mode
+Current CUDA latency: 200.839355 ms | Average CUDA latency: 202.193711 ms, Average TFLOPs: 1.248694
+>> VLA-Cache inference mode
+Current CUDA latency: 201.185059 ms | Average CUDA latency: 202.192079 ms, Average TFLOPs: 1.248667
+>> VLA-Cache inference mode
+Current CUDA latency: 201.262619 ms | Average CUDA latency: 202.190577 ms, Average TFLOPs: 1.248659
+>> VLA-Cache inference mode
+Current CUDA latency: 202.069183 ms | Average CUDA latency: 202.190382 ms, Average TFLOPs: 1.248651
+>> VLA-Cache inference mode
+Current CUDA latency: 201.302917 ms | Average CUDA latency: 202.188952 ms, Average TFLOPs: 1.248662
+>> VLA-Cache inference mode
+Current CUDA latency: 201.237473 ms | Average CUDA latency: 202.187423 ms, Average TFLOPs: 1.248645
+>> VLA-Cache inference mode
+Current CUDA latency: 201.447998 ms | Average CUDA latency: 202.186236 ms, Average TFLOPs: 1.248646
+>> VLA-Cache inference mode
+Current CUDA latency: 201.547775 ms | Average CUDA latency: 202.185213 ms, Average TFLOPs: 1.248657
+>> VLA-Cache inference mode
+Current CUDA latency: 202.286530 ms | Average CUDA latency: 202.185375 ms, Average TFLOPs: 1.248687
+>> VLA-Cache inference mode
+Current CUDA latency: 201.666779 ms | Average CUDA latency: 202.184546 ms, Average TFLOPs: 1.248707
+>> VLA-Cache inference mode
+Current CUDA latency: 201.983002 ms | Average CUDA latency: 202.184225 ms, Average TFLOPs: 1.248718
+>> VLA-Cache inference mode
+Current CUDA latency: 201.096359 ms | Average CUDA latency: 202.182493 ms, Average TFLOPs: 1.248719
+>> VLA-Cache inference mode
+Current CUDA latency: 201.329178 ms | Average CUDA latency: 202.181136 ms, Average TFLOPs: 1.248719
+>> VLA-Cache inference mode
+Current CUDA latency: 201.600571 ms | Average CUDA latency: 202.180215 ms, Average TFLOPs: 1.248730
+>> VLA-Cache inference mode
+Current CUDA latency: 201.691803 ms | Average CUDA latency: 202.179440 ms, Average TFLOPs: 1.248740
+>> VLA-Cache inference mode
+Current CUDA latency: 201.343353 ms | Average CUDA latency: 202.178118 ms, Average TFLOPs: 1.248742
+>> VLA-Cache inference mode
+Current CUDA latency: 201.038177 ms | Average CUDA latency: 202.176317 ms, Average TFLOPs: 1.248742
+>> VLA-Cache inference mode
+Current CUDA latency: 201.099838 ms | Average CUDA latency: 202.174619 ms, Average TFLOPs: 1.248743
+>> VLA-Cache inference mode
+Current CUDA latency: 201.182556 ms | Average CUDA latency: 202.173056 ms, Average TFLOPs: 1.248744
+>> VLA-Cache inference mode
+Current CUDA latency: 201.428955 ms | Average CUDA latency: 202.171887 ms, Average TFLOPs: 1.248754
+>> VLA-Cache inference mode
+Current CUDA latency: 201.038879 ms | Average CUDA latency: 202.170108 ms, Average TFLOPs: 1.248736
+>> VLA-Cache inference mode
+Current CUDA latency: 201.213470 ms | Average CUDA latency: 202.168608 ms, Average TFLOPs: 1.248729
+>> VLA-Cache inference mode
+Current CUDA latency: 202.725952 ms | Average CUDA latency: 202.169481 ms, Average TFLOPs: 1.248759
+>> VLA-Cache inference mode
+Current CUDA latency: 202.558426 ms | Average CUDA latency: 202.170088 ms, Average TFLOPs: 1.248790
+>> VLA-Cache inference mode
+Current CUDA latency: 202.167587 ms | Average CUDA latency: 202.170084 ms, Average TFLOPs: 1.248810
+>> VLA-Cache inference mode
+Current CUDA latency: 202.231522 ms | Average CUDA latency: 202.170180 ms, Average TFLOPs: 1.248829
+>> VLA-Cache inference mode
+Current CUDA latency: 202.128860 ms | Average CUDA latency: 202.170116 ms, Average TFLOPs: 1.248841
+>> VLA-Cache inference mode
+Current CUDA latency: 202.219269 ms | Average CUDA latency: 202.170192 ms, Average TFLOPs: 1.248862
+>> VLA-Cache inference mode
+Current CUDA latency: 201.585602 ms | Average CUDA latency: 202.169286 ms, Average TFLOPs: 1.248863
+>> VLA-Cache inference mode
+Current CUDA latency: 201.394394 ms | Average CUDA latency: 202.168086 ms, Average TFLOPs: 1.248855
+>> VLA-Cache inference mode
+Current CUDA latency: 200.763000 ms | Average CUDA latency: 202.165915 ms, Average TFLOPs: 1.248839
+>> VLA-Cache inference mode
+Current CUDA latency: 200.848679 ms | Average CUDA latency: 202.163882 ms, Average TFLOPs: 1.248833
+>> VLA-Cache inference mode
+Current CUDA latency: 200.561829 ms | Average CUDA latency: 202.161413 ms, Average TFLOPs: 1.248817
+>> VLA-Cache inference mode
+Current CUDA latency: 201.073181 ms | Average CUDA latency: 202.159739 ms, Average TFLOPs: 1.248811
+>> VLA-Cache inference mode
+Current CUDA latency: 201.315460 ms | Average CUDA latency: 202.158442 ms, Average TFLOPs: 1.248806
+>> VLA-Cache inference mode
+Current CUDA latency: 200.522079 ms | Average CUDA latency: 202.155933 ms, Average TFLOPs: 1.248782
+>> VLA-Cache inference mode
+Current CUDA latency: 201.561600 ms | Average CUDA latency: 202.155022 ms, Average TFLOPs: 1.248776
+>> VLA-Cache inference mode
+Current CUDA latency: 200.930054 ms | Average CUDA latency: 202.153149 ms, Average TFLOPs: 1.248769
+>> VLA-Cache inference mode
+Current CUDA latency: 207.141953 ms | Average CUDA latency: 202.160766 ms, Average TFLOPs: 1.248772
+>> VLA-Cache inference mode
+Current CUDA latency: 202.033157 ms | Average CUDA latency: 202.160571 ms, Average TFLOPs: 1.248785
+>> VLA-Cache inference mode
+Current CUDA latency: 200.787872 ms | Average CUDA latency: 202.158482 ms, Average TFLOPs: 1.248777
+>> VLA-Cache inference mode
+Current CUDA latency: 201.253311 ms | Average CUDA latency: 202.157106 ms, Average TFLOPs: 1.248779
+>> VLA-Cache inference mode
+Current CUDA latency: 201.163300 ms | Average CUDA latency: 202.155598 ms, Average TFLOPs: 1.248772
+>> VLA-Cache inference mode
+Current CUDA latency: 202.451462 ms | Average CUDA latency: 202.156047 ms, Average TFLOPs: 1.248802
+>> VLA-Cache inference mode
+Current CUDA latency: 203.075302 ms | Average CUDA latency: 202.157437 ms, Average TFLOPs: 1.248841
+>> VLA-Cache inference mode
+Current CUDA latency: 203.082077 ms | Average CUDA latency: 202.158834 ms, Average TFLOPs: 1.248871
+>> VLA-Cache inference mode
+Current CUDA latency: 203.085693 ms | Average CUDA latency: 202.160232 ms, Average TFLOPs: 1.248902
+>> VLA-Cache inference mode
+Current CUDA latency: 202.771103 ms | Average CUDA latency: 202.161152 ms, Average TFLOPs: 1.248932
+>> VLA-Cache inference mode
+Current CUDA latency: 203.545029 ms | Average CUDA latency: 202.163233 ms, Average TFLOPs: 1.248981
+>> VLA-Cache inference mode
+Current CUDA latency: 204.357315 ms | Average CUDA latency: 202.166527 ms, Average TFLOPs: 1.249038
+>> VLA-Cache inference mode
+Current CUDA latency: 205.645981 ms | Average CUDA latency: 202.171744 ms, Average TFLOPs: 1.249113
+>> VLA-Cache inference mode
+Current CUDA latency: 203.700455 ms | Average CUDA latency: 202.174032 ms, Average TFLOPs: 1.249161
+>> VLA-Cache inference mode
+Current CUDA latency: 203.943100 ms | Average CUDA latency: 202.176677 ms, Average TFLOPs: 1.249216
+>> VLA-Cache inference mode
+Current CUDA latency: 203.477127 ms | Average CUDA latency: 202.178618 ms, Average TFLOPs: 1.249262
+>> VLA-Cache inference mode
+Current CUDA latency: 202.201050 ms | Average CUDA latency: 202.178651 ms, Average TFLOPs: 1.249255
+>> VLA-Cache inference mode
+Current CUDA latency: 201.236633 ms | Average CUDA latency: 202.177249 ms, Average TFLOPs: 1.249239
+>> VLA-Cache inference mode
+Current CUDA latency: 201.535324 ms | Average CUDA latency: 202.176296 ms, Average TFLOPs: 1.249221
+>> VLA-Cache inference mode
+Current CUDA latency: 201.720352 ms | Average CUDA latency: 202.175619 ms, Average TFLOPs: 1.249213
+>> VLA-Cache inference mode
+Current CUDA latency: 201.916412 ms | Average CUDA latency: 202.175235 ms, Average TFLOPs: 1.249196
+>> VLA-Cache inference mode
+Current CUDA latency: 200.228088 ms | Average CUDA latency: 202.172355 ms, Average TFLOPs: 1.249144
+>> VLA-Cache inference mode
+Current CUDA latency: 200.545914 ms | Average CUDA latency: 202.169952 ms, Average TFLOPs: 1.249092
+>> VLA-Cache inference mode
+Current CUDA latency: 200.753372 ms | Average CUDA latency: 202.167863 ms, Average TFLOPs: 1.249030
+>> VLA-Cache inference mode
+Current CUDA latency: 199.805634 ms | Average CUDA latency: 202.164384 ms, Average TFLOPs: 1.248969
+>> VLA-Cache inference mode
+Current CUDA latency: 199.887970 ms | Average CUDA latency: 202.161036 ms, Average TFLOPs: 1.248918
+>> VLA-Cache inference mode
+Current CUDA latency: 201.642105 ms | Average CUDA latency: 202.160274 ms, Average TFLOPs: 1.248892
+>> VLA-Cache inference mode
+Current CUDA latency: 200.583710 ms | Average CUDA latency: 202.157963 ms, Average TFLOPs: 1.248848
+>> VLA-Cache inference mode
+Current CUDA latency: 200.771301 ms | Average CUDA latency: 202.155932 ms, Average TFLOPs: 1.248797
+>> VLA-Cache inference mode
+Current CUDA latency: 201.360260 ms | Average CUDA latency: 202.154769 ms, Average TFLOPs: 1.248772
+>> VLA-Cache inference mode
+Current CUDA latency: 201.906555 ms | Average CUDA latency: 202.154407 ms, Average TFLOPs: 1.248755
+>> VLA-Cache inference mode
+Current CUDA latency: 201.690689 ms | Average CUDA latency: 202.153731 ms, Average TFLOPs: 1.248740
+>> VLA-Cache inference mode
+Current CUDA latency: 201.079193 ms | Average CUDA latency: 202.152167 ms, Average TFLOPs: 1.248716
+>> VLA-Cache inference mode
+Current CUDA latency: 200.742813 ms | Average CUDA latency: 202.150118 ms, Average TFLOPs: 1.248691
+>> VLA-Cache inference mode
+Current CUDA latency: 200.788315 ms | Average CUDA latency: 202.148142 ms, Average TFLOPs: 1.248666
+>> VLA-Cache inference mode
+Current CUDA latency: 202.303131 ms | Average CUDA latency: 202.148366 ms, Average TFLOPs: 1.248659
+>> VLA-Cache inference mode
+Current CUDA latency: 201.391006 ms | Average CUDA latency: 202.147270 ms, Average TFLOPs: 1.248660
+>> VLA-Cache inference mode
+Current CUDA latency: 201.072281 ms | Average CUDA latency: 202.145717 ms, Average TFLOPs: 1.248652
+>> VLA-Cache inference mode
+Current CUDA latency: 201.259552 ms | Average CUDA latency: 202.144438 ms, Average TFLOPs: 1.248643
+>> VLA-Cache inference mode
+Current CUDA latency: 202.552414 ms | Average CUDA latency: 202.145026 ms, Average TFLOPs: 1.248635
+>> VLA-Cache inference mode
+Current CUDA latency: 201.683929 ms | Average CUDA latency: 202.144362 ms, Average TFLOPs: 1.248636
+>> VLA-Cache inference mode
+Current CUDA latency: 200.644028 ms | Average CUDA latency: 202.142207 ms, Average TFLOPs: 1.248628
+>> VLA-Cache inference mode
+Current CUDA latency: 201.294144 ms | Average CUDA latency: 202.140990 ms, Average TFLOPs: 1.248619
+>> VLA-Cache inference mode
+Current CUDA latency: 201.547806 ms | Average CUDA latency: 202.140140 ms, Average TFLOPs: 1.248620
+>> VLA-Cache inference mode
+Current CUDA latency: 202.093277 ms | Average CUDA latency: 202.140073 ms, Average TFLOPs: 1.248637
+>> VLA-Cache inference mode
+Current CUDA latency: 201.868637 ms | Average CUDA latency: 202.139685 ms, Average TFLOPs: 1.248646
+>> VLA-Cache inference mode
+Current CUDA latency: 201.098557 ms | Average CUDA latency: 202.138200 ms, Average TFLOPs: 1.248646
+>> VLA-Cache inference mode
+Current CUDA latency: 201.869339 ms | Average CUDA latency: 202.137817 ms, Average TFLOPs: 1.248663
+>> VLA-Cache inference mode
+Current CUDA latency: 202.568832 ms | Average CUDA latency: 202.138430 ms, Average TFLOPs: 1.248689
+>> VLA-Cache inference mode
+Current CUDA latency: 203.014023 ms | Average CUDA latency: 202.139674 ms, Average TFLOPs: 1.248723
+>> VLA-Cache inference mode
+Current CUDA latency: 202.715942 ms | Average CUDA latency: 202.140491 ms, Average TFLOPs: 1.248767
+>> VLA-Cache inference mode
+Current CUDA latency: 202.910812 ms | Average CUDA latency: 202.141583 ms, Average TFLOPs: 1.248801
+>> VLA-Cache inference mode
+Current CUDA latency: 202.179749 ms | Average CUDA latency: 202.141637 ms, Average TFLOPs: 1.248817
+>> VLA-Cache inference mode
+Current CUDA latency: 201.599976 ms | Average CUDA latency: 202.140872 ms, Average TFLOPs: 1.248818
+>> VLA-Cache inference mode
+Current CUDA latency: 201.327835 ms | Average CUDA latency: 202.139725 ms, Average TFLOPs: 1.248810
+>> VLA-Cache inference mode
+Current CUDA latency: 200.468613 ms | Average CUDA latency: 202.137371 ms, Average TFLOPs: 1.248776
+>> VLA-Cache inference mode
+Current CUDA latency: 200.093597 ms | Average CUDA latency: 202.134497 ms, Average TFLOPs: 1.248726
+>> VLA-Cache inference mode
+Current CUDA latency: 200.504410 ms | Average CUDA latency: 202.132207 ms, Average TFLOPs: 1.248693
+>> VLA-Cache inference mode
+Current CUDA latency: 199.489349 ms | Average CUDA latency: 202.128500 ms, Average TFLOPs: 1.248626
+>> VLA-Cache inference mode
+Current CUDA latency: 199.564896 ms | Average CUDA latency: 202.124910 ms, Average TFLOPs: 1.248559
+>> VLA-Cache inference mode
+Current CUDA latency: 198.999557 ms | Average CUDA latency: 202.120539 ms, Average TFLOPs: 1.248484
+>> VLA-Cache inference mode
+Current CUDA latency: 199.425186 ms | Average CUDA latency: 202.116774 ms, Average TFLOPs: 1.248427
+>> VLA-Cache inference mode
+Current CUDA latency: 199.793472 ms | Average CUDA latency: 202.113534 ms, Average TFLOPs: 1.248370
+>> VLA-Cache inference mode
+Current CUDA latency: 199.291870 ms | Average CUDA latency: 202.109604 ms, Average TFLOPs: 1.248305
+>> VLA-Cache inference mode
+Current CUDA latency: 199.444611 ms | Average CUDA latency: 202.105898 ms, Average TFLOPs: 1.248248
+>> VLA-Cache inference mode
+Current CUDA latency: 200.822845 ms | Average CUDA latency: 202.104116 ms, Average TFLOPs: 1.248191
+>> VLA-Cache inference mode
+Current CUDA latency: 201.362076 ms | Average CUDA latency: 202.103086 ms, Average TFLOPs: 1.248160
+>> VLA-Cache inference mode
+Current CUDA latency: 201.848480 ms | Average CUDA latency: 202.102734 ms, Average TFLOPs: 1.248163
+>> VLA-Cache inference mode
+Current CUDA latency: 201.066467 ms | Average CUDA latency: 202.101301 ms, Average TFLOPs: 1.248156
+>> VLA-Cache inference mode
+Current CUDA latency: 201.620422 ms | Average CUDA latency: 202.100636 ms, Average TFLOPs: 1.248159
+>> VLA-Cache inference mode
+Current CUDA latency: 201.390503 ms | Average CUDA latency: 202.099657 ms, Average TFLOPs: 1.248161
+>> VLA-Cache inference mode
+Current CUDA latency: 202.887161 ms | Average CUDA latency: 202.100742 ms, Average TFLOPs: 1.248205
+>> VLA-Cache inference mode
+Current CUDA latency: 203.177734 ms | Average CUDA latency: 202.102223 ms, Average TFLOPs: 1.248257
+>> VLA-Cache inference mode
+Current CUDA latency: 202.029251 ms | Average CUDA latency: 202.102123 ms, Average TFLOPs: 1.248276
+>> VLA-Cache inference mode
+Current CUDA latency: 201.367996 ms | Average CUDA latency: 202.101116 ms, Average TFLOPs: 1.248280
+>> VLA-Cache inference mode
+Current CUDA latency: 201.342941 ms | Average CUDA latency: 202.100077 ms, Average TFLOPs: 1.248274
+>> VLA-Cache inference mode
+Current CUDA latency: 201.784546 ms | Average CUDA latency: 202.099645 ms, Average TFLOPs: 1.248276
+>> VLA-Cache inference mode
+Current CUDA latency: 200.811172 ms | Average CUDA latency: 202.097885 ms, Average TFLOPs: 1.248254
+>> VLA-Cache inference mode
+Current CUDA latency: 200.506714 ms | Average CUDA latency: 202.095715 ms, Average TFLOPs: 1.248224
+>> VLA-Cache inference mode
+Current CUDA latency: 199.788101 ms | Average CUDA latency: 202.092571 ms, Average TFLOPs: 1.248177
+>> VLA-Cache inference mode
+Current CUDA latency: 199.908936 ms | Average CUDA latency: 202.089600 ms, Average TFLOPs: 1.248129
+>> VLA-Cache inference mode
+Current CUDA latency: 199.432388 ms | Average CUDA latency: 202.085989 ms, Average TFLOPs: 1.248075
+>> VLA-Cache inference mode
+Current CUDA latency: 199.935074 ms | Average CUDA latency: 202.083071 ms, Average TFLOPs: 1.248030
+>> VLA-Cache inference mode
+Current CUDA latency: 199.466919 ms | Average CUDA latency: 202.079526 ms, Average TFLOPs: 1.247968
+>> VLA-Cache inference mode
+Current CUDA latency: 199.687195 ms | Average CUDA latency: 202.076289 ms, Average TFLOPs: 1.247914
+>> VLA-Cache inference mode
+Current CUDA latency: 200.803162 ms | Average CUDA latency: 202.074568 ms, Average TFLOPs: 1.247885
+>> VLA-Cache inference mode
+Current CUDA latency: 199.430695 ms | Average CUDA latency: 202.071000 ms, Average TFLOPs: 1.247833
+>> VLA-Cache inference mode
+Current CUDA latency: 199.227234 ms | Average CUDA latency: 202.067168 ms, Average TFLOPs: 1.247781
+>> VLA-Cache inference mode
+Current CUDA latency: 199.458145 ms | Average CUDA latency: 202.063656 ms, Average TFLOPs: 1.247728
+>> VLA-Cache inference mode
+Current CUDA latency: 199.605988 ms | Average CUDA latency: 202.060353 ms, Average TFLOPs: 1.247675
+>> VLA-Cache inference mode
+Current CUDA latency: 199.383331 ms | Average CUDA latency: 202.056760 ms, Average TFLOPs: 1.247613
+>> VLA-Cache inference mode
+Current CUDA latency: 198.478073 ms | Average CUDA latency: 202.051962 ms, Average TFLOPs: 1.247544
+>> VLA-Cache inference mode
+Current CUDA latency: 199.156189 ms | Average CUDA latency: 202.048086 ms, Average TFLOPs: 1.247475
+>> VLA-Cache inference mode
+Current CUDA latency: 199.022079 ms | Average CUDA latency: 202.044040 ms, Average TFLOPs: 1.247406
+>> VLA-Cache inference mode
+Current CUDA latency: 199.098267 ms | Average CUDA latency: 202.040107 ms, Average TFLOPs: 1.247354
+>> VLA-Cache inference mode
+Current CUDA latency: 199.688293 ms | Average CUDA latency: 202.036972 ms, Average TFLOPs: 1.247310
+>> VLA-Cache inference mode
+Current CUDA latency: 199.995041 ms | Average CUDA latency: 202.034253 ms, Average TFLOPs: 1.247266
+>> VLA-Cache inference mode
+Current CUDA latency: 199.999481 ms | Average CUDA latency: 202.031547 ms, Average TFLOPs: 1.247223
+>> VLA-Cache inference mode
+Current CUDA latency: 199.648834 ms | Average CUDA latency: 202.028383 ms, Average TFLOPs: 1.247171
+>> VLA-Cache inference mode
+Current CUDA latency: 199.877914 ms | Average CUDA latency: 202.025531 ms, Average TFLOPs: 1.247136
+>> VLA-Cache inference mode
+Current CUDA latency: 199.227386 ms | Average CUDA latency: 202.021824 ms, Average TFLOPs: 1.247077
+>> VLA-Cache inference mode
+Current CUDA latency: 199.328186 ms | Average CUDA latency: 202.018261 ms, Average TFLOPs: 1.247026
+>> VLA-Cache inference mode
+Current CUDA latency: 199.647583 ms | Average CUDA latency: 202.015130 ms, Average TFLOPs: 1.246967
+>> VLA-Cache inference mode
+Current CUDA latency: 199.433533 ms | Average CUDA latency: 202.011724 ms, Average TFLOPs: 1.246908
+>> VLA-Cache inference mode
+Current CUDA latency: 199.002853 ms | Average CUDA latency: 202.007760 ms, Average TFLOPs: 1.246849
+>> VLA-Cache inference mode
+Current CUDA latency: 199.187622 ms | Average CUDA latency: 202.004049 ms, Average TFLOPs: 1.246797
+>> VLA-Cache inference mode
+Current CUDA latency: 199.052963 ms | Average CUDA latency: 202.000171 ms, Average TFLOPs: 1.246739
+>> VLA-Cache inference mode
+Current CUDA latency: 199.087875 ms | Average CUDA latency: 201.996349 ms, Average TFLOPs: 1.246680
+>> VLA-Cache inference mode
+Current CUDA latency: 199.042786 ms | Average CUDA latency: 201.992478 ms, Average TFLOPs: 1.246622
+>> VLA-Cache inference mode
+Current CUDA latency: 199.069244 ms | Average CUDA latency: 201.988652 ms, Average TFLOPs: 1.246572
+>> VLA-Cache inference mode
+Current CUDA latency: 198.999039 ms | Average CUDA latency: 201.984744 ms, Average TFLOPs: 1.246523
+>> VLA-Cache inference mode
+Current CUDA latency: 199.187164 ms | Average CUDA latency: 201.981092 ms, Average TFLOPs: 1.246473
+>> VLA-Cache inference mode
+Current CUDA latency: 200.703873 ms | Average CUDA latency: 201.979427 ms, Average TFLOPs: 1.246423
+>> VLA-Cache inference mode
+Current CUDA latency: 199.759903 ms | Average CUDA latency: 201.976537 ms, Average TFLOPs: 1.246382
+>> VLA-Cache inference mode
+Current CUDA latency: 199.460068 ms | Average CUDA latency: 201.973264 ms, Average TFLOPs: 1.246332
+>> VLA-Cache inference mode
+Current CUDA latency: 198.836960 ms | Average CUDA latency: 201.969191 ms, Average TFLOPs: 1.246275
+>> VLA-Cache inference mode
+Current CUDA latency: 199.339035 ms | Average CUDA latency: 201.965780 ms, Average TFLOPs: 1.246226
+>> VLA-Cache inference mode
+Current CUDA latency: 199.116226 ms | Average CUDA latency: 201.962089 ms, Average TFLOPs: 1.246169
+>> VLA-Cache inference mode
+Current CUDA latency: 199.839493 ms | Average CUDA latency: 201.959343 ms, Average TFLOPs: 1.246113
+>> VLA-Cache inference mode
+Current CUDA latency: 198.900665 ms | Average CUDA latency: 201.955391 ms, Average TFLOPs: 1.246048
+>> VLA-Cache inference mode
+Current CUDA latency: 198.937180 ms | Average CUDA latency: 201.951496 ms, Average TFLOPs: 1.245985
+>> VLA-Cache inference mode
+Current CUDA latency: 199.244354 ms | Average CUDA latency: 201.948008 ms, Average TFLOPs: 1.245928
+>> VLA-Cache inference mode
+Current CUDA latency: 199.988770 ms | Average CUDA latency: 201.945486 ms, Average TFLOPs: 1.245888
+[Warning]: datasets path /opt/LIBERO/libero/datasets does not exist!
+[Warning]: datasets path /opt/LIBERO/libero/datasets does not exist!
+>> VLA-Cache inference mode
+Current CUDA latency: 260.845428 ms | Average CUDA latency: 202.021193 ms, Average TFLOPs: 1.246686
+>> VLA-Cache inference mode
+Current CUDA latency: 200.687363 ms | Average CUDA latency: 202.019481 ms, Average TFLOPs: 1.246671
+>> VLA-Cache inference mode
+Current CUDA latency: 200.538528 ms | Average CUDA latency: 202.017582 ms, Average TFLOPs: 1.246648
+>> VLA-Cache inference mode
+Current CUDA latency: 200.397217 ms | Average CUDA latency: 202.015508 ms, Average TFLOPs: 1.246631
+>> VLA-Cache inference mode
+Current CUDA latency: 199.848480 ms | Average CUDA latency: 202.012736 ms, Average TFLOPs: 1.246602
+>> VLA-Cache inference mode
+Current CUDA latency: 200.678375 ms | Average CUDA latency: 202.011032 ms, Average TFLOPs: 1.246577
+>> VLA-Cache inference mode
+Current CUDA latency: 200.349701 ms | Average CUDA latency: 202.008913 ms, Average TFLOPs: 1.246553
+>> VLA-Cache inference mode
+Current CUDA latency: 199.881668 ms | Average CUDA latency: 202.006203 ms, Average TFLOPs: 1.246515
+>> VLA-Cache inference mode
+Current CUDA latency: 199.959808 ms | Average CUDA latency: 202.003600 ms, Average TFLOPs: 1.246484
+>> VLA-Cache inference mode
+Current CUDA latency: 200.333984 ms | Average CUDA latency: 202.001478 ms, Average TFLOPs: 1.246446
+>> VLA-Cache inference mode
+Current CUDA latency: 200.820129 ms | Average CUDA latency: 201.999979 ms, Average TFLOPs: 1.246431
+>> VLA-Cache inference mode
+Current CUDA latency: 254.242752 ms | Average CUDA latency: 202.066193 ms, Average TFLOPs: 1.247217
+>> VLA-Cache inference mode
+Current CUDA latency: 199.699738 ms | Average CUDA latency: 202.063197 ms, Average TFLOPs: 1.247170
+>> VLA-Cache inference mode
+Current CUDA latency: 200.108292 ms | Average CUDA latency: 202.060726 ms, Average TFLOPs: 1.247131
+>> VLA-Cache inference mode
+Current CUDA latency: 199.936890 ms | Average CUDA latency: 202.058044 ms, Average TFLOPs: 1.247100
+>> VLA-Cache inference mode
+Current CUDA latency: 200.764160 ms | Average CUDA latency: 202.056413 ms, Average TFLOPs: 1.247076
+>> VLA-Cache inference mode
+Current CUDA latency: 199.266525 ms | Average CUDA latency: 202.052899 ms, Average TFLOPs: 1.247007
+>> VLA-Cache inference mode
+Current CUDA latency: 199.922302 ms | Average CUDA latency: 202.050219 ms, Average TFLOPs: 1.246969
+>> VLA-Cache inference mode
+Current CUDA latency: 199.443802 ms | Average CUDA latency: 202.046945 ms, Average TFLOPs: 1.246908
+>> VLA-Cache inference mode
+Current CUDA latency: 199.728836 ms | Average CUDA latency: 202.044036 ms, Average TFLOPs: 1.246862
+>> VLA-Cache inference mode
+Current CUDA latency: 199.357849 ms | Average CUDA latency: 202.040670 ms, Average TFLOPs: 1.246815
+>> VLA-Cache inference mode
+Current CUDA latency: 199.297607 ms | Average CUDA latency: 202.037237 ms, Average TFLOPs: 1.246754
+>> VLA-Cache inference mode
+Current CUDA latency: 200.463303 ms | Average CUDA latency: 202.035269 ms, Average TFLOPs: 1.246722
+>> VLA-Cache inference mode
+Current CUDA latency: 198.787430 ms | Average CUDA latency: 202.031215 ms, Average TFLOPs: 1.246654
+>> VLA-Cache inference mode
+Current CUDA latency: 199.200607 ms | Average CUDA latency: 202.027685 ms, Average TFLOPs: 1.246593
+>> VLA-Cache inference mode
+Current CUDA latency: 199.771271 ms | Average CUDA latency: 202.024875 ms, Average TFLOPs: 1.246546
+>> VLA-Cache inference mode
+Current CUDA latency: 199.965530 ms | Average CUDA latency: 202.022314 ms, Average TFLOPs: 1.246507
+>> VLA-Cache inference mode
+Current CUDA latency: 199.934875 ms | Average CUDA latency: 202.019721 ms, Average TFLOPs: 1.246461
+>> VLA-Cache inference mode
+Current CUDA latency: 199.860641 ms | Average CUDA latency: 202.017042 ms, Average TFLOPs: 1.246415
+>> VLA-Cache inference mode
+Current CUDA latency: 200.443130 ms | Average CUDA latency: 202.015092 ms, Average TFLOPs: 1.246376
+>> VLA-Cache inference mode
+Current CUDA latency: 199.362625 ms | Average CUDA latency: 202.011809 ms, Average TFLOPs: 1.246314
+>> VLA-Cache inference mode
+Current CUDA latency: 199.242493 ms | Average CUDA latency: 202.008386 ms, Average TFLOPs: 1.246252
+>> VLA-Cache inference mode
+Current CUDA latency: 199.209305 ms | Average CUDA latency: 202.004930 ms, Average TFLOPs: 1.246192
+>> VLA-Cache inference mode
+Current CUDA latency: 199.518433 ms | Average CUDA latency: 202.001864 ms, Average TFLOPs: 1.246131
+>> VLA-Cache inference mode
+Current CUDA latency: 199.985123 ms | Average CUDA latency: 201.999381 ms, Average TFLOPs: 1.246092
+>> VLA-Cache inference mode
+Current CUDA latency: 199.816345 ms | Average CUDA latency: 201.996695 ms, Average TFLOPs: 1.246046
+>> VLA-Cache inference mode
+Current CUDA latency: 199.692123 ms | Average CUDA latency: 201.993864 ms, Average TFLOPs: 1.245978
+>> VLA-Cache inference mode
+Current CUDA latency: 200.527771 ms | Average CUDA latency: 201.992065 ms, Average TFLOPs: 1.245924
+>> VLA-Cache inference mode
+Current CUDA latency: 199.757095 ms | Average CUDA latency: 201.989326 ms, Average TFLOPs: 1.245878
+>> VLA-Cache inference mode
+Current CUDA latency: 200.197159 ms | Average CUDA latency: 201.987133 ms, Average TFLOPs: 1.245839
+>> VLA-Cache inference mode
+Current CUDA latency: 200.239227 ms | Average CUDA latency: 201.984996 ms, Average TFLOPs: 1.245801
+>> VLA-Cache inference mode
+Current CUDA latency: 226.131271 ms | Average CUDA latency: 202.014479 ms, Average TFLOPs: 1.245762
+>> VLA-Cache inference mode
+Current CUDA latency: 255.523621 ms | Average CUDA latency: 202.079734 ms, Average TFLOPs: 1.246519
+>> VLA-Cache inference mode
+Current CUDA latency: 199.914688 ms | Average CUDA latency: 202.077097 ms, Average TFLOPs: 1.246479
+>> VLA-Cache inference mode
+Current CUDA latency: 200.940323 ms | Average CUDA latency: 202.075714 ms, Average TFLOPs: 1.246476
+>> VLA-Cache inference mode
+Current CUDA latency: 202.338120 ms | Average CUDA latency: 202.076033 ms, Average TFLOPs: 1.246494
+>> VLA-Cache inference mode
+Current CUDA latency: 201.485596 ms | Average CUDA latency: 202.075316 ms, Average TFLOPs: 1.246491
+>> VLA-Cache inference mode
+Current CUDA latency: 200.869446 ms | Average CUDA latency: 202.073854 ms, Average TFLOPs: 1.246473
+>> VLA-Cache inference mode
+Current CUDA latency: 200.276382 ms | Average CUDA latency: 202.071678 ms, Average TFLOPs: 1.246440
+>> VLA-Cache inference mode
+Current CUDA latency: 200.398727 ms | Average CUDA latency: 202.069655 ms, Average TFLOPs: 1.246400
+>> VLA-Cache inference mode
+Current CUDA latency: 200.521088 ms | Average CUDA latency: 202.067785 ms, Average TFLOPs: 1.246367
+>> VLA-Cache inference mode
+Current CUDA latency: 200.021118 ms | Average CUDA latency: 202.065316 ms, Average TFLOPs: 1.246334
+>> VLA-Cache inference mode
+Current CUDA latency: 200.631775 ms | Average CUDA latency: 202.063589 ms, Average TFLOPs: 1.246309
+>> VLA-Cache inference mode
+Current CUDA latency: 200.836441 ms | Average CUDA latency: 202.062112 ms, Average TFLOPs: 1.246291
+>> VLA-Cache inference mode
+Current CUDA latency: 260.903900 ms | Average CUDA latency: 202.132836 ms, Average TFLOPs: 1.247037
+>> VLA-Cache inference mode
+Current CUDA latency: 260.776978 ms | Average CUDA latency: 202.203237 ms, Average TFLOPs: 1.247781
+>> VLA-Cache inference mode
+Current CUDA latency: 260.485046 ms | Average CUDA latency: 202.273119 ms, Average TFLOPs: 1.248524
+>> VLA-Cache inference mode
+Current CUDA latency: 261.056458 ms | Average CUDA latency: 202.343518 ms, Average TFLOPs: 1.249264
+>> VLA-Cache inference mode
+Current CUDA latency: 200.941437 ms | Average CUDA latency: 202.341841 ms, Average TFLOPs: 1.249243
+>> VLA-Cache inference mode
+Current CUDA latency: 260.790955 ms | Average CUDA latency: 202.411673 ms, Average TFLOPs: 1.249981
+>> VLA-Cache inference mode
+Current CUDA latency: 260.779053 ms | Average CUDA latency: 202.481324 ms, Average TFLOPs: 1.250717
+>> VLA-Cache inference mode
+Current CUDA latency: 200.824738 ms | Average CUDA latency: 202.479349 ms, Average TFLOPs: 1.250694
+>> VLA-Cache inference mode
+Current CUDA latency: 200.758911 ms | Average CUDA latency: 202.477301 ms, Average TFLOPs: 1.250670
+>> VLA-Cache inference mode
+Current CUDA latency: 201.128250 ms | Average CUDA latency: 202.475697 ms, Average TFLOPs: 1.250654
+>> VLA-Cache inference mode
+Current CUDA latency: 260.699493 ms | Average CUDA latency: 202.544846 ms, Average TFLOPs: 1.251386
+>> VLA-Cache inference mode
+Current CUDA latency: 201.246887 ms | Average CUDA latency: 202.543307 ms, Average TFLOPs: 1.251370
+>> VLA-Cache inference mode
+Current CUDA latency: 201.754211 ms | Average CUDA latency: 202.542372 ms, Average TFLOPs: 1.251380
+>> VLA-Cache inference mode
+Current CUDA latency: 201.725021 ms | Average CUDA latency: 202.541404 ms, Average TFLOPs: 1.251384
+>> VLA-Cache inference mode
+Current CUDA latency: 200.898041 ms | Average CUDA latency: 202.539462 ms, Average TFLOPs: 1.251380
+>> VLA-Cache inference mode
+Current CUDA latency: 201.299225 ms | Average CUDA latency: 202.537998 ms, Average TFLOPs: 1.251363
+>> VLA-Cache inference mode
+Current CUDA latency: 202.532578 ms | Average CUDA latency: 202.537991 ms, Average TFLOPs: 1.251353
+>> VLA-Cache inference mode
+Current CUDA latency: 200.919907 ms | Average CUDA latency: 202.536085 ms, Average TFLOPs: 1.251336
+>> VLA-Cache inference mode
+Current CUDA latency: 200.967514 ms | Average CUDA latency: 202.534240 ms, Average TFLOPs: 1.251313
+>> VLA-Cache inference mode
+Current CUDA latency: 200.791519 ms | Average CUDA latency: 202.532192 ms, Average TFLOPs: 1.251282
+>> VLA-Cache inference mode
+Current CUDA latency: 201.478363 ms | Average CUDA latency: 202.530955 ms, Average TFLOPs: 1.251259
+>> VLA-Cache inference mode
+Current CUDA latency: 200.675995 ms | Average CUDA latency: 202.528781 ms, Average TFLOPs: 1.251237
+>> VLA-Cache inference mode
+Current CUDA latency: 200.780899 ms | Average CUDA latency: 202.526734 ms, Average TFLOPs: 1.251207
+>> VLA-Cache inference mode
+Current CUDA latency: 199.938599 ms | Average CUDA latency: 202.523707 ms, Average TFLOPs: 1.251163
+>> VLA-Cache inference mode
+Current CUDA latency: 199.723679 ms | Average CUDA latency: 202.520436 ms, Average TFLOPs: 1.251113
+>> VLA-Cache inference mode
+Current CUDA latency: 200.211136 ms | Average CUDA latency: 202.517741 ms, Average TFLOPs: 1.251069
+>> VLA-Cache inference mode
+Current CUDA latency: 199.315460 ms | Average CUDA latency: 202.514009 ms, Average TFLOPs: 1.251005
+>> VLA-Cache inference mode
+Current CUDA latency: 199.258438 ms | Average CUDA latency: 202.510219 ms, Average TFLOPs: 1.250934
+>> VLA-Cache inference mode
+Current CUDA latency: 198.839783 ms | Average CUDA latency: 202.505951 ms, Average TFLOPs: 1.250863
+>> VLA-Cache inference mode
+Current CUDA latency: 254.833405 ms | Average CUDA latency: 202.566726 ms, Average TFLOPs: 1.251579
+>> VLA-Cache inference mode
+Current CUDA latency: 199.372421 ms | Average CUDA latency: 202.563020 ms, Average TFLOPs: 1.251520
+>> VLA-Cache inference mode
+Current CUDA latency: 200.200348 ms | Average CUDA latency: 202.560283 ms, Average TFLOPs: 1.251449
+>> VLA-Cache inference mode
+Current CUDA latency: 198.048737 ms | Average CUDA latency: 202.555061 ms, Average TFLOPs: 1.251350
+>> VLA-Cache inference mode
+Current CUDA latency: 198.123108 ms | Average CUDA latency: 202.549937 ms, Average TFLOPs: 1.251266
+>> VLA-Cache inference mode
+Current CUDA latency: 198.328186 ms | Average CUDA latency: 202.545062 ms, Average TFLOPs: 1.251182
+>> VLA-Cache inference mode
+Current CUDA latency: 199.168991 ms | Average CUDA latency: 202.541168 ms, Average TFLOPs: 1.251113
+>> VLA-Cache inference mode
+Current CUDA latency: 198.087585 ms | Average CUDA latency: 202.536038 ms, Average TFLOPs: 1.251017
+>> VLA-Cache inference mode
+Current CUDA latency: 197.954147 ms | Average CUDA latency: 202.530765 ms, Average TFLOPs: 1.250934
+>> VLA-Cache inference mode
+Current CUDA latency: 198.015839 ms | Average CUDA latency: 202.525575 ms, Average TFLOPs: 1.250845
+>> VLA-Cache inference mode
+Current CUDA latency: 197.806976 ms | Average CUDA latency: 202.520158 ms, Average TFLOPs: 1.250748
+>> VLA-Cache inference mode
+Current CUDA latency: 200.507553 ms | Average CUDA latency: 202.517850 ms, Average TFLOPs: 1.250659
+>> VLA-Cache inference mode
+Current CUDA latency: 198.258911 ms | Average CUDA latency: 202.512971 ms, Average TFLOPs: 1.250549
+>> VLA-Cache inference mode
+Current CUDA latency: 198.007675 ms | Average CUDA latency: 202.507817 ms, Average TFLOPs: 1.250447
+>> VLA-Cache inference mode
+Current CUDA latency: 198.680634 ms | Average CUDA latency: 202.503443 ms, Average TFLOPs: 1.250372
+>> VLA-Cache inference mode
+Current CUDA latency: 198.072800 ms | Average CUDA latency: 202.498385 ms, Average TFLOPs: 1.250291
+>> VLA-Cache inference mode
+Current CUDA latency: 197.770279 ms | Average CUDA latency: 202.492994 ms, Average TFLOPs: 1.250203
+>> VLA-Cache inference mode
+Current CUDA latency: 198.970337 ms | Average CUDA latency: 202.488982 ms, Average TFLOPs: 1.250130
+>> VLA-Cache inference mode
+Current CUDA latency: 199.232574 ms | Average CUDA latency: 202.485277 ms, Average TFLOPs: 1.250069
+>> VLA-Cache inference mode
+Current CUDA latency: 198.541092 ms | Average CUDA latency: 202.480795 ms, Average TFLOPs: 1.249995
+>> VLA-Cache inference mode
+Current CUDA latency: 199.427521 ms | Average CUDA latency: 202.477329 ms, Average TFLOPs: 1.249935
+>> VLA-Cache inference mode
+Current CUDA latency: 198.784058 ms | Average CUDA latency: 202.473142 ms, Average TFLOPs: 1.249862
+>> VLA-Cache inference mode
+Current CUDA latency: 199.837952 ms | Average CUDA latency: 202.470157 ms, Average TFLOPs: 1.249810
+>> VLA-Cache inference mode
+Current CUDA latency: 199.387833 ms | Average CUDA latency: 202.466671 ms, Average TFLOPs: 1.249758
+>> VLA-Cache inference mode
+Current CUDA latency: 199.738373 ms | Average CUDA latency: 202.463588 ms, Average TFLOPs: 1.249712
+>> VLA-Cache inference mode
+Current CUDA latency: 199.474976 ms | Average CUDA latency: 202.460215 ms, Average TFLOPs: 1.249652
+>> VLA-Cache inference mode
+Current CUDA latency: 200.954849 ms | Average CUDA latency: 202.458517 ms, Average TFLOPs: 1.249627
+>> VLA-Cache inference mode
+Current CUDA latency: 201.774460 ms | Average CUDA latency: 202.457747 ms, Average TFLOPs: 1.249602
+>> VLA-Cache inference mode
+Current CUDA latency: 201.709732 ms | Average CUDA latency: 202.456906 ms, Average TFLOPs: 1.249597
+>> VLA-Cache inference mode
+Current CUDA latency: 202.727264 ms | Average CUDA latency: 202.457209 ms, Average TFLOPs: 1.249612
+>> VLA-Cache inference mode
+Current CUDA latency: 201.972519 ms | Average CUDA latency: 202.456666 ms, Average TFLOPs: 1.249622
+>> VLA-Cache inference mode
+Current CUDA latency: 203.512543 ms | Average CUDA latency: 202.457849 ms, Average TFLOPs: 1.249644
+>> VLA-Cache inference mode
+Current CUDA latency: 202.540390 ms | Average CUDA latency: 202.457942 ms, Average TFLOPs: 1.249653
+>> VLA-Cache inference mode
+Current CUDA latency: 204.724731 ms | Average CUDA latency: 202.460477 ms, Average TFLOPs: 1.249688
+>> VLA-Cache inference mode
+Current CUDA latency: 202.279327 ms | Average CUDA latency: 202.460275 ms, Average TFLOPs: 1.249690
+>> VLA-Cache inference mode
+Current CUDA latency: 200.973602 ms | Average CUDA latency: 202.458616 ms, Average TFLOPs: 1.249660
+>> VLA-Cache inference mode
+Current CUDA latency: 201.988647 ms | Average CUDA latency: 202.458092 ms, Average TFLOPs: 1.249655
+>> VLA-Cache inference mode
+Current CUDA latency: 201.875427 ms | Average CUDA latency: 202.457443 ms, Average TFLOPs: 1.249644
+>> VLA-Cache inference mode
+Current CUDA latency: 201.068741 ms | Average CUDA latency: 202.455898 ms, Average TFLOPs: 1.249626
+>> VLA-Cache inference mode
+Current CUDA latency: 201.582245 ms | Average CUDA latency: 202.454927 ms, Average TFLOPs: 1.249615
+>> VLA-Cache inference mode
+Current CUDA latency: 201.653534 ms | Average CUDA latency: 202.454038 ms, Average TFLOPs: 1.249603
+>> VLA-Cache inference mode
+Current CUDA latency: 201.116989 ms | Average CUDA latency: 202.452556 ms, Average TFLOPs: 1.249585
+>> VLA-Cache inference mode
+Current CUDA latency: 200.838181 ms | Average CUDA latency: 202.450768 ms, Average TFLOPs: 1.249560
+>> VLA-Cache inference mode
+Current CUDA latency: 200.055267 ms | Average CUDA latency: 202.448118 ms, Average TFLOPs: 1.249521
+>> VLA-Cache inference mode
+Current CUDA latency: 201.694946 ms | Average CUDA latency: 202.447286 ms, Average TFLOPs: 1.249516
+>> VLA-Cache inference mode
+Current CUDA latency: 200.464035 ms | Average CUDA latency: 202.445097 ms, Average TFLOPs: 1.249485
+>> VLA-Cache inference mode
+Current CUDA latency: 200.745850 ms | Average CUDA latency: 202.443223 ms, Average TFLOPs: 1.249460
+>> VLA-Cache inference mode
+Current CUDA latency: 200.189758 ms | Average CUDA latency: 202.440741 ms, Average TFLOPs: 1.249423
+>> VLA-Cache inference mode
+Current CUDA latency: 202.180222 ms | Average CUDA latency: 202.440455 ms, Average TFLOPs: 1.249384
+>> VLA-Cache inference mode
+Current CUDA latency: 199.949982 ms | Average CUDA latency: 202.437718 ms, Average TFLOPs: 1.249339
+>> VLA-Cache inference mode
+Current CUDA latency: 200.217026 ms | Average CUDA latency: 202.435280 ms, Average TFLOPs: 1.249294
+>> VLA-Cache inference mode
+Current CUDA latency: 205.381607 ms | Average CUDA latency: 202.438511 ms, Average TFLOPs: 1.249250
+>> VLA-Cache inference mode
+Current CUDA latency: 199.692322 ms | Average CUDA latency: 202.435503 ms, Average TFLOPs: 1.249212
+>> VLA-Cache inference mode
+Current CUDA latency: 199.144897 ms | Average CUDA latency: 202.431903 ms, Average TFLOPs: 1.249154
+>> VLA-Cache inference mode
+Current CUDA latency: 198.722076 ms | Average CUDA latency: 202.427848 ms, Average TFLOPs: 1.249089
+>> VLA-Cache inference mode
+Current CUDA latency: 199.729828 ms | Average CUDA latency: 202.424903 ms, Average TFLOPs: 1.249038
+>> VLA-Cache inference mode
+Current CUDA latency: 199.208633 ms | Average CUDA latency: 202.421396 ms, Average TFLOPs: 1.248987
+>> VLA-Cache inference mode
+Current CUDA latency: 200.467300 ms | Average CUDA latency: 202.419267 ms, Average TFLOPs: 1.248956
+>> VLA-Cache inference mode
+Current CUDA latency: 200.379623 ms | Average CUDA latency: 202.417048 ms, Average TFLOPs: 1.248925
+>> VLA-Cache inference mode
+Current CUDA latency: 200.464706 ms | Average CUDA latency: 202.414925 ms, Average TFLOPs: 1.248887
+>> VLA-Cache inference mode
+Current CUDA latency: 199.334747 ms | Average CUDA latency: 202.411581 ms, Average TFLOPs: 1.248842
+>> VLA-Cache inference mode
+Current CUDA latency: 199.663940 ms | Average CUDA latency: 202.408601 ms, Average TFLOPs: 1.248799
+>> VLA-Cache inference mode
+Current CUDA latency: 199.161957 ms | Average CUDA latency: 202.405083 ms, Average TFLOPs: 1.248748
+>> VLA-Cache inference mode
+Current CUDA latency: 199.621826 ms | Average CUDA latency: 202.402071 ms, Average TFLOPs: 1.248705
+>> VLA-Cache inference mode
+Current CUDA latency: 199.420670 ms | Average CUDA latency: 202.398848 ms, Average TFLOPs: 1.248661
+>> VLA-Cache inference mode
+Current CUDA latency: 199.079300 ms | Average CUDA latency: 202.395263 ms, Average TFLOPs: 1.248611
+>> VLA-Cache inference mode
+Current CUDA latency: 199.806137 ms | Average CUDA latency: 202.392470 ms, Average TFLOPs: 1.248568
+>> VLA-Cache inference mode
+Current CUDA latency: 199.416931 ms | Average CUDA latency: 202.389264 ms, Average TFLOPs: 1.248518
+>> VLA-Cache inference mode
+Current CUDA latency: 199.386398 ms | Average CUDA latency: 202.386032 ms, Average TFLOPs: 1.248468
+>> VLA-Cache inference mode
+Current CUDA latency: 199.702240 ms | Average CUDA latency: 202.383146 ms, Average TFLOPs: 1.248418
+>> VLA-Cache inference mode
+Current CUDA latency: 199.366623 ms | Average CUDA latency: 202.379906 ms, Average TFLOPs: 1.248369
+>> VLA-Cache inference mode
+Current CUDA latency: 199.432098 ms | Average CUDA latency: 202.376743 ms, Average TFLOPs: 1.248319
+>> VLA-Cache inference mode
+Current CUDA latency: 199.115906 ms | Average CUDA latency: 202.373248 ms, Average TFLOPs: 1.248270
+>> VLA-Cache inference mode
+Current CUDA latency: 201.108154 ms | Average CUDA latency: 202.371893 ms, Average TFLOPs: 1.248221
+>> VLA-Cache inference mode
+Current CUDA latency: 199.229568 ms | Average CUDA latency: 202.368533 ms, Average TFLOPs: 1.248172
+>> VLA-Cache inference mode
+Current CUDA latency: 199.481155 ms | Average CUDA latency: 202.365448 ms, Average TFLOPs: 1.248116
+>> VLA-Cache inference mode
+Current CUDA latency: 199.149887 ms | Average CUDA latency: 202.362016 ms, Average TFLOPs: 1.248062
+>> VLA-Cache inference mode
+Current CUDA latency: 199.024475 ms | Average CUDA latency: 202.358458 ms, Average TFLOPs: 1.248006
+>> VLA-Cache inference mode
+Current CUDA latency: 198.816025 ms | Average CUDA latency: 202.354685 ms, Average TFLOPs: 1.247951
+>> VLA-Cache inference mode
+Current CUDA latency: 199.120987 ms | Average CUDA latency: 202.351245 ms, Average TFLOPs: 1.247896
+>> VLA-Cache inference mode
+Current CUDA latency: 199.141083 ms | Average CUDA latency: 202.347834 ms, Average TFLOPs: 1.247841
+>> VLA-Cache inference mode
+Current CUDA latency: 199.530334 ms | Average CUDA latency: 202.344843 ms, Average TFLOPs: 1.247786
+>> VLA-Cache inference mode
+Current CUDA latency: 199.051300 ms | Average CUDA latency: 202.341350 ms, Average TFLOPs: 1.247731
+>> VLA-Cache inference mode
+Current CUDA latency: 199.323685 ms | Average CUDA latency: 202.338153 ms, Average TFLOPs: 1.247676
+>> VLA-Cache inference mode
+Current CUDA latency: 199.109924 ms | Average CUDA latency: 202.334737 ms, Average TFLOPs: 1.247622
+>> VLA-Cache inference mode
+Current CUDA latency: 199.380920 ms | Average CUDA latency: 202.331615 ms, Average TFLOPs: 1.247567
+>> VLA-Cache inference mode
+Current CUDA latency: 198.803360 ms | Average CUDA latency: 202.327889 ms, Average TFLOPs: 1.247513
+>> VLA-Cache inference mode
+Current CUDA latency: 199.359772 ms | Average CUDA latency: 202.324758 ms, Average TFLOPs: 1.247459
+>> VLA-Cache inference mode
+Current CUDA latency: 199.441849 ms | Average CUDA latency: 202.321720 ms, Average TFLOPs: 1.247405
+>> VLA-Cache inference mode
+Current CUDA latency: 199.053787 ms | Average CUDA latency: 202.318280 ms, Average TFLOPs: 1.247351
+>> VLA-Cache inference mode
+Current CUDA latency: 200.847107 ms | Average CUDA latency: 202.316733 ms, Average TFLOPs: 1.247297
+>> VLA-Cache inference mode
+Current CUDA latency: 199.234467 ms | Average CUDA latency: 202.313496 ms, Average TFLOPs: 1.247243
+>> VLA-Cache inference mode
+Current CUDA latency: 198.964676 ms | Average CUDA latency: 202.309982 ms, Average TFLOPs: 1.247190
+>> VLA-Cache inference mode
+Current CUDA latency: 198.991302 ms | Average CUDA latency: 202.306503 ms, Average TFLOPs: 1.247136
+>> VLA-Cache inference mode
+Current CUDA latency: 198.942490 ms | Average CUDA latency: 202.302981 ms, Average TFLOPs: 1.247083
+>> VLA-Cache inference mode
+Current CUDA latency: 199.431641 ms | Average CUDA latency: 202.299977 ms, Average TFLOPs: 1.247036
+>> VLA-Cache inference mode
+Current CUDA latency: 199.319687 ms | Average CUDA latency: 202.296863 ms, Average TFLOPs: 1.246989
+>> VLA-Cache inference mode
+Current CUDA latency: 199.815231 ms | Average CUDA latency: 202.294272 ms, Average TFLOPs: 1.246954
+>> VLA-Cache inference mode
+Current CUDA latency: 199.268539 ms | Average CUDA latency: 202.291117 ms, Average TFLOPs: 1.246914
+>> VLA-Cache inference mode
+Current CUDA latency: 199.927963 ms | Average CUDA latency: 202.288656 ms, Average TFLOPs: 1.246874
+>> VLA-Cache inference mode
+Current CUDA latency: 199.514786 ms | Average CUDA latency: 202.285769 ms, Average TFLOPs: 1.246834
+>> VLA-Cache inference mode
+Current CUDA latency: 198.820709 ms | Average CUDA latency: 202.282167 ms, Average TFLOPs: 1.246788
+>> VLA-Cache inference mode
+Current CUDA latency: 198.847519 ms | Average CUDA latency: 202.278601 ms, Average TFLOPs: 1.246742
+>> VLA-Cache inference mode
+Current CUDA latency: 199.013733 ms | Average CUDA latency: 202.275214 ms, Average TFLOPs: 1.246696
+>> VLA-Cache inference mode
+Current CUDA latency: 199.217789 ms | Average CUDA latency: 202.272046 ms, Average TFLOPs: 1.246650
+>> VLA-Cache inference mode
+Current CUDA latency: 199.490341 ms | Average CUDA latency: 202.269166 ms, Average TFLOPs: 1.246604
+>> VLA-Cache inference mode
+Current CUDA latency: 198.964355 ms | Average CUDA latency: 202.265748 ms, Average TFLOPs: 1.246552
+>> VLA-Cache inference mode
+Current CUDA latency: 199.361343 ms | Average CUDA latency: 202.262748 ms, Average TFLOPs: 1.246506
+>> VLA-Cache inference mode
+Current CUDA latency: 198.495804 ms | Average CUDA latency: 202.258861 ms, Average TFLOPs: 1.246459
+>> VLA-Cache inference mode
+Current CUDA latency: 199.063675 ms | Average CUDA latency: 202.255567 ms, Average TFLOPs: 1.246415
+>> VLA-Cache inference mode
+Current CUDA latency: 199.235260 ms | Average CUDA latency: 202.252456 ms, Average TFLOPs: 1.246364
+>> VLA-Cache inference mode
+Current CUDA latency: 199.123779 ms | Average CUDA latency: 202.249237 ms, Average TFLOPs: 1.246313
+>> VLA-Cache inference mode
+Current CUDA latency: 198.812027 ms | Average CUDA latency: 202.245705 ms, Average TFLOPs: 1.246256
+>> VLA-Cache inference mode
+Current CUDA latency: 198.612122 ms | Average CUDA latency: 202.241974 ms, Average TFLOPs: 1.246199
+>> VLA-Cache inference mode
+Current CUDA latency: 199.138306 ms | Average CUDA latency: 202.238791 ms, Average TFLOPs: 1.246155
+>> VLA-Cache inference mode
+Current CUDA latency: 199.297958 ms | Average CUDA latency: 202.235778 ms, Average TFLOPs: 1.246105
+>> VLA-Cache inference mode
+Current CUDA latency: 199.513214 ms | Average CUDA latency: 202.232991 ms, Average TFLOPs: 1.246067
+>> VLA-Cache inference mode
+Current CUDA latency: 199.572571 ms | Average CUDA latency: 202.230271 ms, Average TFLOPs: 1.246022
+>> VLA-Cache inference mode
+Current CUDA latency: 200.924774 ms | Average CUDA latency: 202.228937 ms, Average TFLOPs: 1.246002
+>> VLA-Cache inference mode
+Current CUDA latency: 199.651001 ms | Average CUDA latency: 202.226307 ms, Average TFLOPs: 1.245965
+>> VLA-Cache inference mode
+Current CUDA latency: 199.705566 ms | Average CUDA latency: 202.223737 ms, Average TFLOPs: 1.245927
+>> VLA-Cache inference mode
+Current CUDA latency: 199.964478 ms | Average CUDA latency: 202.221437 ms, Average TFLOPs: 1.245896
+>> VLA-Cache inference mode
+Current CUDA latency: 200.244064 ms | Average CUDA latency: 202.219425 ms, Average TFLOPs: 1.245876
+>> VLA-Cache inference mode
+Current CUDA latency: 201.213028 ms | Average CUDA latency: 202.218402 ms, Average TFLOPs: 1.245863
+>> VLA-Cache inference mode
+Current CUDA latency: 201.058884 ms | Average CUDA latency: 202.217225 ms, Average TFLOPs: 1.245850
+>> VLA-Cache inference mode
+Current CUDA latency: 200.975677 ms | Average CUDA latency: 202.215966 ms, Average TFLOPs: 1.245838
+>> VLA-Cache inference mode
+Current CUDA latency: 201.837051 ms | Average CUDA latency: 202.215582 ms, Average TFLOPs: 1.245849
+>> VLA-Cache inference mode
+Current CUDA latency: 201.723877 ms | Average CUDA latency: 202.215084 ms, Average TFLOPs: 1.245861
+>> VLA-Cache inference mode
+Current CUDA latency: 202.512985 ms | Average CUDA latency: 202.215385 ms, Average TFLOPs: 1.245884
+>> VLA-Cache inference mode
+Current CUDA latency: 203.053085 ms | Average CUDA latency: 202.216232 ms, Average TFLOPs: 1.245913
+>> VLA-Cache inference mode
+Current CUDA latency: 202.212418 ms | Average CUDA latency: 202.216228 ms, Average TFLOPs: 1.245930
+>> VLA-Cache inference mode
+Current CUDA latency: 203.049377 ms | Average CUDA latency: 202.217068 ms, Average TFLOPs: 1.245965
+>> VLA-Cache inference mode
+Current CUDA latency: 202.103271 ms | Average CUDA latency: 202.216953 ms, Average TFLOPs: 1.245981
+>> VLA-Cache inference mode
+Current CUDA latency: 201.763321 ms | Average CUDA latency: 202.216497 ms, Average TFLOPs: 1.245986
+>> VLA-Cache inference mode
+Current CUDA latency: 201.526886 ms | Average CUDA latency: 202.215804 ms, Average TFLOPs: 1.245985
+>> VLA-Cache inference mode
+Current CUDA latency: 201.563995 ms | Average CUDA latency: 202.215149 ms, Average TFLOPs: 1.245989
+>> VLA-Cache inference mode
+Current CUDA latency: 201.065979 ms | Average CUDA latency: 202.213997 ms, Average TFLOPs: 1.245986
+>> VLA-Cache inference mode
+Current CUDA latency: 201.056793 ms | Average CUDA latency: 202.212837 ms, Average TFLOPs: 1.245973
+>> VLA-Cache inference mode
+Current CUDA latency: 200.354980 ms | Average CUDA latency: 202.210977 ms, Average TFLOPs: 1.245954
+>> VLA-Cache inference mode
+Current CUDA latency: 200.401443 ms | Average CUDA latency: 202.209168 ms, Average TFLOPs: 1.245934
+>> VLA-Cache inference mode
+Current CUDA latency: 201.149689 ms | Average CUDA latency: 202.208109 ms, Average TFLOPs: 1.245926
+>> VLA-Cache inference mode
+Current CUDA latency: 201.012131 ms | Average CUDA latency: 202.206916 ms, Average TFLOPs: 1.245913
+>> VLA-Cache inference mode
+Current CUDA latency: 201.484894 ms | Average CUDA latency: 202.206196 ms, Average TFLOPs: 1.245910
+>> VLA-Cache inference mode
+Current CUDA latency: 201.649277 ms | Average CUDA latency: 202.205641 ms, Average TFLOPs: 1.245921
+>> VLA-Cache inference mode
+Current CUDA latency: 201.624191 ms | Average CUDA latency: 202.205063 ms, Average TFLOPs: 1.245925
+>> VLA-Cache inference mode
+Current CUDA latency: 201.895233 ms | Average CUDA latency: 202.204755 ms, Average TFLOPs: 1.245929
+>> VLA-Cache inference mode
+Current CUDA latency: 204.122681 ms | Average CUDA latency: 202.206659 ms, Average TFLOPs: 1.245944
+>> VLA-Cache inference mode
+Current CUDA latency: 203.140762 ms | Average CUDA latency: 202.207586 ms, Average TFLOPs: 1.245978
+>> VLA-Cache inference mode
+Current CUDA latency: 203.887833 ms | Average CUDA latency: 202.209251 ms, Average TFLOPs: 1.246029
+>> VLA-Cache inference mode
+Current CUDA latency: 203.737091 ms | Average CUDA latency: 202.210764 ms, Average TFLOPs: 1.246074
+>> VLA-Cache inference mode
+Current CUDA latency: 205.228348 ms | Average CUDA latency: 202.213749 ms, Average TFLOPs: 1.246136
+>> VLA-Cache inference mode
+Current CUDA latency: 203.264633 ms | Average CUDA latency: 202.214787 ms, Average TFLOPs: 1.246169
+>> VLA-Cache inference mode
+Current CUDA latency: 202.762726 ms | Average CUDA latency: 202.215328 ms, Average TFLOPs: 1.246189
+>> VLA-Cache inference mode
+Current CUDA latency: 203.384827 ms | Average CUDA latency: 202.216481 ms, Average TFLOPs: 1.246228
+>> VLA-Cache inference mode
+Current CUDA latency: 203.456604 ms | Average CUDA latency: 202.217703 ms, Average TFLOPs: 1.246272
+>> VLA-Cache inference mode
+Current CUDA latency: 203.569275 ms | Average CUDA latency: 202.219033 ms, Average TFLOPs: 1.246322
+>> VLA-Cache inference mode
+Current CUDA latency: 205.240570 ms | Average CUDA latency: 202.222004 ms, Average TFLOPs: 1.246390
+>> VLA-Cache inference mode
+Current CUDA latency: 206.039398 ms | Average CUDA latency: 202.225754 ms, Average TFLOPs: 1.246457
+>> VLA-Cache inference mode
+Current CUDA latency: 205.346237 ms | Average CUDA latency: 202.228817 ms, Average TFLOPs: 1.246519
+>> VLA-Cache inference mode
+Current CUDA latency: 204.766785 ms | Average CUDA latency: 202.231305 ms, Average TFLOPs: 1.246574
+>> VLA-Cache inference mode
+Current CUDA latency: 205.766464 ms | Average CUDA latency: 202.234767 ms, Average TFLOPs: 1.246635
+>> VLA-Cache inference mode
+Current CUDA latency: 203.976227 ms | Average CUDA latency: 202.236471 ms, Average TFLOPs: 1.246673
+>> VLA-Cache inference mode
+Current CUDA latency: 215.444443 ms | Average CUDA latency: 202.249382 ms, Average TFLOPs: 1.246716
+>> VLA-Cache inference mode
+Current CUDA latency: 210.397446 ms | Average CUDA latency: 202.257339 ms, Average TFLOPs: 1.246765
+>> VLA-Cache inference mode
+Current CUDA latency: 203.527710 ms | Average CUDA latency: 202.258579 ms, Average TFLOPs: 1.246814
+>> VLA-Cache inference mode
+Current CUDA latency: 203.246490 ms | Average CUDA latency: 202.259542 ms, Average TFLOPs: 1.246856
+>> VLA-Cache inference mode
+Current CUDA latency: 203.405060 ms | Average CUDA latency: 202.260657 ms, Average TFLOPs: 1.246903
+>> VLA-Cache inference mode
+Current CUDA latency: 202.996185 ms | Average CUDA latency: 202.261373 ms, Average TFLOPs: 1.246935
+>> VLA-Cache inference mode
+Current CUDA latency: 202.640167 ms | Average CUDA latency: 202.261741 ms, Average TFLOPs: 1.246959
+>> VLA-Cache inference mode
+Current CUDA latency: 203.354080 ms | Average CUDA latency: 202.262801 ms, Average TFLOPs: 1.246990
+>> VLA-Cache inference mode
+Current CUDA latency: 202.654938 ms | Average CUDA latency: 202.263182 ms, Average TFLOPs: 1.247010
+>> VLA-Cache inference mode
+Current CUDA latency: 202.643967 ms | Average CUDA latency: 202.263551 ms, Average TFLOPs: 1.247018
+>> VLA-Cache inference mode
+Current CUDA latency: 203.197311 ms | Average CUDA latency: 202.264454 ms, Average TFLOPs: 1.247038
+>> VLA-Cache inference mode
+Current CUDA latency: 203.613312 ms | Average CUDA latency: 202.265759 ms, Average TFLOPs: 1.247070
+>> VLA-Cache inference mode
+Current CUDA latency: 202.689026 ms | Average CUDA latency: 202.266168 ms, Average TFLOPs: 1.247079
+>> VLA-Cache inference mode
+Current CUDA latency: 201.928864 ms | Average CUDA latency: 202.265842 ms, Average TFLOPs: 1.247076
+>> VLA-Cache inference mode
+Current CUDA latency: 202.489182 ms | Average CUDA latency: 202.266058 ms, Average TFLOPs: 1.247079
+>> VLA-Cache inference mode
+Current CUDA latency: 201.626526 ms | Average CUDA latency: 202.265442 ms, Average TFLOPs: 1.247065
+>> VLA-Cache inference mode
+Current CUDA latency: 201.178375 ms | Average CUDA latency: 202.264395 ms, Average TFLOPs: 1.247046
+>> VLA-Cache inference mode
+Current CUDA latency: 209.817337 ms | Average CUDA latency: 202.271658 ms, Average TFLOPs: 1.247020
+>> VLA-Cache inference mode
+Current CUDA latency: 202.821350 ms | Average CUDA latency: 202.272186 ms, Average TFLOPs: 1.247001
+>> VLA-Cache inference mode
+Current CUDA latency: 201.793564 ms | Average CUDA latency: 202.271726 ms, Average TFLOPs: 1.246999
+>> VLA-Cache inference mode
+Current CUDA latency: 201.119965 ms | Average CUDA latency: 202.270622 ms, Average TFLOPs: 1.246979
+>> VLA-Cache inference mode
+Current CUDA latency: 201.329636 ms | Average CUDA latency: 202.269721 ms, Average TFLOPs: 1.246960
+>> VLA-Cache inference mode
+Current CUDA latency: 202.087967 ms | Average CUDA latency: 202.269547 ms, Average TFLOPs: 1.246941
+>> VLA-Cache inference mode
+Current CUDA latency: 201.179901 ms | Average CUDA latency: 202.268505 ms, Average TFLOPs: 1.246916
+>> VLA-Cache inference mode
+Current CUDA latency: 201.542938 ms | Average CUDA latency: 202.267812 ms, Average TFLOPs: 1.246891
+>> VLA-Cache inference mode
+Current CUDA latency: 201.308380 ms | Average CUDA latency: 202.266897 ms, Average TFLOPs: 1.246860
+>> VLA-Cache inference mode
+Current CUDA latency: 200.928192 ms | Average CUDA latency: 202.265621 ms, Average TFLOPs: 1.246840
+>> VLA-Cache inference mode
+Current CUDA latency: 201.759201 ms | Average CUDA latency: 202.265138 ms, Average TFLOPs: 1.246827
+>> VLA-Cache inference mode
+Current CUDA latency: 201.038910 ms | Average CUDA latency: 202.263972 ms, Average TFLOPs: 1.246807
+>> VLA-Cache inference mode
+Current CUDA latency: 200.975143 ms | Average CUDA latency: 202.262746 ms, Average TFLOPs: 1.246787
+>> VLA-Cache inference mode
+Current CUDA latency: 200.607803 ms | Average CUDA latency: 202.261175 ms, Average TFLOPs: 1.246762
+>> VLA-Cache inference mode
+Current CUDA latency: 200.930176 ms | Average CUDA latency: 202.259912 ms, Average TFLOPs: 1.246750
+>> VLA-Cache inference mode
+Current CUDA latency: 200.933990 ms | Average CUDA latency: 202.258655 ms, Average TFLOPs: 1.246736
+>> VLA-Cache inference mode
+Current CUDA latency: 200.657639 ms | Average CUDA latency: 202.257139 ms, Average TFLOPs: 1.246716
+>> VLA-Cache inference mode
+Current CUDA latency: 201.146561 ms | Average CUDA latency: 202.256088 ms, Average TFLOPs: 1.246703
+>> VLA-Cache inference mode
+Current CUDA latency: 201.171906 ms | Average CUDA latency: 202.255064 ms, Average TFLOPs: 1.246696
+>> VLA-Cache inference mode
+Current CUDA latency: 200.996231 ms | Average CUDA latency: 202.253875 ms, Average TFLOPs: 1.246688
+>> VLA-Cache inference mode
+Current CUDA latency: 201.279068 ms | Average CUDA latency: 202.252955 ms, Average TFLOPs: 1.246680
+>> VLA-Cache inference mode
+Current CUDA latency: 201.037567 ms | Average CUDA latency: 202.251810 ms, Average TFLOPs: 1.246673
+>> VLA-Cache inference mode
+Current CUDA latency: 200.757126 ms | Average CUDA latency: 202.250402 ms, Average TFLOPs: 1.246666
+>> VLA-Cache inference mode
+Current CUDA latency: 201.639359 ms | Average CUDA latency: 202.249828 ms, Average TFLOPs: 1.246670
+>> VLA-Cache inference mode
+Current CUDA latency: 201.438950 ms | Average CUDA latency: 202.249065 ms, Average TFLOPs: 1.246668
+>> VLA-Cache inference mode
+Current CUDA latency: 200.594116 ms | Average CUDA latency: 202.247511 ms, Average TFLOPs: 1.246654
+>> VLA-Cache inference mode
+Current CUDA latency: 204.252197 ms | Average CUDA latency: 202.249392 ms, Average TFLOPs: 1.246652
+>> VLA-Cache inference mode
+Current CUDA latency: 201.208221 ms | Average CUDA latency: 202.248416 ms, Average TFLOPs: 1.246644
+>> VLA-Cache inference mode
+Current CUDA latency: 201.329529 ms | Average CUDA latency: 202.247556 ms, Average TFLOPs: 1.246636
+>> VLA-Cache inference mode
+Current CUDA latency: 201.153503 ms | Average CUDA latency: 202.246532 ms, Average TFLOPs: 1.246629
+>> VLA-Cache inference mode
+Current CUDA latency: 201.566528 ms | Average CUDA latency: 202.245897 ms, Average TFLOPs: 1.246620
+>> VLA-Cache inference mode
+Current CUDA latency: 200.382553 ms | Average CUDA latency: 202.244157 ms, Average TFLOPs: 1.246601
+>> VLA-Cache inference mode
+Current CUDA latency: 200.606918 ms | Average CUDA latency: 202.242630 ms, Average TFLOPs: 1.246587
+>> VLA-Cache inference mode
+Current CUDA latency: 200.962845 ms | Average CUDA latency: 202.241437 ms, Average TFLOPs: 1.246578
+>> VLA-Cache inference mode
+Current CUDA latency: 200.937088 ms | Average CUDA latency: 202.240223 ms, Average TFLOPs: 1.246564
+>> VLA-Cache inference mode
+Current CUDA latency: 201.051132 ms | Average CUDA latency: 202.239116 ms, Average TFLOPs: 1.246550
+>> VLA-Cache inference mode
+Current CUDA latency: 206.947067 ms | Average CUDA latency: 202.243492 ms, Average TFLOPs: 1.246536
+>> VLA-Cache inference mode
+Current CUDA latency: 201.388672 ms | Average CUDA latency: 202.242698 ms, Average TFLOPs: 1.246533
+>> VLA-Cache inference mode
+Current CUDA latency: 201.854370 ms | Average CUDA latency: 202.242338 ms, Average TFLOPs: 1.246524
+>> VLA-Cache inference mode
+Current CUDA latency: 201.773438 ms | Average CUDA latency: 202.241903 ms, Average TFLOPs: 1.246515
+>> VLA-Cache inference mode
+Current CUDA latency: 201.567520 ms | Average CUDA latency: 202.241279 ms, Average TFLOPs: 1.246501
+>> VLA-Cache inference mode
+Current CUDA latency: 213.030396 ms | Average CUDA latency: 202.251260 ms, Average TFLOPs: 1.246487
+>> VLA-Cache inference mode
+Current CUDA latency: 213.035873 ms | Average CUDA latency: 202.261227 ms, Average TFLOPs: 1.246473
+>> VLA-Cache inference mode
+Current CUDA latency: 200.237213 ms | Average CUDA latency: 202.259358 ms, Average TFLOPs: 1.246453
+>> VLA-Cache inference mode
+Current CUDA latency: 200.575836 ms | Average CUDA latency: 202.257805 ms, Average TFLOPs: 1.246434
+>> VLA-Cache inference mode
+Current CUDA latency: 200.753860 ms | Average CUDA latency: 202.256419 ms, Average TFLOPs: 1.246414
+>> VLA-Cache inference mode
+Current CUDA latency: 201.057190 ms | Average CUDA latency: 202.255315 ms, Average TFLOPs: 1.246401
+>> VLA-Cache inference mode
+Current CUDA latency: 200.229218 ms | Average CUDA latency: 202.253451 ms, Average TFLOPs: 1.246387
+>> VLA-Cache inference mode
+Current CUDA latency: 201.623581 ms | Average CUDA latency: 202.252872 ms, Average TFLOPs: 1.246384
+>> VLA-Cache inference mode
+Current CUDA latency: 201.568863 ms | Average CUDA latency: 202.252244 ms, Average TFLOPs: 1.246392
+>> VLA-Cache inference mode
+Current CUDA latency: 201.360031 ms | Average CUDA latency: 202.251425 ms, Average TFLOPs: 1.246394
+>> VLA-Cache inference mode
+Current CUDA latency: 201.916580 ms | Average CUDA latency: 202.251118 ms, Average TFLOPs: 1.246403
+>> VLA-Cache inference mode
+Current CUDA latency: 202.005157 ms | Average CUDA latency: 202.250893 ms, Average TFLOPs: 1.246405
+>> VLA-Cache inference mode
+Current CUDA latency: 201.174973 ms | Average CUDA latency: 202.249909 ms, Average TFLOPs: 1.246402
+>> VLA-Cache inference mode
+Current CUDA latency: 201.181503 ms | Average CUDA latency: 202.248932 ms, Average TFLOPs: 1.246404
+>> VLA-Cache inference mode
+Current CUDA latency: 201.358917 ms | Average CUDA latency: 202.248119 ms, Average TFLOPs: 1.246407
+>> VLA-Cache inference mode
+Current CUDA latency: 201.748260 ms | Average CUDA latency: 202.247663 ms, Average TFLOPs: 1.246415
+>> VLA-Cache inference mode
+Current CUDA latency: 202.170212 ms | Average CUDA latency: 202.247592 ms, Average TFLOPs: 1.246422
+>> VLA-Cache inference mode
+Current CUDA latency: 201.885727 ms | Average CUDA latency: 202.247263 ms, Average TFLOPs: 1.246430
+>> VLA-Cache inference mode
+Current CUDA latency: 201.612762 ms | Average CUDA latency: 202.246686 ms, Average TFLOPs: 1.246437
+>> VLA-Cache inference mode
+Current CUDA latency: 200.455841 ms | Average CUDA latency: 202.245058 ms, Average TFLOPs: 1.246422
+>> VLA-Cache inference mode
+Current CUDA latency: 200.935074 ms | Average CUDA latency: 202.243868 ms, Average TFLOPs: 1.246403
+>> VLA-Cache inference mode
+Current CUDA latency: 200.397308 ms | Average CUDA latency: 202.242192 ms, Average TFLOPs: 1.246384
+>> VLA-Cache inference mode
+Current CUDA latency: 200.214844 ms | Average CUDA latency: 202.240354 ms, Average TFLOPs: 1.246365
+>> VLA-Cache inference mode
+Current CUDA latency: 199.508255 ms | Average CUDA latency: 202.237879 ms, Average TFLOPs: 1.246324
+>> VLA-Cache inference mode
+Current CUDA latency: 199.872604 ms | Average CUDA latency: 202.235739 ms, Average TFLOPs: 1.246289
+>> VLA-Cache inference mode
+Current CUDA latency: 199.581024 ms | Average CUDA latency: 202.233339 ms, Average TFLOPs: 1.246254
+>> VLA-Cache inference mode
+Current CUDA latency: 200.245148 ms | Average CUDA latency: 202.231542 ms, Average TFLOPs: 1.246225
+>> VLA-Cache inference mode
+Current CUDA latency: 200.029190 ms | Average CUDA latency: 202.229555 ms, Average TFLOPs: 1.246201
+>> VLA-Cache inference mode
+Current CUDA latency: 200.338181 ms | Average CUDA latency: 202.227849 ms, Average TFLOPs: 1.246183
+>> VLA-Cache inference mode
+Current CUDA latency: 201.787964 ms | Average CUDA latency: 202.227453 ms, Average TFLOPs: 1.246191
+>> VLA-Cache inference mode
+Current CUDA latency: 201.500702 ms | Average CUDA latency: 202.226799 ms, Average TFLOPs: 1.246189
+>> VLA-Cache inference mode
+Current CUDA latency: 201.254501 ms | Average CUDA latency: 202.225925 ms, Average TFLOPs: 1.246188
+>> VLA-Cache inference mode
+Current CUDA latency: 201.945190 ms | Average CUDA latency: 202.225672 ms, Average TFLOPs: 1.246191
+>> VLA-Cache inference mode
+Current CUDA latency: 201.894501 ms | Average CUDA latency: 202.225375 ms, Average TFLOPs: 1.246200
+>> VLA-Cache inference mode
+Current CUDA latency: 201.300385 ms | Average CUDA latency: 202.224545 ms, Average TFLOPs: 1.246198
+>> VLA-Cache inference mode
+Current CUDA latency: 201.870651 ms | Average CUDA latency: 202.224228 ms, Average TFLOPs: 1.246207
+>> VLA-Cache inference mode
+Current CUDA latency: 202.219650 ms | Average CUDA latency: 202.224224 ms, Average TFLOPs: 1.246222
+>> VLA-Cache inference mode
+Current CUDA latency: 201.919876 ms | Average CUDA latency: 202.223952 ms, Average TFLOPs: 1.246231
+>> VLA-Cache inference mode
+Current CUDA latency: 201.145767 ms | Average CUDA latency: 202.222988 ms, Average TFLOPs: 1.246230
+>> VLA-Cache inference mode
+Current CUDA latency: 202.768158 ms | Average CUDA latency: 202.223475 ms, Average TFLOPs: 1.246255
+>> VLA-Cache inference mode
+Current CUDA latency: 201.504410 ms | Average CUDA latency: 202.222834 ms, Average TFLOPs: 1.246259
+>> VLA-Cache inference mode
+Current CUDA latency: 200.486298 ms | Average CUDA latency: 202.221286 ms, Average TFLOPs: 1.246242
+>> VLA-Cache inference mode
+Current CUDA latency: 200.440323 ms | Average CUDA latency: 202.219700 ms, Average TFLOPs: 1.246224
+>> VLA-Cache inference mode
+Current CUDA latency: 200.256805 ms | Average CUDA latency: 202.217954 ms, Average TFLOPs: 1.246201
+>> VLA-Cache inference mode
+Current CUDA latency: 200.517639 ms | Average CUDA latency: 202.216442 ms, Average TFLOPs: 1.246183
+>> VLA-Cache inference mode
+Current CUDA latency: 200.416260 ms | Average CUDA latency: 202.214844 ms, Average TFLOPs: 1.246160
+>> VLA-Cache inference mode
+Current CUDA latency: 199.855392 ms | Average CUDA latency: 202.212750 ms, Average TFLOPs: 1.246133
+>> VLA-Cache inference mode
+Current CUDA latency: 200.436417 ms | Average CUDA latency: 202.211175 ms, Average TFLOPs: 1.246105
+>> VLA-Cache inference mode
+Current CUDA latency: 199.510056 ms | Average CUDA latency: 202.208783 ms, Average TFLOPs: 1.246072
+>> VLA-Cache inference mode
+Current CUDA latency: 199.773895 ms | Average CUDA latency: 202.206628 ms, Average TFLOPs: 1.246039
+>> VLA-Cache inference mode
+Current CUDA latency: 200.263718 ms | Average CUDA latency: 202.204910 ms, Average TFLOPs: 1.246017
+>> VLA-Cache inference mode
+Current CUDA latency: 199.849731 ms | Average CUDA latency: 202.202830 ms, Average TFLOPs: 1.245984
+>> VLA-Cache inference mode
+Current CUDA latency: 199.148422 ms | Average CUDA latency: 202.200134 ms, Average TFLOPs: 1.245940
+>> VLA-Cache inference mode
+Current CUDA latency: 200.802979 ms | Average CUDA latency: 202.198902 ms, Average TFLOPs: 1.245907
+>> VLA-Cache inference mode
+Current CUDA latency: 199.193024 ms | Average CUDA latency: 202.196253 ms, Average TFLOPs: 1.245859
+>> VLA-Cache inference mode
+Current CUDA latency: 200.373505 ms | Average CUDA latency: 202.194649 ms, Average TFLOPs: 1.245816
+>> VLA-Cache inference mode
+Current CUDA latency: 200.030075 ms | Average CUDA latency: 202.192745 ms, Average TFLOPs: 1.245783
+>> VLA-Cache inference mode
+Current CUDA latency: 199.274460 ms | Average CUDA latency: 202.190181 ms, Average TFLOPs: 1.245741
+>> VLA-Cache inference mode
+Current CUDA latency: 199.138779 ms | Average CUDA latency: 202.187502 ms, Average TFLOPs: 1.245692
+>> VLA-Cache inference mode
+Current CUDA latency: 199.345123 ms | Average CUDA latency: 202.185008 ms, Average TFLOPs: 1.245650
+>> VLA-Cache inference mode
+Current CUDA latency: 199.425217 ms | Average CUDA latency: 202.182590 ms, Average TFLOPs: 1.245607
+>> VLA-Cache inference mode
+Current CUDA latency: 198.883911 ms | Average CUDA latency: 202.179701 ms, Average TFLOPs: 1.245559
+>> VLA-Cache inference mode
+Current CUDA latency: 199.162628 ms | Average CUDA latency: 202.177062 ms, Average TFLOPs: 1.245522
+>> VLA-Cache inference mode
+Current CUDA latency: 199.801346 ms | Average CUDA latency: 202.174985 ms, Average TFLOPs: 1.245484

@@ -1,0 +1,13 @@
+  File "<stdin>", line 5
+    d.update(state=state,stage=stage,detail=detail,completed_episodes=int(done),updated_at_utc=datetime.datetime.now(datetime.timezone.utc).isoformat(),worker_pid=int(os.environ.get('KEEPB_SUPERVISOR_PID',os.getpid())),host=os.uname().nodename)
+IndentationError: unexpected indent
+  File "<stdin>", line 5
+    d.update(state=state,stage=stage,detail=detail,completed_episodes=int(done),updated_at_utc=datetime.datetime.now(datetime.timezone.utc).isoformat(),worker_pid=int(os.environ.get('KEEPB_SUPERVISOR_PID',os.getpid())),host=os.uname().nodename)
+IndentationError: unexpected indent
+Traceback (most recent call last):
+  File "/opt/openvla/cache/worktrees/trackb-keep-b-01/experiments/kv_cache/experiments/vla_cache_semantic_fgbg/keep_b_01/aggregate_keepb01.py", line 271, in <module>
+    if __name__=="__main__": main()
+                             ^^^^^^
+  File "/opt/openvla/cache/worktrees/trackb-keep-b-01/experiments/kv_cache/experiments/vla_cache_semantic_fgbg/keep_b_01/aggregate_keepb01.py", line 197, in main
+    raise RuntimeError(f"{p}: incoming {kind} age/validity shape mismatch")
+RuntimeError: /opt/openvla/cache/worktrees/trackb-keep-b-01/experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/keep_b_01/closed_loop/libero_spatial/V2-E3-Gripper/mem02_reference/0_29_decision_0010.npz: incoming K_incoming age/validity shape mismatch

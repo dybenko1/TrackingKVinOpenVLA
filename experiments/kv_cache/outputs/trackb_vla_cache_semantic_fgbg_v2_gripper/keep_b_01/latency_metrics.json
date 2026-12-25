@@ -1,0 +1,89 @@
+{
+  "arms": {
+    "KEEP-B50": {
+      "actual_attention_modes": [
+        "manual (attention output fallback)"
+      ],
+      "episodes": 36,
+      "full_refresh_decisions": 48,
+      "hidden_rows_omitted": 21848580,
+      "k_row_omission_fraction": 0.35107351600497944,
+      "k_rows_omitted": 21848580,
+      "kv_projection_row_omission_fraction": 0.35107351600497944,
+      "mean_common_decoder_loop_ms": 199.18252908073117,
+      "mean_episode_decisions": 189.66666666666666,
+      "mean_full_refresh_latency_ms": 1068.379288080905,
+      "mean_layer2_additional_admission_target": 24.991359109548917,
+      "mean_policy_call_ms": 935.1120380744987,
+      "mean_prefill_decoder_loop_ms": 199.29254975455785,
+      "mean_reusable_visual_tokens_per_decision": 116.63708260105449,
+      "mean_selective_latency_ms": 934.1685531187011,
+      "mean_selector_schedule_host_ms": 0.8840561856104603,
+      "median_policy_call_ms": 931.116838415619,
+      "p95_policy_call_ms": 948.0083686241414,
+      "p95_prefill_decoder_loop_ms": 204.68925247192382,
+      "policy_decisions": 6828,
+      "reuse_coverage_of_256": 0.4556136039103691,
+      "scenario_weighted_mean_policy_call_ms": 937.1495301301067,
+      "scenario_weighted_p95_scenario_mean_ms": 954.6652352808562,
+      "selective_decisions": 6780,
+      "success_rate": 0.8611111111111112,
+      "successes": 31,
+      "v_row_omission_fraction": 0.35107351600497944,
+      "v_rows_omitted": 21848580
+    },
+    "V2-E3-Gripper": {
+      "actual_attention_modes": [
+        "manual (attention output fallback)"
+      ],
+      "episodes": 36,
+      "full_refresh_decisions": 69,
+      "hidden_rows_omitted": 21930674,
+      "k_row_omission_fraction": 0.33600827330210875,
+      "k_rows_omitted": 21930674,
+      "kv_projection_row_omission_fraction": 0.33600827330210875,
+      "mean_common_decoder_loop_ms": 200.62145802801547,
+      "mean_episode_decisions": 198.88888888888889,
+      "mean_full_refresh_latency_ms": 1038.788161267513,
+      "mean_layer2_additional_admission_target": 0.0,
+      "mean_policy_call_ms": 932.8051976283347,
+      "mean_prefill_decoder_loop_ms": 200.72947216779826,
+      "mean_reusable_visual_tokens_per_decision": 115.05446927374301,
+      "mean_selective_latency_ms": 931.7739150883398,
+      "mean_selector_schedule_host_ms": 0.0,
+      "median_policy_call_ms": 928.9072470273823,
+      "p95_policy_call_ms": 951.6379168024287,
+      "p95_prefill_decoder_loop_ms": 205.93087615966795,
+      "policy_decisions": 7160,
+      "reuse_coverage_of_256": 0.44943152060055863,
+      "scenario_weighted_mean_policy_call_ms": 935.6961048021208,
+      "scenario_weighted_p95_scenario_mean_ms": 951.8352825450642,
+      "selective_decisions": 7091,
+      "success_rate": 0.8055555555555556,
+      "successes": 29,
+      "v_row_omission_fraction": 0.33600827330210875,
+      "v_rows_omitted": 21930674
+    }
+  },
+  "paired": {
+    "faster_scenarios": 20,
+    "mean_scenario_mean_delta_ms": 1.4534253279859177,
+    "mean_scenario_mean_prefill_delta_ms": -1.062443605550985,
+    "median_scenario_mean_delta_ms": -0.6187610609657668,
+    "median_scenario_mean_prefill_delta_ms": -1.091223186828941,
+    "p95_scenario_mean_delta_ms": 16.990362893200285,
+    "p95_scenario_mean_prefill_delta_ms": 0.5690834809124397,
+    "paired_scenarios": 36,
+    "prefill_faster_scenarios": 28,
+    "prefill_task_cluster_bootstrap_95_ms": [
+      -1.4405866347446041,
+      -0.5762665431010583
+    ],
+    "resampling": "10,000 bootstrap draws; sample task identities with replacement within each suite; retain all 3 paired states per sampled task",
+    "slower_scenarios": 16,
+    "task_cluster_bootstrap_95_ms": [
+      -2.2409904182954126,
+      5.590143719347136
+    ]
+  }
+}

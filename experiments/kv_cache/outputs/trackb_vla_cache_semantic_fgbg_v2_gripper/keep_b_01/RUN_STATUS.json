@@ -1,0 +1,16 @@
+{
+  "completed_episodes": 72,
+  "detail": "72/72 episodes valid; aggregation and reports regenerated after fixing full-grid incoming K/V metadata alignment and trailing runtime-note parsing. GitHub publication tracked separately.",
+  "experiment_id": "KEEP-B-01",
+  "planned_episodes": 72,
+  "protocol_version": "THESIS_EXPERIMENT_MANAGEMENT.md v1.1",
+  "recovery_note": "Initial post-run aggregation failed on incorrect incoming age/validity field names. No episodes were rerun. CPU aggregation was rerun against the saved episode ledger and 209 saved K/V reference samples.",
+  "results": {
+    "KEEP_B50_successes": 31,
+    "V2_successes": 29,
+    "kv_reference_samples": 209
+  },
+  "stage": "analysis",
+  "state": "completed",
+  "updated_at_utc": "2026-12-25T05:28:19.880754+00:00"
+}
