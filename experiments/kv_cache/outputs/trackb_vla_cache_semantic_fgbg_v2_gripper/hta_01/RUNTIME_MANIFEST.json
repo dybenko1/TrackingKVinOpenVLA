@@ -5,10 +5,11 @@
     "history_path": "experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/hta_01/RUN_HISTORY.jsonl",
     "progress_snapshotter": "tmux session hta01-progress, CPU-only, refreshes every 30 seconds to PROGRESS.json",
     "resumption": "episode records are atomic; valid complete scenario/arm outputs are skipped",
-    "status": "running",
+    "status": "complete",
     "status_path": "experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/hta_01/RUN_STATUS.json",
     "supervisor": "tmux session hta01",
-    "supervisor_log": "experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/hta_01/logs/supervisor.log"
+    "supervisor_log": "experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/hta_01/logs/supervisor.log",
+    "completed_episodes": 72
   },
   "container": {
     "cuda": "12.8",
@@ -23,7 +24,7 @@
   },
   "experiment": "HTA-01",
   "file_sha256": {
-    "experiments/kv_cache/experiments/vla_cache_semantic_fgbg/hta_01/analyze_hta.py": "4e9e7234574a2423b9bdca376feca5bc38123ecd7f5727d5ac2d2c7805272dd6",
+    "experiments/kv_cache/experiments/vla_cache_semantic_fgbg/hta_01/analyze_hta.py": "e0107310b9f6d8bdaf428f71a6ff39ca6e2801b9e589fad5df5472046d91e9f2",
     "experiments/kv_cache/experiments/vla_cache_semantic_fgbg/hta_01/attention_dispatch.py": "57853f58922ab0cabc6931895e9fcfe6f89389e2ce1e83e3f01bca4bb60b5fa8",
     "experiments/kv_cache/experiments/vla_cache_semantic_fgbg/hta_01/hta_runner.py": "0841caa1f0c1587c0a9e72eebbf6d4fc5837e55a593887368043f7e209b2069c",
     "experiments/kv_cache/experiments/vla_cache_semantic_fgbg/hta_01/run_campaign.py": "65a6cbdc6e66b9892f4a2c61ea14f8e375555440e3c5b0079155fab649842516",
@@ -51,7 +52,7 @@
     "total_episodes": 72
   },
   "policy_note": "No policy or checkpoint source was edited. FA2 decisions retain the previous valid manual attention statistics.",
-  "recorded_at_utc": "2026-12-31T01:42:01.970291+00:00",
+  "recorded_at_utc": "2026-12-31T09:17:28.266254+00:00",
   "runtime_paths": {
     "libero_config_path": "/opt/openvla/cache/datasets/v2_mem_01/runtime/libero_config",
     "openvla_root": "/opt/openvla/cache/worktrees/trackb-hta-01",

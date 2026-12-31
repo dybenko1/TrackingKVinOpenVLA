@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="510" viewBox="0 0 900 510">
+<rect width="100%" height="100%" fill="white"/>
+<text x="450.0" y="34" text-anchor="middle" font-size="21" font-family="sans-serif">Manual-reference top-120 relevance Jaccard</text>
+<text x="18" y="255.0" transform="rotate(-90 18 255.0)" font-size="14" font-family="sans-serif">Jaccard</text>
+<line x1="90" y1="395.0" x2="875" y2="395.0" stroke="#ddd"/>
+<text x="80" y="400.0" text-anchor="end" font-size="12" font-family="sans-serif">0</text>
+<line x1="90" y1="329.0" x2="875" y2="329.0" stroke="#ddd"/>
+<text x="80" y="334.0" text-anchor="end" font-size="12" font-family="sans-serif">0.2</text>
+<line x1="90" y1="263.0" x2="875" y2="263.0" stroke="#ddd"/>
+<text x="80" y="268.0" text-anchor="end" font-size="12" font-family="sans-serif">0.4</text>
+<line x1="90" y1="197.0" x2="875" y2="197.0" stroke="#ddd"/>
+<text x="80" y="202.0" text-anchor="end" font-size="12" font-family="sans-serif">0.6</text>
+<line x1="90" y1="131.0" x2="875" y2="131.0" stroke="#ddd"/>
+<text x="80" y="136.0" text-anchor="end" font-size="12" font-family="sans-serif">0.8</text>
+<line x1="90" y1="65.0" x2="875" y2="65.0" stroke="#ddd"/>
+<text x="80" y="70.0" text-anchor="end" font-size="12" font-family="sans-serif">1</text>
+<rect x="115.5" y="82.3" width="142.2" height="312.7" fill="#3b82f6"/>
+<text x="188.1" y="419" text-anchor="middle" font-size="12" font-family="sans-serif">libero_spatial</text>
+<rect x="311.8" y="74.9" width="142.2" height="320.1" fill="#3b82f6"/>
+<text x="384.4" y="419" text-anchor="middle" font-size="12" font-family="sans-serif">libero_object</text>
+<rect x="508.0" y="78.4" width="142.2" height="316.6" fill="#3b82f6"/>
+<text x="580.6" y="419" text-anchor="middle" font-size="12" font-family="sans-serif">libero_goal</text>
+<rect x="704.3" y="75.5" width="142.2" height="319.5" fill="#3b82f6"/>
+<text x="776.9" y="419" text-anchor="middle" font-size="12" font-family="sans-serif">libero_10</text>
+<rect x="90" y="462" width="14" height="14" fill="#3b82f6"/><text x="110" y="474" font-size="13" font-family="sans-serif">Top-120 Jaccard</text>
+</svg>

@@ -1,73 +1,27 @@
 {
-  "experiment": "HTA-01",
-  "recorded_at_utc": "2026-12-31T01:42:55.336917+00:00",
-  "unit_tests": "4 passed in established container (including CUDA sparse absolute-position causal test)",
-  "live_model_validation": [
-    {
-      "case": "libero_spatial_9_13",
-      "artifact": "experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/hta_01/preflight_live/validation/libero_spatial/9_13.json",
-      "all_passed": true,
-      "independent_cache_restore": true,
-      "decisions": [
-        {
-          "decision": 1,
-          "actions_exact": true,
-          "masks_schedule_relevance_exact": true,
-          "kv_relative_l2": 0.007351437583565712,
-          "kv_p99_abs": 0.0390625,
-          "hidden_mean_abs": 0.04371841996908188,
-          "hidden_p99_abs": 0.15625,
-          "logits_p99_abs": 0.3125,
-          "logits_relative_l2": 0.011705446988344193,
-          "all_bf16_tolerances_pass": true
-        },
-        {
-          "decision": 3,
-          "actions_exact": true,
-          "masks_schedule_relevance_exact": true,
-          "kv_relative_l2": 0.007305922452360392,
-          "kv_p99_abs": 0.0390625,
-          "hidden_mean_abs": 0.04449142515659332,
-          "hidden_p99_abs": 0.15625,
-          "logits_p99_abs": 0.3125,
-          "logits_relative_l2": 0.01469504926353693,
-          "all_bf16_tolerances_pass": true
-        }
-      ]
-    },
-    {
-      "case": "libero_object_3_10",
-      "artifact": "experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/hta_01/preflight_validation_2/validation/libero_object/3_10.json",
-      "all_passed": true,
-      "independent_cache_restore": true,
-      "decisions": [
-        {
-          "decision": 1,
-          "actions_exact": true,
-          "masks_schedule_relevance_exact": true,
-          "kv_relative_l2": 0.006408868823200464,
-          "kv_p99_abs": 0.037109375,
-          "hidden_mean_abs": 0.04381498694419861,
-          "hidden_p99_abs": 0.15625,
-          "logits_p99_abs": 0.25,
-          "logits_relative_l2": 0.00628149276599288,
-          "all_bf16_tolerances_pass": true
-        },
-        {
-          "decision": 3,
-          "actions_exact": true,
-          "masks_schedule_relevance_exact": true,
-          "kv_relative_l2": 0.006404542829841375,
-          "kv_p99_abs": 0.0380859375,
-          "hidden_mean_abs": 0.04321730136871338,
-          "hidden_p99_abs": 0.15625,
-          "logits_p99_abs": 0.25,
-          "logits_relative_l2": 0.00741364574059844,
-          "all_bf16_tolerances_pass": true
-        }
-      ]
-    }
-  ],
-  "preflight_gate": "passed on two different suites before rollout",
-  "rollout_state": "running in detached tmux session hta01"
+  "state": "complete",
+  "episode_arm_records": 72,
+  "paired_scenarios": 36,
+  "manual_reference_observations": 186,
+  "next_step_counterfactuals": 184,
+  "same_input_action_mismatch_count": 24,
+  "same_input_action_mismatch_rate": 0.12903225806451613,
+  "same_input_action_l2_median": 0.0,
+  "same_input_action_l2_p95": 0.0792017688177124,
+  "same_input_action_l2_max": 0.18785475609694938,
+  "kv_relative_l2_mean": 0.006996464925587818,
+  "kv_relative_l2_p95": 0.007797402795404196,
+  "kv_p99_abs_mean": 0.038973305815009664,
+  "selector_masks_and_schedules": "exact in all accepted sampled comparisons; selector/backend semantics retained",
+  "criteria": "distributional BF16 criteria passed. Decoded action identity is reported diagnostically and is not claimed exact across all sampled decisions.",
+  "counterfactual_action_mismatches": 22,
+  "counterfactual_action_mismatch_rate": 0.11956521739130435,
+  "counterfactual_action_l2_median": 0.0,
+  "counterfactual_action_l2_p95": 0.10877576033278866,
+  "counterfactual_action_l2_max": 0.6540409858189872,
+  "limitations": [
+    "Sampled cloned-cache references are counterfactual and not ground truth.",
+    "Task and state coverage is a fixed regression benchmark, not a generalization sample.",
+    "Observed policy-call timing includes runner instrumentation and is specific to this Orin runtime."
+  ]
 }

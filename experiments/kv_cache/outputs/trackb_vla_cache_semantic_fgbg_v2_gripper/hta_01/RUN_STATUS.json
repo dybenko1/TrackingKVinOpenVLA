@@ -1,0 +1,113 @@
+{
+  "active_job": null,
+  "completed_episodes": 72,
+  "errors": [],
+  "experiment_id": "HTA-01",
+  "finished_at": "2026-12-31T08:58:40.834852+00:00",
+  "jobs": [
+    {
+      "arm": "HTA-Control",
+      "attempts": 1,
+      "completed_episodes": 9,
+      "finished_at": "2026-12-31T02:09:29.243858+00:00",
+      "id": "01_libero_spatial_HTA-Control",
+      "last_exit_code": 0,
+      "log": "/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-hta-01/experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/hta_01/logs/01_libero_spatial_HTA-Control.log",
+      "started_at": "2026-12-31T01:40:01.826737+00:00",
+      "state": "complete",
+      "suite": "libero_spatial"
+    },
+    {
+      "arm": "HTA-N2",
+      "attempts": 1,
+      "completed_episodes": 18,
+      "finished_at": "2026-12-31T02:48:55.327360+00:00",
+      "id": "02_libero_spatial_HTA-N2",
+      "last_exit_code": 0,
+      "log": "/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-hta-01/experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/hta_01/logs/02_libero_spatial_HTA-N2.log",
+      "started_at": "2026-12-31T02:09:29.371737+00:00",
+      "state": "complete",
+      "suite": "libero_spatial"
+    },
+    {
+      "arm": "HTA-N2",
+      "attempts": 1,
+      "completed_episodes": 27,
+      "finished_at": "2026-12-31T03:46:02.673923+00:00",
+      "id": "03_libero_object_HTA-N2",
+      "last_exit_code": 0,
+      "log": "/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-hta-01/experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/hta_01/logs/03_libero_object_HTA-N2.log",
+      "started_at": "2026-12-31T02:48:55.563476+00:00",
+      "state": "complete",
+      "suite": "libero_object"
+    },
+    {
+      "arm": "HTA-Control",
+      "attempts": 1,
+      "completed_episodes": 36,
+      "finished_at": "2026-12-31T04:19:14.615699+00:00",
+      "id": "04_libero_object_HTA-Control",
+      "last_exit_code": 0,
+      "log": "/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-hta-01/experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/hta_01/logs/04_libero_object_HTA-Control.log",
+      "started_at": "2026-12-31T03:46:03.032928+00:00",
+      "state": "complete",
+      "suite": "libero_object"
+    },
+    {
+      "arm": "HTA-Control",
+      "attempts": 1,
+      "completed_episodes": 45,
+      "finished_at": "2026-12-31T04:51:18.933672+00:00",
+      "id": "05_libero_goal_HTA-Control",
+      "last_exit_code": 0,
+      "log": "/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-hta-01/experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/hta_01/logs/05_libero_goal_HTA-Control.log",
+      "started_at": "2026-12-31T04:19:15.091044+00:00",
+      "state": "complete",
+      "suite": "libero_goal"
+    },
+    {
+      "arm": "HTA-N2",
+      "attempts": 1,
+      "completed_episodes": 54,
+      "finished_at": "2026-12-31T05:41:06.127299+00:00",
+      "id": "06_libero_goal_HTA-N2",
+      "last_exit_code": 0,
+      "log": "/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-hta-01/experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/hta_01/logs/06_libero_goal_HTA-N2.log",
+      "started_at": "2026-12-31T04:51:19.516155+00:00",
+      "state": "complete",
+      "suite": "libero_goal"
+    },
+    {
+      "arm": "HTA-N2",
+      "attempts": 1,
+      "completed_episodes": 63,
+      "finished_at": "2026-12-31T07:41:29.187654+00:00",
+      "id": "07_libero_10_HTA-N2",
+      "last_exit_code": 0,
+      "log": "/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-hta-01/experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/hta_01/logs/07_libero_10_HTA-N2.log",
+      "started_at": "2026-12-31T05:41:06.841929+00:00",
+      "state": "complete",
+      "suite": "libero_10"
+    },
+    {
+      "arm": "HTA-Control",
+      "attempts": 1,
+      "completed_episodes": 72,
+      "finished_at": "2026-12-31T08:58:38.118426+00:00",
+      "id": "08_libero_10_HTA-Control",
+      "last_exit_code": 0,
+      "log": "/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-hta-01/experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/hta_01/logs/08_libero_10_HTA-Control.log",
+      "started_at": "2026-12-31T07:41:30.242884+00:00",
+      "state": "complete",
+      "suite": "libero_10"
+    }
+  ],
+  "manifest": "/home/oscar/projects/TrackingKVinOpenVLA/openvla/cache/worktrees/trackb-hta-01/experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/hta_01/scenario_manifest.json",
+  "planned_episodes": 72,
+  "stage": "analysis_complete_ready_to_publish",
+  "started_at": "2026-12-31T01:40:01.826493+00:00",
+  "state": "complete",
+  "supervisor_pid": 3542683,
+  "analysis_completed_at": "2026-12-31T09:17:28.272512+00:00",
+  "publication_pending": false
+}

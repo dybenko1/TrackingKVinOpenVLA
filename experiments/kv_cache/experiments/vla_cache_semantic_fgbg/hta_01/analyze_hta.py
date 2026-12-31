@@ -88,6 +88,29 @@ def svg_bars(path, title, labels, series, ylabel, y_max=None):
     path.parent.mkdir(parents=True, exist_ok=True); path.write_text('\n'.join(parts))
 
 
+def svg_scatter(path, title, points, x_label, y_label):
+    width,height=900,520; left,right,top,bottom=90,30,65,90; pw,ph=width-left-right,height-top-bottom
+    pts=[(float(x),float(y)) for x,y in points if x is not None and y is not None and math.isfinite(float(x)) and math.isfinite(float(y))]
+    if not pts: return
+    xmin,xmax=min(x for x,_ in pts),max(x for x,_ in pts); ymin,ymax=min(y for _,y in pts),max(y for _,y in pts)
+    if xmin==xmax: xmax=xmin+1
+    if ymin==ymax: ymax=ymin+1
+    parts=[f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}">','<rect width="100%" height="100%" fill="white"/>',
+        f'<text x="{width/2}" y="34" text-anchor="middle" font-size="20" font-family="sans-serif">{title}</text>',
+        f'<text x="{width/2}" y="{height-22}" text-anchor="middle" font-size="14" font-family="sans-serif">{x_label}</text>',
+        f'<text x="18" y="{height/2}" transform="rotate(-90 18 {height/2})" font-size="14" font-family="sans-serif">{y_label}</text>',
+        f'<line x1="{left}" y1="{top+ph}" x2="{left+pw}" y2="{top+ph}" stroke="#333"/>',
+        f'<line x1="{left}" y1="{top}" x2="{left}" y2="{top+ph}" stroke="#333"/>']
+    for x,y in pts:
+        px=left+(x-xmin)/(xmax-xmin)*pw; py=top+ph-(y-ymin)/(ymax-ymin)*ph
+        parts.append(f'<circle cx="{px:.2f}" cy="{py:.2f}" r="3.2" fill="#2563eb" fill-opacity="0.55"/>')
+    parts += [f'<text x="{left}" y="{top+ph+25}" font-size="12" font-family="sans-serif">{xmin:.4g}</text>',
+              f'<text x="{left+pw}" y="{top+ph+25}" text-anchor="end" font-size="12" font-family="sans-serif">{xmax:.4g}</text>',
+              f'<text x="{left-8}" y="{top+ph}" text-anchor="end" font-size="12" font-family="sans-serif">{ymin:.4g}</text>',
+              f'<text x="{left-8}" y="{top+8}" text-anchor="end" font-size="12" font-family="sans-serif">{ymax:.4g}</text>','</svg>']
+    path.parent.mkdir(parents=True,exist_ok=True);path.write_text('\n'.join(parts))
+
+
 def main(root: Path, allow_partial=False):
     root = root.resolve(); closed = root / "closed_loop"
     manifest = json.loads((root / "scenario_manifest.json").read_text())
@@ -204,6 +227,8 @@ def main(root: Path, allow_partial=False):
                 "schedule_mean_abs_delta":ref.get("schedule_mean_abs_delta"),"same_input_action_exact":ref.get("same_input_action_exact"),
                 "same_input_action_l2_deviation":ref.get("same_input_action_l2_deviation"),
                 "same_input_action_token_disagreements":ref.get("same_input_action_token_disagreements"),
+                "manual_reference_kv_relative_l2":ref.get("manual_reference_outgoing_kv_error",{}).get("relative_l2"),
+                "manual_reference_kv_p99_abs":ref.get("manual_reference_outgoing_kv_error",{}).get("p99_abs_sampled"),
                 "manual_reference_extra_latency_ms":ref.get("manual_reference_extra_latency_ms")}
             memp=root/"closed_loop"/suite/arm/"memory"/f"{task}_{init}"/f"{t:04d}.npz"
             if memp.exists():
@@ -249,7 +274,7 @@ def main(root: Path, allow_partial=False):
                                 at=np.asarray(m["action_token_ids"]); pat=np.asarray(pm["action_token_ids"])
                                 event["action_token_disagreements_vs_previous_decision"]=int(np.count_nonzero(at!=pat)) if at.shape==pat.shape else None
             ref_npz=Path(ref.get("artifact",""))
-            if ref_npz and not ref_npz.is_absolute(): ref_npz=root/ref_npz
+            if ref_npz and not ref_npz.is_absolute(): ref_npz=root/"closed_loop"/ref_npz
             if ref_npz.exists():
                 with np.load(ref_npz) as z:
                     s=np.sort(np.asarray(z["stale_score_256"],dtype=float))[::-1]
@@ -284,9 +309,33 @@ def main(root: Path, allow_partial=False):
         for x in predictors:
             r,n=spearman([e.get(x) for e in staleness],[e.get(y) for e in staleness])
             corr[y][x]={"spearman_rho":r,"n":n}
+    corr_by_suite={}
+    for suite in ("libero_spatial","libero_object","libero_goal","libero_10"):
+        sample=[e for e in staleness if e["suite"]==suite]
+        corr_by_suite[suite]={}
+        for y in targets:
+            corr_by_suite[suite][y]={}
+            for x in predictors:
+                rho,n=spearman([e.get(x) for e in sample],[e.get(y) for e in sample])
+                corr_by_suite[suite][y][x]={"spearman_rho":rho,"n":n}
+    corr_by_suite_rows=[]
+    for suite, outcomes in corr_by_suite.items():
+        for outcome, pred in outcomes.items():
+            for predictor, value in pred.items():
+                corr_by_suite_rows.append({"suite":suite,"outcome":outcome,"predictor":predictor,**value})
+    write_csv(root/"predictor_correlations_by_suite.csv",corr_by_suite_rows)
     summary={"experiment":"HTA-01","records":len(records),"paired_scenarios":len(paired_rows),"complete":len(records)==72,
         "success_by_arm":{arm:{"successes":sum(r["success"] for r in scenario_rows if r["arm"]==arm),"episodes":sum(r["arm"]==arm for r in scenario_rows)} for arm in arms},
         "paired_outcomes":{"wins":sum(r["outcome"]=="win" for r in paired_rows),"losses":sum(r["outcome"]=="loss" for r in paired_rows),"ties":sum(r["outcome"]=="tie" for r in paired_rows)},
+        "paired_point_estimates":{"success_rate_difference_hta_minus_control":statistics.mean(r["hta_n2_success"]-r["control_success"] for r in paired_rows) if paired_rows else None,
+            "paired_mean_policy_latency_difference_ms_hta_minus_control":statistics.mean(r["paired_mean_latency_delta_ms"] for r in paired_rows) if paired_rows else None,
+            "control_successes":sum(r["control_success"] for r in paired_rows),"hta_n2_successes":sum(r["hta_n2_success"] for r in paired_rows)},
+        "reuse_summary":{"mean_reusable_visual_tokens_control":statistics.mean(r["mean_reusable_visual_tokens"] for r in scenario_rows if r["arm"]=="HTA-Control") if scenario_rows else None,
+            "mean_reusable_visual_tokens_hta_n2":statistics.mean(r["mean_reusable_visual_tokens"] for r in scenario_rows if r["arm"]=="HTA-N2") if scenario_rows else None,
+            "mean_kv_projection_rows_omitted_control":statistics.mean(r["mean_kv_projection_rows_omitted"] for r in scenario_rows if r["arm"]=="HTA-Control") if scenario_rows else None,
+            "mean_kv_projection_rows_omitted_hta_n2":statistics.mean(r["mean_kv_projection_rows_omitted"] for r in scenario_rows if r["arm"]=="HTA-N2") if scenario_rows else None},
+        "counterfactual_summary":{"action_mismatch_count":sum(not bool(r.get("action_exact")) for r in next_rows),
+            "action_mismatch_rate":statistics.mean(not bool(r.get("action_exact")) for r in next_rows) if next_rows else None},
         "task_cluster_bootstrap_95pct_ci":{"success_rate_difference_hta_minus_control":[percentile(boot_success,.025),percentile(boot_success,.975)] if boot_success else None,
              "paired_mean_policy_latency_difference_ms_hta_minus_control":[percentile(boot_latency,.025),percentile(boot_latency,.975)] if boot_latency else None,
              "bootstrap_replicates":len(boot_success),"unit":"task, stratified by suite"},
@@ -295,7 +344,7 @@ def main(root: Path, allow_partial=False):
             "mean_newly_relevant_but_reused":statistics.mean(e["newly_relevant_but_reused_count"] for e in staleness) if staleness else None,
             "mean_schedule_changed_layers":statistics.mean(e["schedule_changed_layers"] for e in staleness) if staleness else None,
             "same_input_action_disagreement_rate":statistics.mean(not bool(e["same_input_action_exact"]) for e in staleness) if staleness else None},
-        "predictor_spearman":corr,
+        "predictor_spearman":corr,"predictor_spearman_by_suite":corr_by_suite,
         "interpretation_guardrail":"These are a fixed regression benchmark, not independent generalization data. A nonsignificant interval does not establish success equivalence."}
     (root/"summary.json").write_text(json.dumps(summary,indent=2,sort_keys=True)+'\n')
 
@@ -316,6 +365,18 @@ def main(root: Path, allow_partial=False):
     if staleness:
         svg_bars(root/"figures/staleness_jaccard_by_suite.svg","Manual-reference top-120 relevance Jaccard",suites,
             [("Top-120 Jaccard",[statistics.mean(r["top120_jaccard"] for r in staleness if r["suite"]==s) if any(r["suite"]==s for r in staleness) else None for s in suites],None)],"Jaccard",1.0)
+        svg_scatter(root/"figures/feature_drift_vs_schedule_changes.svg","Feature drift and changed layer schedule",
+                    [(r.get("feature_consecutive_cosine_mean"),r.get("schedule_changed_layers")) for r in staleness],
+                    "Mean consecutive patch cosine distance","Changed schedule layers (of 32)")
+        svg_scatter(root/"figures/feature_drift_vs_newly_reused.svg","Feature drift and newly relevant patches reused",
+                    [(r.get("feature_consecutive_cosine_mean"),r.get("newly_relevant_but_reused_count")) for r in staleness],
+                    "Mean consecutive patch cosine distance","Newly relevant patches reused under stale ranking")
+        svg_scatter(root/"figures/feature_drift_vs_action_deviation.svg","Feature drift and same-input action deviation",
+                    [(r.get("feature_consecutive_cosine_mean"),r.get("same_input_action_l2_deviation")) for r in staleness],
+                    "Mean consecutive patch cosine distance","Action L2 difference: FA2 vs manual reference")
+        svg_scatter(root/"figures/relevance_boundary_vs_overlap.svg","Top-120 boundary margin and stale/reference overlap",
+                    [(r.get("relevance_top120_boundary_margin"),r.get("top120_jaccard")) for r in staleness],
+                    "Score margin at stale top-120 boundary","Top-120 Jaccard")
 
     def mdtable(headers, rows):
         return "| "+" | ".join(headers)+" |\n|"+"|".join(["---"]*len(headers))+"|\n"+"\n".join("| "+" | ".join(str(v) for v in row)+" |" for row in rows)

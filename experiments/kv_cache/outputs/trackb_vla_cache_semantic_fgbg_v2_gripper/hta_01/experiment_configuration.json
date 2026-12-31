@@ -1,0 +1,33 @@
+{
+  "experiment": "HTA-01 Fixed Temporal Attention Alternation",
+  "protocol": "frozen regression comparison; no new model or cache policy",
+  "arms": {
+    "HTA-Control": "manual attention every complete decision",
+    "HTA-N2": "manual then FlashAttention 2 alternating per complete decision, reset to manual each episode"
+  },
+  "inherited": "V2 E3-Gripper checkpoints, prompts, selector, layer-adaptive KV lifecycle, image preprocessing, action decoding and 36-scenario KEEP-B-01 manifest unchanged",
+  "suites": [
+    "libero_spatial",
+    "libero_object",
+    "libero_goal",
+    "libero_10"
+  ],
+  "scenarios_per_arm": 36,
+  "total_episode_arm_runs": 72,
+  "seed": 7,
+  "settling_steps": 10,
+  "attention_stats_on_fa2": "reuse last valid manual relevance/entropy; no fabricated FA2 attention maps",
+  "diagnostics": "fixed phase samples up to 8/HTA-N2 episode on cloned incoming cache; outside production timing",
+  "runtime": {
+    "container": "trackb-v1-coco-object-20261126",
+    "image": "openvla-talk2dino-siglip:20261116",
+    "device": "NVIDIA Jetson AGX Orin",
+    "torch": "2.6.0",
+    "cuda": "12.8",
+    "transformers": "4.47.0",
+    "flash_attention": "2.7.4.post1",
+    "python": "3.12.3"
+  },
+  "statistical_analysis": "paired scenario means; 5000 task-cluster bootstrap replicates stratified by suite; deterministic seed 20261231",
+  "raw_artifacts": "kept local; compact per-decision and paired ledgers are published"
+}

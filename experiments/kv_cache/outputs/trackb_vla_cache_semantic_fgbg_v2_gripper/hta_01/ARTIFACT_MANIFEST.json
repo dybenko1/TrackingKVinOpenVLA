@@ -1,0 +1,201 @@
+{
+  "experiment": "HTA-01",
+  "generated_from": "completed 72 episode-arm run",
+  "published_compact_files": [
+    {
+      "path": "AGENT_ASSIGNMENTS.json",
+      "bytes": 1198,
+      "sha256": "410492ddea775850b25c2bd48523870cc19f2430cf5f3003ca663d5e1a0e16ed"
+    },
+    {
+      "path": "ANALYSIS_STATUS.json",
+      "bytes": 462,
+      "sha256": "b49b203f78723fa022175541ca4fc7e68a796a3cd92ea85ff2bbf1b7d23a70f6"
+    },
+    {
+      "path": "ARTIFACT_MANIFEST.json",
+      "bytes": 8185,
+      "sha256": "ac75214402b67ba3819ff11397e6bfef14fdffa1a83bab708f0d9a0192821852"
+    },
+    {
+      "path": "ATTENTION_BACKEND_VALIDATION.md",
+      "bytes": 2296,
+      "sha256": "f5a2f6cfc3b02bf5e3d9e8a40819678ec9ed57e2ac2d18d597feb3571db5227f"
+    },
+    {
+      "path": "COMPARATIVE_LATENCY_REPORT.md",
+      "bytes": 2213,
+      "sha256": "b6d0bc5e6dbc55ff6c7c549843c36de025f39ac96710a251711a6b184079eaee"
+    },
+    {
+      "path": "CONFIGURATION_LINEAGE.md",
+      "bytes": 1594,
+      "sha256": "a542a4d4df58a9a5174eaba9099a59d144f1a9614a7972301de173581d9d60d4"
+    },
+    {
+      "path": "EXECUTION_PLAN.md",
+      "bytes": 5374,
+      "sha256": "4ae5fa0d140c1d422f0a2c7ffbc1cae6b179d5c053d1a2727d6775b7cd65ec54"
+    },
+    {
+      "path": "EXPERIMENT_DESIGN.md",
+      "bytes": 4925,
+      "sha256": "bc7725dbc9b834fb8e4cd440fbbd480ff782d953d539f5391f4f16b2b12a38ea"
+    },
+    {
+      "path": "HTA01_MASTER_REPORT.md",
+      "bytes": 4537,
+      "sha256": "c45e96f534b8ac56eae316692bd9a472e2d38df2c9cc06d3698c0d54ee3bf7db"
+    },
+    {
+      "path": "IMPLEMENTATION_DIFF.md",
+      "bytes": 2113,
+      "sha256": "25f07ab47a12b6f8e5180978fd5d5f4e01d32e6d0455e53e07e85e9d92e9ade9"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1627,
+      "sha256": "131ba4b8d474b029480c119cd5bfaf85a463232f63c71fe08b6604c6a1ccffee"
+    },
+    {
+      "path": "REFRESH_PREDICTOR_ANALYSIS.md",
+      "bytes": 2294,
+      "sha256": "b8df53b33f36728770d4b44227916a828df8eb0e4d80a8760381b05945f5caf3"
+    },
+    {
+      "path": "RUNTIME_MANIFEST.json",
+      "bytes": 3669,
+      "sha256": "c109917a77eaa4fafb4994937e68aab231eabe5738867f8ca6cfaeb2391d77f0"
+    },
+    {
+      "path": "RUN_HISTORY.jsonl",
+      "bytes": 6155,
+      "sha256": "ba7188e37f4f5ef857f9a0a96651acdc5cdfd5284c9635e105d3442637706f6d"
+    },
+    {
+      "path": "RUN_STATUS.json",
+      "bytes": 4923,
+      "sha256": "b03200c4baabd2acff7e05e5e8dbb07ced9e9d07aeadbb5be2ac868f633b788c"
+    },
+    {
+      "path": "TASK_RELEVANCE_STALENESS_REPORT.md",
+      "bytes": 1463,
+      "sha256": "f8a272a2356e30f2c1c27540007fc2a0224c3f3e87ad3f4ee0429ef94c5db01a"
+    },
+    {
+      "path": "backend_latency_summary.csv",
+      "bytes": 570,
+      "sha256": "3f61e8a877ea812a77ca1a97bd0ae287b37ca54b1cfda296269577c6af3734e1"
+    },
+    {
+      "path": "checkpoint_map.json",
+      "bytes": 593,
+      "sha256": "5f96b68c745ca22d711ca2c22b4fbd3ee56e726e015e68cbd3bdec5b82b61c6c"
+    },
+    {
+      "path": "experiment_configuration.json",
+      "bytes": 1443,
+      "sha256": "a34fffd8a69d33f34870bd629c7f62727eb1a4c933ba7fa43e2cfaa0dfecef1e"
+    },
+    {
+      "path": "next_step_counterfactual_metrics.csv",
+      "bytes": 11373,
+      "sha256": "548b4a8d2f4104caa37cac3891247fdaa57764c0d4f94c6e065394bffb96e2dd"
+    },
+    {
+      "path": "paired_success_analysis.csv",
+      "bytes": 4893,
+      "sha256": "3f4caf6bc1897099aa499e4bce32358e51e416950d2c4624e1dac24cb0ccd6d5"
+    },
+    {
+      "path": "per_decision_metrics.csv",
+      "bytes": 4023833,
+      "sha256": "4691e73a7ba0b744aba01e40e327f59bfd1ff9509ea3008635c7dc893b4da56a"
+    },
+    {
+      "path": "per_suite_summary.csv",
+      "bytes": 1243,
+      "sha256": "c7c14e11a48c45c5d006a583217e0f9b4f1c8d8d6be3c8352e3b65b98f459dab"
+    },
+    {
+      "path": "predictor_correlations_by_suite.csv",
+      "bytes": 37692,
+      "sha256": "b97320418801234971e35c89c9bed6001b038cfb1bb706e825cb85f8d7289045"
+    },
+    {
+      "path": "preflight_validation_summary.json",
+      "bytes": 1364,
+      "sha256": "0b1ed7c5b2e01d435bfa60ce7b8db9e44288d57cb7587d0786123bc7fa9afb0b"
+    },
+    {
+      "path": "scenario_manifest.json",
+      "bytes": 23960,
+      "sha256": "bb48500be7fd38fca75f42010ad981d26cee6253f7438521fdf4083019950b9d"
+    },
+    {
+      "path": "scenario_results.csv",
+      "bytes": 15743,
+      "sha256": "7ee0f5b806b56e207db8cf4229684e8d8f084950b2885a31f70386f773f5d3a7"
+    },
+    {
+      "path": "staleness_reference_metrics.csv",
+      "bytes": 114877,
+      "sha256": "d4723e6d04f9f2290db9e4dcab8400e000e5939d232668d5ae5d29a958cc1403"
+    },
+    {
+      "path": "summary.json",
+      "bytes": 63743,
+      "sha256": "764fcef393acc08b2e50ee16c645f2054a667993f1c0a5254abe400a5e49e200"
+    },
+    {
+      "path": "figures/README.md",
+      "bytes": 784,
+      "sha256": "6ffe92a769f753a059c697c04a790e82549543e35977387e8fd06602bf5640d8"
+    },
+    {
+      "path": "figures/backend_latency_mean.svg",
+      "bytes": 1825,
+      "sha256": "959008e4042431c540d36b85edba02675234153be3f0beca60aa684f55e530c4"
+    },
+    {
+      "path": "figures/feature_drift_vs_action_deviation.svg",
+      "bytes": 15317,
+      "sha256": "814d52a960dda4088dd70543dfc46efff08b311e01c9586a27d239a4eaa306b0"
+    },
+    {
+      "path": "figures/feature_drift_vs_newly_reused.svg",
+      "bytes": 15321,
+      "sha256": "8725f025bdeca7cc86a929d103ec0fed54f602cf2c7f75f43b1cb03dc9bf0ac2"
+    },
+    {
+      "path": "figures/feature_drift_vs_schedule_changes.svg",
+      "bytes": 15267,
+      "sha256": "ca2245a4999a422adda2670a3f23fd57b19edbcbdef6a0309143fe1e30e0e05c"
+    },
+    {
+      "path": "figures/relevance_boundary_vs_overlap.svg",
+      "bytes": 15276,
+      "sha256": "13a961be430c0aa273f5d6b7247b57b23c0dddfafb07e21446042f912f7bcea9"
+    },
+    {
+      "path": "figures/staleness_jaccard_by_suite.svg",
+      "bytes": 2146,
+      "sha256": "8922ba4cdf7bf4e53feee99960cfb831aead06672ab5fa3ebad7c170c790498b"
+    },
+    {
+      "path": "figures/success_by_suite.svg",
+      "bytes": 2549,
+      "sha256": "eeefdac4f167a96d19f59d9c2d15712333129a5c40f430fd2841e04774c5f41f"
+    }
+  ],
+  "local_only_artifacts": {
+    "path": "closed_loop/",
+    "bytes": 8900426127,
+    "description": "raw episode JSON/NPZ diagnostics remain in the persistent worktree/container storage and are excluded from Git due size; match using scenario_manifest.json and episode IDs"
+  },
+  "reproducibility": {
+    "source_directory": "experiments/kv_cache/experiments/vla_cache_semantic_fgbg/hta_01/",
+    "analysis_command": "python experiments/kv_cache/experiments/vla_cache_semantic_fgbg/hta_01/analyze_hta.py --root experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/hta_01",
+    "source_base_commit": "e0e5a6bb608db14e7a028774563d2c8c33bf61c5"
+  }
+}

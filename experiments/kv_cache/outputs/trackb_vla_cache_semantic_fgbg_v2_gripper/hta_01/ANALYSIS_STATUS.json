@@ -1,0 +1,18 @@
+{
+  "experiment": "HTA-01",
+  "state": "analysis_complete",
+  "episodes": 72,
+  "expected_episodes": 72,
+  "analysis_timestamp_utc": "2026-12-31T09:17:13.102428+00:00",
+  "outputs": [
+    "scenario_results.csv",
+    "per_decision_metrics.csv",
+    "paired_success_analysis.csv",
+    "per_suite_summary.csv",
+    "staleness_reference_metrics.csv",
+    "next_step_counterfactual_metrics.csv",
+    "summary.json",
+    "figures/"
+  ],
+  "source": "analyze_hta.py"
+}
