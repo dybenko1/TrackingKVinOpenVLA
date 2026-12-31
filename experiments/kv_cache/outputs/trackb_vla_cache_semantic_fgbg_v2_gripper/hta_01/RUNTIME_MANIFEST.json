@@ -1,0 +1,58 @@
+{
+  "branch": "thesis/trackb-hta-01",
+  "campaign": {
+    "history_path": "experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/hta_01/RUN_HISTORY.jsonl",
+    "resumption": "episode records are atomic; valid complete scenario/arm outputs are skipped",
+    "status": "running",
+    "status_path": "experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/hta_01/RUN_STATUS.json",
+    "supervisor": "tmux session hta01",
+    "supervisor_log": "experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/hta_01/logs/supervisor.log"
+  },
+  "container": {
+    "cuda": "12.8",
+    "device": "Orin",
+    "flash_attn": "2.7.4.post1",
+    "image": "openvla-talk2dino-siglip:20261116",
+    "image_id": "fa16de88ad800d17738e62085534184e3cb0babac86b98070808e38c236aa11d",
+    "name": "trackb-v1-coco-object-20261126",
+    "python": "3.12.3",
+    "torch": "2.6.0",
+    "transformers": "4.47.0"
+  },
+  "experiment": "HTA-01",
+  "file_sha256": {
+    "experiments/kv_cache/experiments/vla_cache_semantic_fgbg/hta_01/attention_dispatch.py": "57853f58922ab0cabc6931895e9fcfe6f89389e2ce1e83e3f01bca4bb60b5fa8",
+    "experiments/kv_cache/experiments/vla_cache_semantic_fgbg/hta_01/hta_runner.py": "0841caa1f0c1587c0a9e72eebbf6d4fc5837e55a593887368043f7e209b2069c",
+    "experiments/kv_cache/experiments/vla_cache_semantic_fgbg/hta_01/run_campaign.py": "65a6cbdc6e66b9892f4a2c61ea14f8e375555440e3c5b0079155fab649842516",
+    "experiments/kv_cache/experiments/vla_cache_semantic_fgbg/hta_01/test_attention_dispatch.py": "d5b1b1c85b526bad5c013ec519bee7c1920befaa1966ddd3e4dd093b77d77dd3",
+    "experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/hta_01/checkpoint_map.json": "5f96b68c745ca22d711ca2c22b4fbd3ee56e726e015e68cbd3bdec5b82b61c6c",
+    "experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/hta_01/scenario_manifest.json": "bb48500be7fd38fca75f42010ad981d26cee6253f7438521fdf4083019950b9d"
+  },
+  "frozen_experiment": {
+    "arms": [
+      "HTA-Control",
+      "HTA-N2"
+    ],
+    "hta_n2_schedule": "manual, FA2 alternating by complete decision, reset manual each episode",
+    "scenario_count_per_arm": 36,
+    "seed": 7,
+    "selector": "V2-E3-Gripper inherited unchanged",
+    "settling_steps": 10,
+    "suites": [
+      "libero_spatial",
+      "libero_object",
+      "libero_goal",
+      "libero_10"
+    ],
+    "total_episodes": 72
+  },
+  "policy_note": "No policy or checkpoint source was edited. FA2 decisions retain the previous valid manual attention statistics.",
+  "recorded_at_utc": "2026-12-31T01:42:01.970291+00:00",
+  "runtime_paths": {
+    "libero_config_path": "/opt/openvla/cache/datasets/v2_mem_01/runtime/libero_config",
+    "openvla_root": "/opt/openvla/cache/worktrees/trackb-hta-01",
+    "transformers_source_root": "/opt/openvla/cache/references/transformers-2302fce58afa3a4f8461625b1394f9e9c8a7f1ea/src",
+    "vla_source_root": "/opt/openvla/cache/references/vla-cache-a490988/src/openvla"
+  },
+  "source_base_commit": "e0e5a6bb608db14e7a028774563d2c8c33bf61c5"
+}

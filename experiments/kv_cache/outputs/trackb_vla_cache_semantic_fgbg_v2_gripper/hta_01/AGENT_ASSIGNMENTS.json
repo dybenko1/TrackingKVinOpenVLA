@@ -1,0 +1,10 @@
+{
+  "experiment_id": "HTA-01",
+  "protocol_version": "THESIS_EXPERIMENT_MANAGEMENT.md v1.1",
+  "roles": [
+    {"role": "implementation and execution lead", "owner": "Codex lead", "task": "Implement isolated attention alternation, validate, run resumable two-arm campaign, aggregate and publish", "depends_on": [], "file_ownership": ["experiments/kv_cache/experiments/vla_cache_semantic_fgbg/hta_01/", "experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/hta_01/"]},
+    {"role": "attention/cache semantics reviewer", "owner": "subagent hta_attention_audit", "task": "Independently inspect pinned FA2 causal semantics with VLA-Cache noncontiguous query positions", "depends_on": ["F0 source inventory"], "file_ownership": []},
+    {"role": "runner/measurement integration reviewer", "owner": "subagent hta_runner_review", "task": "Independently inspect backend toggle, stale attention retention and measurement points", "depends_on": ["F0 source inventory"], "file_ownership": []}
+  ],
+  "concurrency": "Two independent read-only reviews run in parallel with local source preparation. All GPU/model loading and benchmark work will be serialized. No agents modify shared files."
+}
