@@ -1,7 +1,9 @@
 {
   "branch": "thesis/trackb-hta-01",
   "campaign": {
+    "analysis_script": "experiments/kv_cache/experiments/vla_cache_semantic_fgbg/hta_01/analyze_hta.py; final mode refuses fewer than 72 complete records",
     "history_path": "experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/hta_01/RUN_HISTORY.jsonl",
+    "progress_snapshotter": "tmux session hta01-progress, CPU-only, refreshes every 30 seconds to PROGRESS.json",
     "resumption": "episode records are atomic; valid complete scenario/arm outputs are skipped",
     "status": "running",
     "status_path": "experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/hta_01/RUN_STATUS.json",
@@ -21,10 +23,12 @@
   },
   "experiment": "HTA-01",
   "file_sha256": {
+    "experiments/kv_cache/experiments/vla_cache_semantic_fgbg/hta_01/analyze_hta.py": "4e9e7234574a2423b9bdca376feca5bc38123ecd7f5727d5ac2d2c7805272dd6",
     "experiments/kv_cache/experiments/vla_cache_semantic_fgbg/hta_01/attention_dispatch.py": "57853f58922ab0cabc6931895e9fcfe6f89389e2ce1e83e3f01bca4bb60b5fa8",
     "experiments/kv_cache/experiments/vla_cache_semantic_fgbg/hta_01/hta_runner.py": "0841caa1f0c1587c0a9e72eebbf6d4fc5837e55a593887368043f7e209b2069c",
     "experiments/kv_cache/experiments/vla_cache_semantic_fgbg/hta_01/run_campaign.py": "65a6cbdc6e66b9892f4a2c61ea14f8e375555440e3c5b0079155fab649842516",
     "experiments/kv_cache/experiments/vla_cache_semantic_fgbg/hta_01/test_attention_dispatch.py": "d5b1b1c85b526bad5c013ec519bee7c1920befaa1966ddd3e4dd093b77d77dd3",
+    "experiments/kv_cache/experiments/vla_cache_semantic_fgbg/hta_01/watch_progress.py": "f70bd8db04aa2ddd89478ad9c38f497affc8e9486844cd7284bd2982bde3ed6e",
     "experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/hta_01/checkpoint_map.json": "5f96b68c745ca22d711ca2c22b4fbd3ee56e726e015e68cbd3bdec5b82b61c6c",
     "experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/hta_01/scenario_manifest.json": "bb48500be7fd38fca75f42010ad981d26cee6253f7438521fdf4083019950b9d"
   },

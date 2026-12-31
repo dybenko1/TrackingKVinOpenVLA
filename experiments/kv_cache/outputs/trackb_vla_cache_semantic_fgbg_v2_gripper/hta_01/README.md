@@ -15,6 +15,8 @@ tail -f /opt/openvla/cache/worktrees/trackb-hta-01/experiments/kv_cache/outputs/
 
 Episode completion is recorded under `closed_loop/<suite>/<arm>/episodes/<task>_<state>.json`. Detailed per-decision observer records are kept alongside it in the local experiment storage. Logs are split by suite and arm under `logs/`.
 
+`PROGRESS.json` is refreshed every 30 seconds by the CPU-only `hta01-progress` tmux session. It reports verified completed episode JSONs and the latest decision-level memory artifact from the active/most recent scenario. `RUN_STATUS.json` is updated at suite/arm job boundaries by the supervisor.
+
 ## Reproduction
 
 The persistent command is:
