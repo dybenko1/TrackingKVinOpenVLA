@@ -33,6 +33,7 @@ git add -f "$OUT/EXPERIMENT_DESIGN.md" "$OUT/HISTORICAL_TEXT_REUSE_REVIEW.md" \
   "$OUT/paired_success_analysis.csv" "$OUT/text_diagnostic_samples.csv" \
   "$OUT/text_kv_layer_age_metrics.csv" "$OUT/COMPARATIVE_LATENCY_REPORT.md" \
   "$OUT/TEXT_KV_STABILITY_REPORT.md" "$OUT/V2_WITH_TEXT_01_MASTER_REPORT.md" "$OUT/artifact_manifest.json"
+git add -f "$OUT/ACTION_DEVIATION_REPORT.md"
 for f in "$OUT"/closed_loop/*/V2-*/RUNTIME_MANIFEST.json; do
   [[ -f "$f" ]] && git add -f "$f"
 done

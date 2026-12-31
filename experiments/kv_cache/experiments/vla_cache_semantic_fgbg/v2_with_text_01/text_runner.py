@@ -567,6 +567,8 @@ def main() -> int:
                         source_fg = source["foreground"]
                         union_fg = int(np.logical_or(source_fg, current_fg).sum())
                         fg_iou = (float(np.logical_and(source_fg, current_fg).sum()) / union_fg) if union_fg else 1.0
+                        fg_to_bg = int(np.count_nonzero(source_fg & ~current_fg))
+                        bg_to_fg = int(np.count_nonzero(~source_fg & current_fg))
                         dino_diff = current_features.astype(np.float32) - source["features"].astype(np.float32)
                         dino_rel = np.linalg.norm(dino_diff, axis=-1) / np.maximum(np.linalg.norm(source["features"].astype(np.float32), axis=-1), 1e-8)
                         schedule_union = set(map(int, source["schedule"].tolist())) | set(map(int, current_schedule.tolist()))
@@ -621,6 +623,8 @@ def main() -> int:
                             "dino_feature_drift_vs_decision0_mean_relative_l2": float(np.mean(dino_rel)),
                             "dino_feature_drift_vs_decision0_p95_relative_l2": float(np.quantile(dino_rel, .95)),
                             "semantic_fg_flip_tokens_vs_decision0": int(np.count_nonzero(source_fg != current_fg)),
+                            "semantic_fg_to_bg_tokens_vs_decision0": fg_to_bg,
+                            "semantic_bg_to_fg_tokens_vs_decision0": bg_to_fg,
                             "semantic_fg_iou_vs_decision0": fg_iou,
                             "task_relevance_jaccard_vs_decision0": (float(len(relevance_inter) / len(relevance_union)) if relevance_union else 1.0),
                             "layer_schedule_jaccard_vs_decision0": (float(len(schedule_inter) / len(schedule_union)) if schedule_union else 1.0),

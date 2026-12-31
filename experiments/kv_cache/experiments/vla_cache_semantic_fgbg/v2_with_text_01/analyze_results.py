@@ -175,8 +175,12 @@ def main():
             diag_rows.append({"suite":ep["suite"],"arm":ep["arm"],"task_id":ep["task_id"],"initial_state_id":ep["initial_state_id"],
                 "decision":x["decision"],"actual_source_age":x.get("actual_source_age"),"dino_feature_drift_mean_relative_l2":x.get("dino_feature_drift_vs_decision0_mean_relative_l2"),
                 "dino_feature_drift_p95_relative_l2":x.get("dino_feature_drift_vs_decision0_p95_relative_l2"),"semantic_fg_flip_tokens":x.get("semantic_fg_flip_tokens_vs_decision0"),
+                "semantic_fg_to_bg_tokens":x.get("semantic_fg_to_bg_tokens_vs_decision0"),"semantic_bg_to_fg_tokens":x.get("semantic_bg_to_fg_tokens_vs_decision0"),
                 "semantic_fg_iou":x.get("semantic_fg_iou_vs_decision0"),"task_relevance_jaccard":x.get("task_relevance_jaccard_vs_decision0"),
                 "layer_schedule_jaccard":x.get("layer_schedule_jaccard_vs_decision0"),"matched_action_max_abs_error":x.get("matched_fresh_text_action_max_abs_error"),
+                "matched_fresh_text_action_exact":x.get("matched_fresh_text_action_exact"),"matched_fresh_text_action_token_ids_exact":x.get("matched_fresh_text_action_token_ids_exact"),
+                "matched_fresh_text_action_max_abs_error":x.get("matched_fresh_text_action_max_abs_error"),"matched_fresh_text_action_mean_abs_error":x.get("matched_fresh_text_action_mean_abs_error"),
+                "counterfactual_incoming_cache_unchanged":x.get("counterfactual_incoming_cache_unchanged"),
                 "matched_action_tokens_exact":x.get("matched_fresh_text_action_token_ids_exact"),"diagnostic_counterfactual_ms_excluded":x.get("counterfactual_wall_ms_excluded_from_policy_latency"),
                 "artifact":x.get("artifact"),"projection_errors":x.get("fresh_projection_errors",[])})
     write_csv(OUT/"text_diagnostic_samples.csv",diag_rows)
@@ -218,6 +222,16 @@ def main():
     atomic_json(OUT/"summary.json",{"overall":overall,"per_suite":suites,"paired_summary":paired_summary,"per_suite_paired":suite_pairs,"paired_rows":paired,"diagnostic_count":len(diag_rows),"hypothesis_evidence":h_evidence,"ledger_complete":True})
     make_figures(overall,suites,layer_age,diag_rows)
     write_reports(overall,suites,paired_summary,suite_pairs,modes,layer_age,diag_rows,h_evidence)
+    action_lines=["# Matched action deviation diagnostics","",
+        "For each preselected diagnostic observation, the reference replays the same RGB, task, prompt and cloned incoming V2 cache while forcing fresh text K/V in the selected layers. It runs after the primary policy timing and restores the controller state, RNG, selector/config state and output cache boundary. These values are diagnostics and are excluded from reported production timing.",""]
+    action_lines += [f"- Matched observations completed: {len(diag_rows)}/300.",
+        f"- Exact continuous-action matches: {sum(bool(x.get('matched_fresh_text_action_exact')) for x in diag_rows)}/{len(diag_rows)}.",
+        f"- Exact generated action-token matches: {sum(bool(x.get('matched_fresh_text_action_token_ids_exact')) for x in diag_rows)}/{len(diag_rows)}.",
+        f"- Mean action max-absolute deviation: {mean([float(x['matched_fresh_text_action_max_abs_error']) for x in diag_rows if x.get('matched_fresh_text_action_max_abs_error') is not None])}.",
+        f"- Mean action mean-absolute deviation: {mean([float(x['matched_fresh_text_action_mean_abs_error']) for x in diag_rows if x.get('matched_fresh_text_action_mean_abs_error') is not None])}.",
+        f"- Samples where incoming cache clone remained unchanged: {sum(bool(x.get('counterfactual_incoming_cache_unchanged')) for x in diag_rows)}/{len(diag_rows)}.",
+        "", "This is a finite prespecified diagnostic sample, not a proof of action equivalence or policy noninferiority."]
+    (OUT/"ACTION_DEVIATION_REPORT.md").write_text("\n".join(action_lines)+"\n")
     artifact_manifest()
     print(json.dumps({"episodes":len(episodes),"diagnostics":len(diag_rows),"arms":overall},indent=2))
 
