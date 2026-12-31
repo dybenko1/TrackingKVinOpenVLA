@@ -1,0 +1,1207 @@
+{
+  "protocol": "five manifest-order scenarios per suite selected by round-robin across the three task identities; each selected episode is sampled at decisions/source ages 0..4 for each text-reuse treatment; no outcomes used",
+  "selected_episode_arm_pairs": 60,
+  "planned_counterfactual_samples": 300,
+  "samples": [
+    {
+      "suite": "libero_spatial",
+      "task_id": 0,
+      "initial_state_id": 28,
+      "arm": "V2-with-text-L5",
+      "policy_decisions": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "target_text_source_ages": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 0,
+      "initial_state_id": 28,
+      "arm": "V2-with-text-L10",
+      "policy_decisions": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "target_text_source_ages": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 0,
+      "initial_state_id": 28,
+      "arm": "V2-with-text-L20",
+      "policy_decisions": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "target_text_source_ages": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 7,
+      "initial_state_id": 5,
+      "arm": "V2-with-text-L5",
+      "policy_decisions": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "target_text_source_ages": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 7,
+      "initial_state_id": 5,
+      "arm": "V2-with-text-L10",
+      "policy_decisions": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "target_text_source_ages": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 7,
+      "initial_state_id": 5,
+      "arm": "V2-with-text-L20",
+      "policy_decisions": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "target_text_source_ages": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 9,
+      "initial_state_id": 13,
+      "arm": "V2-with-text-L5",
+      "policy_decisions": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "target_text_source_ages": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 9,
+      "initial_state_id": 13,
+      "arm": "V2-with-text-L10",
+      "policy_decisions": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "target_text_source_ages": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 9,
+      "initial_state_id": 13,
+      "arm": "V2-with-text-L20",
+      "policy_decisions": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "target_text_source_ages": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 0,
+      "initial_state_id": 29,
+      "arm": "V2-with-text-L5",
+      "policy_decisions": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "target_text_source_ages": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 0,
+      "initial_state_id": 29,
+      "arm": "V2-with-text-L10",
+      "policy_decisions": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "target_text_source_ages": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 0,
+      "initial_state_id": 29,
+      "arm": "V2-with-text-L20",
+      "policy_decisions": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "target_text_source_ages": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 7,
+      "initial_state_id": 10,
+      "arm": "V2-with-text-L5",
+      "policy_decisions": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "target_text_source_ages": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 7,
+      "initial_state_id": 10,
+      "arm": "V2-with-text-L10",
+      "policy_decisions": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "target_text_source_ages": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 7,
+      "initial_state_id": 10,
+      "arm": "V2-with-text-L20",
+      "policy_decisions": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "target_text_source_ages": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 2,
+      "initial_state_id": 31,
+      "arm": "V2-with-text-L5",
+      "policy_decisions": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "target_text_source_ages": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 2,
+      "initial_state_id": 31,
+      "arm": "V2-with-text-L10",
+      "policy_decisions": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "target_text_source_ages": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 2,
+      "initial_state_id": 31,
+      "arm": "V2-with-text-L20",
+      "policy_decisions": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "target_text_source_ages": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 3,
+      "initial_state_id": 10,
+      "arm": "V2-with-text-L5",
+      "policy_decisions": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "target_text_source_ages": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 3,
+      "initial_state_id": 10,
+      "arm": "V2-with-text-L10",
+      "policy_decisions": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "target_text_source_ages": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 3,
+      "initial_state_id": 10,
+      "arm": "V2-with-text-L20",
+      "policy_decisions": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "target_text_source_ages": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 5,
+      "initial_state_id": 5,
+      "arm": "V2-with-text-L5",
+      "policy_decisions": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "target_text_source_ages": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 5,
+      "initial_state_id": 5,
+      "arm": "V2-with-text-L10",
+      "policy_decisions": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "target_text_source_ages": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 5,
+      "initial_state_id": 5,
+      "arm": "V2-with-text-L20",
+      "policy_decisions": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "target_text_source_ages": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 2,
+      "initial_state_id": 35,
+      "arm": "V2-with-text-L5",
+      "policy_decisions": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "target_text_source_ages": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 2,
+      "initial_state_id": 35,
+      "arm": "V2-with-text-L10",
+      "policy_decisions": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "target_text_source_ages": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 2,
+      "initial_state_id": 35,
+      "arm": "V2-with-text-L20",
+      "policy_decisions": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "target_text_source_ages": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 3,
+      "initial_state_id": 24,
+      "arm": "V2-with-text-L5",
+      "policy_decisions": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "target_text_source_ages": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 3,
+      "initial_state_id": 24,
+      "arm": "V2-with-text-L10",
+      "policy_decisions": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "target_text_source_ages": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 3,
+      "initial_state_id": 24,
+      "arm": "V2-with-text-L20",
+      "policy_decisions": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "target_text_source_ages": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 4,
+      "initial_state_id": 4,
+      "arm": "V2-with-text-L5",
+      "policy_decisions": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "target_text_source_ages": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 4,
+      "initial_state_id": 4,
+      "arm": "V2-with-text-L10",
+      "policy_decisions": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "target_text_source_ages": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 4,
+      "initial_state_id": 4,
+      "arm": "V2-with-text-L20",
+      "policy_decisions": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "target_text_source_ages": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 5,
+      "initial_state_id": 10,
+      "arm": "V2-with-text-L5",
+      "policy_decisions": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "target_text_source_ages": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 5,
+      "initial_state_id": 10,
+      "arm": "V2-with-text-L10",
+      "policy_decisions": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "target_text_source_ages": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 5,
+      "initial_state_id": 10,
+      "arm": "V2-with-text-L20",
+      "policy_decisions": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "target_text_source_ages": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 8,
+      "initial_state_id": 15,
+      "arm": "V2-with-text-L5",
+      "policy_decisions": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "target_text_source_ages": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 8,
+      "initial_state_id": 15,
+      "arm": "V2-with-text-L10",
+      "policy_decisions": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "target_text_source_ages": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 8,
+      "initial_state_id": 15,
+      "arm": "V2-with-text-L20",
+      "policy_decisions": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "target_text_source_ages": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 4,
+      "initial_state_id": 16,
+      "arm": "V2-with-text-L5",
+      "policy_decisions": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "target_text_source_ages": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 4,
+      "initial_state_id": 16,
+      "arm": "V2-with-text-L10",
+      "policy_decisions": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "target_text_source_ages": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 4,
+      "initial_state_id": 16,
+      "arm": "V2-with-text-L20",
+      "policy_decisions": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "target_text_source_ages": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 5,
+      "initial_state_id": 26,
+      "arm": "V2-with-text-L5",
+      "policy_decisions": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "target_text_source_ages": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 5,
+      "initial_state_id": 26,
+      "arm": "V2-with-text-L10",
+      "policy_decisions": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "target_text_source_ages": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 5,
+      "initial_state_id": 26,
+      "arm": "V2-with-text-L20",
+      "policy_decisions": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "target_text_source_ages": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 0,
+      "initial_state_id": 17,
+      "arm": "V2-with-text-L5",
+      "policy_decisions": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "target_text_source_ages": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 0,
+      "initial_state_id": 17,
+      "arm": "V2-with-text-L10",
+      "policy_decisions": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "target_text_source_ages": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 0,
+      "initial_state_id": 17,
+      "arm": "V2-with-text-L20",
+      "policy_decisions": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "target_text_source_ages": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 1,
+      "initial_state_id": 2,
+      "arm": "V2-with-text-L5",
+      "policy_decisions": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "target_text_source_ages": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 1,
+      "initial_state_id": 2,
+      "arm": "V2-with-text-L10",
+      "policy_decisions": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "target_text_source_ages": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 1,
+      "initial_state_id": 2,
+      "arm": "V2-with-text-L20",
+      "policy_decisions": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "target_text_source_ages": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 7,
+      "initial_state_id": 7,
+      "arm": "V2-with-text-L5",
+      "policy_decisions": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "target_text_source_ages": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 7,
+      "initial_state_id": 7,
+      "arm": "V2-with-text-L10",
+      "policy_decisions": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "target_text_source_ages": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 7,
+      "initial_state_id": 7,
+      "arm": "V2-with-text-L20",
+      "policy_decisions": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "target_text_source_ages": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 0,
+      "initial_state_id": 25,
+      "arm": "V2-with-text-L5",
+      "policy_decisions": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "target_text_source_ages": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 0,
+      "initial_state_id": 25,
+      "arm": "V2-with-text-L10",
+      "policy_decisions": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "target_text_source_ages": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 0,
+      "initial_state_id": 25,
+      "arm": "V2-with-text-L20",
+      "policy_decisions": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "target_text_source_ages": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 1,
+      "initial_state_id": 12,
+      "arm": "V2-with-text-L5",
+      "policy_decisions": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "target_text_source_ages": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 1,
+      "initial_state_id": 12,
+      "arm": "V2-with-text-L10",
+      "policy_decisions": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "target_text_source_ages": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 1,
+      "initial_state_id": 12,
+      "arm": "V2-with-text-L20",
+      "policy_decisions": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "target_text_source_ages": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ]
+}

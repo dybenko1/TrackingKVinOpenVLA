@@ -1,0 +1,860 @@
+{
+  "experiment_id": "V2-WITH-TEXT-01",
+  "parent_experiment": "V2 E3-Gripper / KEEP-B V2-Control",
+  "scenario_manifest": "experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/keep_b_01/scenario_manifest.json",
+  "scenario_manifest_sha256": "bb48500be7fd38fca75f42010ad981d26cee6253f7438521fdf4083019950b9d",
+  "checkpoint_manifest": "experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_gen_01/checkpoint_manifest.json",
+  "checkpoint_manifest_sha256": "e949190b01c86f92cef500ea456775e3b06b04cbe221a5b435a2f07b81582340",
+  "arm_order": "four-suite balanced rotation; one GPU process at a time",
+  "planned_closed_loop_episodes": 144,
+  "groups": [
+    {
+      "group_id": "libero_spatial__V2-Control",
+      "suite": "libero_spatial",
+      "arm": "V2-Control",
+      "checkpoint": "/data/models/huggingface/models--openvla--openvla-7b-finetuned-libero-spatial/snapshots/962318cec55ac10993ff0f5f43eda9a270b4c873",
+      "scenarios": [
+        {
+          "task_id": 9,
+          "initial_state_id": 13,
+          "horizon": 220
+        },
+        {
+          "task_id": 9,
+          "initial_state_id": 27,
+          "horizon": 220
+        },
+        {
+          "task_id": 9,
+          "initial_state_id": 34,
+          "horizon": 220
+        },
+        {
+          "task_id": 0,
+          "initial_state_id": 28,
+          "horizon": 220
+        },
+        {
+          "task_id": 0,
+          "initial_state_id": 29,
+          "horizon": 220
+        },
+        {
+          "task_id": 0,
+          "initial_state_id": 32,
+          "horizon": 220
+        },
+        {
+          "task_id": 7,
+          "initial_state_id": 5,
+          "horizon": 220
+        },
+        {
+          "task_id": 7,
+          "initial_state_id": 10,
+          "horizon": 220
+        },
+        {
+          "task_id": 7,
+          "initial_state_id": 24,
+          "horizon": 220
+        }
+      ]
+    },
+    {
+      "group_id": "libero_spatial__V2-with-text-L5",
+      "suite": "libero_spatial",
+      "arm": "V2-with-text-L5",
+      "checkpoint": "/data/models/huggingface/models--openvla--openvla-7b-finetuned-libero-spatial/snapshots/962318cec55ac10993ff0f5f43eda9a270b4c873",
+      "scenarios": [
+        {
+          "task_id": 9,
+          "initial_state_id": 13,
+          "horizon": 220
+        },
+        {
+          "task_id": 9,
+          "initial_state_id": 27,
+          "horizon": 220
+        },
+        {
+          "task_id": 9,
+          "initial_state_id": 34,
+          "horizon": 220
+        },
+        {
+          "task_id": 0,
+          "initial_state_id": 28,
+          "horizon": 220
+        },
+        {
+          "task_id": 0,
+          "initial_state_id": 29,
+          "horizon": 220
+        },
+        {
+          "task_id": 0,
+          "initial_state_id": 32,
+          "horizon": 220
+        },
+        {
+          "task_id": 7,
+          "initial_state_id": 5,
+          "horizon": 220
+        },
+        {
+          "task_id": 7,
+          "initial_state_id": 10,
+          "horizon": 220
+        },
+        {
+          "task_id": 7,
+          "initial_state_id": 24,
+          "horizon": 220
+        }
+      ]
+    },
+    {
+      "group_id": "libero_spatial__V2-with-text-L10",
+      "suite": "libero_spatial",
+      "arm": "V2-with-text-L10",
+      "checkpoint": "/data/models/huggingface/models--openvla--openvla-7b-finetuned-libero-spatial/snapshots/962318cec55ac10993ff0f5f43eda9a270b4c873",
+      "scenarios": [
+        {
+          "task_id": 9,
+          "initial_state_id": 13,
+          "horizon": 220
+        },
+        {
+          "task_id": 9,
+          "initial_state_id": 27,
+          "horizon": 220
+        },
+        {
+          "task_id": 9,
+          "initial_state_id": 34,
+          "horizon": 220
+        },
+        {
+          "task_id": 0,
+          "initial_state_id": 28,
+          "horizon": 220
+        },
+        {
+          "task_id": 0,
+          "initial_state_id": 29,
+          "horizon": 220
+        },
+        {
+          "task_id": 0,
+          "initial_state_id": 32,
+          "horizon": 220
+        },
+        {
+          "task_id": 7,
+          "initial_state_id": 5,
+          "horizon": 220
+        },
+        {
+          "task_id": 7,
+          "initial_state_id": 10,
+          "horizon": 220
+        },
+        {
+          "task_id": 7,
+          "initial_state_id": 24,
+          "horizon": 220
+        }
+      ]
+    },
+    {
+      "group_id": "libero_spatial__V2-with-text-L20",
+      "suite": "libero_spatial",
+      "arm": "V2-with-text-L20",
+      "checkpoint": "/data/models/huggingface/models--openvla--openvla-7b-finetuned-libero-spatial/snapshots/962318cec55ac10993ff0f5f43eda9a270b4c873",
+      "scenarios": [
+        {
+          "task_id": 9,
+          "initial_state_id": 13,
+          "horizon": 220
+        },
+        {
+          "task_id": 9,
+          "initial_state_id": 27,
+          "horizon": 220
+        },
+        {
+          "task_id": 9,
+          "initial_state_id": 34,
+          "horizon": 220
+        },
+        {
+          "task_id": 0,
+          "initial_state_id": 28,
+          "horizon": 220
+        },
+        {
+          "task_id": 0,
+          "initial_state_id": 29,
+          "horizon": 220
+        },
+        {
+          "task_id": 0,
+          "initial_state_id": 32,
+          "horizon": 220
+        },
+        {
+          "task_id": 7,
+          "initial_state_id": 5,
+          "horizon": 220
+        },
+        {
+          "task_id": 7,
+          "initial_state_id": 10,
+          "horizon": 220
+        },
+        {
+          "task_id": 7,
+          "initial_state_id": 24,
+          "horizon": 220
+        }
+      ]
+    },
+    {
+      "group_id": "libero_object__V2-with-text-L5",
+      "suite": "libero_object",
+      "arm": "V2-with-text-L5",
+      "checkpoint": "/data/models/huggingface/models--openvla--openvla-7b-finetuned-libero-object/snapshots/287d6cfdf12d07b1449505f66d9bf3550257e9b3",
+      "scenarios": [
+        {
+          "task_id": 3,
+          "initial_state_id": 10,
+          "horizon": 280
+        },
+        {
+          "task_id": 3,
+          "initial_state_id": 24,
+          "horizon": 280
+        },
+        {
+          "task_id": 3,
+          "initial_state_id": 26,
+          "horizon": 280
+        },
+        {
+          "task_id": 5,
+          "initial_state_id": 5,
+          "horizon": 280
+        },
+        {
+          "task_id": 5,
+          "initial_state_id": 6,
+          "horizon": 280
+        },
+        {
+          "task_id": 5,
+          "initial_state_id": 25,
+          "horizon": 280
+        },
+        {
+          "task_id": 2,
+          "initial_state_id": 31,
+          "horizon": 280
+        },
+        {
+          "task_id": 2,
+          "initial_state_id": 35,
+          "horizon": 280
+        },
+        {
+          "task_id": 2,
+          "initial_state_id": 37,
+          "horizon": 280
+        }
+      ]
+    },
+    {
+      "group_id": "libero_object__V2-with-text-L10",
+      "suite": "libero_object",
+      "arm": "V2-with-text-L10",
+      "checkpoint": "/data/models/huggingface/models--openvla--openvla-7b-finetuned-libero-object/snapshots/287d6cfdf12d07b1449505f66d9bf3550257e9b3",
+      "scenarios": [
+        {
+          "task_id": 3,
+          "initial_state_id": 10,
+          "horizon": 280
+        },
+        {
+          "task_id": 3,
+          "initial_state_id": 24,
+          "horizon": 280
+        },
+        {
+          "task_id": 3,
+          "initial_state_id": 26,
+          "horizon": 280
+        },
+        {
+          "task_id": 5,
+          "initial_state_id": 5,
+          "horizon": 280
+        },
+        {
+          "task_id": 5,
+          "initial_state_id": 6,
+          "horizon": 280
+        },
+        {
+          "task_id": 5,
+          "initial_state_id": 25,
+          "horizon": 280
+        },
+        {
+          "task_id": 2,
+          "initial_state_id": 31,
+          "horizon": 280
+        },
+        {
+          "task_id": 2,
+          "initial_state_id": 35,
+          "horizon": 280
+        },
+        {
+          "task_id": 2,
+          "initial_state_id": 37,
+          "horizon": 280
+        }
+      ]
+    },
+    {
+      "group_id": "libero_object__V2-with-text-L20",
+      "suite": "libero_object",
+      "arm": "V2-with-text-L20",
+      "checkpoint": "/data/models/huggingface/models--openvla--openvla-7b-finetuned-libero-object/snapshots/287d6cfdf12d07b1449505f66d9bf3550257e9b3",
+      "scenarios": [
+        {
+          "task_id": 3,
+          "initial_state_id": 10,
+          "horizon": 280
+        },
+        {
+          "task_id": 3,
+          "initial_state_id": 24,
+          "horizon": 280
+        },
+        {
+          "task_id": 3,
+          "initial_state_id": 26,
+          "horizon": 280
+        },
+        {
+          "task_id": 5,
+          "initial_state_id": 5,
+          "horizon": 280
+        },
+        {
+          "task_id": 5,
+          "initial_state_id": 6,
+          "horizon": 280
+        },
+        {
+          "task_id": 5,
+          "initial_state_id": 25,
+          "horizon": 280
+        },
+        {
+          "task_id": 2,
+          "initial_state_id": 31,
+          "horizon": 280
+        },
+        {
+          "task_id": 2,
+          "initial_state_id": 35,
+          "horizon": 280
+        },
+        {
+          "task_id": 2,
+          "initial_state_id": 37,
+          "horizon": 280
+        }
+      ]
+    },
+    {
+      "group_id": "libero_object__V2-Control",
+      "suite": "libero_object",
+      "arm": "V2-Control",
+      "checkpoint": "/data/models/huggingface/models--openvla--openvla-7b-finetuned-libero-object/snapshots/287d6cfdf12d07b1449505f66d9bf3550257e9b3",
+      "scenarios": [
+        {
+          "task_id": 3,
+          "initial_state_id": 10,
+          "horizon": 280
+        },
+        {
+          "task_id": 3,
+          "initial_state_id": 24,
+          "horizon": 280
+        },
+        {
+          "task_id": 3,
+          "initial_state_id": 26,
+          "horizon": 280
+        },
+        {
+          "task_id": 5,
+          "initial_state_id": 5,
+          "horizon": 280
+        },
+        {
+          "task_id": 5,
+          "initial_state_id": 6,
+          "horizon": 280
+        },
+        {
+          "task_id": 5,
+          "initial_state_id": 25,
+          "horizon": 280
+        },
+        {
+          "task_id": 2,
+          "initial_state_id": 31,
+          "horizon": 280
+        },
+        {
+          "task_id": 2,
+          "initial_state_id": 35,
+          "horizon": 280
+        },
+        {
+          "task_id": 2,
+          "initial_state_id": 37,
+          "horizon": 280
+        }
+      ]
+    },
+    {
+      "group_id": "libero_goal__V2-with-text-L10",
+      "suite": "libero_goal",
+      "arm": "V2-with-text-L10",
+      "checkpoint": "/data/models/huggingface/models--openvla--openvla-7b-finetuned-libero-goal/snapshots/fa5ae1e7509348889295bba8e08621d8b55e9baf",
+      "scenarios": [
+        {
+          "task_id": 4,
+          "initial_state_id": 4,
+          "horizon": 300
+        },
+        {
+          "task_id": 4,
+          "initial_state_id": 16,
+          "horizon": 300
+        },
+        {
+          "task_id": 4,
+          "initial_state_id": 23,
+          "horizon": 300
+        },
+        {
+          "task_id": 5,
+          "initial_state_id": 10,
+          "horizon": 300
+        },
+        {
+          "task_id": 5,
+          "initial_state_id": 26,
+          "horizon": 300
+        },
+        {
+          "task_id": 5,
+          "initial_state_id": 28,
+          "horizon": 300
+        },
+        {
+          "task_id": 8,
+          "initial_state_id": 15,
+          "horizon": 300
+        },
+        {
+          "task_id": 8,
+          "initial_state_id": 36,
+          "horizon": 300
+        },
+        {
+          "task_id": 8,
+          "initial_state_id": 44,
+          "horizon": 300
+        }
+      ]
+    },
+    {
+      "group_id": "libero_goal__V2-with-text-L20",
+      "suite": "libero_goal",
+      "arm": "V2-with-text-L20",
+      "checkpoint": "/data/models/huggingface/models--openvla--openvla-7b-finetuned-libero-goal/snapshots/fa5ae1e7509348889295bba8e08621d8b55e9baf",
+      "scenarios": [
+        {
+          "task_id": 4,
+          "initial_state_id": 4,
+          "horizon": 300
+        },
+        {
+          "task_id": 4,
+          "initial_state_id": 16,
+          "horizon": 300
+        },
+        {
+          "task_id": 4,
+          "initial_state_id": 23,
+          "horizon": 300
+        },
+        {
+          "task_id": 5,
+          "initial_state_id": 10,
+          "horizon": 300
+        },
+        {
+          "task_id": 5,
+          "initial_state_id": 26,
+          "horizon": 300
+        },
+        {
+          "task_id": 5,
+          "initial_state_id": 28,
+          "horizon": 300
+        },
+        {
+          "task_id": 8,
+          "initial_state_id": 15,
+          "horizon": 300
+        },
+        {
+          "task_id": 8,
+          "initial_state_id": 36,
+          "horizon": 300
+        },
+        {
+          "task_id": 8,
+          "initial_state_id": 44,
+          "horizon": 300
+        }
+      ]
+    },
+    {
+      "group_id": "libero_goal__V2-Control",
+      "suite": "libero_goal",
+      "arm": "V2-Control",
+      "checkpoint": "/data/models/huggingface/models--openvla--openvla-7b-finetuned-libero-goal/snapshots/fa5ae1e7509348889295bba8e08621d8b55e9baf",
+      "scenarios": [
+        {
+          "task_id": 4,
+          "initial_state_id": 4,
+          "horizon": 300
+        },
+        {
+          "task_id": 4,
+          "initial_state_id": 16,
+          "horizon": 300
+        },
+        {
+          "task_id": 4,
+          "initial_state_id": 23,
+          "horizon": 300
+        },
+        {
+          "task_id": 5,
+          "initial_state_id": 10,
+          "horizon": 300
+        },
+        {
+          "task_id": 5,
+          "initial_state_id": 26,
+          "horizon": 300
+        },
+        {
+          "task_id": 5,
+          "initial_state_id": 28,
+          "horizon": 300
+        },
+        {
+          "task_id": 8,
+          "initial_state_id": 15,
+          "horizon": 300
+        },
+        {
+          "task_id": 8,
+          "initial_state_id": 36,
+          "horizon": 300
+        },
+        {
+          "task_id": 8,
+          "initial_state_id": 44,
+          "horizon": 300
+        }
+      ]
+    },
+    {
+      "group_id": "libero_goal__V2-with-text-L5",
+      "suite": "libero_goal",
+      "arm": "V2-with-text-L5",
+      "checkpoint": "/data/models/huggingface/models--openvla--openvla-7b-finetuned-libero-goal/snapshots/fa5ae1e7509348889295bba8e08621d8b55e9baf",
+      "scenarios": [
+        {
+          "task_id": 4,
+          "initial_state_id": 4,
+          "horizon": 300
+        },
+        {
+          "task_id": 4,
+          "initial_state_id": 16,
+          "horizon": 300
+        },
+        {
+          "task_id": 4,
+          "initial_state_id": 23,
+          "horizon": 300
+        },
+        {
+          "task_id": 5,
+          "initial_state_id": 10,
+          "horizon": 300
+        },
+        {
+          "task_id": 5,
+          "initial_state_id": 26,
+          "horizon": 300
+        },
+        {
+          "task_id": 5,
+          "initial_state_id": 28,
+          "horizon": 300
+        },
+        {
+          "task_id": 8,
+          "initial_state_id": 15,
+          "horizon": 300
+        },
+        {
+          "task_id": 8,
+          "initial_state_id": 36,
+          "horizon": 300
+        },
+        {
+          "task_id": 8,
+          "initial_state_id": 44,
+          "horizon": 300
+        }
+      ]
+    },
+    {
+      "group_id": "libero_10__V2-with-text-L20",
+      "suite": "libero_10",
+      "arm": "V2-with-text-L20",
+      "checkpoint": "/data/models/huggingface/models--openvla--openvla-7b-finetuned-libero-10/snapshots/80970322773f81baa2e22fe495d0487b93a05cfa",
+      "scenarios": [
+        {
+          "task_id": 1,
+          "initial_state_id": 2,
+          "horizon": 520
+        },
+        {
+          "task_id": 1,
+          "initial_state_id": 12,
+          "horizon": 520
+        },
+        {
+          "task_id": 1,
+          "initial_state_id": 18,
+          "horizon": 520
+        },
+        {
+          "task_id": 7,
+          "initial_state_id": 7,
+          "horizon": 520
+        },
+        {
+          "task_id": 7,
+          "initial_state_id": 19,
+          "horizon": 520
+        },
+        {
+          "task_id": 7,
+          "initial_state_id": 38,
+          "horizon": 520
+        },
+        {
+          "task_id": 0,
+          "initial_state_id": 17,
+          "horizon": 520
+        },
+        {
+          "task_id": 0,
+          "initial_state_id": 25,
+          "horizon": 520
+        },
+        {
+          "task_id": 0,
+          "initial_state_id": 33,
+          "horizon": 520
+        }
+      ]
+    },
+    {
+      "group_id": "libero_10__V2-Control",
+      "suite": "libero_10",
+      "arm": "V2-Control",
+      "checkpoint": "/data/models/huggingface/models--openvla--openvla-7b-finetuned-libero-10/snapshots/80970322773f81baa2e22fe495d0487b93a05cfa",
+      "scenarios": [
+        {
+          "task_id": 1,
+          "initial_state_id": 2,
+          "horizon": 520
+        },
+        {
+          "task_id": 1,
+          "initial_state_id": 12,
+          "horizon": 520
+        },
+        {
+          "task_id": 1,
+          "initial_state_id": 18,
+          "horizon": 520
+        },
+        {
+          "task_id": 7,
+          "initial_state_id": 7,
+          "horizon": 520
+        },
+        {
+          "task_id": 7,
+          "initial_state_id": 19,
+          "horizon": 520
+        },
+        {
+          "task_id": 7,
+          "initial_state_id": 38,
+          "horizon": 520
+        },
+        {
+          "task_id": 0,
+          "initial_state_id": 17,
+          "horizon": 520
+        },
+        {
+          "task_id": 0,
+          "initial_state_id": 25,
+          "horizon": 520
+        },
+        {
+          "task_id": 0,
+          "initial_state_id": 33,
+          "horizon": 520
+        }
+      ]
+    },
+    {
+      "group_id": "libero_10__V2-with-text-L5",
+      "suite": "libero_10",
+      "arm": "V2-with-text-L5",
+      "checkpoint": "/data/models/huggingface/models--openvla--openvla-7b-finetuned-libero-10/snapshots/80970322773f81baa2e22fe495d0487b93a05cfa",
+      "scenarios": [
+        {
+          "task_id": 1,
+          "initial_state_id": 2,
+          "horizon": 520
+        },
+        {
+          "task_id": 1,
+          "initial_state_id": 12,
+          "horizon": 520
+        },
+        {
+          "task_id": 1,
+          "initial_state_id": 18,
+          "horizon": 520
+        },
+        {
+          "task_id": 7,
+          "initial_state_id": 7,
+          "horizon": 520
+        },
+        {
+          "task_id": 7,
+          "initial_state_id": 19,
+          "horizon": 520
+        },
+        {
+          "task_id": 7,
+          "initial_state_id": 38,
+          "horizon": 520
+        },
+        {
+          "task_id": 0,
+          "initial_state_id": 17,
+          "horizon": 520
+        },
+        {
+          "task_id": 0,
+          "initial_state_id": 25,
+          "horizon": 520
+        },
+        {
+          "task_id": 0,
+          "initial_state_id": 33,
+          "horizon": 520
+        }
+      ]
+    },
+    {
+      "group_id": "libero_10__V2-with-text-L10",
+      "suite": "libero_10",
+      "arm": "V2-with-text-L10",
+      "checkpoint": "/data/models/huggingface/models--openvla--openvla-7b-finetuned-libero-10/snapshots/80970322773f81baa2e22fe495d0487b93a05cfa",
+      "scenarios": [
+        {
+          "task_id": 1,
+          "initial_state_id": 2,
+          "horizon": 520
+        },
+        {
+          "task_id": 1,
+          "initial_state_id": 12,
+          "horizon": 520
+        },
+        {
+          "task_id": 1,
+          "initial_state_id": 18,
+          "horizon": 520
+        },
+        {
+          "task_id": 7,
+          "initial_state_id": 7,
+          "horizon": 520
+        },
+        {
+          "task_id": 7,
+          "initial_state_id": 19,
+          "horizon": 520
+        },
+        {
+          "task_id": 7,
+          "initial_state_id": 38,
+          "horizon": 520
+        },
+        {
+          "task_id": 0,
+          "initial_state_id": 17,
+          "horizon": 520
+        },
+        {
+          "task_id": 0,
+          "initial_state_id": 25,
+          "horizon": 520
+        },
+        {
+          "task_id": 0,
+          "initial_state_id": 33,
+          "horizon": 520
+        }
+      ]
+    }
+  ]
+}

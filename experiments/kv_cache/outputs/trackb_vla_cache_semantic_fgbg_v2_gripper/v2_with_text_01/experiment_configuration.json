@@ -1,0 +1,47 @@
+{
+  "experiment_id": "V2-WITH-TEXT-01",
+  "scientific_parent_commit": "e0e5a6bb608db14e7a028774563d2c8c33bf61c5",
+  "arms": {
+    "V2-Control": {
+      "reuse_layers": 0,
+      "refresh_interval": 1
+    },
+    "V2-with-text-L5": {
+      "reuse_layers": 5,
+      "refresh_interval": 5
+    },
+    "V2-with-text-L10": {
+      "reuse_layers": 10,
+      "refresh_interval": 5
+    },
+    "V2-with-text-L20": {
+      "reuse_layers": 20,
+      "refresh_interval": 5
+    }
+  },
+  "refresh_policy": "decision 0 refresh, reuse 1-4, refresh 5, repeat; cache/prompt invalidation forces full text refresh and restarts interval",
+  "attention": "manual eager LlamaAttention; no SDPA or FlashAttention 2",
+  "preserved_v2_components": [
+    "E3 semantic FG/BG",
+    "gripper protection",
+    "task relevance",
+    "layer-adaptive visual reuse",
+    "32 decoder layers",
+    "Q, attention and MLP execution"
+  ],
+  "scenario_manifest_sha256": "bb48500be7fd38fca75f42010ad981d26cee6253f7438521fdf4083019950b9d",
+  "checkpoint_manifest_sha256": "e949190b01c86f92cef500ea456775e3b06b04cbe221a5b435a2f07b81582340",
+  "suite_checkpoint_snapshots": {
+    "libero_spatial": "/data/models/huggingface/models--openvla--openvla-7b-finetuned-libero-spatial/snapshots/962318cec55ac10993ff0f5f43eda9a270b4c873",
+    "libero_object": "/data/models/huggingface/models--openvla--openvla-7b-finetuned-libero-object/snapshots/287d6cfdf12d07b1449505f66d9bf3550257e9b3",
+    "libero_goal": "/data/models/huggingface/models--openvla--openvla-7b-finetuned-libero-goal/snapshots/fa5ae1e7509348889295bba8e08621d8b55e9baf",
+    "libero_10": "/data/models/huggingface/models--openvla--openvla-7b-finetuned-libero-10/snapshots/80970322773f81baa2e22fe495d0487b93a05cfa"
+  },
+  "e3_checkpoint_sha256": "7ee1fe84b9cec2220d5a7bd3d9c5e3eb2c3a05e9b54679d0e065e671ed8564b4",
+  "gripper_checkpoint_sha256": "89c1cda35d59f4bed720c63b76100c969df3650fee22c630a384c0cf07fb255f",
+  "closed_loop_episodes": 144,
+  "diagnostic_samples": 300,
+  "diagnostic_episode_arm_pairs": 60,
+  "seed": 7,
+  "settling_steps": 10
+}
