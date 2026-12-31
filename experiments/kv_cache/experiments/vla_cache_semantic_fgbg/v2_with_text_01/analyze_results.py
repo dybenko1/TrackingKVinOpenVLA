@@ -155,6 +155,17 @@ def main():
             "relative_paired_latency_difference_pct":mean([r["relative_latency_delta_pct"] for r in rows])})
     write_csv(OUT/"paired_success_analysis.csv",paired)
     write_csv(OUT/"arm_summary.csv",overall); write_csv(OUT/"paired_arm_summary.csv",paired_summary)
+    suite_pairs=[]
+    for arm in ARMS[1:]:
+        for suite in SUITES:
+            rows=[x for x in paired if x["arm"]==arm and x["suite"]==suite]
+            if not rows: continue
+            suite_pairs.append({"suite":suite,"arm":arm,"n":len(rows),"wins":sum(x["success_delta"]>0 for x in rows),
+                "losses":sum(x["success_delta"]<0 for x in rows),"ties":sum(x["success_delta"]==0 for x in rows),
+                "success_difference_pp":100*mean([x["success_delta"] for x in rows]),
+                "mean_latency_delta_ms":mean([x["latency_delta_ms"] for x in rows]),
+                "mean_relative_latency_delta_pct":mean([x["relative_latency_delta_pct"] for x in rows])})
+    write_csv(OUT/"per_suite_paired_summary.csv",suite_pairs)
     diag_rows=[]
     for ep in episodes:
         f=OUT/ep["source_file"]; d=json.loads(f.read_text())
@@ -177,13 +188,36 @@ def main():
                 "cosine_similarity_mean":projection["cosine_similarity_mean"],"absolute_error_q50":projection["absolute_error_q50_q95_q99"][0],
                 "absolute_error_q95":projection["absolute_error_q50_q95_q99"][1],"absolute_error_q99":projection["absolute_error_q50_q95_q99"][2],"text_count":projection["text_count"]})
     write_csv(OUT/"text_kv_layer_age_metrics.csv",layer_age)
+    h1=[]
+    for lo,hi,label in [(0,4,"layers_0_4"),(5,9,"layers_5_9"),(10,14,"layers_10_14"),(15,19,"layers_15_19")]:
+        q=[x["relative_l2"] for x in layer_age if x["arm"]=="V2-with-text-L20" and lo<=int(x["layer"])<=hi]
+        h1.append({"layer_band":label,"layers":f"{lo}-{hi}","sample_count":len(q),"mean_relative_l2":mean(q)})
+    matched=[]
+    by={}
+    for x in layer_age:
+        key=(x["suite"],x["arm"],x["task_id"],x["initial_state_id"],x["decision"],x["layer"])
+        by.setdefault(key,{})[x["projection"]]=x["relative_l2"]
+    for key,v in by.items():
+        if "K" in v and "V" in v: matched.append((v["K"],v["V"]))
+    mean_k=mean([x[0] for x in matched]); mean_v=mean([x[1] for x in matched])
+    h_evidence={
+        "H1_early_layer_stability":{"status":"descriptive_support" if h1 and h1[0]["mean_relative_l2"] is not None and h1[-1]["mean_relative_l2"] is not None and h1[0]["mean_relative_l2"]<h1[-1]["mean_relative_l2"] else "not_supported_or_insufficient",
+            "matched_layer_band_error":h1,"caveat":"Prespecified five within-episode ages are available for up to 60 selected episode-arm pairs. Error is measured at current hidden states after context differences have accumulated."},
+        "H2_key_value_asymmetry":{"status":"descriptive_support" if mean_k is not None and mean_v is not None and mean_k<mean_v else "not_supported_or_insufficient",
+            "matched_layer_sample_count":len(matched),"mean_K_relative_l2":mean_k,"mean_V_relative_l2":mean_v,"mean_V_minus_K":None if mean_v is None or mean_k is None else mean_v-mean_k},
+        "H3_projection_row_omission":{"status":"verified_mechanism" if all(x["text_kv_rows_skipped"]>0 for x in overall if x["arm"]!="V2-Control") else "incomplete_or_not_verified",
+            "by_arm":[{"arm":x["arm"],"text_kv_rows_skipped":x["mean_text_kv_rows_skipped_per_episode"],"text_projection_row_reuse_pct":x["text_projection_row_reuse_pct"]} for x in overall]},
+        "H4_latency_improvement":{"status":"descriptive_outcome_only","paired_results":paired_summary,"interpretation":"A negative paired latency delta favors treatment. This is not a noninferiority test."},
+        "H5_behavior_preservation":{"status":"descriptive_outcome_only","paired_success_results":[{k:x.get(k) for k in ("arm","success_difference_pp","success_cluster_bootstrap_95ci_pp","paired_success_wins","paired_success_losses","paired_success_ties")} for x in paired_summary],"interpretation":"Nonsignificance is not equivalence or noninferiority."},
+        "H6_depth_tradeoff":{"status":"descriptive_outcome_only","arms":[{k:x.get(k) for k in ("arm","success_rate_pct","policy_mean_ms","policy_p95_ms","text_projection_row_reuse_pct")} for x in overall]}}
+    atomic_json(OUT/"HYPOTHESIS_EVIDENCE.json",h_evidence)
     valid={"status":"passed","expected_episodes":144,"actual_episodes":len(episodes),"missing":missing,"unexpected":extra,
-        "diagnostic_records":len(diag_rows),"diagnostic_expected":60,"diagnostic_note":"Samples can be absent only if the selected closed-loop episode terminates before the prescribed decision age; all observed records are kept.",
+        "diagnostic_records":len(diag_rows),"diagnostic_expected":300,"diagnostic_episode_arm_pairs":60,"diagnostic_note":"Samples can be absent only if the selected closed-loop episode terminates before the prescribed decision age or a diagnostic error occurs; all observed records and errors are retained.",
         "arms":ARMS,"suites":SUITES,"scenario_manifest_sha256":manifest["scenario_manifest_sha256"],"checkpoint_manifest_sha256":manifest["checkpoint_manifest_sha256"]}
     atomic_json(OUT/"ANALYSIS_VALIDATION.json",valid)
-    atomic_json(OUT/"summary.json",{"overall":overall,"per_suite":suites,"paired_rows":paired,"diagnostic_count":len(diag_rows),"ledger_complete":True})
+    atomic_json(OUT/"summary.json",{"overall":overall,"per_suite":suites,"paired_summary":paired_summary,"per_suite_paired":suite_pairs,"paired_rows":paired,"diagnostic_count":len(diag_rows),"hypothesis_evidence":h_evidence,"ledger_complete":True})
     make_figures(overall,suites,layer_age,diag_rows)
-    write_reports(overall,suites,paired_summary,layer_age,diag_rows)
+    write_reports(overall,suites,paired_summary,suite_pairs,modes,layer_age,diag_rows,h_evidence)
     artifact_manifest()
     print(json.dumps({"episodes":len(episodes),"diagnostics":len(diag_rows),"arms":overall},indent=2))
 
@@ -218,18 +252,26 @@ def make_figures(overall,suites,layer_age,diag_rows):
         drift=[x["dino_feature_drift_mean_relative_l2"] for x in diag_rows if x["dino_feature_drift_mean_relative_l2"] is not None]
         fig,ax=plt.subplots(figsize=(7,4));ax.scatter(ages,drift,alpha=.75);ax.set_xlabel("Text source age");ax.set_ylabel("DINO block-24 feature relative drift vs decision 0");ax.grid(alpha=.25);fig.tight_layout();fig.savefig(figdir/"visual_feature_drift_by_age.png",dpi=150);plt.close(fig)
 
-def write_reports(overall,suites,paired,layer_age,diag_rows):
+def write_reports(overall,suites,paired,suite_pairs,modes,layer_age,diag_rows,h_evidence):
     def table(rows,keys):
         head="| " + " | ".join(keys) + " |\n|"+"|".join(["---"]*len(keys))+"|\n"
         return head+"".join("| "+" | ".join(str(r.get(k,"")) for k in keys)+" |\n" for r in rows)
-    latency="""# Comparative latency report\n\nPolicy-call timing is measured with synchronized CUDA events and host wall timing in the same runner for all four arms. Diagnostic fresh-text counterfactuals run after the primary call and are excluded from primary policy latency. Reported scenario means are not a substitute for paired task-cluster bootstrap results. Projection-row omission is a computation counter, not evidence of acceleration.\n\n"""+table(overall,["arm","successes","n","success_rate_pct","policy_mean_ms","policy_median_ms","policy_p95_ms","prefill_mean_ms","decode_mean_ms","text_projection_row_reuse_pct"])
+    latency="""# Comparative latency report\n\nPolicy-call timing is measured with synchronized CUDA events and host wall timing in the same runner for all four arms. Diagnostic fresh-text counterfactuals run after the primary call and are excluded from primary policy latency. Reported scenario means are not a substitute for paired task-cluster bootstrap results. Projection-row omission is a computation counter, not evidence of acceleration. The runner does not separately time manual attention kernels, so that component is reported as unavailable rather than estimated.\n\n"""+table(overall,["arm","successes","n","success_rate_pct","policy_mean_ms","policy_median_ms","policy_p95_ms","prefill_mean_ms","decode_mean_ms","text_projection_row_reuse_pct"])
+    latency += "\n## Refresh versus reuse decisions\n\n"+table(modes,["arm","decision_mode","n_decisions","policy_mean_ms","policy_median_ms","policy_p95_ms","prefill_mean_ms","decode_mean_ms","mean_text_wrapper_host_ms","text_k_rows_skipped","text_v_rows_skipped"])
+    latency += "\n## Suite-paired deltas\n\n"+table(suite_pairs,["suite","arm","wins","losses","ties","success_difference_pp","mean_latency_delta_ms","mean_relative_latency_delta_pct"])
     (OUT/"COMPARATIVE_LATENCY_REPORT.md").write_text(latency)
     text="""# Text K/V stability report\n\nText K/V errors compare cached pre-RoPE linear projection outputs against a fresh K/V projection of the same observation's layer input. This isolates projection representation drift at the sampled layer inputs. Text source-age samples were preselected from the parent scenario manifest. Full fresh-text action counterfactuals reuse a deep copy of the same incoming V2 cache, run after primary timing, and then restore RNG/controller/runtime state. The first five manifest-ordered observations per suite are spread round-robin over that suite's three task identities, mapped to ages 0–4.\n\n"""+table(layer_age[:60],["suite","arm","age","layer","projection","relative_l2","cosine_similarity_mean","absolute_error_q95","absolute_error_q99"])
-    text += f"\nDiagnostic records available: {len(diag_rows)}. A lower number than planned means an episode ended before its assigned observation age or a diagnostic record was not emitted.\n"
+    text += f"\nDiagnostic records available: {len(diag_rows)} of 300 planned. A lower number means an episode ended before a sampled observation age or a diagnostic record was not emitted. Token-role segmentation is unavailable because subword pieces were not assigned a reliable semantic category.\n"
     (OUT/"TEXT_KV_STABILITY_REPORT.md").write_text(text)
     master="""# V2-WITH-TEXT-01 master report\n\n## Status and protocol\n\nThe primary design is four matched arms over the frozen 36-scenario KEEP-B manifest: contemporaneous V2-Control, and text K/V reuse in layers 0–4, 0–9, or 0–19, all refreshing text every five policy decisions. The visual E3 foreground selector, gripper detector, inherited task relevance and layer-adaptive visual reuse are held constant. The comparison is limited to the four specified arms.\n\n## Overall summary\n\n"""+table(overall,["arm","successes","n","success_rate_pct","policy_mean_ms","policy_median_ms","policy_p95_ms","prefill_mean_ms","decode_mean_ms","text_projection_row_reuse_pct"])
     master += "\n## Per-suite results\n\n"+table(suites,["suite","arm","successes","n","success_rate_pct","policy_mean_ms","policy_p50_ms","policy_p95_ms","control_hz"])
     master += "\n## Paired success and latency\n\n"+table(paired,["arm","paired_success_wins","paired_success_losses","paired_success_ties","success_difference_pp","success_cluster_bootstrap_95ci_pp","paired_latency_difference_ms","paired_latency_cluster_bootstrap_95ci_ms"])
+    master += "\n## Hypothesis evidence\n\n"+table([{"hypothesis":"H1 early-layer stability","evidence":h_evidence["H1_early_layer_stability"]["status"],"detail":h_evidence["H1_early_layer_stability"]["matched_layer_band_error"]},
+        {"hypothesis":"H2 K/V asymmetry","evidence":h_evidence["H2_key_value_asymmetry"]["status"],"detail":f"K mean relative L2={h_evidence['H2_key_value_asymmetry']['mean_K_relative_l2']}; V={h_evidence['H2_key_value_asymmetry']['mean_V_relative_l2']}"},
+        {"hypothesis":"H3 projection skipping","evidence":h_evidence["H3_projection_row_omission"]["status"],"detail":h_evidence["H3_projection_row_omission"]["by_arm"]},
+        {"hypothesis":"H4 latency","evidence":"see paired results","detail":h_evidence["H4_latency_improvement"]["status"]},
+        {"hypothesis":"H5 behavior","evidence":"see paired results","detail":h_evidence["H5_behavior_preservation"]["status"]},
+        {"hypothesis":"H6 depth tradeoff","evidence":"descriptive only","detail":h_evidence["H6_depth_tradeoff"]["arms"]}], ["hypothesis","evidence","detail"])
     master += "\n## Interpretation limits\n\nNo equivalence/noninferiority conclusion follows from a nonsignificant paired result. Text K/V row omission and estimated FLOPs are implementation measures, not demonstrated latency reduction. The task-set is a 36-scenario regression benchmark. The fresh-text counterfactuals are bounded diagnostics and excluded from policy-call timing. See `ANALYSIS_VALIDATION.json`, `text_diagnostic_samples.csv`, and `text_kv_layer_age_metrics.csv`.\n"
     (OUT/"V2_WITH_TEXT_01_MASTER_REPORT.md").write_text(master)
 

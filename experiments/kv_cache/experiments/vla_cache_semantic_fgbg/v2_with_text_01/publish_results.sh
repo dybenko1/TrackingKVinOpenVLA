@@ -27,6 +27,7 @@ git add -f "$OUT/EXPERIMENT_DESIGN.md" "$OUT/HISTORICAL_TEXT_REUSE_REVIEW.md" \
   "$OUT/AGENT_ASSIGNMENTS.json" "$OUT/RUN_STATUS.json" "$OUT/RUN_HISTORY.jsonl" \
   "$OUT/campaign_plan.json" "$OUT/checkpoint_map.json" "$OUT/diagnostic_manifest.json" \
   "$OUT/decision_level_metrics.csv" "$OUT/text_refresh_reuse_latency.csv" "$OUT/paired_arm_summary.csv" \
+  "$OUT/per_suite_paired_summary.csv" "$OUT/HYPOTHESIS_EVIDENCE.json" \
   "$OUT/ANALYSIS_VALIDATION.json" "$OUT/summary.json" "$OUT/arm_summary.csv" \
   "$OUT/paired_arm_summary.csv" "$OUT/per_suite_summary.csv" "$OUT/per_scenario_results.csv" \
   "$OUT/paired_success_analysis.csv" "$OUT/text_diagnostic_samples.csv" \
