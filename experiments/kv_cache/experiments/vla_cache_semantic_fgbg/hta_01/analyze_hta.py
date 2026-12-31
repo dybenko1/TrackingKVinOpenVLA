@@ -208,8 +208,16 @@ def main(root: Path, allow_partial=False):
             memp=root/"closed_loop"/suite/arm/"memory"/f"{task}_{init}"/f"{t:04d}.npz"
             if memp.exists():
                 with np.load(memp) as m:
-                    event["feature_consecutive_cosine_mean"]=float(np.mean(m["consecutive_cosine_distance"]))
-                    event["feature_consecutive_cosine_p95"]=float(np.percentile(m["consecutive_cosine_distance"],95))
+                    drift=np.asarray(m["consecutive_cosine_distance"],dtype=float)
+                    event["feature_consecutive_cosine_mean"]=float(np.nanmean(drift)) if np.isfinite(drift).any() else None
+                    event["feature_consecutive_cosine_p95"]=float(np.nanpercentile(drift,95)) if np.isfinite(drift).any() else None
+                    masks={"foreground":np.asarray(m["foreground"],bool),"background":np.asarray(m["background_candidates"],bool),
+                           "relevant_background":np.asarray(m["task_relevant_background"],bool),
+                           "gripper":np.asarray(m["gripper"],bool),"reuse_candidate":np.asarray(m["selector_reusable"],bool)}
+                    for name,mask in masks.items():
+                        vals=drift[mask & np.isfinite(drift)]
+                        event[f"drift_{name}_mean"]=float(np.mean(vals)) if vals.size else None
+                        event[f"drift_{name}_frac_over_0_055704"]=float(np.mean(vals>0.055704)) if vals.size else None
                     source_dist=np.asarray(m["source_relative_cosine_distance"],dtype=float)
                     event["feature_source_cosine_mean"]=float(np.nanmean(source_dist)) if np.isfinite(source_dist).any() else None
                     event["foreground_token_count"]=int(np.sum(m["foreground"]))
@@ -225,6 +233,7 @@ def main(root: Path, allow_partial=False):
                     event["mean_source_age"]=float(np.mean(m["age_before"]))
                     event["max_source_age"]=int(np.max(m["age_before"]))
                     event["gripper_center_x"]=float(m["gripper_center_xy"][0]); event["gripper_center_y"]=float(m["gripper_center_xy"][1])
+                    event["attention_stats_age_decisions"]=decision.get(t,{}).get("attention_stats_age_decisions")
                     if t>0:
                         prevp=memp.parent/f"{t-1:04d}.npz"
                         if prevp.exists():
@@ -232,12 +241,22 @@ def main(root: Path, allow_partial=False):
                                 u=int(np.sum(m["selector_reusable"]|pm["selector_reusable"]))
                                 event["candidate_jaccard_prev"]=float(np.sum(m["selector_reusable"]&pm["selector_reusable"])/u) if u else 1.0
                                 event["fg_iou_prev"]=float(np.sum(m["foreground"]&pm["foreground"])/max(1,np.sum(m["foreground"]|pm["foreground"])))
+                                event["candidate_turnover_count"]=int(np.sum(m["selector_reusable"] != pm["selector_reusable"]))
+                                event["foreground_flip_count"]=int(np.sum(m["foreground"] != pm["foreground"]))
+                                prev_center=np.asarray(pm["gripper_center_xy"],float); cur_center=np.asarray(m["gripper_center_xy"],float)
+                                event["gripper_displacement_pixels"]=float(np.linalg.norm(cur_center-prev_center)) if np.all(cur_center>=0) and np.all(prev_center>=0) else None
+                                event["gripper_state_l1_change"]=float(np.sum(np.abs(np.asarray(m["robot_state"])[-2:]-np.asarray(pm["robot_state"])[-2:])))
+                                at=np.asarray(m["action_token_ids"]); pat=np.asarray(pm["action_token_ids"])
+                                event["action_token_disagreements_vs_previous_decision"]=int(np.count_nonzero(at!=pat)) if at.shape==pat.shape else None
             ref_npz=Path(ref.get("artifact",""))
             if ref_npz and not ref_npz.is_absolute(): ref_npz=root/ref_npz
             if ref_npz.exists():
                 with np.load(ref_npz) as z:
                     s=np.sort(np.asarray(z["stale_score_256"],dtype=float))[::-1]
                     event["relevance_top120_boundary_margin"]=float(s[119]-s[120])
+                    q=np.asarray(z["stale_score_256"],dtype=float); q=np.maximum(q,0)
+                    q=q/q.sum() if q.sum()>0 else np.full_like(q,1/max(1,q.size))
+                    event["relevance_entropy_normalized"]=float(-(q*np.log(np.maximum(q,1e-12))).sum()/math.log(max(2,q.size)))
             prior=decision.get(t-1)
             event["previous_action_confidence_margin"]=prior.get("mean_action_token_confidence_margin") if prior else None
             staleness.append(event)
@@ -253,9 +272,12 @@ def main(root: Path, allow_partial=False):
     write_csv(root/"staleness_reference_metrics.csv",staleness)
     write_csv(root/"next_step_counterfactual_metrics.csv",next_rows)
     targets=["top120_jaccard","newly_relevant_but_reused_count","schedule_changed_layers","same_input_action_l2_deviation"]
-    predictors=["feature_consecutive_cosine_mean","feature_consecutive_cosine_p95","feature_source_cosine_mean","foreground_token_count",
-                "protected_fg_to_bg","bg_to_protected_fg","reusable_count","candidate_jaccard_prev","fg_iou_prev","gripper_confidence","mean_source_age",
-                "max_source_age","relevance_top120_boundary_margin","previous_action_confidence_margin"]
+    predictors=["feature_consecutive_cosine_mean","feature_consecutive_cosine_p95","feature_source_cosine_mean",
+                "drift_foreground_mean","drift_background_mean","drift_relevant_background_mean","drift_gripper_mean","drift_reuse_candidate_mean",
+                "drift_foreground_frac_over_0_055704","drift_background_frac_over_0_055704","drift_relevant_background_frac_over_0_055704",
+                "foreground_token_count","protected_fg_to_bg","bg_to_protected_fg","reusable_count","candidate_turnover_count","candidate_jaccard_prev","fg_iou_prev",
+                "gripper_confidence","gripper_displacement_pixels","gripper_state_l1_change","mean_source_age","max_source_age","attention_stats_age_decisions",
+                "relevance_top120_boundary_margin","relevance_entropy_normalized","previous_action_confidence_margin"]
     corr={}
     for y in targets:
         corr[y]={}

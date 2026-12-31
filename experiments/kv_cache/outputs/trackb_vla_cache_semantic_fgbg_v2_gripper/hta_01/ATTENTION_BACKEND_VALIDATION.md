@@ -19,7 +19,7 @@ Maximum absolute error is recorded but is not independently a failure criterion 
 
 The recorded first-suite and second-suite validation JSON files are `preflight_live/validation/libero_spatial/9_13.json` and `preflight_validation_2/validation/libero_object/3_10.json`. Both show `all_passed=true`, independent incoming-cache restoration, exact action IDs/actions in those four FA2 decisions, exact masks and schedules, and all tolerance fields true. The initial manual decisions are exact against their manual references.
 
-In the first 18 completed HTA-N2 episodes, the frozen manual-reference sample has 148 observations. Fourteen (9.5%) have at least one action-token mismatch between FA2 and a manual replay from the same incoming cache. The measured L2 action deviation has median zero and a maximum of 0.188 on this partial sample. This is treated as an observed backend numerical effect and will be reported, not concealed as exact parity. Final counts and suite-separated distributions will be regenerated from all 36 HTA-N2 scenarios. This does not alter selectors, schedule, or outputs.
+Across 30 completed HTA-N2 episodes in the current interim ledger, the frozen manual-reference sample has 148 observations. Fourteen (9.5%) have at least one action-token mismatch between FA2 and a manual replay from the same incoming cache. The measured L2 action deviation has median zero and a maximum of 0.188 on this partial sample. This is treated as an observed backend numerical effect and will be reported, not concealed as exact parity. Final counts and suite-separated distributions will be regenerated from all 36 HTA-N2 scenarios. This does not alter selectors, schedule, or outputs.
 
 ## Backend verification and limits
 
