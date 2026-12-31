@@ -1,16 +1,18 @@
 #!/usr/bin/env bash
 set -Eeuo pipefail
-ROOT=/opt/openvla/cache/worktrees/trackb-v2-with-text-01
+ROOT=${V2_TEXT_ROOT:-/opt/openvla/cache/worktrees/trackb-v2-with-text-01}
 BRANCH=thesis/trackb-v2-with-text-01
 SRC=experiments/kv_cache/experiments/vla_cache_semantic_fgbg/v2_with_text_01
 OUT=experiments/kv_cache/outputs/trackb_vla_cache_semantic_fgbg_v2_gripper/v2_with_text_01
 cd "$ROOT"
+PY=${V2_TEXT_PYTHON:-/opt/venv/bin/python}
+[[ -x "$PY" ]] || PY=$(command -v python3)
 current=$(git branch --show-current)
 [[ "$current" == "$BRANCH" ]] || { echo "wrong branch: $current" >&2; exit 10; }
 # The status becomes visible only if this commit is actually pushed. If push or
 # independent remote verification fails, the supervisor rewrites local status
 # to publication_pending and keeps that failure in RUN_HISTORY.jsonl.
-/opt/venv/bin/python - "$OUT/RUN_STATUS.json" <<'PY'
+"$PY" - "$OUT/RUN_STATUS.json" <<'PY'
 import datetime,json,os,sys,tempfile
 p=sys.argv[1]
 d=json.load(open(p)); d.update(state='complete',stage='publication_commit',detail='All 144 episode records analyzed; final artifacts are included in this commit.',updated_at_utc=datetime.datetime.now(datetime.timezone.utc).isoformat())
@@ -38,10 +40,30 @@ for f in "$OUT"/closed_loop/*/V2-*/RUNTIME_MANIFEST.json; do
   [[ -f "$f" ]] && git add -f "$f"
 done
 if [[ -d "$OUT/figures" ]]; then git add "$OUT/figures"; fi
-git -c user.name='Codex Research Automation' -c user.email='codex-research@users.noreply.github.com' \
-  commit -m 'Run V2-WITH-TEXT-01 temporal text KV reuse study'
-git push -u origin "$BRANCH"
+if ! git diff --cached --quiet; then
+  git -c user.name='Codex Research Automation' -c user.email='codex-research@users.noreply.github.com' \
+    commit -m 'Run V2-WITH-TEXT-01 temporal text KV reuse study'
+else
+  echo 'No staged changes; retrying publication of the existing local commit.'
+fi
 local_sha=$(git rev-parse HEAD)
-remote_sha=$(git ls-remote origin "refs/heads/$BRANCH" | awk 'NR==1{print $1}')
-[[ -n "$remote_sha" && "$remote_sha" == "$local_sha" ]] || { echo "remote verification failed local=$local_sha remote=$remote_sha" >&2; exit 11; }
+remote_sha=""
+for attempt in $(seq 1 30); do
+  echo "GitHub publication attempt $attempt/30 (local=$local_sha)"
+  if git push -u origin "$BRANCH"; then
+    remote_sha=$(git ls-remote origin "refs/heads/$BRANCH" 2>/dev/null | awk 'NR==1{print $1}' || true)
+    if [[ -n "$remote_sha" && "$remote_sha" == "$local_sha" ]]; then
+      break
+    fi
+    echo "Remote verification not yet matching (local=$local_sha remote=${remote_sha:-unavailable})" >&2
+  else
+    echo "Push attempt failed; preserving local commit and retrying." >&2
+  fi
+  # DNS/network failures have been transient on this host. Back off up to five
+  # minutes while keeping the durable supervisor alive for automatic recovery.
+  delay=$((attempt * 20))
+  (( delay > 300 )) && delay=300
+  sleep "$delay"
+done
+[[ -n "$remote_sha" && "$remote_sha" == "$local_sha" ]] || { echo "remote verification failed after retries local=$local_sha remote=${remote_sha:-unavailable}" >&2; exit 11; }
 printf 'published_commit=%s\nremote_verified=%s\n' "$local_sha" "$remote_sha"
